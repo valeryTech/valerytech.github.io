@@ -6,7 +6,7 @@ description: "What each verb of AI evaluation, such as observe, measure, judge, 
 linkTitle: "Evaluation Actions"
 ---
 
-Work on AI evaluation uses many verbs: observe, measure, judge, check, score, test, estimate, compare, monitor, diagnose, validate, audit, evaluate. Each names a different action on the behavior of an AI system, and each produces a different kind of result. A result of one kind can't stand in for another. A count of the questions in an answer says nothing about whether the answer is acceptable, and a pass rate on chosen test cases says nothing about how often the system fails in use. This note defines each action by what it establishes about behavior, what it needs, and what it produces. The records the actions work on are described in [Traces and executions]({{< ref "ai-engineering/concepts/evaluation/traces-and-executions" >}}) and in the framework's [evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}}).
+Work on AI evaluation uses many verbs: observe, measure, judge, check, score, test, estimate, compare, monitor, diagnose, validate, audit, evaluate. Each names a different action on the behavior of an AI system, and each produces a different kind of result. A result of one kind can't stand in for another. A count of the questions in an answer says nothing about whether the answer is acceptable, and a pass rate on chosen test cases says nothing about how often the system fails in use. This note defines each action by what it establishes about behavior, what it needs, and what it produces. The records the actions work on are described in [Traces and executions]({{< ref "ai-engineering/concepts/evaluation/traces-and-executions" >}}) and in the framework's [evidence model]({{< ref "ai-engineering/evaluation/methods-and-measurement/evidence-model" >}}).
 
 ## Why behavior needs several actions
 
@@ -38,7 +38,7 @@ Every result is about some unit of behavior, and each wider unit needs something
 - **One case** needs repeats. Its repeats are summarized as all pass, all fail, or mixed, and the difference between repeats with nothing changed is the **spread**.
 - **A set of cases** gives a measurement, which holds for the situations the set represents. A challenge set, a regression set, and a set of typical inputs support different statements.
 - **A population of use** needs an **estimate**: a value, such as how often a failure occurs in a month of traffic, inferred from a sample. It holds only when the sample was selected to represent the population, and its uncertainty should be reported as an error bar ([Miller 2024](#miller-2024)). Correcting an LLM judge's pass rate for the judge's known errors is also an estimate, described in [Evaluator alignment]({{< ref "ai-engineering/concepts/evaluation/evaluator-alignment" >}}).
-- **A property of the system.** A [capability claim]({{< ref "ai/props/what-is-a-capability-claim" >}}#a-score-is-not-the-claim) concerns how a system would behave across a specified range of situations. A score on the tested cases provides evidence for that claim.
+- **A property of the system.** A [capability claim]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}#a-score-is-not-the-claim) concerns how a system would behave across a specified range of situations. A score on the tested cases provides evidence for that claim.
 
 ## Changes in behavior
 

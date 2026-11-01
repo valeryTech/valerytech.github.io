@@ -83,7 +83,7 @@ The book lists these ([Shankar and Husain 2026](#shankar-2026)):
 ## Terms used elsewhere in this vault
 
 
-The evaluation framework's [decision rules]({{< ref "ai-engineering/evaluation/framework-v2/experiments-and-findings" >}}#decision-rules), the [places where evaluation runs]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#where-evaluation-runs), and the [three feedback routes]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}#three-feedback-routes) use other words for these concepts:
+The evaluation framework's [decision rules]({{< ref "ai-engineering/evaluation/methods-and-measurement/experiments-and-findings" >}}#decision-rules), the [places where evaluation runs]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}#where-evaluation-runs), and the [three feedback routes]({{< ref "ai-engineering/evaluation/methods-and-measurement/commitments-and-claims" >}}#three-feedback-routes) use other words for these concepts:
 
 |This note, after the book|The evaluation framework|
 |---|---|
@@ -99,7 +99,7 @@ The evaluation framework's [decision rules]({{< ref "ai-engineering/evaluation/f
 Two differences in meaning:
 
 - The book calls a guardrail an evaluation in the critical path. The framework says a runtime control isn't automatically an evaluation: a permission check enforces a rule, and evaluation can establish whether the rule works as intended.
-- The book's flywheel is the whole loop, from deployment through monitoring, error analysis, and the fix to the next release. The framework's data and evidence flywheel turns product usage into reusable cases, labels, criteria, evaluators, and findings that all three feedback loops use; see [The delivery view]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}#the-delivery-view).
+- The book's flywheel is the whole loop, from deployment through monitoring, error analysis, and the fix to the next release. The framework's data and evidence flywheel turns product usage into reusable cases, labels, criteria, evaluators, and findings that all three feedback loops use; see [The delivery view]({{< ref "ai-engineering/evaluation/methods-and-measurement/commitments-and-claims" >}}#the-delivery-view).
 
 ## References
 

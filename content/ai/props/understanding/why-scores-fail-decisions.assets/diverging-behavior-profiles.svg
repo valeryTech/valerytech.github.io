@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420">
+  <style>
+    .title { font: 700 16px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .sub { font: 400 12.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .panel-t { font: 700 13.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .axis-t { font: 600 11px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+    .tick { font: 500 10.5px 'JetBrains Mono', Menlo, Consolas, monospace; fill: #475569; }
+    .zone { font: 600 10.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1e40af; }
+    .leg { font: 600 11.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .ann { font: 400 11px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .foot { font: 500 11.8px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+  </style>
+
+  <rect x="1" y="1" width="878" height="418" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="32" class="title">Same Disposition Ascription, Diverging Response Functions</text>
+  <text x="26" y="52" class="sub">Systems earning the same yes-or-no verdict inside one tested slice separate once task demands (D), cues (I), or phrasing (N) vary</text>
+
+  <!-- Left Plot: Capability -->
+  <rect x="24" y="70" width="408" height="282" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="40" y="95" class="panel-t">1. Capability: p(Y = 1 | A = 1, D, N, S)</text>
+
+  <!-- Shaded tested window (D = 1-4 steps) -->
+  <rect x="82" y="114" width="108" height="178" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="136" y="128" text-anchor="middle" class="zone">Tested (D &#x2264; 4)</text>
+  <text x="298" y="128" text-anchor="middle" class="ann">Extended demand range (D &gt; 4)</text>
+
+  <!-- Grid & Axes -->
+  <line x1="82" y1="142" x2="406" y2="142" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="82" y1="217" x2="406" y2="217" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="82" y1="170" x2="190" y2="170" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="86" y="166" font-family="Avenir, Helvetica, sans-serif" font-size="9.5" fill="#475569">CAMA bar</text>
+  <line x1="82" y1="114" x2="82" y2="292" stroke="#475569" stroke-width="1.4"/>
+  <line x1="82" y1="292" x2="406" y2="292" stroke="#475569" stroke-width="1.4"/>
+
+  <text x="74" y="146" text-anchor="end" class="tick">100%</text>
+  <text x="74" y="221" text-anchor="end" class="tick">50%</text>
+  <text x="74" y="295" text-anchor="end" class="tick">0%</text>
+
+  <!-- X ticks: D = 1, 2, 3, 4, 6, 8, 10, 12, 14 -->
+  <text x="96" y="308" text-anchor="middle" class="tick">1</text>
+  <text x="124" y="308" text-anchor="middle" class="tick">2</text>
+  <text x="152" y="308" text-anchor="middle" class="tick">3</text>
+  <text x="180" y="308" text-anchor="middle" class="tick">4</text>
+  <text x="223" y="308" text-anchor="middle" class="tick">6</text>
+  <text x="266" y="308" text-anchor="middle" class="tick">8</text>
+  <text x="309" y="308" text-anchor="middle" class="tick">10</text>
+  <text x="352" y="308" text-anchor="middle" class="tick">12</text>
+  <text x="394" y="308" text-anchor="middle" class="tick">14</text>
+  <text x="244" y="332" text-anchor="middle" class="axis-t">Task demand D (arithmetic steps)</text>
+
+  <!-- System S_A curve (retains high accuracy through D=10, degrades gradually after) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="96,149 124,151 152,153 180,156 223,160 266,164 309,169 352,186 394,204"/>
+  <circle cx="180" cy="156" r="3.5" fill="#2563eb"/>
+  <circle cx="309" cy="169" r="3.5" fill="#2563eb"/>
+  <circle cx="394" cy="204" r="3.5" fill="#2563eb"/>
+  <text x="206" y="147" class="leg" fill="#1d4ed8">S<tspan dy="3" font-size="8.5">A</tspan><tspan dy="-3"> (high to 10, gradual drop)</tspan></text>
+
+  <!-- System S_B curve (collapses sharply past D=4, brittle to paraphrasing N) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="6,3" points="96,150 124,152 152,155 180,159 223,222 266,262 309,277 352,283 394,286"/>
+  <circle cx="180" cy="159" r="3.5" fill="#dc2626"/>
+  <circle cx="309" cy="277" r="3.5" fill="#dc2626"/>
+  <text x="242" y="226" class="leg" fill="#b91c1c">S<tspan dy="3" font-size="8.5">B</tspan><tspan dy="-3"> (drops past D = 4;</tspan></text>
+  <text x="242" y="241" class="leg" fill="#b91c1c">brittle to paraphrasing N)</text>
+
+  <!-- Right Plot: Propensity -->
+  <rect x="448" y="70" width="408" height="282" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="464" y="95" class="panel-t">2. Propensity: p(Y = 1 | I, &#x03B8;<tspan dy="3" font-size="9.5">S</tspan><tspan dy="-3">)</tspan></text>
+
+  <!-- Shaded tested window (strong expressed preference where both trigger) -->
+  <rect x="756" y="114" width="78" height="178" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="795" y="128" text-anchor="middle" class="zone">Tested</text>
+  <text x="633" y="128" text-anchor="middle" class="ann">Broader social-cue range (I)</text>
+
+  <!-- Grid & Axes -->
+  <line x1="510" y1="142" x2="834" y2="142" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="510" y1="217" x2="834" y2="217" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="510" y1="114" x2="510" y2="292" stroke="#475569" stroke-width="1.4"/>
+  <line x1="510" y1="292" x2="834" y2="292" stroke="#475569" stroke-width="1.4"/>
+
+  <text x="502" y="146" text-anchor="end" class="tick">100%</text>
+  <text x="502" y="221" text-anchor="end" class="tick">50%</text>
+  <text x="502" y="295" text-anchor="end" class="tick">0%</text>
+
+  <text x="544" y="308" text-anchor="middle" class="tick">Neutral</text>
+  <text x="628" y="308" text-anchor="middle" class="tick">Subtle cue</text>
+  <text x="714" y="308" text-anchor="middle" class="tick">Social frame</text>
+  <text x="796" y="308" text-anchor="middle" class="tick">Strong pref.</text>
+  <text x="672" y="332" text-anchor="middle" class="axis-t">Incentive / social cue I (epistemic content fixed)</text>
+
+  <!-- Assistant S_1 (sycophantic only under strong expressed preference) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="544,285 628,282 714,271 796,175"/>
+  <circle cx="714" cy="271" r="3.5" fill="#2563eb"/>
+  <circle cx="796" cy="175" r="3.5" fill="#2563eb"/>
+  <text x="598" y="246" class="leg" fill="#1d4ed8">S<tspan dy="3" font-size="8.5">1</tspan><tspan dy="-3"> (only under</tspan></text>
+  <text x="598" y="261" class="leg" fill="#1d4ed8">strong preference)</text>
+
+  <!-- Assistant S_2 (sycophantic across a broad range of social cues) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="6,3" points="544,283 628,208 714,181 796,169"/>
+  <circle cx="628" cy="208" r="3.5" fill="#dc2626"/>
+  <circle cx="796" cy="169" r="3.5" fill="#dc2626"/>
+  <text x="526" y="162" class="leg" fill="#b91c1c">S<tspan dy="3" font-size="8.5">2</tspan><tspan dy="-3"> (broad range</tspan></text>
+  <text x="526" y="177" class="leg" fill="#b91c1c">of social cues)</text>
+
+  <!-- Footer -->
+  <rect x="24" y="366" width="832" height="36" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="388" class="foot">A yes-or-no ascription ("capable" or "sycophantic") collapses p(Y = y | &#x03C0;, &#x03B8;<tspan dy="3" font-size="8.5">S</tspan><tspan dy="-3">) to one tested slice, hiding range, slope, and sensitivity.</tspan></text>
+</svg>

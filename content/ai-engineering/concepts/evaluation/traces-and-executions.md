@@ -61,7 +61,7 @@ An evaluation result is an estimate from a sample of questions and runs, so it n
 ## Terms used elsewhere in this vault
 
 
-The [evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}}) of the evaluation framework separates three things that the book's "trace" covers:
+The [evidence model]({{< ref "ai-engineering/evaluation/methods-and-measurement/evidence-model" >}}) of the evaluation framework separates three things that the book's "trace" covers:
 
 |This note, after the book|The evaluation framework|
 |---|---|

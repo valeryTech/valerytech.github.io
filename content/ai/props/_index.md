@@ -4,50 +4,63 @@ toc: true
 title: "Properties of AI Systems"
 aliases:
   - "/ai/capabilities/"
-description: "Capabilities and propensities of AI systems: what it would mean to have them, and what would justify reading a score as evidence of them. The notes treat both as dispositions, place reliability beside them and follow a statement about such a property from its wording to the evidence for it. Most notes fall into five groups. The first says that the work starts with conjectures about a system and not with knowledge of it. The second asks what a property is and what reliability is. The third covers what can be said about a property, from ascribing it to setting a target for it. The fourth compares accounts of dispositions and validity and explains measurement. The fifth holds cases, such as an interview coach and a code review agent that misses a defect. Two copied articles and a map to notes on empirical method stand apart. Four notes in the Product section apply this vocabulary to products. Start with the working positions, which state the approach and the misunderstandings it answers."
+description: "Capabilities and propensities of AI systems: what it means to have them and what justifies reading a score as evidence of them. The notes treat both as dispositions, place reliability beside them, and follow a statement about a property from its wording to the evidence for it. Six subsections organize the collection: Understanding covers how knowledge develops alongside design choices and commitments; Concepts examines dispositions, response profiles, and reliability; Claims covers capability claims, ascriptions, occasions, targets, and claim lifecycles; Measurement covers construct validity, response-function estimation, and measurement error; Cases holds seven worked applications; and Saved Articles holds two companion texts. Two root guides map practical project use and cross-vault empirical method, and four Product notes apply this vocabulary. Start with Working Positions or Using in Practice."
 linkTitle: "Properties"
 ---
 
 What does a correct answer tell us about what an AI system can do? There are two questions behind that one. What would it mean for a system to have the ability, and what would justify interpreting a score as evidence of it? These notes treat capabilities and propensities as dispositions, place reliability beside them and follow a statement about such a property from its wording to the evidence for it.
 
+For a practical guide to what kinds of material this collection holds, how its conceptual core builds an accurate mental model of LLM-based systems, and which notes to pull when learning what a system can do, building and operating it, and evaluating it, see [Using behavioral properties in product and engineering]({{< ref "ai/props/using-properties-in-product-and-engineering" >}}).
+
 ## Where we start
 
 
-- [The problem of understanding AI system behavior]({{< ref "ai/props/the-problem-of-understanding-ai-system-behavior" >}}) examines what prevents a team from establishing how its system behaves and what users can rely on.
-- [Why we model and measure AI systems]({{< ref "ai/props/why-we-model-and-measure-ai-systems" >}}) connects understanding and predicting behavior to engineering decisions and user outcomes.
-- [Starting from incomplete knowledge of AI system behavior]({{< ref "ai/props/starting-from-incomplete-knowledge-of-ai-system-behavior" >}}) states the postulate that we begin with conjectures about a system and not with knowledge of it, and reads it through discovery and delivery and the two ladders.
+Six core notes in [Understanding AI system behavior]({{< ref "ai/props/understanding" >}}) introduce the collection, alongside a note in Teams and Practice on recognizing gaps in a team's understanding.
+
+- [Working positions on understanding AI systems]({{< ref "ai/props/understanding/working-positions" >}}) states our four starting premises, the seven positions of our approach with the misunderstanding each one answers, and one open terminological question.
+- [The problem of understanding AI system behavior]({{< ref "ai/props/understanding/the-problem-of-understanding-ai-system-behavior" >}}) shows why description, explanation, prediction, intervention, and user value do not entail one another, traces five ordered layers where understanding breaks down across early and mature teams, and separates the system's properties from our knowledge and organizational capability.
+- [Why passing scores fail engineering decisions]({{< ref "ai/props/understanding/why-scores-fail-decisions" >}}) explains why high aggregate pass rates and uncalibrated benchmarks fail to measure capabilities or settle product and model-selection decisions.
+- [How behavioral concepts develop from use]({{< ref "ai/props/understanding/how-behavioral-concepts-develop" >}}) distinguishes incomplete knowledge from mistaken belief, derives behavioral concepts from what downstream steps and users depend on, and follows how surprises force concept revision.
+- [Commitments, guarantees, and required evidence]({{< ref "ai/props/understanding/commitments-guarantees-and-evidence" >}}) separates three engineering responses -- guarantee in code, contain the cost of a miss, or rely on a measured disposition -- treats human review as a coupled disposition, and compares how stronger product commitments raise the evidence bar.
+- [Allocating work among people, models and software]({{< ref "ai/props/understanding/allocating-work-among-people-models-and-software" >}}) reads a profile of what each kind of participant does well as a set of ascriptions and says what a design relies on when it gives a step of work to one of them.
 - [Understanding that we do not understand]({{< ref "ai-engineering/teams-and-practice/understanding-that-we-do-not-understand" >}}) separates three orders of not knowing, says why we cannot find the second by looking inward, and gives three responses: investigate what we have named, expose ourselves to what we have not and bound what remains.
-- [Working positions on understanding AI systems]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}) states the postulate we start from, what understanding a system takes, our belief in working bottom up, our view of constructing a system considering the features of its LLM-based components, the seven positions of our approach with the misunderstanding each one answers, and the questions we have left open.
 
-## What a property is
-
-
-- [Capabilities as dispositions]({{< ref "ai/props/capabilities-as-dispositions" >}}) distinguishes a property from its manifestation, defines capabilities and propensities as dispositions and says why we distinguish them.
-- [Conceptualizing the behavioral properties of AI systems]({{< ref "ai/props/conceptualizing-the-behavioral-properties-of-ai-systems" >}}) asks when distinctions among abilities, capabilities, skills, competences, propensities, traits, and values help us understand a system.
-- [Conceptualizing profiles of AI system behavior]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}) explains what a response profile is, how capability, propensity and reliability profiles differ, what a profile leaves open, and whether profiles can predict performance on other tasks better than aggregate scores do.
-- [Conceptualizing reliability in AI systems]({{< ref "ai/props/conceptualizing-reliability-in-ai-systems" >}}) asks which function users rely on, under what conditions and for how long.
-- [Is reliability a disposition?]({{< ref "ai/props/is-reliability-a-disposition" >}}) compares two readings of reliability, as an evaluation against a requirement and as a derived disposition whose manifestation is a series of uses. It assigns the second to reliability on a fixed input and the first to reliability in use.
-
-## What we say about a property
+## Concepts: what a property is
 
 
-- [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) asks what we can observe, what a capability is, how to measure it and what we can infer.
-- [Ascribing dispositions to AI systems]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}}) takes apart a statement that attributes a capability or propensity to a system, names its parts in four vocabularies and records where they disagree.
-- [Describing one occasion of AI system behavior]({{< ref "ai/props/describing-one-occasion-of-ai-system-behavior" >}}) follows one run of one case from input to outcome and separates the record of what happened from the attempt and the achievement.
-- [The life of a claim about AI system behavior]({{< ref "ai/props/the-life-of-a-claim-about-ai-system-behavior" >}}) follows an ascription that someone vouches for through eight phases, from stating it to retiring it, and records what can give way when evidence conflicts with it and what makes it stop applying.
-- [Setting targets for AI system behavior]({{< ref "ai/props/setting-targets-for-ai-system-behavior" >}}) treats a statement of wanted behavior as an ascription with the opposite direction of fit, and sets out its parts, four strengths from an aspiration to a commitment, the gaps between a want and its statement, and what gives way on a miss.
-- [Allocating work among people, models and software]({{< ref "ai/props/allocating-work-among-people-models-and-software" >}}) reads a profile of what each kind of participant does well as a set of ascriptions and says what a design relies on when it gives a step of work to one of them.
+Six notes in [Behavioral properties, profiles, and reliability]({{< ref "ai/props/concepts" >}}) examine what a disposition, a response profile, and reliability are.
 
-## Accounts and measurement
+- [Capabilities as dispositions]({{< ref "ai/props/concepts/capabilities-as-dispositions" >}}) distinguishes a property from its manifestation, defines capabilities and propensities as dispositions and says why we distinguish them.
+- [Conceptualizing the behavioral properties of AI systems]({{< ref "ai/props/concepts/conceptualizing-the-behavioral-properties-of-ai-systems" >}}) asks when distinctions among abilities, capabilities, skills, competences, propensities, traits, and values help us understand a system.
+- [Accounts of dispositions]({{< ref "ai/props/concepts/accounts-of-dispositions" >}}) compares conditional, proportional and potentiality accounts of what it means to have a disposition.
+- [Conceptualizing profiles of AI system behavior]({{< ref "ai/props/concepts/conceptualizing-profiles-of-ai-system-behavior" >}}) explains what a response profile is, how capability, propensity, and invariance profiles relate to exposure reliability, what a profile leaves open, and whether profiles can predict performance on other tasks better than aggregate scores do.
+- [Conceptualizing reliability in AI systems]({{< ref "ai/props/concepts/conceptualizing-reliability-in-ai-systems" >}}) separates accuracy-orthogonal behavioral stability from operational reliability \(R_{S,F}(c, h)\) across fixed-input, supported-envelope, and deployment regimes, including safe abstention under a required function.
+- [Is reliability a disposition?]({{< ref "ai/props/concepts/is-reliability-a-disposition" >}}) uses the exposure functional to reconcile the derived multi-occasion sequence disposition of a system with its expected performance in deployment, and decomposes within-case stochasticity from between-case profile variance.
+
+## Claims: what we say about a property
 
 
-- [Accounts of dispositions]({{< ref "ai/props/accounts-of-dispositions" >}}) compares conditional, proportional and potentiality accounts of what it means to have a disposition.
-- [Accounts of construct validity]({{< ref "ai/props/accounts-of-construct-validity" >}}) compares causal, inferential and nomological accounts of validity, then examines the argument for defining a network of relationships before building a benchmark.
-- [Measuring dispositions]({{< ref "ai/props/measuring-dispositions" >}}) explains how to estimate the effect of task demands on performance. Two hypothetical models illustrate how the same score can hide different patterns of error.
-- [Repetition, judges and measurement error]({{< ref "ai/props/repetition-judges-and-measurement-error" >}}) separates variation across items, repeated runs and judges, shows how judge error changes a success rate and lists the statistics to report.
+Five notes in [Claims, ascriptions, occasions, and targets]({{< ref "ai/props/claims" >}}) trace statements about AI system behavior from one run to targets and claim expiry.
+
+- [What a capability claim says]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}) asks what we can observe, what a capability is, how to measure it and what we can infer.
+- [Ascribing dispositions to AI systems]({{< ref "ai/props/claims/ascribing-dispositions-to-ai-systems" >}}) takes apart a statement that attributes a capability or propensity to a system, names its parts in four vocabularies and records where they disagree.
+- [Describing one occasion of AI system behavior]({{< ref "ai/props/claims/describing-one-occasion-of-ai-system-behavior" >}}) follows one run of one case from input to outcome and separates the record of what happened from the attempt and the achievement.
+- [The life of a claim about AI system behavior]({{< ref "ai/props/claims/the-life-of-a-claim-about-ai-system-behavior" >}}) follows an ascription that someone vouches for through eight phases, from stating it to retiring it, and records what can give way when evidence conflicts with it and what makes it stop applying.
+- [Setting targets for AI system behavior]({{< ref "ai/props/claims/setting-targets-for-ai-system-behavior" >}}) treats a statement of wanted behavior as an ascription with the opposite direction of fit, and sets out its parts, four strengths from an aspiration to a commitment, the gaps between a want and its statement, and what gives way on a miss.
+
+## Measurement: validity, estimation, and error
+
+
+Three notes in [Measurement, validity, and error]({{< ref "ai/props/measurement" >}}) examine construct validity, estimating response functions over demands, and measurement error.
+
+- [Accounts of construct validity]({{< ref "ai/props/measurement/accounts-of-construct-validity" >}}) compares causal, inferential and nomological accounts of validity, then examines the argument for defining a network of relationships before building a benchmark.
+- [Measuring dispositions]({{< ref "ai/props/measurement/measuring-dispositions" >}}) explains how to estimate the effect of task demands on performance. Two hypothetical models illustrate how the same score can hide different patterns of error.
+- [Repetition, judges and measurement error]({{< ref "ai/props/measurement/repetition-judges-and-measurement-error" >}}) separates variation across items, repeated runs and judges, shows how judge error changes a success rate and lists the statistics to report.
 
 ## Cases
 
+
+Seven worked applications live in [Cases on properties of AI systems]({{< ref "ai/props/cases" >}}).
 
 - [Reasoning as a capability]({{< ref "ai/props/cases/reasoning-as-a-capability" >}}) examines candidate tasks and how to distinguish reasoning from recall.
 - [Deriving capabilities from tasks]({{< ref "ai/props/cases/deriving-capabilities-from-tasks" >}}) starts with the work a system must do.
@@ -55,8 +68,9 @@ What does a correct answer tell us about what an AI system can do? There are two
 - [Investigating unreliable behavior]({{< ref "ai/props/cases/investigating-unreliable-behavior" >}}) tests whether the agent missed a defect because of task difficulty, missing evidence or a prior opinion, and checks whether the evaluation recorded the miss accurately.
 - [Engineering reliable AI systems]({{< ref "ai/props/cases/engineering-reliable-ai-systems" >}}) examines which errors a safeguard catches and when the evidence justifies automatic approval.
 - [Describing the Empirical evaluation in dispositional terms]({{< ref "ai/props/cases/describing-the-empirical-evaluation-in-dispositional-terms" >}}) sets the evaluation concepts of the Empirical project beside our vocabulary, says what the project has no words for yet, and reads its planned cases as capability and propensity profiles.
+- [Triaging divergent runs in an audit helper]({{< ref "ai/props/cases/triaging-divergent-audit-helper-runs" >}}) maps three discrepancies across repeated runs of an Accounts Payable helper to three different responses: clarifying an unsettled domain concept, testing reviewer attention on timing shifts, and enforcing a deterministic schema boundary.
 
-The same code review agent can miss a defect in two products. One product approves the change. The other catches the defect in a required test. Four of the notes follow that example from a claim about the agent to a decision about the workflow, in this order: [conceptualizing reliability]({{< ref "ai/props/conceptualizing-reliability-in-ai-systems" >}}), [investigating unreliable behavior]({{< ref "ai/props/cases/investigating-unreliable-behavior" >}}), [engineering reliable AI systems]({{< ref "ai/props/cases/engineering-reliable-ai-systems" >}}) and [is reliability a disposition?]({{< ref "ai/props/is-reliability-a-disposition" >}}).
+The same code review agent can miss a defect in two products. One product approves the change. The other catches the defect in a required test. Four of the notes follow that example from a claim about the agent to a decision about the workflow, in this order: [conceptualizing reliability]({{< ref "ai/props/concepts/conceptualizing-reliability-in-ai-systems" >}}), [investigating unreliable behavior]({{< ref "ai/props/cases/investigating-unreliable-behavior" >}}), [engineering reliable AI systems]({{< ref "ai/props/cases/engineering-reliable-ai-systems" >}}) and [is reliability a disposition?]({{< ref "ai/props/concepts/is-reliability-a-disposition" >}}).
 
 ## Properties of AI products
 
@@ -72,25 +86,13 @@ Four notes in [the product notes]({{< ref "ai/product" >}}) apply this vocabular
 
 
 - [Common problems in reasoning about AI systems]({{< ref "ai-engineering/teams-and-practice/common-problems-in-reasoning-about-ai-systems" >}}) illustrates how interpretations of model behavior affect engineering and product decisions, with examples and questions to ask in a review.
-- [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) -- a cross-topic map to the notes on EBSE, experimentation, evaluation, causal investigation, design science, and research method: shared concepts, where the analogies break, and a draft protocol for capability studies.
-
-## Notes written on analysis session (December 2026)
-
-
-These notes were written in one working session, in this order. Each also appears in its group above.
-
-1. [Ascribing dispositions to AI systems]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}})
-2. [Describing one occasion of AI system behavior]({{< ref "ai/props/describing-one-occasion-of-ai-system-behavior" >}})
-3. [The life of a claim about AI system behavior]({{< ref "ai/props/the-life-of-a-claim-about-ai-system-behavior" >}})
-4. [Setting targets for AI system behavior]({{< ref "ai/props/setting-targets-for-ai-system-behavior" >}})
-5. [Starting from incomplete knowledge of AI system behavior]({{< ref "ai/props/starting-from-incomplete-knowledge-of-ai-system-behavior" >}})
-6. [Repetition, judges and measurement error]({{< ref "ai/props/repetition-judges-and-measurement-error" >}}), assembled from sections of [measuring dispositions]({{< ref "ai/props/measuring-dispositions" >}}) and the two reliability notes, with a new opening
-7. [Cases]({{< ref "ai/props/cases" >}}), the index of the cases folder
-8. [Allocating work among people, models and software]({{< ref "ai/props/allocating-work-among-people-models-and-software" >}})
-9. [Understanding that we do not understand]({{< ref "ai-engineering/teams-and-practice/understanding-that-we-do-not-understand" >}})
+- [Evaluating AI engineering practices as hypotheses]({{< ref "ai-engineering/approach/evaluating-engineering-practices" >}}) asks how to test whether our conceptual and evaluation practices improve engineering decisions across projects rather than assuming they do.
+- [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) -- a cross-topic map connecting the properties notes to product evaluation and `CIERO`, causal investigation and agent sandboxes, and EBSE with product discovery: shared empirical structure, five methodological bridges, where the traditions diverge, and how to combine their vocabularies without forcing one unified framework.
 
 ## Sources
 
+
+Companion copies of cited external articles live in [Saved articles on dispositions and LLM findings]({{< ref "ai/props/input" >}}).
 
 Main texts:
 

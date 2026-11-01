@@ -15,7 +15,7 @@ Alignment is measured with two rates, counting Pass as positive. The **true posi
 
 A single agreement rate hides which way the evaluator is wrong. If 5% of traces fail, an evaluator that always says Pass agrees with the expert on 95% of them and catches nothing. ([Husain 2024](#husain-2024))
 
-The [evaluation framework]({{< ref "ai-engineering/evaluation/framework-v2" >}}) marks a failure mode `PRESENT` or `ABSENT`. Its `PRESENT` is a Fail here, so the framework's rate of correctly found failures is the TNR.
+The [evaluation framework]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}) marks a failure mode `PRESENT` or `ABSENT`. Its `PRESENT` is a Fail here, so the framework's rate of correctly found failures is the TNR.
 
 ## Tuning an LLM judge
 

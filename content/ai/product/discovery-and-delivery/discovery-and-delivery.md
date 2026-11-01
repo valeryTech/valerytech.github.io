@@ -101,8 +101,3 @@ When this happens, restate:
 - the commitment that may follow.
 
 Do not treat discovery as complete because implementation has started. Do not treat production work as an acceptable default test when cheaper credible evidence is available.
-
-## Library sources
-
-
-- [Tan et al. 2024](/sources/70b69df084508ef62121bd0664a1d392.bin), *Effective Machine Learning Teams*

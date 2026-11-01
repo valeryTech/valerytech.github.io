@@ -18,7 +18,7 @@ The vault describes several cycles that repeat at different scales: one problem 
 | [Six engineering activities]({{< ref "ai-engineering/agents/sdlc/activities" >}}) | framing; investigation; design decisions; implementation; verification and review; release, operation, and learning | Across a full change (a [task workflow]({{< ref "ai-engineering/agents/sdlc/workflows" >}}) runs the subset a [task type]({{< ref "ai-engineering/agents/sdlc/task-types" >}}) needs) |
 | [Project Design and Delivery Cycle]({{< ref "ai-engineering/delivery/design-and-delivery" >}}) | product and artifact framing; design; baseline and prototyping; build, product evaluation, and release; operation and evolution | One project |
 | [Problem and Response Cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}) | understand the problem; define the desired outcome; choose a response; define the project and review the results | Before and around a project |
-| [Improvement cycle]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}#the-improvement-cycle) | probe and observe; build understanding; decide what should change; implement and validate; deploy and verify the effect | A running product |
+| [Improvement cycle]({{< ref "ai-engineering/evaluation/methods-and-measurement/commitments-and-claims" >}}#the-improvement-cycle) | probe and observe; build understanding; decide what should change; implement and validate; deploy and verify the effect | A running product |
 | Engineering Knowledge Loop | local loop on one case; cross-project loop that compares cases, generalizes within limits, and codifies what holds | Across cases and projects |
 
 ## The Problem-Solving Cycle

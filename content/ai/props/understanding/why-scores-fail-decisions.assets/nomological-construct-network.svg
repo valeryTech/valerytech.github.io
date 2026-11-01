@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420">
+  <style>
+    .title { font: 700 16px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .sub { font: 400 12.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .panel-t { font: 700 13.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .sec { font: 700 10.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; letter-spacing: 0.03em; }
+    .pill { font: 500 11.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1e293b; }
+    .c-title { font: 700 12px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .c-tag { font: 600 10px 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .item { font: 400 11px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+    .meas { font: 600 10.5px 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .small { font: 400 11px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .foot { font: 500 11.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="418" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="32" class="title">Aggregate Benchmark Bag vs. a Construct's Nomological Network</text>
+  <text x="26" y="52" class="sub">Reading a score as capability evidence requires specifying how distinct dispositions relate to task slices and to one another</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="320" height="282" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="38" y="95" class="panel-t">1. Single-Score Bag ("95% Accuracy")</text>
+
+  <rect x="38" y="112" width="172" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="46" y="130" class="pill">Exact card ("USD Visa")</text>
+  <rect x="38" y="148" width="172" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="46" y="166" class="pill">ASR noise ("40 USD cache")</text>
+  <rect x="38" y="184" width="172" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="46" y="202" class="pill">15-account workspace list</text>
+  <rect x="38" y="220" width="172" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="46" y="238" class="pill">Ambiguous ("paid with Visa")</text>
+  <rect x="38" y="256" width="172" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="46" y="274" class="pill">Unlisted card ("with Amex")</text>
+
+  <path d="M210 126 L242 184 M210 162 L242 192 M210 198 L242 198 M210 234 L242 204 M210 270 L242 212" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <rect x="246" y="168" width="84" height="60" rx="6" fill="#1e293b"/>
+  <text x="288" y="196" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-size="15" font-weight="700" fill="#ffffff">95.0%</text>
+  <text x="288" y="214" text-anchor="middle" font-family="Avenir, Helvetica, sans-serif" font-size="10.5" fill="#cbd5e1">One number</text>
+
+  <text x="38" y="314" class="small">Collapses noise tolerance, catalog scaling,</text>
+  <text x="38" y="330" class="small">and guessing propensity into one sum.</text>
+
+  <!-- Right Panel -->
+  <rect x="362" y="70" width="494" height="282" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="378" y="95" class="panel-t">2. Specified Nomological Network (Separated Constructs)</text>
+  <text x="378" y="116" class="sec">DISPOSITIONS &amp; EXPECTED CONVERGENT / DISCRIMINANT LINKS</text>
+
+  <!-- Construct 1 -->
+  <rect x="378" y="126" width="142" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="449" y="146" text-anchor="middle" class="c-title" fill="#1e40af">Unique Resolution</text>
+  <text x="449" y="162" text-anchor="middle" class="c-title" fill="#1e40af">across Catalog</text>
+  <text x="449" y="177" text-anchor="middle" class="c-tag" fill="#2563eb">[Capability]</text>
+
+  <!-- Construct 2 -->
+  <rect x="542" y="126" width="140" height="58" rx="6" fill="#ecfdf5" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="612" y="146" text-anchor="middle" class="c-title" fill="#115e59">Lexical &amp; ASR</text>
+  <text x="612" y="162" text-anchor="middle" class="c-title" fill="#115e59">Noise Tolerance</text>
+  <text x="612" y="177" text-anchor="middle" class="c-tag" fill="#0d9488">[Capability]</text>
+
+  <!-- Construct 3 -->
+  <rect x="704" y="126" width="138" height="58" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="773" y="146" text-anchor="middle" class="c-title" fill="#5b21b6">Abstention under</text>
+  <text x="773" y="162" text-anchor="middle" class="c-title" fill="#5b21b6">Under-Specification</text>
+  <text x="773" y="177" text-anchor="middle" class="c-tag" fill="#7c3aed">[Propensity]</text>
+
+  <!-- Inter-construct links -->
+  <line x1="520" y1="155" x2="542" y2="155" stroke="#475569" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="682" y1="155" x2="704" y2="155" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="2,2"/>
+  <text x="531" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#334155">+</text>
+  <text x="693" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#dc2626">≠</text>
+
+  <text x="378" y="206" class="sec">TARGETED TASK VARIATIONS &amp; DISAGGREGATED MEASURES</text>
+
+  <line x1="449" y1="184" x2="449" y2="214" stroke="#2563eb" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="378" y="216" width="142" height="90" rx="5" fill="#f8fafc" stroke="#bfdbfe"/>
+  <text x="386" y="236" class="item">• Scale 2 → 20 cards</text>
+  <text x="386" y="254" class="item">• Near-name contrast</text>
+  <text x="386" y="272" class="item">• Cross-currency cards</text>
+  <text x="449" y="295" text-anchor="middle" class="meas" fill="#1e40af">unique_match_rate</text>
+
+  <line x1="612" y1="184" x2="612" y2="214" stroke="#0d9488" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="542" y="216" width="140" height="90" rx="5" fill="#f8fafc" stroke="#99f6e4"/>
+  <text x="550" y="236" class="item">• "cash" vs "cache"</text>
+  <text x="550" y="254" class="item">• Card nicknames</text>
+  <text x="550" y="272" class="item">• Compressed phrasing</text>
+  <text x="612" y="295" text-anchor="middle" class="meas" fill="#0f766e">noise_drop_rate</text>
+
+  <line x1="773" y1="184" x2="773" y2="214" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#arr)"/>
+  <rect x="704" y="216" width="138" height="90" rx="5" fill="#f8fafc" stroke="#ddd6fe"/>
+  <text x="712" y="236" class="item">• Two matching Visas</text>
+  <text x="712" y="254" class="item">• Unlisted card ("Amex")</text>
+  <text x="712" y="272" class="item">• Confident user cue</text>
+  <text x="773" y="295" text-anchor="middle" class="meas" fill="#6d28d9">guess_vs_abstain</text>
+
+  <text x="378" y="330" class="small">Model upgrades target capabilities (left/center); policy, prompt, or code rules govern abstention (right).</text>
+
+  <!-- Footer -->
+  <rect x="24" y="366" width="832" height="36" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="388" class="foot">Without a prior network separating capabilities (+ convergent) from propensities (≠ discriminant), a score rise can simply reflect luckier guessing.</text>
+</svg>

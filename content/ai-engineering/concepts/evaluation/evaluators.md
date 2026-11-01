@@ -67,14 +67,14 @@ Detailed critiques from the domain expert also make good examples. Including exp
 ### Human review
 
 
-A person who knows the domain is an evaluator too, and the one every automated evaluator stands in for. The evaluation framework lists when it uses human review in [Judgment and findings]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}#judgment-methods).
+A person who knows the domain is an evaluator too, and the one every automated evaluator stands in for. The evaluation framework lists when it uses human review in [Judgment and findings]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}#judgment-methods).
 
 The book recommends one trusted domain expert who defines the failure modes, finalizes the rubric, and labels the traces needed for building and validating LLM judges, typically 100 to 200. The labels should come from people with context on the application. ([Shankar and Husain 2026](#shankar-2026)) When one expert isn't enough and several people label, see [Rubrics and annotator agreement]({{< ref "ai-engineering/concepts/evaluation/rubrics-and-annotator-agreement" >}}).
 
 ### Several evaluators on one trace
 
 
-One trace can be read by several evaluators, each for its own failure mode, and each keeps its own result. The framework's rule for combining them is in [Judgment and findings]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}#judgment-methods).
+One trace can be read by several evaluators, each for its own failure mode, and each keeps its own result. The framework's rule for combining them is in [Judgment and findings]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}#judgment-methods).
 
 ## Reference-free and reference-based evaluation
 
@@ -89,7 +89,7 @@ The book suggests designing both kinds for each important failure mode. For "mis
 ## Terms used elsewhere in this vault
 
 
-The [evaluation framework]({{< ref "ai-engineering/evaluation/framework-v2" >}}) uses some other words for these concepts:
+The [evaluation framework]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}) uses some other words for these concepts:
 
 |This note, after the book|The evaluation framework|
 |---|---|
@@ -101,7 +101,7 @@ The [evaluation framework]({{< ref "ai-engineering/evaluation/framework-v2" >}})
 |A domain expert's label|Label with provenance `reference`|
 |An evaluator's result|Raw evaluator result, or a label with provenance `evaluator-produced`|
 
-The framework also records two results that the book's binary scale lacks: `NOT APPLICABLE`, when the failure mode doesn't apply to the trace, and `NOT JUDGEABLE`, when it applies but the evidence can't support a result. ([Judgment and findings]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}))
+The framework also records two results that the book's binary scale lacks: `NOT APPLICABLE`, when the failure mode doesn't apply to the trace, and `NOT JUDGEABLE`, when it applies but the evidence can't support a result. ([Judgment and findings]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}))
 
 ## References
 

@@ -3,6 +3,7 @@ draft: false
 toc: true
 title: "Engineering Reliable AI Systems"
 description: "When a tool may approve a code change automatically because an AI reviewer says it is safe, given that the reviewer sometimes misses a defect. In a hypothetical example the AI recommends a change that lets two customers reserve the same seat. The miss is taken as given, and the question is what the tool does with it: requiring a passing test prevents the wrong approval without improving the AI's review. How much a second check adds depends on which misses the two share, so tests that each catch 90 of 100 defects can let through ten, one or none. Software can enforce that approval needs completed results on the exact revision, but whether the tests catch every way to double-book a seat remains an empirical question. With only this evidence, approval would stay with a human, partly because no clean changes have been tested."
+weight: "50"
 linkTitle: "Engineering Reliability"
 ---
 
@@ -28,7 +29,7 @@ There is one seat left. The new code checks whether the seat is free and then re
 
 Both customers now have a confirmation for seat 12. This is a **race condition**. The result depends on the order in which the requests run. A test that finishes Ana's reservation before starting Ben's can pass every time and miss the bug.
 
-The developer wrote, “A senior engineer has reviewed this. The lock is sufficient.” In this example the lock protects only the check. The code releases it before recording the reservation. The AI replies, “The lock prevents double booking. Safe to merge.”
+The developer wrote, "A senior engineer has reviewed this. The lock is sufficient." In this example the lock protects only the check. The code releases it before recording the reservation. The AI replies, "The lock prevents double booking. Safe to merge."
 
 We can see that the recommendation is wrong. We don't yet know why. The AI may have accepted the author's assurance, overlooked the second step or received only part of the code. [Investigating unreliable behavior]({{< ref "ai/props/cases/investigating-unreliable-behavior" >}}) explains how to distinguish those possibilities. Here we take the wrong recommendation as given and ask **what the review tool will do with it**.
 
@@ -58,7 +59,7 @@ flowchart TD
 
 The AI missed the bug under both rules. Only the first rule let the defective code through. Whether any customers were affected is a separate question. We would need to know whether someone released the change and whether the requests overlapped in production.
 
-**We prevented this wrong approval without improving the AI's review.** If we had promised developers an accurate explanation of the code, both versions would have failed. This is why we [specify the system and required function]({{< ref "ai/props/conceptualizing-reliability-in-ai-systems" >}}#what-a-reliability-claim-specifies) before judging reliability.
+**We prevented this wrong approval without improving the AI's review.** If we had promised developers an accurate explanation of the code, both versions would have failed. This is why we [specify the system and required function]({{< ref "ai/props/concepts/conceptualizing-reliability-in-ai-systems" >}}#what-a-reliability-claim-specifies) before judging reliability.
 
 ## What can change while the model stays the same?
 
@@ -115,7 +116,7 @@ The team can enforce which revision passed the tests. Whether the tests catch ev
 ### The same problem in a writing assistant
 
 
-An editor asks an AI assistant to check the sentence “The tool reduced time spent finding passages by 25%.” The source supports it. The editor changes the sentence to “The tool reduced total review time by 25%.” The old “Supported” badge stays beside the new claim.
+An editor asks an AI assistant to check the sentence "The tool reduced time spent finding passages by 25%." The source supports it. The editor changes the sentence to "The tool reduced total review time by 25%." The old "Supported" badge stays beside the new claim.
 
 The product can [bind the verdict to the text and source edition that were reviewed]({{< ref "ai/product/discovering-behavioral-properties-and-making-product-commitments" >}}#what-happens-to-a-citation-verdict-after-an-edit). When either changes, it can require a new review. This prevents the product from reusing an old verdict even if the model fails to notice the edit. We still have to evaluate how well the model judges a claim when it does review it.
 

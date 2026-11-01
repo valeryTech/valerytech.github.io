@@ -2,11 +2,11 @@
 draft: false
 toc: true
 title: "Evaluation Framework, Version 1"
-description: "The first version of a framework for evaluating AI products, from the initial question through cases and recorded behavior to judgments and findings. It is kept as it was so that pages and repositories linking to it keep working; Version 2 is a later, AI-generated rewrite, kept as an example of where AI is still unreliable. A table matches five topics to notes, beginning with the introduction on purpose and scope. The section also holds notes that the table leaves out: a reading guide, the conceptual model behind the framework, a procedure for a first set of inputs, the evaluation subsystem, learning from production, and the product improvement system."
+description: "The conceptual framework for evaluating AI products, from the initial question through cases and recorded behavior to judgments and findings. It is kept as originally written so that pages and repositories linking to it keep working; the companion Methods and Measurement layer builds instrumental, methodological, and measurement practices on top of it. A table matches five topics to notes, beginning with the introduction on purpose and scope. The section also holds notes that the table leaves out: a reading guide, the conceptual model behind the framework, a procedure for a first set of inputs, the evaluation subsystem, learning from production, and the product improvement system."
 linkTitle: "Framework v1"
 ---
 
-This is the first version of the evaluation framework, kept as it was so that pages and repositories that link to it keep working. A later version, [Version 2]({{< ref "ai-engineering/evaluation/framework-v2" >}}), is an AI-generated rewrite, kept as an example of where AI is still unreliable.
+This is the conceptual framework for AI evaluation, kept as originally written so that pages and repositories linking to it keep working. For the companion instrumental, methodological, and measurement practices built on this foundation, see [Methods and Measurement]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}); for formal statistical and provenance specifications, see [Theoretical Methodology]({{< ref "ai-engineering/evaluation/theoretical-methodology" >}}).
 
 This collection follows an evaluation from the initial question to cases, recorded behavior, judgments, and findings.
 

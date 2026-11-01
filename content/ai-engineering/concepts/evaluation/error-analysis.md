@@ -95,7 +95,7 @@ The book's axial coding, grouping notes into failure modes, is closer to Charmaz
 ## Terms used elsewhere in this vault
 
 
-The [failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}) method of the evaluation framework follows Charmaz's terms, and its [evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}}#failure-knowledge-and-diagnosis) names the objects:
+The [failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}) method of the evaluation framework follows Charmaz's terms, and its [evidence model]({{< ref "ai-engineering/evaluation/methods-and-measurement/evidence-model" >}}#failure-knowledge-and-diagnosis) names the objects:
 
 |This note, after the book|The evaluation framework|
 |---|---|

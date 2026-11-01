@@ -16,7 +16,7 @@ Notes on designing AI systems and understanding how people work with them: what 
 - [Design]({{< ref "ai/design" >}}) -- workflows, interaction, prompt enforcement, and semantic guarantees.
 - [Design research]({{< ref "ai/design-research" >}}) -- the research notebook, with reading maps, dialogues, and proposals.
 - [Heuristics]({{< ref "ai/heuristics" >}}) -- short rules for working out what can be built with LLMs, where to look for ideas, and whether an idea is good enough to build.
-- [Properties]({{< ref "ai/props" >}}) -- what it means for an AI system to have a capability or a propensity, treated as dispositions, how far users can rely on it, and what evidence supports such claims. Start with the [working positions]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}).
+- [Properties]({{< ref "ai/props" >}}) -- what it means for an AI system to have a capability or a propensity, treated as dispositions, how far users can rely on it, and what evidence supports such claims. Start with the [working positions]({{< ref "ai/props/understanding/working-positions" >}}).
 
 ## Topics
 

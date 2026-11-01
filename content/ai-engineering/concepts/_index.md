@@ -6,7 +6,7 @@ description: "Reference notes on the terms, concepts and processes that AI engin
 linkTitle: "Concepts"
 ---
 
-These notes describe the terms, concepts, and processes that AI engineering work relies on, such as failure modes, evaluators, and error analysis. Each note follows the terminology of the sources it cites. My own evaluation framework is in [the evaluation framework]({{< ref "ai-engineering/evaluation/framework-v2" >}}), and my view of the discipline is in [Approach]({{< ref "ai-engineering/approach" >}}).
+These notes describe the terms, concepts, and processes that AI engineering work relies on, such as failure modes, evaluators, and error analysis. Each note follows the terminology of the sources it cites. My own evaluation framework is in [the evaluation framework]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}), and my view of the discipline is in [Approach]({{< ref "ai-engineering/approach" >}}).
 
 ## Areas
 

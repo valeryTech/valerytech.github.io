@@ -391,7 +391,7 @@ The key convention proposed for the top of the shared dictionary is:
 
 That one sentence would eliminate a large fraction of the ambiguity in discussions like the Wei talk.
 
-The capability column of this dictionary, what it means to say a system has a capability and what evidence would support it, is developed in [Capabilities]({{< ref "ai/props" >}}). [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) returns to the understanding entry above.
+The capability column of this dictionary, what it means to say a system has a capability and what evidence would support it, is developed in [Capabilities]({{< ref "ai/props" >}}). [What a capability claim says]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}) returns to the understanding entry above.
 
 ## Library sources
 

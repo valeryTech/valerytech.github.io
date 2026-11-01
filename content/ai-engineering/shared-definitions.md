@@ -128,7 +128,7 @@ Three things follow.
 
 - **A check that never fails supports nothing.** The same holds for any result the procedure would give either way: a missing record, a rule for reading results chosen after them, cases used to build the fix, a number that a model reports whether or not it's right.
 - **A result outside the claim's coordinates supports it only through a stated assumption.** The coordinates are the first three fields, and a result also has the environment and date it was obtained in. A result for another system version, environment or date, other situations or another criterion counts only when the assumption that joins them is written down, for example "these designed cases stand for live requests of the same class". The assumption is a claim of its own.
-- **No difference seen supports "no worse" only when the design could have seen one.** A level of the form "no worse than a baseline by a margin" is met only when the measurement would have shown a drop of the size of the margin, as [the evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}}) says for one case.
+- **No difference seen supports "no worse" only when the design could have seen one.** A level of the form "no worse than a baseline by a margin" is met only when the measurement would have shown a drop of the size of the margin, as [the evidence model]({{< ref "ai-engineering/evaluation/methods-and-measurement/evidence-model" >}}) says for one case.
 
 ## 5. Assurance before an acceptance
 

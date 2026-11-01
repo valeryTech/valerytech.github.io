@@ -100,7 +100,7 @@ The book lists these ([Shankar and Husain 2026](#shankar-2026)):
 ## Terms used elsewhere in this vault
 
 
-The evaluation framework's [Judgment and findings]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}) and [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}) notes touch these practices:
+The evaluation framework's [Judgment and findings]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}) and [Failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}) notes touch these practices:
 
 |This note, after the book|The evaluation framework|
 |---|---|

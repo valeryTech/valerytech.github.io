@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 415" width="880" height="415">
+  <style>
+    .title { font: 700 16px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .sub { font: 400 12px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .panel-t { font: 700 13.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .sec { font: 700 11.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; letter-spacing: 0.02em; }
+    .lbl { font: 400 12px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+    .mono { font: 700 13px 'JetBrains Mono', Menlo, Consolas, monospace; }
+    .tick { font: 500 10.5px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #475569; }
+    .foot { font: 500 12px Avenir, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #334155; }
+  </style>
+
+  <rect x="1" y="1" width="878" height="413" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="32" class="title">Evidential Correlate vs. Calibrated Measurement Scale</text>
+  <text x="26" y="52" class="sub">Without a theory and calibrated scale, swapping sampled indicators changes the percentage while the underlying property is unchanged</text>
+
+  <!-- Left Panel -->
+  <rect x="24" y="70" width="404" height="278" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="40" y="95" class="panel-t">1. Uncalibrated Indicator Bag (Evidential Correlate)</text>
+
+  <text x="40" y="122" class="sec">SAME CUP OF TEA (68°C) — TWO ARBITRARY TEST SETS</text>
+  <!-- Set A: 5/8 -->
+  <text x="40" y="145" class="lbl">Set A (chocolate, 2 touch, 5 tubes):</text>
+  <g transform="translate(40,154)">
+    <rect x="0" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/><rect x="29" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/>
+    <rect x="58" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/><rect x="87" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/>
+    <rect x="116" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/>
+    <rect x="145" y="0" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8"/><rect x="174" y="0" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8"/>
+    <rect x="203" y="0" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8"/>
+    <text x="242" y="14" class="mono" fill="#0f172a">5/8 = 62.5%</text>
+  </g>
+
+  <!-- Set B: 7/8 -->
+  <text x="40" y="196" class="lbl">Set B (swap 2 high tubes for lower marks):</text>
+  <g transform="translate(40,205)">
+    <rect x="0" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/><rect x="29" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/>
+    <rect x="58" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/><rect x="87" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/>
+    <rect x="116" y="0" width="24" height="18" rx="3" fill="#3b6ea8"/><rect x="145" y="0" width="24" height="18" rx="3" fill="#d97706"/>
+    <rect x="174" y="0" width="24" height="18" rx="3" fill="#d97706"/>
+    <rect x="203" y="0" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8"/>
+    <text x="242" y="14" class="mono" fill="#b45309">7/8 = 87.5%</text>
+  </g>
+
+  <line x1="40" y1="242" x2="412" y2="242" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="40" y="264" class="sec">SAME WALLET SYSTEM — TWO BENCHMARK MIXES</text>
+  <rect x="40" y="275" width="372" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="50" y="293" class="lbl">450 clear + 50 ambiguous cases</text>
+  <text x="400" y="294" text-anchor="end" class="mono" fill="#0f172a">90.0%</text>
+  <rect x="40" y="309" width="372" height="28" rx="4" fill="#fffbeb" stroke="#d97706"/>
+  <text x="50" y="327" class="lbl">Add 500 easy single-card cases (950 + 50)</text>
+  <text x="400" y="328" text-anchor="end" class="mono" fill="#b45309">95.0%</text>
+
+  <!-- Right Panel -->
+  <rect x="452" y="70" width="404" height="278" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="468" y="95" class="panel-t">2. Calibrated Demand Scale (Threshold Located)</text>
+
+  <!-- Tea calibrated ruler -->
+  <text x="468" y="122" class="sec">TEA INDICATORS ORDERED BY RESPONSE TEMPERATURE</text>
+  <rect x="468" y="148" width="212" height="16" rx="3" fill="#dbeafe" stroke="#3b6ea8"/>
+  <rect x="680" y="148" width="160" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>
+  <line x1="680" y1="134" x2="680" y2="182" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="680" y="131" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#dc2626">Tea = 68°C</text>
+  <circle cx="495" cy="156" r="4" fill="#1d4ed8"/><text x="495" y="194" text-anchor="middle" class="tick">34°C</text><text x="495" y="206" text-anchor="middle" class="tick">Choc.</text>
+  <circle cx="560" cy="156" r="4" fill="#1d4ed8"/><text x="560" y="194" text-anchor="middle" class="tick">48°C</text><text x="560" y="206" text-anchor="middle" class="tick">Touch</text>
+  <circle cx="628" cy="156" r="4" fill="#1d4ed8"/><text x="628" y="194" text-anchor="middle" class="tick">60°C</text><text x="628" y="206" text-anchor="middle" class="tick">Tube 1</text>
+  <circle cx="735" cy="156" r="4" fill="#64748b"/><text x="735" y="194" text-anchor="middle" class="tick">78°C</text><text x="735" y="206" text-anchor="middle" class="tick">Tube 2</text>
+  <circle cx="808" cy="156" r="4" fill="#64748b"/><text x="808" y="194" text-anchor="middle" class="tick">90°C</text><text x="808" y="206" text-anchor="middle" class="tick">Tube 3</text>
+
+  <line x1="468" y1="224" x2="840" y2="224" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Wallet calibrated ruler -->
+  <text x="468" y="246" class="sec">WALLET CASES ORDERED BY RESOLUTION DEMAND</text>
+  <rect x="468" y="272" width="212" height="16" rx="3" fill="#dbeafe" stroke="#3b6ea8"/>
+  <rect x="680" y="272" width="160" height="16" rx="3" fill="#fef2f2" stroke="#dc2626"/>
+  <line x1="680" y1="258" x2="680" y2="306" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="680" y="255" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-size="11" font-weight="700" fill="#dc2626">Break point</text>
+  <circle cx="498" cy="280" r="4" fill="#1d4ed8"/><text x="498" y="318" text-anchor="middle" class="tick">1 card</text><text x="498" y="330" text-anchor="middle" class="tick">exact</text>
+  <circle cx="568" cy="280" r="4" fill="#1d4ed8"/><text x="568" y="318" text-anchor="middle" class="tick">4 cards</text><text x="568" y="330" text-anchor="middle" class="tick">last-4</text>
+  <circle cx="638" cy="280" r="4" fill="#1d4ed8"/><text x="638" y="318" text-anchor="middle" class="tick">ASR typo</text><text x="638" y="330" text-anchor="middle" class="tick">"cache"</text>
+  <circle cx="735" cy="280" r="4" fill="#dc2626"/><text x="735" y="318" text-anchor="middle" class="tick">15+ cards</text><text x="735" y="330" text-anchor="middle" class="tick">near-names</text>
+  <circle cx="808" cy="280" r="4" fill="#dc2626"/><text x="808" y="318" text-anchor="middle" class="tick">25+ cards</text><text x="808" y="330" text-anchor="middle" class="tick">noisy text</text>
+
+  <!-- Footer -->
+  <rect x="24" y="362" width="832" height="36" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="384" class="foot">A pass percentage counts how many sampled items fall left of the break point; adding easy items inflates the score without moving the threshold.</text>
+</svg>

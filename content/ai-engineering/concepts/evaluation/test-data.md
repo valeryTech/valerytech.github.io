@@ -62,7 +62,7 @@ Test data goes stale as the product and its users change. Regular error analysis
 ## Terms used elsewhere in this vault
 
 
-The evaluation framework's [cases, fixtures, and coverage]({{< ref "ai-engineering/evaluation/framework-v2/cases-and-coverage" >}}) note uses these terms:
+The evaluation framework's [cases, fixtures, and coverage]({{< ref "ai-engineering/evaluation/methods-and-measurement/cases-and-coverage" >}}) note uses these terms:
 
 |This note, after the book|The evaluation framework|
 |---|---|

@@ -2,11 +2,11 @@
 draft: false
 toc: true
 title: "SVPG Risk Dimensions and Torres's Continuous Discovery"
-description: "How SVPG's four product risks relate to Teresa Torres's Opportunity Solution Tree and assumption tests, and how one team can use both. This source report finds them mostly complementary. SVPG asks how a proposed solution could fail; Torres structures the path from a desired outcome through customer opportunities and candidate solutions to assumption tests. Four differences need a choice: value or desirability, where feasibility ends and viability begins, whether ethics gets its own category, and how much discovery goes into customer opportunities rather than solutions. The report keeps Value, puts legal and organizational constraints under viability, makes Ethics explicit, and records a concrete assumption, its consequence if false and its evidence instead of a broad risk rating. A longer page, SVPG Risk Dimensions and Continuous Discovery, Reassembled, repeats nearly all of the report with a reason for each choice, but not the timeline of SVPG's and Torres's terms from 2017 to 2026."
+description: "How SVPG's four product risks relate to Teresa Torres's Opportunity Solution Tree and assumption tests, and how one team can use both. This source report finds them mostly complementary. SVPG asks how a proposed solution could fail; Torres structures the path from a desired outcome through customer opportunities and candidate solutions to assumption tests. Four differences need a choice: value or desirability, where feasibility ends and viability begins, whether ethics gets its own category, and how much discovery goes into customer opportunities rather than solutions. The report keeps Value, puts legal and organizational constraints under viability, makes Ethics explicit, and records a concrete assumption, its consequence if false and its evidence instead of a broad risk rating. A timeline shows how SVPG's and Torres's terms changed from 2017 to 2026."
 linkTitle: "Risk and Continuous Discovery"
 ---
 
-> **Status:** Source research report. See [Risk Areas Model]({{< ref "ai/product/risk-areas/risk-areas-model" >}}) for the selected model and [Risk Areas Reassembled]({{< ref "ai/product/risk-areas/risk-areas-reassembled" >}}) for the supporting synthesis.
+> **Status:** Source research report. See [Risk Areas Model]({{< ref "ai/product/risk-areas/risk-areas-model" >}}) for the selected model.
 
 ## Executive summary
 

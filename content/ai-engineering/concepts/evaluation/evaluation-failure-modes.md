@@ -12,7 +12,7 @@ Accuracy, BLEU, and generic LLM judges can miss workflow failures when they asse
 
 A response can be **locally correct, operationally wrong**: it passes a response-level check but violates a product goal, workflow rule, channel constraint, or required action.
 
-The evaluator terms used here, such as failure mode, deterministic evaluator, LLM judge, and reference-free and reference-based evaluation, are defined in [Evaluators]({{< ref "ai-engineering/concepts/evaluation/evaluators" >}}). Alignment, TPR and TNR, false Pass and false Fail, and the examples, tuning set, and validation set are defined in [Evaluator alignment]({{< ref "ai-engineering/concepts/evaluation/evaluator-alignment" >}}). The workbench where traces are reviewed is described in [Evaluation subsystem]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#workbench-for-domain-experts).
+The evaluator terms used here, such as failure mode, deterministic evaluator, LLM judge, and reference-free and reference-based evaluation, are defined in [Evaluators]({{< ref "ai-engineering/concepts/evaluation/evaluators" >}}). Alignment, TPR and TNR, false Pass and false Fail, and the examples, tuning set, and validation set are defined in [Evaluator alignment]({{< ref "ai-engineering/concepts/evaluation/evaluator-alignment" >}}). The workbench where traces are reviewed is described in [Evaluation subsystem]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}#workbench-for-domain-experts).
 
 ## Reported findings
 

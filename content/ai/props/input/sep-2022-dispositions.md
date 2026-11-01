@@ -3,6 +3,7 @@ draft: false
 toc: true
 title: "Dispositions (Stanford Encyclopedia of Philosophy)"
 description: "What it is for an object to have a disposition such as fragility, surveyed in the Stanford Encyclopedia of Philosophy entry by Sungho Choi and Michael Fara. This is a copy of the Spring 2022 edition. The longest part asks whether a counterfactual conditional can define a disposition, so that a glass is fragile if it would break when struck. Three kinds of case count against this: a fink gives or removes the disposition as the object is struck, a mask such as packing keeps a fragile glass from breaking, and a mimic breaks an object that isn't fragile. Defenses of the definition follow, with the alternatives of Lewis, Manley and Wasserman, and Vetter. The rest asks what separates dispositions from categorical properties such as roundness, whether every disposition needs a distinct causal basis, and whether dispositions cause their manifestations. Most of these questions are left open, but the authors reject the thesis that all dispositions are intrinsic. The entry doesn't discuss AI."
+weight: "10"
 linkTitle: "Dispositions"
 ---
 This is a copy of "Dispositions" by Sungho Choi and Michael Fara, from [The Stanford Encyclopedia of Philosophy (Spring 2022 Edition)](https://plato.stanford.edu/archives/spr2022/entries/dispositions/), edited by Edward N. Zalta.

@@ -35,8 +35,8 @@ The most useful organizing question is: **what are we trying to change our under
 
 | Scale | What develops? | Example | Main notes |
 | --- | --- | --- | --- |
-| Within a concrete inquiry | Our understanding of the situation, useful questions, possibilities, and the current result. | Discover that "find my notes" involves several different information needs. | [Operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}), [LLM roles]({{< ref "ai/product/discovery/discovery-llm-roles" >}}) |
-| Across cases of a workflow | A model of behavior, meaningful failure categories, and candidate decisions or policies for future cases. | Investigate when search misses useful passages and compare ways of recovering them. | [Retrieval Design]({{< ref "ai-engineering/context/retrieval/retrieval-design" >}}), [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}), [Pipeline design]({{< ref "ai/design-research/interactive-systems/10-exploratory-pipeline-design-and-progressive-automation" >}}) |
+| Within a concrete inquiry | Our understanding of the situation, useful questions, possibilities, and the current result. | Discover that "find my notes" involves several different information needs. | [Operation model]({{< ref "ai/product/discovery/design-inquiry/analysis-or-operation-model" >}}), [LLM roles]({{< ref "ai/product/discovery/design-inquiry/discovery-llm-roles" >}}) |
+| Across cases of a workflow | A model of behavior, meaningful failure categories, and candidate decisions or policies for future cases. | Investigate when search misses useful passages and compare ways of recovering them. | [Retrieval Design]({{< ref "ai-engineering/context/retrieval/retrieval-design" >}}), [Failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}), [Pipeline design]({{< ref "ai/design-research/interactive-systems/10-exploratory-pipeline-design-and-progressive-automation" >}}) |
 | Across applications | Our understanding of which tools, concepts, and practices transfer, and where they need adaptation. | Compare the evidence and review needs of note search, transaction capture, and another application before extracting shared support. | [AI Project Foundation]({{< ref "projects/ai-dev-foundation/starter-kit-and-foundation" >}}), [Premature Abstraction]({{< ref "engineering/premature-abstraction" >}}) |
 
 ```mermaid
@@ -93,7 +93,7 @@ The notes use the term in different ways:
 
 I would retain these connections while making their scope explicit. The failure-analysis note is the strongest procedural connection. The foundation and workflow notes use broader inspiration or analogy.
 
-Coding helps develop distinctions worth investigating. The [failure-understanding note]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}) separately identifies root-cause attribution, population measurement, and intervention selection as further work. That boundary should remain visible wherever category discovery is connected to engineering decisions.
+Coding helps develop distinctions worth investigating. The [failure-understanding note]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}) separately identifies root-cause attribution, population measurement, and intervention selection as further work. That boundary should remain visible wherever category discovery is connected to engineering decisions.
 
 ## The LLM can occupy several roles
 
@@ -111,7 +111,7 @@ This is why "discovery with LLMs" and "discovery about LLM systems" intersect so
 ## Keep open-ended inquiry and decisions in view
 
 
-The [operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}#what-counts-as-progress) allows progress through better questions and more visible possibilities, including increased awareness of uncertainty. The [operating-model note]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) emphasizes uncertainty that matters to a decision and evidence for the next commitment.
+The [operation model]({{< ref "ai/product/discovery/design-inquiry/analysis-or-operation-model" >}}#what-counts-as-progress) allows progress through better questions and more visible possibilities, including increased awareness of uncertainty. The [operating-model note]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) emphasizes uncertainty that matters to a decision and evidence for the next commitment.
 
 Both purposes matter. Early inquiry can reveal what the decision should even concern. A targeted experiment can answer an already clear question. The [behavioral-evidence note]({{< ref "ai-engineering/approach/evals-not-just-tests" >}}) also describes a clear product target whose reliable implementation remains uncertain.
 
@@ -174,7 +174,7 @@ Link to retrieval design and the foundation note. This gives the inquiry model a
 
 Expand the small grounded-theory reference note with the scope table above and links to the relevant applications. Keep the detailed engineering adaptation in the failure-analysis collection.
 
-Add a compact version of the three LLM roles to [LLM roles in discovery]({{< ref "ai/product/discovery/discovery-llm-roles" >}}), or link to this section. Its existing exploration brief can remain focused on collaboration.
+Add a compact version of the three LLM roles to [LLM roles in discovery]({{< ref "ai/product/discovery/design-inquiry/discovery-llm-roles" >}}), or link to this section. Its existing exploration brief can remain focused on collaboration.
 
 ### 6. Make the reading map answer the reader's current question
 

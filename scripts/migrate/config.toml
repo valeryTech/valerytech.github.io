@@ -93,6 +93,8 @@ exclude = [
   "product/discovery-and-delivery/proposed-constructions.md",
   "product/discovery-and-delivery/constructions-on-cases.md",
   "product/discovery-and-delivery/alignment-with-cagan-and-torres.md",
+  # The same kind of working material behind the risk areas notes.
+  "product/risk-areas/base-statements.md",
 ]
 
 [[imports]]

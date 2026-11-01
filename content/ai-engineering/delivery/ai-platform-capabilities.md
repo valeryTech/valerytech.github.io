@@ -262,7 +262,7 @@ That split is close to how teams actually divide their platforms.
 - [Model gateway designs]({{< ref "ai-engineering/delivery/patterns/model-gateway" >}}): the model access layer in detail.
 - [Team delivery loop]({{< ref "ai-engineering/delivery/ai-platform-team-loop" >}}): capabilities derived from what teams do.
 - [AI discovery platform]({{< ref "ai-engineering/delivery/ai-platform-discovery" >}}): the platform for the uncertain early stage.
-- [Evaluation harness and platform]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace).
+- [Evaluation harness and platform]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}#harness-and-wider-workspace).
 - [Platform product framing]({{< ref "engineering/platform/product-framing" >}}): deciding what the platform is for before choosing capabilities.
 - [Control plane and data plane]({{< ref "system-design/elements/control-plane" >}}).
 

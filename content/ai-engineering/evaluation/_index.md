@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluating AI Products"
-description: "How to find out what a complete AI product does across realistic situations, so that engineers and product managers can decide what to change, promise and ship. Code tests do a different job: they verify that mechanisms and safeguards are wired correctly. The section holds two versions of an evaluation framework and a separate methodology. Version 1 is kept as it was written. Version 2 is an AI-generated rewrite, kept as an example of where AI is still unreliable, and many of its rules and numbers have nothing behind them. The theoretical methodology is an early, experimental specification. It covers how to judge claims about AI tools, how to record a stable identity for a configuration and its inputs so that results can be compared, and how to set statistical conditions that a release must pass. A table matches common situations, such as setting up a first evaluation, reading traces or comparing two configurations, to notes in Version 2."
+description: "How to find out what a complete AI product does across realistic situations, so that engineers and product managers can decide what to change, promise and ship. Code tests do a different job: they verify that mechanisms and safeguards are wired correctly. The section is organized in three layers: the conceptual framework (Framework v1) defines what evaluation is, its objects, goals and ownership; the methods and measurement layer turns that foundation into concrete instruments, qualitative error analysis, evaluator calibration, repeated-run experiments, harnesses and production sampling; and the theoretical methodology gives the formal statistical, fingerprinting and provenance specification for stochastic systems and judges. A table matches common situations to the corresponding notes."
 linkTitle: "Evaluation"
 sidebar:
   weight: 10
@@ -13,23 +13,27 @@ Code tests verify that mechanisms and safeguards are wired correctly; evaluation
 ## Collections
 
 
-- [Evaluation framework]({{< ref "ai-engineering/evaluation/framework-v2" >}}) -- the main playbook for AI engineers and product managers, from framing commitments and hard runtime gates to case design, failure understanding, evaluator calibration, repeated-run experiments, and production learning.
-- [Theoretical methodology]({{< ref "ai-engineering/evaluation/theoretical-methodology" >}}) -- an early, experimental specification for formal claim appraisal, state fingerprinting, and statistical gating.
+- [Conceptual framework (Framework v1)]({{< ref "ai-engineering/evaluation/framework-v1" >}}) -- the conceptual and epistemological foundation: how product intent, AI systems, evidence, decision needs, feedback loops, and ownership connect, kept stable as originally written.
+- [Methods and measurement]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}) -- the instrumental, methodological, and measurement layer: operationalizing hard gates vs. measured claims, case and fixture design, qualitative failure analysis, construct and demand calibration, evaluator calibration, repeated-run experiments, decoupled evaluation harnesses, and live production sampling.
+- [Theoretical methodology]({{< ref "ai-engineering/evaluation/theoretical-methodology" >}}) -- the formal statistical and provenance specification for stochastic systems and LLM judges: `CIERO` planes, state fingerprinting, pre- vs. post-treatment slices, small-`n` and large-`n` estimation, paired and online experiments, and integrity-first change detection.
 
 ## Fast entry points
 
 
 | Situation | Start with |
 | --- | --- |
-| First time setting up evals or choosing what to do next | [Evaluation framework & question router]({{< ref "ai-engineering/evaluation/framework-v2" >}}) |
-| See one complete evaluation with concrete schemas, traces, and a judge prompt | [Worked example]({{< ref "ai-engineering/evaluation/framework-v2/worked-example" >}}) |
-| Decide what code must enforce vs. what evals must measure for a release | [Commitments, hard gates, and claims]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}) |
-| Build test cases, state fixtures, and synthetic coverage gaps | [Cases, fixtures, and coverage]({{< ref "ai-engineering/evaluation/framework-v2/cases-and-coverage" >}}) |
-| Read traces and turn recurring failures into a failure model | [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}) |
-| Write criteria, build code checks or LLM judges, and measure TPR/TNR | [Criteria, evaluators, and calibration]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}) |
-| Compare two configurations across repeated runs and apply a finding rule | [Experiments, comparisons, and shipping decisions]({{< ref "ai-engineering/evaluation/framework-v2/experiments-and-findings" >}}) |
-| Build the runner/workbench, CI gates, and live production sampling | [Evaluation subsystem and production learning]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}) |
-| Look up exact definitions of evaluation objects, statuses, and support rules | [Evidence model reference]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}}) |
+| Understand the conceptual model, boundaries, and goals of AI evaluation | [Conceptual framework (Framework v1)]({{< ref "ai-engineering/evaluation/framework-v1" >}}) |
+| Choose the right method or instrument for a concrete evaluation task | [Methods and measurement router]({{< ref "ai-engineering/evaluation/methods-and-measurement" >}}) |
+| Operationalize commitments into hard code gates, measured claims, and evaluable UX | [Operationalizing commitments, hard gates, and claims]({{< ref "ai-engineering/evaluation/methods-and-measurement/commitments-and-claims" >}}) |
+| Look up operational schemas and how they bridge conceptual objects and formal `CIERO` specs | [Measurement and evidence schema reference]({{< ref "ai-engineering/evaluation/methods-and-measurement/evidence-model" >}}) |
+| Build test cases, state fixtures, and tuple-driven synthetic coverage | [Cases, fixtures, and coverage]({{< ref "ai-engineering/evaluation/methods-and-measurement/cases-and-coverage" >}}) |
+| Read traces, build a failure model, and separate root causes from operational checks | [Failure analysis and diagnostic methods]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}) |
+| Establish what a test set or benchmark measures, calibrate task demands, and build contrastive cases | [Construct and demand calibration]({{< ref "ai-engineering/evaluation/methods-and-measurement/construct-and-demand-calibration" >}}) |
+| Write criteria, build code checks or narrow LLM judges, and calibrate TPR/TNR and \(\kappa\) | [Criteria, evaluators, and calibration]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}) |
+| Design pre-committed experiments, handle repeated runs, and apply finding rules | [Experiments, repeats, and finding rules]({{< ref "ai-engineering/evaluation/methods-and-measurement/experiments-and-findings" >}}) |
+| Architect a decoupled evaluation harness, workbench, execution planes, and CI tiers | [Evaluation harness, execution planes, and CI]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}) |
+| Sample live production traffic, capture UX signals, and diagnose post-release shifts | [Production sampling and live measurement]({{< ref "ai-engineering/evaluation/methods-and-measurement/production-measurement" >}}) |
+| See an illustrative end-to-end template of schemas, traces, judge prompts, and repeat tables | [Illustrative walkthrough (synthetic template)]({{< ref "ai-engineering/evaluation/methods-and-measurement/worked-example" >}}) |
 
 ## Companion collections
 

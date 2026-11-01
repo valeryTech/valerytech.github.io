@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Risk, Assumptions, and Evidence"
-description: "A risk model for product decisions: turn uncertainty into specific assumptions, gather evidence for a named decision, and choose the next commitment. The main unit is the assumption, a statement that must be true for an explanation, a solution or a commitment to hold; risk is recorded as the consequence if it is false. Three areas are kept apart because they answer different questions: the current condition and intended change, candidate solutions, and production and operation. Value, usability, feasibility, viability and harm are prompts for finding assumptions about a solution, not a checklist or a score. Evidence can justify a limited commitment without removing all uncertainty. This is the canonical risk model in these notes, with a decision loop and a compact record to fill in."
+description: "A risk model for product decisions: turn uncertainty into specific assumptions, gather evidence for a named decision, and choose the next commitment. The main unit is the assumption, a statement that must be true for an explanation, a solution or a commitment to hold; risk is recorded as the consequence if it is false. Three areas are kept apart because they answer different questions: the current condition and intended change, candidate solutions, and production and operation. Value, usability, feasibility, viability and harm are prompts for finding assumptions about a solution, not a checklist or a score. Each is a question about a different group of people the solution depends on, which says whom to ask for evidence. Evidence can justify a limited commitment without removing all uncertainty. This is the canonical risk model in these notes, with a decision loop and a compact record to fill in."
 linkTitle: "Risks, Assumptions, Evidence"
 ---
 
@@ -98,6 +98,39 @@ Value and intended change are also different. Value asks whether someone will ch
 Record the link from solution behavior to the intended change as a separate assumption, not as part of the Value dimension.
 
 The [Solution Utility Ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}) can make claims about one solution more precise. It does not replace this wider scan.
+
+#### Whom each question is about
+
+
+Each of the five questions is about a different group of people, and the solution works only if every group does its part.
+
+| Dimension | Who | Their part |
+|---|---|---|
+| **Value** | The customer or buyer | Chooses the solution over what they use now |
+| **Usability** | The user | Is able to do the work with it |
+| **Feasibility** | The team that builds it | Is able to make the product behave as required |
+| **Viability** | The business: sales, finance, legal, support | Is able to sell it, pay for it, and answer for it |
+| **Harm** | People it affects who have no say in it | Can live with what it does to them |
+
+Cagan's four questions name the first four groups: will customers buy it, can customers use it, can we build it, can our stakeholders support it. ([Cagan 2013](#cagan-2013))
+
+Evidence about a question comes from its group. Cagan tests value and usability with users and customers, feasibility with engineers, and viability with the stakeholders concerned. ([Cagan 2026](#cagan-2026)) An answer that came from anyone else is a guess. A value assumption checked with colleagues is one example. Another is feasibility judged by a product manager without the engineers, which Cagan names as a frequent reason that work takes much longer than expected. ([Cagan 2020b](#cagan-2020b))
+
+Before using the five questions, list the groups for this product. Where the buyer and the user are different people, as in most business software, value is the buyer's question and usability is the user's. ([Cagan 2023](#cagan-2023)) A product with two sides, such as buyers and sellers, has the first two questions once for each side. Where nobody outside the exchange is affected, the last row is empty.
+
+Harm is the question most often missed, because its group is not in the room. Cagan says ethics gets lost because there is rarely a stakeholder responsible for it. ([Cagan 2020a](#cagan-2020a)) Someone on the team has to be named to ask it.
+
+The intended change is not any group's part. It is about what use causes, and no group's answer settles it, which is why it is recorded separately.
+
+When the product contains an AI system, it is sometimes wrong, and each group meets the errors in its own way:
+
+- the team cannot say it can build the behavior until it has measured it on real input;
+- the user has to notice a wrong result and correct it;
+- the customer has to still prefer the solution once the effort of checking is counted;
+- the business pays for each use and answers for wrong output;
+- people outside the exchange bear errors they did not choose.
+
+Cagan and Nika make the matching points for three of the four risks: the team has to decide what error rates are acceptable, the experience has to show what the technology cannot do, and the cost of each use and the legal responsibility for a probabilistic product fall on the business. ([Cagan and Nika 2024](#cagan-nika-2024)) An error rate that one group can accept may fail another, so the quality required of a behavior is set by all the groups together.
 
 ### 3. Production and operation
 
@@ -243,4 +276,14 @@ Keep the record proportional to the decision. A small reversible choice may need
 ## Supporting material
 
 
-The longer [Risk Areas Reassembled]({{< ref "ai/product/risk-areas/risk-areas-reassembled" >}}) explains the source frameworks, differences in terminology, and the reasoning behind this model. It is research support, not the canonical operating guidance.
+Base statements lists what the sources say about the four risk areas, one statement at a time. The research behind this model is in the [report on SVPG's dimensions and continuous discovery]({{< ref "ai/product/risk-areas/risk-and-continuous-discovery" >}}), the [naming research report]({{< ref "ai/product/risk-areas/naming-research-report" >}}) and the [early naming notes]({{< ref "ai/product/risk-areas/early-naming-notes" >}}). They are research support, not the canonical operating guidance.
+
+## References
+
+
+- <span id="cagan-2013"></span>Cagan, M. (2013). [The Biggest Risk](https://www.svpg.com/the-biggest-risk/). Silicon Valley Product Group.
+- <span id="cagan-2020a"></span>Cagan, M. (2020a). [Coaching - Ethics](https://www.svpg.com/coaching-ethics/). Silicon Valley Product Group.
+- <span id="cagan-2020b"></span>Cagan, M. (2020b). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group.
+- <span id="cagan-2023"></span>Cagan, M. (2023). [Product Risk Taxonomy](https://www.svpg.com/product-risk-taxonomies/). Silicon Valley Product Group.
+- <span id="cagan-2026"></span>Cagan, M. (2026). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group.
+- <span id="cagan-nika-2024"></span>Cagan, M., & Nika, M. (2024). [AI Product Management](https://www.svpg.com/ai-product-management/). Silicon Valley Product Group.

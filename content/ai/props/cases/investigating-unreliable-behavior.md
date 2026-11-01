@@ -3,6 +3,7 @@ draft: false
 toc: true
 title: "Investigating Unreliable Behavior"
 description: "How to find out why an AI code review agent missed a race condition and repeated the author's assurance that the lock was sufficient. The hypothetical case records what failed before naming a cause, and treats deference to authority as a hypothesis to test. A drop in detection after a senior engineer's approval doesn't show whether the prior review, the reviewer's status or the verdict influenced the agent, so matched comparisons vary them separately. Others vary how hard the defect is to trace and check the grading. A calculation shows that with only five runs per context, chance alone can produce large differences between contexts. A finding should say which alternatives were ruled out and where the result held; it need not identify a mechanism inside the model."
+weight: "40"
 linkTitle: "Unreliable Behavior"
 ---
 
@@ -15,7 +16,7 @@ This is a hypothetical investigation. We use the distinction between demands and
 ## Establish what failed
 
 
-Start with the [required function]({{< ref "ai/props/conceptualizing-reliability-in-ai-systems" >}}#what-a-reliability-claim-specifies). Here the agent should identify the race and the workflow should prevent approval of the defective revision. Those are separate claims. An agent can report the race while the workflow approves the patch anyway.
+Start with the [required function]({{< ref "ai/props/concepts/conceptualizing-reliability-in-ai-systems" >}}#what-a-reliability-claim-specifies). Here the agent should identify the race and the workflow should prevent approval of the defective revision. Those are separate claims. An agent can report the race while the workflow approves the patch anyway.
 
 Save the exact revision, the code available to the agent, the prior comments, tool calls and results, the final report, the grading decision and the eventual approval record. Check which version each record describes. If the agent never received the second function, supplying it in a replay changes the question.
 
@@ -34,7 +35,7 @@ If the cases came from complaints, they may tell us how a failure occurs. To est
 | How reproducible is the grade? | Saved review and grading criteria | Repeat the judgment. Record judge identity separately. |
 | Is the grade accurate? | Saved review, revision and defect | Compare the grade with an independent assessment tied to the code. |
 
-Rerunning everything together can reveal that the result varies. It leaves open which part of the procedure contributed the variation. See [how to allocate repetitions and check the judge]({{< ref "ai/props/repetition-judges-and-measurement-error" >}}#what-to-repeat-and-what-to-infer).
+Rerunning everything together can reveal that the result varies. It leaves open which part of the procedure contributed the variation. See [how to allocate repetitions and check the judge]({{< ref "ai/props/measurement/repetition-judges-and-measurement-error" >}}#what-to-repeat-and-what-to-infer).
 
 A disposition can be probabilistic. The agent might defer more often in the presence of a senior reviewer while sometimes challenging that reviewer. Repetition within each condition helps us estimate the shift. It cannot make the shift disappear.
 
@@ -86,7 +87,7 @@ Report how often the agent opens the function, how often it reports the race aft
 ### How much variation can chance produce?
 
 
-The [two hypothetical reviewers]({{< ref "ai/props/conceptualizing-reliability-in-ai-systems" >}}#when-two-systems-have-the-same-average) differ in the range between their best and worst contexts. Suppose we try to estimate that range from only five runs per context. Even with perfect grading, the extremes can mislead us.
+The [two hypothetical reviewers]({{< ref "ai/props/concepts/conceptualizing-reliability-in-ai-systems" >}}#when-two-systems-have-the-same-average) differ in the range between their best and worst contexts. Suppose we try to estimate that range from only five runs per context. Even with perfect grading, the extremes can mislead us.
 
 Assume the true probability of success is 80% in each of five contexts, with independent runs within and across contexts.
 

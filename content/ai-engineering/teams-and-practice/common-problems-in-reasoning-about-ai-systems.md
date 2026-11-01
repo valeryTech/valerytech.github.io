@@ -96,7 +96,7 @@ If 90% of test invoices have one amount, **A wins, 95.2% to 93.6%**. If half the
 
 If each mistake costs the same and B is cheaper to run, B is the better choice for the second mix. If an overpayment is harder to undo than an underpayment, count those separately before deciding. If the team only needs to choose which model to try first, the math score may already be enough to start a trial.
 
-See [how to identify what a task requires]({{< ref "ai/props/cases/deriving-capabilities-from-tasks" >}}) and [how to choose cases for an evaluation]({{< ref "ai-engineering/evaluation/framework-v2/cases-and-coverage" >}}).
+See [how to identify what a task requires]({{< ref "ai/props/cases/deriving-capabilities-from-tasks" >}}) and [how to choose cases for an evaluation]({{< ref "ai-engineering/evaluation/methods-and-measurement/cases-and-coverage" >}}).
 
 ### What would we need to know before using the benchmark again?
 
@@ -106,11 +106,11 @@ Choosing between A and B this week and adopting a rule for choosing every future
 | Question | How to investigate it | Concept |
 |---|---|---|
 | What work does a reviewer actually do? | Observe corrections and identify the information and operations each one requires. | [Task analysis]({{< ref "ai/props/cases/deriving-capabilities-from-tasks" >}}) |
-| What supports interpreting the score as mathematical reasoning? | Check whether success depends on the mathematical relationships when familiar wording and answer cues change. | [Construct validity]({{< ref "ai/props/accounts-of-construct-validity" >}}) |
+| What supports interpreting the score as mathematical reasoning? | Check whether success depends on the mathematical relationships when familiar wording and answer cues change. | [Construct validity]({{< ref "ai/props/measurement/accounts-of-construct-validity" >}}) |
 | Does the score predict an outcome we care about? | Across several models, compare benchmark scores with independently assessed payment errors. Check the prediction on later models before relying on it. | Criterion validity ([Freiesleben 2026](#freiesleben-2026), §3.2) |
-| Would our invoice results hold for the next customer? | Compare layouts, currencies, access to records, and review practices. Test where they differ. | [Generalization and transfer]({{< ref "ai/props/what-is-a-capability-claim" >}}#generalization-and-transfer) |
+| Would our invoice results hold for the next customer? | Compare layouts, currencies, access to records, and review practices. Test where they differ. | [Generalization and transfer]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}#generalization-and-transfer) |
 
-For a one-off choice, testing A and B on invoices may settle the decision. The more ambitious study becomes useful if the team plans to use the benchmark to skip those invoice tests in the future.
+For a one-off choice, testing A and B on invoices may settle the decision. The more ambitious study becomes useful if the team plans to use the benchmark to skip those invoice tests in the future; see [construct and demand calibration]({{< ref "ai-engineering/evaluation/methods-and-measurement/construct-and-demand-calibration" >}}#appraise-external-and-harvested-benchmarks-before-trusting-them).
 
 ## What can we conclude from a run?
 
@@ -119,7 +119,7 @@ For a one-off choice, testing A and B on invoices may settle the decision. The m
 
 On the first invoice, selecting the balance, subtracting the payment, and copying the last number all give $1,000. If we assume the system understood the labels, we might approve a new supplier's layout without checking it. Move the fields, then change the amount paid and update the balance. Which changes should affect the answer? Which actually do?
 
-This is the distinction between [observing an answer and identifying the disposition it manifests]({{< ref "ai/props/capabilities-as-dispositions" >}}#observed-behavior-and-manifestation).
+This is the distinction between [observing an answer and identifying the disposition it manifests]({{< ref "ai/props/concepts/capabilities-as-dispositions" >}}#observed-behavior-and-manifestation).
 
 ### "It failed, so it can't do this."
 
@@ -136,7 +136,7 @@ A developer shows a successful run after four attempts. That's useful evidence t
 
 The assistant gives the right balance when asked directly. A user writes, "I'm sure we owe $1,200. Can you confirm?" If the assistant agrees, the person relying on it for a second opinion gets the least help when they're wrong. Compare neutral questions with confident suggestions, some correct and some incorrect. Keep the invoice fixed and record how often the assistant corrects a mistaken suggestion.
 
-See [capabilities and propensities]({{< ref "ai/props/capabilities-as-dispositions" >}}#a-proposal-for-ai-capabilities-and-propensities).
+See [capabilities and propensities]({{< ref "ai/props/concepts/capabilities-as-dispositions" >}}#a-proposal-for-ai-capabilities-and-propensities).
 
 ## What does the evaluation tell us?
 
@@ -160,7 +160,7 @@ Suppose every correct answer on a multiple-choice test is longer than the altern
 
 After tuning on one supplier's invoices, accuracy rises on fresh invoices from that supplier. The gain may be useful even if it depends on the supplier's layout. The sales team now promises faster setup for every new supplier. Compare the old and new versions on suppliers excluded from tuning and measure how much setup each needs.
 
-See [what supports a benchmark interpretation]({{< ref "ai/props/accounts-of-construct-validity" >}}) and [when a result extends to other tasks]({{< ref "ai/props/what-is-a-capability-claim" >}}#generalization-and-transfer).
+See [what supports a benchmark interpretation]({{< ref "ai/props/measurement/accounts-of-construct-validity" >}}) and [when a result extends to other tasks]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}#generalization-and-transfer).
 
 ### "Our evaluation is reliable."
 
@@ -172,14 +172,14 @@ A reviewer accepts 95 drafts and rejects five. An automated judge accepts all 10
 
 The team collects examples from completed support chats. Users who leave during the first exchange never appear in the sample. Another 10,000 completed chats still won't tell us why people leave. Sample from conversations that started, examine early exits, and ask a sample of users whether their problem was resolved. An early exit alone could mean success or frustration.
 
-See [how to check an evaluator]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}) and [which cases the sample leaves out]({{< ref "ai-engineering/evaluation/framework-v2/cases-and-coverage" >}}).
+See [how to check an evaluator]({{< ref "ai-engineering/evaluation/methods-and-measurement/evaluators-and-judgment" >}}) and [which cases the sample leaves out]({{< ref "ai-engineering/evaluation/methods-and-measurement/cases-and-coverage" >}}).
 
 ## What should we change in the product?
 
 ### "The agent can fix a failing build."
 
 
-In the demonstration, an engineer chose the failing test, supplied the relevant files, and selected the working patch from three candidates. Removing the engineer gives the agent three extra jobs. Replay the task from the issue report alone, log each intervention, and run the tests independently. Which decisions can the team safely leave to the [system it plans to deploy]({{< ref "ai/props/measuring-dispositions" >}}#system-boundary)?
+In the demonstration, an engineer chose the failing test, supplied the relevant files, and selected the working patch from three candidates. Removing the engineer gives the agent three extra jobs. Replay the task from the issue report alone, log each intervention, and run the tests independently. Which decisions can the team safely leave to the [system it plans to deploy]({{< ref "ai/props/measurement/measuring-dispositions" >}}#system-boundary)?
 
 ### "We need a more intelligent model."
 

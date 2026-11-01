@@ -43,7 +43,7 @@ Read [Building a Production Readiness Model and Framework]({{< ref "ai-engineeri
 
 
 - [AI Products Need Evals, Not Just Tests]({{< ref "ai-engineering/approach/evals-not-just-tests" >}}) -- safeguards, realistic cases, trace inspection, regression checks, and scoped release decisions.
-- [Production Learning]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}) -- sampling live behavior to test production commitments and find new situations.
+- [Production Sampling and Live Measurement]({{< ref "ai-engineering/evaluation/methods-and-measurement/production-measurement" >}}) -- sampling live behavior to test production commitments and find new situations.
 - [Evaluating Product Behavior: Deferred Note]({{< ref "ai/product/operating-model/evaluation-and-production-learning" >}}) -- evaluating promised behavior as models, prompts, and architecture change.
 - [RFC: AI Systems Framework Overview and Adoption (v1)]({{< ref "ai-engineering/evaluation/theoretical-methodology/framework/usage/rfc-v1-4" >}}) -- why standard observability misses silent LLM failures, and how shared evidence connects to release gates and incident response.
 - [Change Detection v1.2: Production Discipline for LLM Systems]({{< ref "ai-engineering/evaluation/theoretical-methodology/framework/change-detection-v1-2" >}}) -- checking, comparing, and attributing a metric change before acting on it.

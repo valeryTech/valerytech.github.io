@@ -198,7 +198,7 @@ The references below provide concrete examples and deeper treatments for the lif
 ### Evaluation, observability, and operation
 
 
-- [Evaluation harness and platform]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace) separates controlled execution and evidence capture from comparison, analysis, and release decisions.
+- [Evaluation harness and platform]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}#harness-and-wider-workspace) separates controlled execution and evidence capture from comparison, analysis, and release decisions.
 - [Production instrumentation]({{< ref "ai-engineering/evaluation/theoretical-methodology/framework/instrumentation-v1-2" >}}) defines the trace contract, sampling, retention, integrity checks, and phased adoption needed for comparable operational evidence.
 
 # Core assessment

@@ -2,13 +2,15 @@
 draft: false
 toc: true
 title: "Teams and the Practice of AI Engineering"
-description: "Notes about the people who build AI systems, and not about a framework or a tool: engineers, teams and companies, how they understand the work, and where that understanding fails. The notes are grouped by five questions. How can a team notice what it does not know about its system, and a company what it does not know about AI engineering? Who is in a position to see a gap that each person's own view hides? How does language make open questions sound settled, and how does shared understanding grow? Where do the people come from, and what do they bring from software engineering? What must a company make possible for findings to change a decision? Start with Understanding That We Do Not Understand for the question about a system, and Organizational Capability for AI Product Engineering for the same question about a company. The author's position on the engineering itself is in the Approach section."
+description: "Notes about the people who build AI systems, and not about a framework or a tool: engineers, teams and companies, how they understand the work, and where that understanding fails. The notes are grouped by five questions. How can a team notice what it does not know about its system, and a company what it does not know about AI engineering? Who is in a position to see a gap that each person's own view hides? How does language make open questions sound settled, and how does shared understanding grow? Where do the people come from, and what do they bring from software engineering? What must a company make possible for findings to change a decision? Start with Understanding That We Do Not Understand for the question about a system, and Organizational Capability for AI Product Engineering for the same question about a company. Symptoms and Causes reads the notes together. The author's position on the engineering itself is in the Approach section."
 linkTitle: "Teams and Practice"
 ---
 
 These notes are about the people who build AI systems: engineers, teams and companies, how they understand the work, and where that understanding fails. The subject is not a framework or a tool. It is what a team knows about its system, what a company knows about AI engineering, and the tensions that appear when the two are less than they seem.
 
 The [Approach]({{< ref "ai-engineering/approach" >}}) section states a position on the engineering itself. The notes here ask what it takes for a team and a company to hold such a position and act on it. They are grouped by the question each one mainly addresses, and the grouping is a first arrangement.
+
+[Symptoms and causes across the notes]({{< ref "ai-engineering/teams-and-practice/symptoms-and-causes" >}}) reads them together: one condition at four scales, five symptoms that repeat, and three different causes behind them.
 
 ## Not knowing that we do not know
 
@@ -20,7 +22,7 @@ The [Approach]({{< ref "ai-engineering/approach" >}}) section states a position 
 
 
 - [Common problems in reasoning about AI systems]({{< ref "ai-engineering/teams-and-practice/common-problems-in-reasoning-about-ai-systems" >}}) -- remarks teams make about models, evaluations and products that can mislead a decision, each with a check that could change it. The section on [why an experienced team would miss the problem]({{< ref "ai-engineering/teams-and-practice/common-problems-in-reasoning-about-ai-systems" >}}#why-would-an-experienced-team-miss-the-problem) shows a decision in which each person sees a part and nobody sees the outcome.
-- In the Properties notes, [whose capability are we talking about]({{< ref "ai/props/the-problem-of-understanding-ai-system-behavior" >}}#whose-capability-are-we-talking-about) separates the system, our knowledge of the system, and the organization's ability to investigate it.
+- In the Properties notes, [whose capability are we talking about]({{< ref "ai/props/understanding/the-problem-of-understanding-ai-system-behavior" >}}#whose-capability-are-we-talking-about) separates the system, our knowledge of the system, and the organization's ability to investigate it.
 
 ## Language and shared understanding
 

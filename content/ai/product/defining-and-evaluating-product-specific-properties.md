@@ -68,7 +68,7 @@ If interpreting percentages could explain the errors, repeat the comparisons wit
 ## Vary demands and cues separately
 
 
-To study a **capability**, ask how well the system performs as the task changes. To study a **propensity**, ask how readily it selects a behavior when the situation changes. These questions can apply to the same verdict. See [capabilities and propensities of AI products]({{< ref "ai/props/cases/capabilities-and-propensities-of-ai-products" >}}).
+To study a **capability**, ask how well the system performs as the task changes. To study a **propensity**, ask how readily it selects a behavior when the situation changes. These questions can apply to the same verdict. See [capabilities and propensities of AI products]({{< ref "ai/props/cases/capabilities-and-propensities-of-ai-products" >}}) and [construct and demand calibration]({{< ref "ai-engineering/evaluation/methods-and-measurement/construct-and-demand-calibration" >}}).
 
 | Question | What to vary | What to hold fixed |
 | --- | --- | --- |
@@ -184,7 +184,7 @@ The team might continue testing verdicts while offering passage retrieval within
 - Husain and Shankar recommend reviewing actual interactions, describing what went wrong and refining proposed groups of failures against the traces. ([Husain and Shankar 2026](#husain-shankar-2026))
 - Voudouris and colleagues propose identifying the system, specifying possible causes of behavior, measuring contextual properties independently and estimating how behavior varies with them. ([Voudouris et al. 2026](#voudouris-2026), §§5.1-5.4)
 
-The proposed product comparisons, scoring choices and examples are ours. See [our working positions]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}#3-a-property-is-hidden-so-everything-we-say-about-it-is-inferred) for the distinction between measuring a response and justifying its interpretation, and [our proposal for testing predictions on other tasks]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}#open-research-question).
+The proposed product comparisons, scoring choices and examples are ours. See [our working positions]({{< ref "ai/props/understanding/working-positions" >}}#3-a-property-is-hidden-so-everything-we-say-about-it-is-inferred) for the distinction between measuring a response and justifying its interpretation, and [our proposal for testing predictions on other tasks]({{< ref "ai/props/concepts/conceptualizing-profiles-of-ai-system-behavior" >}}#open-research-question).
 
 ## References
 

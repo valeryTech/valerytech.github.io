@@ -17,7 +17,7 @@ This map collects notes related to [Engineering Workflows]({{< ref "ai-engineeri
 - [Solution Utility Ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}): steps from valid output to job completion, improvement over alternatives, and the intended change.
 - [AI Product Design and Delivery Framework]({{< ref "ai-engineering/delivery/design-and-delivery" >}}): a lifecycle that links problem framing, system design, build, release, and operation.
 - [Problem and Response Cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}): frame the problem and desired outcome before choosing a response, and define evidence that may require revising or stopping the project.
-- [AI product improvement loops]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}#three-feedback-routes): the improvement cycle on a running product: probe and observe, build understanding, decide what should change, implement and validate, and verify the effect.
+- [AI product improvement loops]({{< ref "ai-engineering/evaluation/methods-and-measurement/commitments-and-claims" >}}#three-feedback-routes): the improvement cycle on a running product: probe and observe, build understanding, decide what should change, implement and validate, and verify the effect.
 - [Goals of AI Product Delivery]({{< ref "ai-engineering/approach/goals" >}}): user-task success as the top goal, with contracts, controlled changes, failure diagnosis, and production feedback as supporting capabilities.
 - [Engineering_delivery_techniques_guide]({{< ref "engineering/delivery-techniques/engineering-delivery-techniques-guide" >}}): choose a delivery technique by uncertainty and lifecycle stage.
 - [Walking Skeleton: Workflow Validation]({{< ref "engineering/delivery-techniques/walking-skeleton-workflow-validation" >}}): one narrow end-to-end workflow to check boundaries, contracts, observability, and failure handling first.
@@ -27,16 +27,16 @@ This map collects notes related to [Engineering Workflows]({{< ref "ai-engineeri
 
 These notes cover the discovery side of the lifecycle: working before the problem is precise, naming which unknowns are open, and using cheap prototypes to learn. Start with the operation model, which describes the process, then the uncertainty ladder.
 
-- [Exploratory Design Inquiry: Operation Model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}): the discovery process. The object of inquiry is an evolving situation model (frames, observations, questions, possibilities, commitments), and each move (research, reframing, prototype, comparison) is chosen for what it can reveal next.
-- [Uncertainty Ladder]({{< ref "ai/product/discovery/uncertainty-ladder" >}}): five kinds of unknown between an idea and its effect (possibility, approach, feasibility, operation, value), and what evidence would close each for one claim.
-- [Uncertainty Ladder Applied to the Cases]({{< ref "ai/product/discovery/uncertainty-ladder-applied" >}}): the ladder on Wallet capture, the Still companion, and the recruiting coordinator, with a table of open rungs.
-- [Uncertainty Ladder: Sources and Earlier Draft]({{< ref "ai/product/discovery/uncertainty-ladder-sources" >}}): research support for the ladder and how each rung links to probes, diagnosis, and planning.
-- [Discovery, Prototyping, and Sensemaking: Document Map]({{< ref "ai/product/discovery/map" >}}): your own reading path through the discovery notes, with a suggested starting order.
-- [LLM Roles in Discovery]({{< ref "ai/product/discovery/discovery-llm-roles" >}}): an exploration brief that gives an LLM purpose and room to make possibilities concrete, kept apart from the note that holds the current situation.
-- [Structuring Exploratory Design Inquiry]({{< ref "ai/product/discovery/discovery-analysis" >}}): five layers that connect the choice of move (frame, learn, expand, distinguish) to the situation model and six principles.
-- [Exploratory Design Inquiry: Research Synthesis]({{< ref "ai/product/discovery/inquiry-research-synthesis" >}}): Schön's problem setting, sensemaking, co-evolution, and how prototypes and comparisons reshape understanding.
-- [Exploratory Discovery and Prototyping: Research Notes]({{< ref "ai/product/discovery/discovery" >}}): the long research notes behind the synthesis, using search over personal notes as the example.
-- [Discovery Vocabulary]({{< ref "ai/product/discovery/dictionary" >}}): how sketches, frames, prototypes, observations, rationale, and decisions differ from the product they lead to.
+- [Exploratory Design Inquiry: Operation Model]({{< ref "ai/product/discovery/design-inquiry/analysis-or-operation-model" >}}): the discovery process. The object of inquiry is an evolving situation model (frames, observations, questions, possibilities, commitments), and each move (research, reframing, prototype, comparison) is chosen for what it can reveal next.
+- [Uncertainty Ladder]({{< ref "ai/product/discovery/uncertainty-ladder/uncertainty-ladder" >}}): five kinds of unknown between an idea and its effect (possibility, approach, feasibility, operation, value), and what evidence would close each for one claim.
+- [Uncertainty Ladder Applied to the Cases]({{< ref "ai/product/discovery/uncertainty-ladder/uncertainty-ladder-applied" >}}): the ladder on Wallet capture, the Still companion, and the recruiting coordinator, with a table of open rungs.
+- [Uncertainty Ladder: Sources and Earlier Draft]({{< ref "ai/product/discovery/uncertainty-ladder/uncertainty-ladder-sources" >}}): research support for the ladder and how each rung links to probes, diagnosis, and planning.
+- [Discovery, Prototyping, and Sensemaking: Document Map]({{< ref "ai/product/discovery/design-inquiry/map" >}}): your own reading path through the discovery notes, with a suggested starting order.
+- [LLM Roles in Discovery]({{< ref "ai/product/discovery/design-inquiry/discovery-llm-roles" >}}): an exploration brief that gives an LLM purpose and room to make possibilities concrete, kept apart from the note that holds the current situation.
+- [Structuring Exploratory Design Inquiry]({{< ref "ai/product/discovery/design-inquiry/discovery-analysis" >}}): five layers that connect the choice of move (frame, learn, expand, distinguish) to the situation model and six principles.
+- [Exploratory Design Inquiry: Research Synthesis]({{< ref "ai/product/discovery/design-inquiry/inquiry-research-synthesis" >}}): Schön's problem setting, sensemaking, co-evolution, and how prototypes and comparisons reshape understanding.
+- [Exploratory Discovery and Prototyping: Research Notes]({{< ref "ai/product/discovery/design-inquiry/discovery" >}}): the long research notes behind the synthesis, using search over personal notes as the example.
+- [Discovery Vocabulary]({{< ref "ai/product/discovery/design-inquiry/dictionary" >}}): how sketches, frames, prototypes, observations, rationale, and decisions differ from the product they lead to.
 - [Discovery Approaches: Relations and Proposed Edits]({{< ref "ai/product/discovery/discovery-relations-and-proposed-changes" >}}): learning within one inquiry vs. across cases vs. across applications.
 - [Discovery Directions Map and Recall Audit]({{< ref "ai/product/discovery/discovery-directions-and-recall-audit" >}}): a cross-topic map of bottom-up learning, with search coverage and limits.
 - [Risk, Assumptions, and Evidence]({{< ref "ai/product/risk-areas/risk-areas-model" >}}): what must be true, what supports it, and what failure would cost, for the intended change, the solution, and operation.
@@ -157,7 +157,7 @@ These notes cover building workflows from experience: doing real tasks, comparin
 - [Working Ideas: Workflow Evolution and Autonomy]({{< ref "ai/design/dialogue-approach/02-draft-pipeline/09-workflow-evolution-and-autonomy" >}}): starting deterministic and adding the LLM, or starting with the LLM and adding structure after observing its behavior.
 - [A Practical Way to Study Coding-Agent Improvements]({{< ref "ai-engineering/agents/evaluation/coding-agent-experimentation-primer" >}}): choosing a study method for a coding-agent question, with grounded theory among the methods.
 - Grounded Theory in AI Failure Analysis: failure analysis as an adaptation of grounded theory, with sampling and saturation problems.
-- [Failure Understanding in AI Evaluation]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}): comparing incidents to build failure categories and turn them into criteria.
+- [Failure Understanding in AI Evaluation]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}): comparing incidents to build failure categories and turn them into criteria.
 - Grounded theory sources: Glaser and Strauss, Charmaz, Birks and Mills, and a grounded theory study of software testing.
 
 ## Agent environment and AGENTS.md

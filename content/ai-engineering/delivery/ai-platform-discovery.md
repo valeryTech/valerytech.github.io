@@ -527,8 +527,8 @@ Then let repeated experiments show which shared abstractions are actually missin
 - [AI product design and delivery framework]({{< ref "ai-engineering/delivery/design-and-delivery" >}}): the project lifecycle from framing to operation, with evaluation and evidence as a cross-cutting workstream.
 - [Problem and response cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}): framing the problem and desired outcome before choosing a response.
 - [Reusable AI infrastructure]({{< ref "ai-engineering/delivery/reuse" >}}): shared platform primitives for production AI systems.
-- [Evaluation harness and workspace]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace): controlled execution, trace review, version comparison, and human judgment.
-- [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}): turning recurring failures into failure modes and criteria.
+- [Evaluation harness and workspace]({{< ref "ai-engineering/evaluation/methods-and-measurement/harness-and-ci" >}}#harness-and-wider-workspace): controlled execution, trace review, version comparison, and human judgment.
+- [Failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}): turning recurring failures into failure modes and criteria.
 - [AI products need evals, not just tests]({{< ref "ai-engineering/approach/evals-not-just-tests" >}}): evals as behavioral evidence, with a lightweight experiment record and the capability funnel.
 - [Operating-model draft]({{< ref "ai/product/discovery-and-delivery/interface-and-central-object" >}}): the solution as central object, the experiment as primary unit of work, and the discovery-delivery interface.
 - [Capability Funnel]({{< ref "ai/product/operating-model/working-notes/capability-funnel" >}}): the query-assistant levels; superseded by the [Solution Utility Ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}).

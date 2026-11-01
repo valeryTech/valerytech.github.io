@@ -26,8 +26,8 @@ These groupings of overlapping notes are interpretive. They are not existing, mu
 | --- | --- | --- |
 | Bottom-up learning across AI projects | Which concepts, tools, practices, and abstractions recur across concrete applications, and under which conditions? | [AI Project Foundation]({{< ref "projects/ai-dev-foundation/starter-kit-and-foundation" >}}), [Premature Abstraction]({{< ref "engineering/premature-abstraction" >}}) |
 | Empirical capability and workflow design | What can the agent do, how should the work be organized, and which structure or automation helps? | [Sandbox-first capability discovery]({{< ref "ai/design/workflow-design/sandbox-first-capability-discovery-llm-agents" >}}), [Workflow evolution]({{< ref "ai/design/dialogue-approach/02-draft-pipeline/09-workflow-evolution-and-autonomy" >}}), [Exploratory pipeline design]({{< ref "ai/design-research/interactive-systems/10-exploratory-pipeline-design-and-progressive-automation" >}}) |
-| Grounded-theory-inspired failure understanding | Which failures recur, what distinguishes them, and how should those observations inform evaluation and product work? | Grounded Theory in AI Failure Analysis, [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}) |
-| Discovery and sensemaking with LLMs | What is the situation, which questions matter, and which possibilities become visible through inquiry? | [Operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}), [LLM roles]({{< ref "ai/product/discovery/discovery-llm-roles" >}}), [Discovery map]({{< ref "ai/product/discovery/map" >}}) |
+| Grounded-theory-inspired failure understanding | Which failures recur, what distinguishes them, and how should those observations inform evaluation and product work? | Grounded Theory in AI Failure Analysis, [Failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}) |
+| Discovery and sensemaking with LLMs | What is the situation, which questions matter, and which possibilities become visible through inquiry? | [Operation model]({{< ref "ai/product/discovery/design-inquiry/analysis-or-operation-model" >}}), [LLM roles]({{< ref "ai/product/discovery/design-inquiry/discovery-llm-roles" >}}), [Discovery map]({{< ref "ai/product/discovery/design-inquiry/map" >}}) |
 | Product discovery, evidence, and commitments | What should be pursued, what evidence is needed, and what can people reasonably rely on? | [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}), [Problem and response cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}) |
 
 The first four match the topic most closely. The fifth is a substantial neighboring collection, useful for connecting inquiry to product work without making it a mandatory stage sequence.
@@ -59,7 +59,7 @@ The first four match the topic most closely. The fifth is a substantial neighbor
 
 
 - Grounded Theory in AI Failure Analysis: methodological analysis of trace collection, coding, category formation, sampling, measurement, and their limits.
-- [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}): develops an evidence-linked failure model before operationalization and measurement. It distinguishes observed divergence from established root cause.
+- [Failure understanding]({{< ref "ai-engineering/evaluation/methods-and-measurement/failure-understanding" >}}): develops an evidence-linked failure model before operationalization and measurement. It distinguishes observed divergence from established root cause.
 - Roles of error analysis: broader interpretations including specification discovery, oracle construction, ontology building, and causal hypotheses.
 - Open-coding source chapter and error-analysis course chapter: supporting source material from the full-text search. The audit covers their outlines and matching passages, not the full chapters.
 - [[Exploring Agent-Assisted Qualitative Analysis]]: a separate use of grounded theory, where agents assist with qualitative analysis itself. The audit covers the opening methodology and experiment setup. This connects discovery with LLMs to coding and interpretation, beyond failure analysis.
@@ -70,10 +70,10 @@ These uses stay distinct: an inspiration for learning across projects; a workflo
 ### Discovery broader than prototypes
 
 
-- [Operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}): the closest match to "prototyping, but not only." It includes research, reframing, observation, examples, comparison, sketches, and experiments as inquiry moves.
-- [Exploratory design inquiry]({{< ref "ai/product/discovery/inquiry-research-synthesis" >}}): the conceptual synthesis, including problem setting, reflection, and co-evolution of problem understanding and possible solutions.
-- [LLM roles in discovery]({{< ref "ai/product/discovery/discovery-llm-roles" >}}): allows the LLM to introduce possibilities and choose useful representations without treating an illustrative construction choice as a settled direction.
-- [Discovery vocabulary]({{< ref "ai/product/discovery/dictionary" >}}): distinguishes design knowledge, inquiry artifacts, and an eventual product.
+- [Operation model]({{< ref "ai/product/discovery/design-inquiry/analysis-or-operation-model" >}}): the closest match to "prototyping, but not only." It includes research, reframing, observation, examples, comparison, sketches, and experiments as inquiry moves.
+- [Exploratory design inquiry]({{< ref "ai/product/discovery/design-inquiry/inquiry-research-synthesis" >}}): the conceptual synthesis, including problem setting, reflection, and co-evolution of problem understanding and possible solutions.
+- [LLM roles in discovery]({{< ref "ai/product/discovery/design-inquiry/discovery-llm-roles" >}}): allows the LLM to introduce possibilities and choose useful representations without treating an illustrative construction choice as a settled direction.
+- [Discovery vocabulary]({{< ref "ai/product/discovery/design-inquiry/dictionary" >}}): distinguishes design knowledge, inquiry artifacts, and an eventual product.
 - [Sensemaking and epistemic action]({{< ref "ai/design-research/02-human-ai-collaboration/02-sensemaking-and-epistemic-action" >}}): supporting conceptual material, reached through the reading map and the document outline.
 - [Interactive investigation principles]({{< ref "ai/design-research/collab-and-joint-work/investigation-principles-route" >}}): a navigation note with no hits under the initial keywords, pointing into the investigation research collection.
 - [Twenty research problems]({{< ref "ai/design/ai-system-design/research-problems-and-prototypes" >}}): a proposed agenda using prototype comparisons to investigate representations, evidence, joint work, and change. The audit covers the outline and matching passages. It is an agenda, not a report of completed experiments.
@@ -84,7 +84,7 @@ These uses stay distinct: an inspiration for learning across projects; a workflo
 
 - [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}): distinguishes work by purpose and obligations, and permits discovery and delivery to coexist.
 - [Problem and response cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}): connects problem framing, response selection, project work, and revisiting assumptions.
-- [AI uncertainty ladder]({{< ref "ai/product/discovery/uncertainty-ladder" >}}): distinguishes questions about possibility and feasibility and connects them to planning. The audit covers the opening sections. Its assertions about traditional software are claims in the note, not conclusions this audit verifies.
+- [AI uncertainty ladder]({{< ref "ai/product/discovery/uncertainty-ladder/uncertainty-ladder" >}}): distinguishes questions about possibility and feasibility and connects them to planning. The audit covers the opening sections. Its assertions about traditional software are claims in the note, not conclusions this audit verifies.
 - [Experiments versus features]({{< ref "ai/product/product-model/experiments-vs-features" >}}): collected practitioner arguments about capability funnels, experiments, and roadmaps.
 - [Product-model discovery/delivery collection]({{< ref "ai/product/discovery-and-delivery/mindset" >}}): additional draft material from the broader inventory. Read it alongside the operating-model notes rather than assuming all drafts agree.
 

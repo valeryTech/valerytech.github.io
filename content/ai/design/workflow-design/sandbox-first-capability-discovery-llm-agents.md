@@ -355,7 +355,7 @@ The following experiments would test the proposed method directly.
 
 The third and sixth experiments test two central assumptions of the method: whether general primitives already support work that might otherwise require a custom implementation, and whether a recurring need is stable enough to justify a shared component.
 
-The capability record above specifies the system, task class and expected reliability. To measure a [response profile]({{< ref "ai/props/measuring-dispositions" >}}#how-to-read-the-notation), vary one property of the task class and record how reliability changes. [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) relates this measurement to the sandbox experiments.
+The capability record above specifies the system, task class and expected reliability. To measure a [response profile]({{< ref "ai/props/measurement/measuring-dispositions" >}}#how-to-read-the-notation), vary one property of the task class and record how reliability changes. [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) relates this measurement to the sandbox experiments.
 
 ### Prioritised bibliography
 

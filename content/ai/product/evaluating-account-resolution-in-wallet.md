@@ -74,7 +74,7 @@ For each test case, retain the input, the eligible accounts, the candidates actu
 
 Within each group, report failures to produce a draft separately and keep them in the denominator. Compare rates across increasing name similarity. For equivalent descriptions, count how often the displayed choice changes. Repeat identical cases to estimate consistency. Vary urgency independently and compare unsupported selections on the same ambiguous cases with and without that cue.
 
-A balanced test helps expose differences between conditions. To estimate how often people experience each failure, sample actual use or weight the results by the observed mix of cases. See [measuring dispositions]({{< ref "ai/props/measuring-dispositions" >}}).
+A balanced test helps expose differences between conditions. To estimate how often people experience each failure, sample actual use or weight the results by the observed mix of cases. See [measuring dispositions]({{< ref "ai/props/measurement/measuring-dispositions" >}}).
 
 ## What could change the decision?
 
@@ -96,7 +96,7 @@ A correctly fills six more clear cases. B makes 22 fewer unsupported choices on 
 - If the interpreter receives both candidates and chooses one more often under pressure, compare a prompt change with a rule that permits preselection only when the evidence identifies one account.
 - If a stricter rule leaves clear cases blank, inspect which aliases or identifying details it misses.
 
-Even on clear cases, the denominator can change the apparent winner. Among the accounts each version actually selects, A is correct on 97 of 99 and B on 91 of 92. B has slightly higher accuracy among selections, while A correctly fills more drafts overall. See [what each rate tells us]({{< ref "ai/props/measuring-dispositions" >}}#attempts-successful-execution-and-product-outcomes).
+Even on clear cases, the denominator can change the apparent winner. Among the accounts each version actually selects, A is correct on 97 of 99 and B on 91 of 92. B has slightly higher accuracy among selections, while A correctly fills more drafts overall. See [what each rate tells us]({{< ref "ai/props/measurement/measuring-dispositions" >}}#attempts-successful-execution-and-product-outcomes).
 
 ## Does preselection help users?
 

@@ -3,6 +3,7 @@ draft: false
 toc: true
 title: "The Shelf Life of LLM Findings"
 description: "A study by Queen and Zou (2026) measures how long published findings about LLMs stay true by rerunning 50 widely cited claims on 20 modern models. It classes 22 claims as expired, meaning the effect has largely faded, 17 as weakened, 8 as persisting and 3 as strengthened, and estimates that 16% of claims expire within a year of publication and 39% within two. Failures of capability, such as miscounting letters or inventing citations, mostly faded. Claims about preferences and judgment, such as flattering users or LLM judges favoring their own answers, lasted longer. The authors conclude that a finding is an observation about particular models at a particular time, so papers should report the model, version and date with each result. Saved as a copy of the article, with its method, a verdict for every claim and a case study on fabricated references."
+weight: "20"
 linkTitle: "Shelf Life of LLM Findings"
 ---
 This is a copy of "The shelf life of LLM findings" by Queen and Zou (2026), from [the original article](https://zou-group.github.io/llm-claims-shelf-life/).

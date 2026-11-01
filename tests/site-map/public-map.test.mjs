@@ -69,7 +69,7 @@ test('only the main index and seven merged collection maps are generated', () =>
   const expected = ['/agent-map/', '/agent-map/ai/', '/agent-map/ai-engineering/', '/agent-map/engineering/', '/agent-map/system-design/', '/agent-map/projects/', '/agent-map/functional-programming/', '/agent-map/type-driven-design/'];
   assert.deepEqual([...maps.keys()].sort(), expected.sort());
   const ai = extractLinks(maps.get('/agent-map/ai/'));
-  assert.ok(ai.some((link) => link.pathname === '/ai/product/discovery/analysis-or-operation-model/'));
+  assert.ok(ai.some((link) => link.pathname === '/ai/product/discovery/design-inquiry/analysis-or-operation-model/'));
   const aiEngineering = extractLinks(maps.get('/agent-map/ai-engineering/'));
   assert.ok(aiEngineering.some((link) => link.pathname === '/ai-engineering/evaluation/theoretical-methodology/framework/usage/rfc-v1-4/'));
   assert.ok(!ai.some((link) => link.pathname === '/agent-map/ai/discovery/'));

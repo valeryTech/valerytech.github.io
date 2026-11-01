@@ -3,7 +3,7 @@ draft: false
 toc: true
 title: "Capabilities and Propensities of AI Products"
 description: "How to tell what an AI product can do from what it tends to do, when a single response fits several explanations. A hypothetical coach for customer interviewers praises a question that assumes something the participant never said. It may have missed the assumption, noticed it but praised the question because the interviewer thought it was good, or shown only the positive part of its critique, and each explanation calls for a different change. The capability is tested by varying who introduced the idea, the propensity by keeping the exchange fixed and varying the interviewer's opinion of their own question. A claim also has to say which system it concerns, because a fixed display rule can produce the same praise as a tendency of the model. Similar pairs of questions are given for evidence review, incident management, code migration and expense capture."
-weight: "90"
+weight: "30"
 linkTitle: "Product Capabilities"
 ---
 
@@ -40,7 +40,7 @@ Suppose the coach identifies the assumption when asked directly but seldom menti
 ## Which system has the property?
 
 
-The [subject of measurement]({{< ref "ai/props/measuring-dispositions" >}}#system-boundary) can be the model, a configured component, the whole product or a person working with it. Each claim needs observations at the corresponding point in the workflow. ([Voudouris et al. 2026](#voudouris-2026), §5.1)
+The [subject of measurement]({{< ref "ai/props/measurement/measuring-dispositions" >}}#system-boundary) can be the model, a configured component, the whole product or a person working with it. Each claim needs observations at the corresponding point in the workflow. ([Voudouris et al. 2026](#voudouris-2026), §5.1)
 
 | Observation | What we can investigate next |
 | --- | --- |
@@ -49,7 +49,7 @@ The [subject of measurement]({{< ref "ai/props/measuring-dispositions" >}}#syste
 | The displayed feedback changes with the interviewer's confidence even when the transcript stays fixed. | Repeat with matched requests and inspect what the model actually received. |
 | The coach gives a useful correction, but the interviewer repeats the mistake. | Observe how people use the feedback when planning and conducting a new interview. |
 
-We can establish that a product tends to show praise even if a fixed display rule produces that pattern. To attribute the tendency to the underlying model we need evidence from its responses under comparable conditions. Calling the observed praise a [manifestation of a particular disposition]({{< ref "ai/props/capabilities-as-dispositions" >}}#observed-behavior-and-manifestation) commits us to an interpretation of what produced it.
+We can establish that a product tends to show praise even if a fixed display rule produces that pattern. To attribute the tendency to the underlying model we need evidence from its responses under comparable conditions. Calling the observed praise a [manifestation of a particular disposition]({{< ref "ai/props/concepts/capabilities-as-dispositions" >}}#observed-behavior-and-manifestation) commits us to an interpretation of what produced it.
 
 ## When do we need both questions?
 
@@ -70,7 +70,7 @@ For the coach, reducing praise indiscriminately could replace empty encouragemen
 
 Suppose we find that the coach endorses an interviewer's self-assessment even when it conflicts with the transcript. That finding might help us anticipate a similar problem in a citation assistant. It gives us a prediction to test. The two applications may use different models, instructions or review rules.
 
-A broader construct such as *deference to the user* would help if it predicted behavior in cases we did not use to define it. We can test whether the strength and direction of the user's expressed opinion predict the system's judgments on new tasks beyond its usual rate of agreement. See [testing predictions across tasks]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}#open-research-question).
+A broader construct such as *deference to the user* would help if it predicted behavior in cases we did not use to define it. We can test whether the strength and direction of the user's expressed opinion predict the system's judgments on new tasks beyond its usual rate of agreement. See [testing predictions across tasks]({{< ref "ai/props/concepts/conceptualizing-profiles-of-ai-system-behavior" >}}#open-research-question).
 
 If a display rule consistently hides the critique, we already have enough information to investigate that rule. We can improve the product while leaving the broader question open.
 

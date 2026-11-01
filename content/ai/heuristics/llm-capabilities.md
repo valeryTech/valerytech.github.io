@@ -282,6 +282,6 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## Related notes
 
 
-- [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) treats a capability as a dispositional property of a model and examines what evidence is required to carry a capability claim from one task or setting to another.
+- [What a capability claim says]({{< ref "ai/props/claims/what-is-a-capability-claim" >}}) treats a capability as a dispositional property of a model and examines what evidence is required to carry a capability claim from one task or setting to another.
 - [From a catalogue entry to a testable claim]({{< ref "ai/product/from-product-framing-to-behavioral-properties" >}}#from-a-catalogue-entry-to-a-testable-claim) distinguishes a possible use, a requirement for a proposed design and evidence about a particular product.
 - [Defining and evaluating product-specific properties]({{< ref "ai/product/defining-and-evaluating-product-specific-properties" >}}) develops the evidence review example in C12 and shows which comparisons other applications can reuse.

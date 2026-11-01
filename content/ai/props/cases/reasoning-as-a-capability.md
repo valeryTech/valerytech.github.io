@@ -3,18 +3,18 @@ draft: false
 toc: true
 title: "Reasoning as a Capability"
 description: "Which tasks could show that an LLM reasons, and what else could explain a correct answer. The working definition asks for correct and calibrated conclusions on problems that require more than direct recall, since a recalled answer can mimic reasoning. Components taken from research on human reasoning, such as capacity, representation, inference, control and metacognition, are each matched with an LLM analogue and something to measure. Capacity is partly a compute budget, a written chain of thought is not guaranteed to be faithful, and separating reasoning from knowledge means supplying all the premises. In place of one score, the note proposes a profile of ten task families and demands, and asks which component fails, under which shift in distribution, and how the failure changes with information and computation. The definition and the profile are hypotheses. Reading lists on human and AI reasoning are included."
-weight: "70"
+weight: "10"
 linkTitle: "Reasoning"
 ---
 
-This note asks which tasks might show reasoning and what other abilities could explain success. The definition and profile below are hypotheses for evaluating LLMs. The [discussion of construct validity]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}#profiles-and-construct-validity) explains how to test predictions about relationships between tasks.
+This note asks which tasks might show reasoning and what other abilities could explain success. The definition and profile below are hypotheses for evaluating LLMs. The [discussion of construct validity]({{< ref "ai/props/concepts/conceptualizing-profiles-of-ai-system-behavior" >}}#profiles-and-construct-validity) explains how to test predictions about relationships between tasks.
 
 ## Working definition
 
 
 > **Reasoning capability** is a system's ability to transform available information, through useful intermediate representations and inference steps, into correct and calibrated conclusions or actions on problems that require more than direct recall.
 
-For this definition, an answer recalled from memory could [mimic reasoning]({{< ref "ai/props/accounts-of-dispositions" >}}#three-kinds-of-counterexample). A correct answer alone leaves both explanations open.
+For this definition, an answer recalled from memory could [mimic reasoning]({{< ref "ai/props/concepts/accounts-of-dispositions" >}}#three-kinds-of-counterexample). A correct answer alone leaves both explanations open.
 
 ## Reasoning in human cognition
 
@@ -54,7 +54,7 @@ Training results show the parts are separable. Explicit critical-thinking instru
 | Epistemic disposition | seeking counterevidence, considering alternatives, updating, calibrating confidence |
 | Metacognition | detecting uncertainty and errors in one's own reasoning |
 
-Note that "disposition" here is used in the psychologists' sense of a thinking tendency. In the sense of [capabilities as dispositions]({{< ref "ai/props/capabilities-as-dispositions" >}}), every row is a disposition.
+Note that "disposition" here is used in the psychologists' sense of a thinking tendency. In the sense of [capabilities as dispositions]({{< ref "ai/props/concepts/capabilities-as-dispositions" >}}), every row is a disposition.
 
 ## From human constructs to LLMs
 
@@ -128,7 +128,7 @@ This mirrors Stanovich: computational ability alone does not ensure that the rig
 ## Evaluating reasoning as a profile
 
 
-The following list proposes task families and demands for a [response profile]({{< ref "ai/props/measuring-dispositions" >}}#how-to-read-the-notation) of reasoning. Each choice needs a justification and a test.
+The following list proposes task families and demands for a [response profile]({{< ref "ai/props/measurement/measuring-dispositions" >}}#how-to-read-the-notation) of reasoning. Each choice needs a justification and a test.
 
 1. **Novel composition**: known rules combined in unseen ways.
 2. **Complexity scaling**: accuracy as inference depth grows.

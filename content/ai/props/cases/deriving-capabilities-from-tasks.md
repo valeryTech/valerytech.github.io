@@ -3,7 +3,7 @@ draft: false
 toc: true
 title: "Deriving Capabilities from Tasks"
 description: "Designing an AI system from the work it must do, so that each capability is there because some task needs it. The order runs from purpose to tasks, to the demands that make them difficult, risky or variable, to capabilities, and only then to mechanisms; a software-engineering agent is the running example. Reasoning comes in only where the task analysis shows a need for it, and the real limit may turn out to be retrieval, memory or verification. Each link is a hypothesis that can be challenged on its own, and removing or replacing a component tests whether it causes the improvement. A neuro-symbolic design should follow from this analysis and not be a starting commitment."
-weight: "80"
+weight: "20"
 linkTitle: "Deriving from Tasks"
 ---
 
@@ -38,7 +38,7 @@ This fixes the users, the expected output, the environment, the system boundary,
 
 **Demands**: the variables that change difficulty or risk. Repository size, dependency depth, number of modules involved, ambiguity of the requirement, quality of the test suite, amount of irrelevant code, novelty of libraries, availability of execution, length of the change sequence, observability of the failure, strength of safety constraints, time and compute.
 
-These demand variables are the \(\pi\) of [measuring dispositions]({{< ref "ai/props/measuring-dispositions" >}}). They are more useful than an opaque "difficulty" score.
+These demand variables are the \(\pi\) of [measuring dispositions]({{< ref "ai/props/measurement/measuring-dispositions" >}}). They are more useful than an opaque "difficulty" score.
 
 ## 3. Capabilities from demands
 

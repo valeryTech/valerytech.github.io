@@ -138,7 +138,7 @@ For example, a team could offer passage retrieval only for editions it can ident
 3. **The purpose of evaluation depends on the decision.** Exploration, characterization, comparison, commitment and regression protection require different evidence.
 4. **Production commitments are bounded and revisable.** New evidence can change our understanding of the system, the evaluation method, the product design or the commitment itself.
 
-These extend [our working positions]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}). The [methodological note]({{< ref "ai/product/defining-and-evaluating-product-specific-properties" >}}) shows how to move from an observation to a test and how to interpret the result.
+These extend [our working positions]({{< ref "ai/props/understanding/working-positions" >}}). The [methodological note]({{< ref "ai/product/defining-and-evaluating-product-specific-properties" >}}) shows how to move from an observation to a test and how to interpret the result.
 
 ## What we draw on
 
