@@ -2,5 +2,4 @@
 {{- if or (not $description) (eq $description "Default Description") -}}
   {{- $description = .Summary -}}
 {{- end -}}
-{{- $description = $description | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
-{{- return ($description | truncate 240) -}}
+{{- return (partial "utils/clip-description.html" $description) -}}

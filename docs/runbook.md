@@ -109,7 +109,7 @@ The migration test pages under `/system-design/integrated-test-pages/` are regre
 
 ### Page descriptions
 
-`task quality:lint` renders the production site in memory and fails when an editorial page's resolved description is outside 110–250 characters, inclusive. It covers the homepage, articles and section pages with an authored description, summary or introduction; `task site:build` reports the same violations as warnings.
+`task quality:lint` renders the production site in memory and fails when an editorial page's resolved description falls outside the configured length range. It covers the homepage, articles and section pages with an authored description, summary or introduction; `task site:build` reports the same violations as warnings.
 
 404 pages, taxonomy pages, legal pages, empty section listings and pages marked `seo.robots: noindex` (or `none`) are exempt. A page can opt out, or opt in, in front matter:
 
@@ -118,7 +118,7 @@ seo:
   validateDescription: false # true opts a page into validation
 ```
 
-The limits live under `[seo.description.length]` in `config/_default/params.toml`, and the exempt kinds and types under `[seo.description]`. The range is an editorial convention, not a Google requirement; see [Google's snippet guidance](https://developers.google.com/search/docs/appearance/snippet).
+The limits are set only under `[seo.description.length]` in `config/_default/params.toml`. The lint check, agent maps, section lists and tests read them from there, so change them only there. The exempt kinds and types are under `[seo.description]`. The range is an editorial convention, not a Google requirement; see [Google's snippet guidance](https://developers.google.com/search/docs/appearance/snippet).
 
 ### Navigation checks
 
@@ -218,7 +218,7 @@ Set these properties in the source note's front matter:
 
 | Property                  | Purpose                                                                                                 |
 | ------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `description`             | Required on each migrated article; 110–250 characters for the introduction, SEO metadata and agent map. |
+| `description`             | Required on each migrated article. Covers the main points: the question, the key distinctions and the conclusion. The agent maps and section lists show it in full; search engines usually show only the first 150–160 characters, so start with what the page is about. Length limits: [page descriptions](#page-descriptions). |
 | `document_status`         | Optional map label: `canonical`, `draft` or `archived`. Unset means no status.                          |
 | `draft`                   | Controls Hugo publication independently of `document_status`.                                           |
 | `agent_map_exclude: true` | Omits the article from agent maps; the page stays published.                                            |

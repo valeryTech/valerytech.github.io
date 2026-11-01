@@ -17,6 +17,7 @@ function fixture(t) {
     'partials/agent-map/status.html', 'partials/section-index/index.html',
     'partials/section-index/contents.html', 'partials/section-index/note.html',
     'partials/section-index/pages.html',
+    '_partials/utils/clip-description.html',
     'partials/section-index/heading-id.html', 'partials/navigation/has-outline.html',
     'partials/navigation/page-outline.html', 'partials/navigation/outline-list.html',
     'partials/main/outline-popover.html', '_partials/toc.html',
@@ -45,6 +46,8 @@ baseURL = "https://example.org/"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 [params.sectionIndexes]
 "/notes/guide/" = "/notes/guide/reading"
+[params.seo.description.length]
+max = 60
 `);
   function page(filename, fields, body = '') {
     const destination = path.join(root, 'content', filename);
@@ -161,4 +164,17 @@ test('overview outlines include authored and generated headings with stable nest
   const hidden = site.output('notes/index.html');
   assert.doesNotMatch(hidden, /id="(?:mobile)?TableOfContents"|site-has-outline(?=[\s"])/);
   assert.match(hidden, /class="site-outline-placeholder[^\"]*" aria-hidden="true"/);
+});
+
+test('section lists clip descriptions at the configured maximum', (t) => {
+  const site = fixture(t);
+  const fits = `${'word '.repeat(11)}fits.`;
+  assert.equal(fits.length, 60);
+  site.page('notes/fits.md', { title: 'Fits', description: fits });
+  site.page('notes/long.md', { title: 'Long', description: `${'word '.repeat(11)}extra words past the limit.` });
+  site.build();
+  const html = site.output('notes/index.html');
+  assert.ok(html.includes(fits), 'A description at the limit is shown in full');
+  assert.doesNotMatch(html, /words past/);
+  assert.match(html, /extra ?…/);
 });

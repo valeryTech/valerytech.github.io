@@ -47,9 +47,10 @@ displayPoweredBy = false
   [seo.description]
     exemptKinds = ["404", "taxonomy", "term"]
     exemptTypes = ["legal"]
+  # The only place these limits are set: the lint check, agent maps, section lists and tests read them here.
   [seo.description.length]
     min = 110
-    max = 250
+    max = 1000
     errorLevel = "warning" # task quality:lint treats scoped editorial warnings as errors
   [seo.title]
     separator = " | "

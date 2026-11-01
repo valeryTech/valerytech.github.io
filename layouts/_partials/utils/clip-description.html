@@ -1,0 +1,2 @@
+{{- /* Plain text of a description for maps and section lists, clipped to the configured maximum. */ -}}
+{{- return (. | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate site.Params.seo.description.length.max) -}}

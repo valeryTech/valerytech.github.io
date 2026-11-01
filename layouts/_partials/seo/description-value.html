@@ -22,8 +22,8 @@
 {{- end -}}
 {{- $description = $description | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
 {{- if and (ne $errorLevel "ignore") (partial "seo/validate-description.html" .) -}}
-  {{- $min := default 110 $policy.length.min -}}
-  {{- $max := default 250 $policy.length.max -}}
+  {{- $min := $policy.length.min -}}
+  {{- $max := $policy.length.max -}}
   {{- $length := strings.RuneCount $description -}}
   {{- $message := "" -}}
   {{- if lt $length $min -}}

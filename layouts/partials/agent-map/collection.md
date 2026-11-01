@@ -7,7 +7,7 @@
     {{- if not $.compact -}}
       {{- with $section.Description -}}
         {{- if ne . "Default Description" -}}
-          {{- printf " — %s" (. | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 240) -}}
+          {{- printf " — %s" (partial "utils/clip-description.html" .) -}}
         {{- end -}}
       {{- end -}}
     {{- end -}}

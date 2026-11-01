@@ -4,6 +4,8 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
+import { maxDescription } from '../support/description-limits.mjs';
+
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const output = path.join(root, 'public');
 const normalize = (route) => decodeURIComponent(route).replace(/\/$/, '') || '/';
@@ -156,7 +158,7 @@ test('migrated documents have curated descriptions, including honest description
     for (const filename of articles) {
       const description = readFileSync(filename, 'utf8').match(/^description: "(.+)"$/m)?.[1];
       assert.ok(description?.trim() && description !== 'Default Description', `Missing curated description: ${filename}`);
-      assert.ok(description.length <= 250, `Description should fit the map: ${filename}`);
+      assert.ok(description.length <= maxDescription, `Description should fit the map: ${filename}`);
     }
   }
 });

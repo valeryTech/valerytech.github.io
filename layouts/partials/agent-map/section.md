@@ -4,7 +4,7 @@
 {{- printf "[Main map](%s) · [This map](%s) · [Section overview](%s)\n\n" (partial "agent-map/url.html" site.Home) (partial "agent-map/url.html" .) .RelPermalink -}}
 {{- with and (ne .Params.agent_map_descriptions false) .Description -}}
   {{- if ne . "Default Description" -}}
-    {{- printf "%s\n\n" (. | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 240) -}}
+    {{- printf "%s\n\n" (partial "utils/clip-description.html" .) -}}
   {{- end -}}
 {{- end -}}
 {{- printf "All documents in this collection are listed below, grouped by subsection.\n\n" -}}

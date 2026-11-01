@@ -6,8 +6,10 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
+import { maxDescription, minDescription } from '../support/description-limits.mjs';
+
 const repository = fileURLToPath(new URL('../../', import.meta.url));
-const valid = 'A'.repeat(110);
+const valid = 'A'.repeat(minDescription);
 
 function fixture(t) {
   const root = mkdtempSync(path.join(tmpdir(), 'seo-descriptions-'));
@@ -108,7 +110,13 @@ test('an explicit opt-in validates otherwise exempt landing and utility pages', 
 });
 
 test('length limits count Unicode characters and accept both boundaries', async (t) => {
-  for (const [length, succeeds] of [[55, false], [109, false], [110, true], [250, true], [251, false]]) {
+  for (const [length, succeeds] of [
+    [Math.floor(minDescription / 2), false],
+    [minDescription - 1, false],
+    [minDescription, true],
+    [maxDescription, true],
+    [maxDescription + 1, false],
+  ]) {
     await t.test(`${length} characters`, (t) => {
       const site = fixture(t);
       site.page('article.md', { description: 'é'.repeat(length) });

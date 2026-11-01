@@ -131,7 +131,7 @@ tasks:
       - "{{.RUN}} sh -c 'npm run lint:styles && npm run lint:ui'"
 
   quality:lint:
-    desc: Check editorial descriptions are 110-250 characters
+    desc: Check editorial description lengths against config/_default/params.toml
     cmds:
       - "{{.RUN}} npm run lint"
 
