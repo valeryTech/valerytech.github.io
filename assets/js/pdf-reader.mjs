@@ -109,7 +109,7 @@ function loadPdfjs() {
 function insertReader(link, reader) {
     const cell = link.closest('td, th');
     if (cell) {
-        (cell.closest('.site-table-scroll') ?? cell.closest('table')).after(reader);
+        (cell.closest('.site-table') ?? cell.closest('table')).after(reader);
         return;
     }
     const item = link.closest('li, dd');

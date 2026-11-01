@@ -1260,7 +1260,7 @@ test('the outline expands 60% farther while respecting reading space and saved w
 test('default columns follow the configured proportions across screen and zoom-equivalent widths', async (t) => {
   const { layout } = JSON.parse(readFileSync(new URL('../../data/ui/style.json', import.meta.url), 'utf8'));
   const page = await pageFor(t, base + '/ai/product/operating-model/solution-utility-ladder/', 2048);
-  for (const siteWidth of ['wide', 'standard']) {
+  for (const siteWidth of ['wide', 'standard', 'full']) {
     await page.evaluate(value => {
       document.documentElement.dataset.siteWidth = value;
       document.dispatchEvent(new Event('site:display-change'));
@@ -3377,6 +3377,52 @@ test('the expanded outline preserves deployed heading paths while adding deeper 
     await screenshot(local, `hextra-comparison-${index}`);
     await screenshot(deployed, `deployed-comparison-${index}`);
   }
+});
+
+test('wide tables grow past the reading measure and open in a full-window view', async (t) => {
+  const page = await pageFor(t, base + '/ai/heuristics/what-llms-are-good-at/', 1440);
+  await settleLayout(page);
+  const table = page.locator('.article-content > .site-table').first();
+  const expand = table.getByRole('button', { name: 'Show table 1 in full window' });
+  await expand.waitFor({ state: 'visible' });
+  const inPage = await table.evaluate((wrap) => ({
+    table: wrap.getBoundingClientRect().width,
+    prose: wrap.parentElement.querySelector(':scope > p').getBoundingClientRect().width,
+    article: wrap.parentElement.getBoundingClientRect().width,
+  }));
+  assert.ok(inPage.table > inPage.prose, 'A seven-column table is wider than the paragraphs');
+  assert.ok(Math.abs(inPage.table - inPage.article) < 1, 'It fills the article column');
+
+  await expand.click();
+  const dialog = page.getByRole('dialog', { name: 'Turning unstructured material into structure' });
+  await dialog.waitFor();
+  const viewWidth = await dialog.locator('table').evaluate((element) => element.getBoundingClientRect().width);
+  assert.ok(viewWidth >= inPage.table + 64, 'The view shows the table wider than the article column');
+  assert.equal(await dialog.locator('.site-table-viewer-body [id]').count(), 0, 'The copy repeats no ids');
+  assert.ok(await page.evaluate(() => document.activeElement.matches('[data-table-viewer-close]')), 'Close takes focus');
+  await screenshot(page, 'table-viewer-1440');
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({ state: 'hidden' });
+  assert.ok(await expand.evaluate((button) => button === document.activeElement), 'Focus returns to the expand button');
+
+  await page.setViewportSize({ width: 390, height: 900 });
+  await page.waitForFunction(() => [...document.querySelectorAll('[data-table-expand]')].every((button) => button.hidden));
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'Phones scroll tables, not the page');
+});
+
+test('links in the full-window table act on the table in the page', async (t) => {
+  const page = await pageFor(t, base + '/ai-engineering/agents/react/historical-critique/', 1440);
+  await settleLayout(page);
+  const table = page.locator('.site-table').filter({ has: page.locator('a[data-pdf-reader]') }).first();
+  // From the keyboard: the table is taller than the window, so a pointer would first have to scroll its corner clear of the sticky header.
+  await table.locator('[data-table-expand]').focus();
+  await page.keyboard.press('Enter');
+  const dialog = page.locator('.site-table-viewer');
+  await dialog.locator('a[data-pdf-reader]').first().click();
+  await dialog.waitFor({ state: 'hidden' });
+  await page.locator('.site-table + .site-pdf-reader').waitFor();
+  assert.equal(await table.locator('a[data-pdf-reader]').first().getAttribute('aria-expanded'), 'true', 'The original link opened its reader');
+  assert.equal(await page.locator('.site-table-viewer .site-pdf-reader').count(), 0, 'No reader opens inside the view');
 });
 
 describe('navigation', { concurrency }, () => {

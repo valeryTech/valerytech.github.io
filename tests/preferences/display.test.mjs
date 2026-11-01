@@ -66,10 +66,11 @@ test("older display cookies receive adaptive layout defaults and invalid layout 
     display,
   );
   assert.equal(selected.siteWidth, "standard");
+  assert.equal(normalizeDisplayPreferences({ siteWidth: "full" }, display).siteWidth, "full");
   assert.equal(selected.density, "compact");
   assert.equal(selected.outline, "prefer");
   const invalid = normalizeDisplayPreferences(
-    { siteWidth: "full", density: "tiny", outline: true },
+    { siteWidth: "huge", density: "tiny", outline: true },
     display,
   );
   assert.deepEqual(invalid, displayDefaults(display));

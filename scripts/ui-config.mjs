@@ -104,7 +104,7 @@ export function validateUiConfig({ ui, callouts, analytics }) {
     textSize: ["standard", "large", "larger"],
     textBrightness: ["soft", "bright"],
     lineSpacing: ["comfortable", "compact", "roomy"],
-    siteWidth: ["standard", "wide"],
+    siteWidth: ["standard", "wide", "full"],
     density: ["auto", "comfortable", "compact"],
     outline: ["auto", "prefer", "hidden"],
   })) {

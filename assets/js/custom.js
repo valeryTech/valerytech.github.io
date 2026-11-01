@@ -5,6 +5,7 @@ import { createPreferenceStore } from "./preferences/store.mjs";
 import { initSettings } from "./settings/index.mjs";
 import { initInteractionAnalytics } from "./analytics/interactions.mjs";
 import { initReaderEngagementAnalytics } from "./analytics/engagement.mjs";
+import { initTableViewer } from "./table-viewer.mjs";
 
 function initSite() {
   const preferences = createPreferenceStore(ui);
@@ -12,6 +13,7 @@ function initSite() {
   initFontPreference(ui.fonts, preferences);
   initNavigation(ui.navigation, preferences);
   initSettings(ui.settings, preferences, ui.palette);
+  initTableViewer();
   initInteractionAnalytics();
   initReaderEngagementAnalytics(engagement);
 }

@@ -25,6 +25,7 @@ overrides:
       singleQuote: false
   - files:
       - "assets/js/custom.js"
+      - "assets/js/table-viewer.mjs"
       - "assets/js/navigation/*.mjs"
       - "assets/js/settings/*.mjs"
       - "assets/js/preferences/*.{js,mjs}"

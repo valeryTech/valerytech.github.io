@@ -1,0 +1,12 @@
+{{- /* Pages with Markdown tables get the full-window table view; assets/js/table-viewer.mjs fills it with a copy of the chosen table. */ -}}
+<template id="site-table-viewer-template">
+  <dialog class="site-table-viewer" aria-labelledby="site-table-viewer-title">
+    <header class="site-table-viewer-bar">
+      <h2 id="site-table-viewer-title" class="site-table-viewer-title"></h2>
+      <button type="button" class="site-table-viewer-close" data-table-viewer-close aria-label="Close the full-window table" title="Close (Esc)" autofocus>
+        {{- partial "components/control-icon.html" (dict "name" "close") -}}
+      </button>
+    </header>
+    <div class="site-table-viewer-body content"></div>
+  </dialog>
+</template>

@@ -42,6 +42,14 @@ Defaults and options live together. Settings fields reference their source inste
 - Keep the `assets/js/core/menu.js` and `toc-scroll.js` theme overrides; bundled site controllers own responsive navigation and outline highlighting. The local `back-to-top.js` keeps the outline footer action available without scroll thresholds. The `sidebar.js` override suppresses the theme's late automatic scroll.
 - `assets/js/core/theme.js` cycles Light/Dark/System through one native button, keeping the `color-theme` preference and Hextra's early color restoration. System follows OS color changes; Enter and Space use native button activation.
 
+## Tables
+
+`layouts/_markup/render-table.html` wraps each Markdown table in a `.site-table` holding a hidden **Full window** button and the keyboard-scrollable `.site-table-scroll` region, and flags the page so it renders `scripts/table-viewer.html`, a `<template>` for the dialog. `assets/js/table-viewer.mjs`, part of `custom.js`, measures every table at its natural width when the page loads and whenever the article column, window or font changes. It shows the button when the table wraps its text and the window could show it at least 64px wider than the article column does; on phones it stays hidden, and without JavaScript the table stays as it is.
+
+The button opens a modal dialog with a copy of the table, titled with the nearest heading above it (or `Table N`), as wide as the table needs up to the window. Escape, Close or a click outside closes it and returns focus to the button. The copy drops its ids. A plain click on a link in the copy closes the dialog and clicks the original link, so in-page anchors, the [PDF reader](#pdf-reader) (which opens after the table on the page) and analytics see the page's table; modified clicks open links normally.
+
+Cutting long cells to their first lines, with the rest on hover, was considered and not adopted: in tables such as the LLM abilities page, whole columns are long, so it would hide about half the cells from readers.
+
 ## PDF reader
 
 `layouts/_markup/render-link.html` marks links whose path ends in `.pdf`, and imported `/sources/*.bin` links, with `data-pdf-reader` and flags the page. It also marks the imported ones `data-pdf-locked`, so the reader asks for the password before it opens them. Only flagged pages render `scripts/pdf-reader.html`: a `<template>` for the reader shell and the ES module `assets/js/pdf-reader.mjs`. Activating a PDF link inserts a reader after the link's paragraph, inside its list item, or after its table. The first one loads PDF.js from `/vendor/pdfjs/` (see [dependencies](dependencies.md)). The reader spans the text column: inside a list item or quote it reaches back to the text's left edge. Pages fit the reader's width until zoomed; the bar shows the current page and these actions:

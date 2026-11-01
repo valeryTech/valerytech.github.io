@@ -64,7 +64,7 @@
           "label": "Site width",
           "type": "choice",
           "source": "display.siteWidth",
-          "help": "Use more space for navigation, cards, tables, and diagrams. Paragraphs retain a comfortable reading width."
+          "help": "Standard and Wide cap the page on large screens; Full uses the whole window. Wide tables and diagrams use the extra space, while paragraphs keep a comfortable reading width."
         },
         {
           "key": "display.density",

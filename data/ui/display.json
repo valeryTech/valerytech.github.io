@@ -92,6 +92,10 @@
       {
         "value": "wide",
         "label": "Wide"
+      },
+      {
+        "value": "full",
+        "label": "Full"
       }
     ]
   },

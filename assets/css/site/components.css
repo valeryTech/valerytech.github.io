@@ -116,18 +116,162 @@
   margin-block-start: var(--site-space-2);
 }
 
-.site-table-scroll {
+:is(.site-table, .site-table-viewer) {
   --site-table-cell-gap: var(--site-space-1);
   --site-table-cell-padding-block: 0.875rem;
+  --site-table-line-height: 1.25rem;
+  --site-table-action-size: calc(var(--site-control-height) - 2 * var(--site-layout-gap));
+}
+
+/* The expand button sits outside the scroller, so it stays at the table's corner. */
+.site-table {
+  position: relative;
   margin-block: var(--site-space-6);
+}
+
+.site-table-scroll {
   overflow-x: auto;
   border-radius: var(--site-radius);
+}
+
+.site-table-expand,
+.site-table-viewer-close {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--site-table-action-size);
+  block-size: var(--site-table-action-size);
+  padding: 0;
+  border: 0;
+  border-radius: var(--site-radius);
+  background: transparent;
+  color: var(--site-control-foreground);
+  cursor: pointer;
+}
+
+.site-table-expand:is(:hover, :focus-visible),
+.site-table-viewer-close:is(:hover, :focus-visible) {
+  background: var(--site-card-hover);
+  color: var(--site-accent);
+}
+
+.site-table-expand:focus-visible,
+.site-table-viewer-close:focus-visible {
+  outline: var(--site-focus-width) solid var(--site-accent);
+  outline-offset: calc(-1 * var(--site-focus-width));
+}
+
+.site-table-expand .site-surface-leading,
+.site-table-viewer-close .site-surface-leading {
+  --site-surface-leading-size: var(--site-space-4);
+  display: block;
+}
+
+.site-table-expand .site-control-icon,
+.site-table-viewer-close .site-control-icon {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* Centered on the first line of the corner cell, whose text keeps clear of it. */
+.site-table-expand {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc(
+    var(--site-table-cell-padding-block) +
+      (var(--site-table-line-height) - var(--site-table-action-size)) / 2
+  );
+  inset-inline-end: var(--site-layout-gap);
+}
+
+.site-table-expand[hidden] {
+  display: none;
+}
+
+.content
+  .site-table:has(> .site-table-expand:not([hidden]))
+  > .site-table-scroll
+  > table
+  > :first-child
+  > tr:first-child
+  > :last-child {
+  padding-inline-end: calc(var(--site-table-action-size) + 2 * var(--site-layout-gap));
+}
+
+.site-table-viewer-open body {
+  overflow: hidden;
+}
+
+/* As wide as the table needs, up to the window; the bar stays while the table scrolls. */
+.site-table-viewer {
+  --site-table-viewer-margin: var(--site-space-6);
+  --site-table-viewer-padding: var(--site-space-6);
+  inline-size: fit-content;
+  max-inline-size: calc(100% - 2 * var(--site-table-viewer-margin));
+  max-block-size: calc(100dvh - 2 * var(--site-table-viewer-margin));
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--site-radius);
+  background: var(--site-page-background);
+  color: var(--site-body-foreground);
+  box-shadow: 0 var(--site-space-6) var(--site-space-16) var(--site-dialog-shadow-color);
+  overflow: auto;
+  overscroll-behavior: contain;
+  /* Links and cells scrolled into view stay clear of the sticky bar. */
+  scroll-padding-block: calc(var(--site-control-height) + var(--site-space-2)) var(--site-space-2);
+}
+
+.site-table-viewer::backdrop {
+  background: var(--site-dialog-backdrop);
+}
+
+.site-table-viewer-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--site-space-3);
+  min-block-size: var(--site-control-height);
+  padding-block: calc((var(--site-control-height) - var(--site-table-action-size)) / 2);
+  padding-inline: var(--site-table-viewer-padding) var(--site-layout-gap);
+  background: var(--site-page-background);
+}
+
+.site-table-viewer-title {
+  margin: 0;
+  color: var(--site-heading-foreground);
+  font-family: var(--site-navigation-font-family);
+  font-size: var(--site-navigation-text-size);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.site-table-viewer-close {
+  margin-inline-start: auto;
+}
+
+.site-table-viewer-body {
+  padding: 0 var(--site-table-viewer-padding) var(--site-table-viewer-padding);
+  font-size: var(--site-reading-text-size);
+  line-height: var(--site-reading-line-height);
+}
+
+@media (width < 40rem) {
+  .site-table-viewer {
+    --site-table-viewer-margin: var(--site-space-3);
+    --site-table-viewer-padding: var(--site-space-4);
+  }
 }
 
 .content .site-table-scroll > table {
   display: table;
   width: 100%;
   margin: 0;
+  line-height: var(--site-table-line-height);
   border-collapse: separate;
   border-spacing: 0;
   overflow-wrap: normal;
@@ -158,6 +302,11 @@
 .content .site-table-scroll tr + tr > :is(th, td),
 .content .site-table-scroll thead + tbody > tr:first-child > :is(th, td) {
   border-block-start: var(--site-table-cell-gap) solid transparent;
+}
+
+/* Tables with five or more columns use the phone padding so they fit beside both panes. */
+.content .site-table-scroll > table:has(tr > :nth-child(5)) :is(th, td) {
+  padding-inline: var(--site-space-3);
 }
 
 .content .site-table-scroll thead th {

@@ -28,6 +28,11 @@
   {{- partial "scripts/medium-zoom.html" . -}}
 {{- end -}}
 
+{{/* Full-window table view */}}
+{{- if (.Store.Get "hasTables") -}}
+  {{- partial "scripts/table-viewer.html" . -}}
+{{- end -}}
+
 {{/* PDF reader */}}
 {{- if (.Store.Get "hasPdfReader") -}}
   {{- partial "scripts/pdf-reader.html" . -}}

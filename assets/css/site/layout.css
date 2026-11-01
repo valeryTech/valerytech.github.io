@@ -22,6 +22,11 @@
   --site-layout-max-width: var(--site-layout-standard-width);
 }
 
+/* Full has no cap: the frame follows the window on every screen. */
+:root[data-site-width="full"] {
+  --site-layout-max-width: 100vw;
+}
+
 .site-main,
 .site-article-column,
 .site-breadcrumb-sticky,
@@ -420,8 +425,15 @@
   max-inline-size: var(--site-reading-measure);
 }
 
-.article-content > :is(p, ul, ol, dl, blockquote, .site-table-scroll, .site-code-block) {
+.article-content > :is(p, ul, ol, dl, blockquote, .site-code-block) {
   max-inline-size: var(--site-reading-measure);
+}
+
+/* Tables start at the prose width and grow across the whole article column when their columns need it. */
+.article-content > .site-table {
+  inline-size: fit-content;
+  min-inline-size: min(100%, var(--site-reading-measure));
+  max-inline-size: 100%;
 }
 
 @media (width < 48rem) {
