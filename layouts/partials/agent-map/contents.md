@@ -13,7 +13,7 @@
   {{- printf "\n\n" -}}
   {{- with and (ne .Params.agent_map_descriptions false) .Description -}}
     {{- if ne . "Default Description" -}}
-      {{- printf "%s\n\n" (partial "utils/clip-description.html" .) -}}
+      {{- printf "%s\n\n" (partial "agent-map/text.html" (partial "utils/clip-description.html" .)) -}}
     {{- end -}}
   {{- end -}}
   {{- partial "agent-map/contents.md" (dict "section" . "level" (math.Min 6 (add $level 1) | int)) -}}

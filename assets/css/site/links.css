@@ -38,6 +38,7 @@ a[href],
   color: inherit;
 }
 
-body > a[href="#content"]:focus-visible {
+body > a[href="#content"]:focus-visible,
+.site-skip-navigation:focus-visible {
   background: var(--site-context-header);
 }

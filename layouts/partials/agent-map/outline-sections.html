@@ -1,0 +1,12 @@
+{{- /* Child sections of a page in sidebar order, without omitted and unindexed ones. A
+  collection that has no sections lists its notes instead. */ -}}
+{{- $omitted := hugo.Data.agent_navigation.outline_omitted | default slice -}}
+{{- $nodes := .Sections | default .RegularPages -}}
+{{- $pages := slice -}}
+{{- range partialCached "navigation/child-groups.html" (dict "nodes" $nodes) "outline-sections" .RelPermalink -}}
+  {{- range .nodes -}}
+    {{- if or (in $omitted .Page.Path) (in (.Page.Params.seo.robots | default "") "noindex") }}{{ continue }}{{ end -}}
+    {{- $pages = $pages | append .Page -}}
+  {{- end -}}
+{{- end -}}
+{{- return $pages -}}

@@ -1,8 +1,31 @@
-# Selected reading links in the short /agent-map/ index.
+# The homepage site map and the short /agent-map/ index, also served as /llms.txt, open with these
+# collections in this order. In the index they carry their whole description and list the subsections of every section; the other
+# collections follow with a shorter outline.
+main_collections = ["/ai", "/ai-engineering", "/system-design", "/projects"]
+# Notes to read first, listed after the main collections in the same order.
 # Published technical documents are discoverable through their section maps.
 main_documents = [
+  "/ai/props/understanding/working-positions",
+  "/ai-engineering/working-assumptions",
+  "/ai-engineering/approach/behavioral-evidence",
   "/ai-engineering/evaluation/framework-v1/introduction",
   "/ai-engineering/evaluation/framework-v1/evidence-model",
-  "/ai-engineering/working-assumptions",
-  "/ai-engineering/approach/empirical-nature",
+  "/system-design/design-principles",
+  "/system-design/elements/pattern-map",
+  "/research/selected-implementations",
+]
+
+# The homepage site map and the /agent-map/ outline list every collection and its sections.
+# These lists only tune them, so a new section appears without an edit here.
+# Sections that also list their own subsections. On /agent-map/ all sections of the main
+# collections do.
+outline_expanded = ["/ai-engineering/evaluation", "/ai/props"]
+# Navigation pages, retired drafts, source material, copies of other authors' articles and test pages.
+outline_omitted = [
+  "/research",
+  "/ai-engineering/other",
+  "/ai/design-research/input",
+  "/ai/heuristics/input",
+  "/ai/props/input",
+  "/system-design/integrated-test-pages",
 ]

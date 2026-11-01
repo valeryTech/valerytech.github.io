@@ -90,6 +90,20 @@
   will-change: auto;
 }
 
+/* The sidebar follows the article in the HTML; keep it on the leading side. */
+.site-page-layout > :is(#site-navigation, .site-sidebar-rail) {
+  order: -1;
+}
+
+.site-page-layout > .site-skip-navigation {
+  /* The drawer replaces the sidebar on smaller screens, so there is nothing to skip to. */
+  display: var(--site-sidebar-display);
+}
+
+:root[data-sidebar-visible="false"] .site-page-layout > .site-skip-navigation {
+  display: none;
+}
+
 .site-page-layout > #site-navigation:not([data-site-pane]),
 :root[data-sidebar-visible="false"] .site-page-layout > #site-navigation[data-site-pane="sidebar"] {
   display: none;

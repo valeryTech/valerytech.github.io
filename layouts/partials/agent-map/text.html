@@ -1,0 +1,5 @@
+{{- /* Description text for the Markdown and plain-text maps. `truncate` escapes quotes for HTML,
+  which would show as entities in llms.txt; brackets are escaped so code such as
+  [x](app://{{id}}) is not parsed as a link. */ -}}
+{{- $text := replace (replace (string .) "&#39;" "'") "&#34;" "\"" -}}
+{{- return (replace (replace $text "[" "\\[") "]" "\\]") -}}

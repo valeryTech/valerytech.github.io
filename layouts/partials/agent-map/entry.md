@@ -7,10 +7,7 @@
     {{- printf " **[%s]**" . -}}
   {{- end -}}
   {{- if and (not .compact) (ne $page.Params.agent_map_descriptions false) -}}
-    {{- with partial "main/navigation-description.html" $page -}}
-      {{- /* Plain-text summaries can contain code such as [x](app://{{id}}); escape brackets so Hugo doesn't parse them as links. */ -}}
-      {{- printf " — %s" (replace (replace . "[" "\\[") "]" "\\]") -}}
-    {{- end -}}
+    {{- with partial "main/navigation-description.html" $page }}{{ printf " — %s" (partial "agent-map/text.html" .) }}{{ end -}}
   {{- end -}}
   {{- printf "\n" -}}
 {{- end -}}

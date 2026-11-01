@@ -1972,6 +1972,20 @@ test('section links retain reading guides and pinned parent links open their own
   assert.equal(await navigation.locator('.site-sidebar-current-document').count(), 0);
 });
 
+test('keyboard readers can skip from the header to the navigation that follows the article', async (t) => {
+  const page = await pageFor(t);
+  const skip = page.getByRole('link', { name: 'Skip to navigation', exact: true });
+  assert.ok(await skip.evaluate(link => link.getBoundingClientRect().width <= 1), 'The link stays out of sight until it has keyboard focus');
+  await page.locator('.site-header-preferences a').last().focus();
+  for (let press = 0; press < 4 && !await skip.evaluate(link => link === document.activeElement); press++) await page.keyboard.press('Tab');
+  assert.ok(await skip.evaluate(link => link === document.activeElement && link.getBoundingClientRect().width > 40), 'Tab reaches the link right after the header and shows it');
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Tab');
+  assert.ok(await page.evaluate(() => document.querySelector('#site-navigation').contains(document.activeElement)), 'The next Tab enters the sidebar');
+  await page.setViewportSize({ width: 960, height: 900 });
+  await skip.waitFor({ state: 'hidden' });
+});
+
 test('without JavaScript section links still navigate and reveal the current branch', async (t) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
   t.after(() => context.close());

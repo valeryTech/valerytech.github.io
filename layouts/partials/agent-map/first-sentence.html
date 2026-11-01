@@ -1,0 +1,4 @@
+{{- /* The first sentence of a section description says what the section is. */ -}}
+{{- $summary := .Description | plainify | htmlUnescape -}}
+{{- with findRE `^.+?[.!?](?:\s|$)` $summary 1 }}{{ $summary = index . 0 | strings.TrimSpace }}{{ end -}}
+{{- return $summary -}}

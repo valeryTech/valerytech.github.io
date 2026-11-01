@@ -17,7 +17,7 @@ const mainContent = (document) => document.match(/<main\b[^>]*>([\s\S]*?)<\/main
 const isAlias = (document) => /<meta\b[^>]*\bhttp-equiv=["']?refresh["']?[\s>]/i.test(document);
 // Descriptions are rewritten in the notes, so the checks read the current wording instead of quoting it.
 const descriptionOf = (filename) => readFileSync(path.join(root, 'content', filename), 'utf8').match(/^description: "(.+)"$/m)[1].replace(/\\(["\\])/g, '$1');
-const plainText = (html) => html.replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(code)).replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+const plainText = (html) => html.replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(code)).replace(/&[lr]squo;/g, "'").replace(/&[lr]dquo;/g, '"').replaceAll('&mldr;', '...').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
 
 function outputFile(route) {
   const relative = decodeURIComponent(route).replace(/^\//, '');
@@ -52,16 +52,62 @@ const maps = discoverMaps();
 const main = maps.get('/agent-map/');
 const links = [...maps.values()].flatMap(extractLinks);
 const mappedPaths = new Set(links.map((link) => normalize(link.pathname)));
+const collections = ['ai', 'ai-engineering', 'engineering', 'system-design', 'projects', 'functional-programming', 'type-driven-design'];
+// Clients that fetch pages for a model often keep only the first 40,000 characters.
+// Fetched links gain the site address, about 3,000 characters on the main map.
+const maxMainMap = 35_000;
+const maxOutline = 15_000;
+const firstSentence = (filename) => plainText(descriptionOf(filename)).match(/^.+?[.!?](?=\s|$)/)[0];
 
-test('the main map stays short and links to section maps and selected documents', () => {
+test('the main map opens with the main collections, outlines every other one and links their full maps', () => {
   assert.match(main, /<h1\b[^>]*>[^<]+website map for agents<\/h1>/);
-  // Links and headings stay under 5250 bytes; each of the three "Start here" entries adds one description.
-  assert.ok(Buffer.byteLength(main) < 5250 + 3 * maxDescription, 'Main map should remain a short discovery index');
-  assert.ok(extractLinks(main).length < 40, 'Main map should not become a full article inventory');
-  assert.match(main, /<h2\b[^>]*>Main documents<\/h2>/);
-  assert.match(main, /\/ai-engineering\/working-assumptions\//);
-  for (const section of ['ai', 'ai-engineering', 'engineering', 'system-design', 'projects', 'functional-programming', 'type-driven-design']) {
-    assert.ok(extractLinks(main).some((link) => link.pathname === `/agent-map/${section}/`));
+  const text = readFileSync(outputFile('/llms.txt'), 'utf8');
+  assert.ok(text.length < maxMainMap, 'The main map must stay well inside what clients keep of a long page');
+  const headings = [...text.matchAll(/^(?:## (.+)|### \[.+\]\((.+)\))$/gm)].map(([, group, route]) => group ?? route);
+  assert.deepEqual(headings, [
+    'Main collections', '/ai/', '/ai-engineering/', '/system-design/', '/projects/',
+    'Main documents',
+    'Other collections', '/dialogue-systems/', '/engineering/', '/functional-programming/', '/type-driven-design/',
+    'Website information',
+  ]);
+  assert.ok(text.slice(0, 1000).includes('The main collections are [AI](/ai/), [AI Engineering](/ai-engineering/), [System Design](/system-design/) and [Projects](/projects/).'), 'The introduction names the main collections');
+
+  const paths = extractLinks(main).map((link) => link.pathname);
+  for (const section of collections) {
+    for (const route of [`/${section}/`, `/agent-map/${section}/`, `/${section}/llms.txt`]) assert.ok(paths.includes(route), `Missing from the main map: ${route}`);
+  }
+  // Main collections list the subsections of every section, the others only their sections.
+  for (const route of ['/ai-engineering/evaluation/theoretical-methodology/', '/ai/props/concepts/', '/ai/product/discovery/', '/system-design/projects/url-shortener/', '/projects/code-intelligence/repository-expert/', '/dialogue-systems/intent-usage/']) assert.ok(paths.includes(route), `Missing from the outline: ${route}`);
+  assert.ok(plainText(main).includes(plainText(descriptionOf('ai/_index.md'))), 'Main collections carry their whole description');
+  assert.ok(!plainText(main).includes(plainText(descriptionOf('engineering/_index.md'))), 'Other collections carry only the first sentence');
+  assert.ok(plainText(main).includes(firstSentence('ai/props/_index.md')), 'Sections carry the first sentence of their description');
+  assert.ok(!plainText(main).includes(plainText(descriptionOf('ai/props/_index.md'))), 'Whole section descriptions belong to the collection maps');
+});
+
+test('every note chosen for the main map still exists', () => {
+  const settings = readFileSync(path.join(root, 'data/agent_navigation.toml'), 'utf8');
+  const chosen = settings.match(/^main_documents = \[([\s\S]*?)^\]/m)[1].match(/"[^"]+"/g).map((entry) => JSON.parse(entry));
+  const documents = readFileSync(outputFile('/llms.txt'), 'utf8').match(/^## Main documents\n([\s\S]*?)^## /m)[1];
+  assert.deepEqual(extractMarkdownLinks(documents).map((link) => link.pathname), chosen.map((route) => `${route}/`));
+});
+
+test('each collection map opens with a short outline of all its sections', () => {
+  for (const section of collections) {
+    const markdown = readFileSync(outputFile(`/${section}/llms.txt`), 'utf8');
+    const listing = markdown.indexOf('\n## All notes\n');
+    assert.ok(markdown.indexOf('\n## Outline\n') > 0 && listing > 0, `${section} needs an outline before its notes`);
+    assert.ok(Buffer.byteLength(markdown.slice(0, listing)) < maxOutline, `The ${section} outline must stay short`);
+    const outline = new Set(extractMarkdownLinks(markdown.slice(0, listing)).map((link) => link.pathname));
+    // Sections are second-level headings in the listing and their subsections third-level ones.
+    for (const [, route] of markdown.slice(listing).matchAll(/^#{2,3} \[.*\]\((\/[^)]+)\)/gm)) {
+      assert.ok(outline.has(route), `Missing from the ${section} outline: ${route}`);
+    }
+  }
+});
+
+test('text maps contain plain characters instead of HTML entities', () => {
+  for (const route of ['/llms.txt', ...collections.map((section) => `/${section}/llms.txt`)]) {
+    assert.doesNotMatch(readFileSync(outputFile(route), 'utf8'), /&(?:#\d+|quot|amp);/, route);
   }
 });
 
@@ -137,7 +183,7 @@ test('collection indexes present grouped notes with the same descriptions as the
     assert.match(html, /section-map-description/);
     const paths = new Set(extractLinks(html).map((link) => link.pathname));
     for (const link of extractLinks(maps.get(`/agent-map/${section}/`))) {
-      if (link.pathname.startsWith(`/${section}/`) && link.pathname !== `/${section}/`) {
+      if (link.pathname.startsWith(`/${section}/`) && link.pathname !== `/${section}/` && !link.pathname.endsWith('/llms.txt')) {
         assert.ok(paths.has(link.pathname), `Missing note or subsection from ${section} index: ${link.pathname}`);
       }
     }
@@ -207,4 +253,61 @@ test('pages expose the main map in the footer and their collection map in metada
     const mapLinks = html.match(/<link\b[^>]*>/g) || [];
     assert.ok(mapLinks.some((link) => /rel=["']?sitemap["']?[\s>]/.test(link) && /type=["']?text\/html["']?[\s>]/.test(link) && extractLinks(link)[0]?.pathname === mapRoute), `HTML collection map missing from metadata: ${relative}`);
   }
+});
+
+test('every page puts its article before the navigation panes', () => {
+  // A collection, a section, a deep note, a note without an outline, and the pages outside the collections.
+  const routes = ['/', '/ai/', '/ai-engineering/evaluation/', '/ai/props/understanding/', '/ai-engineering/evaluation/theoretical-methodology/framework/usage/rfc-v1-4/', '/engineering/topics/sql/', '/about/', '/privacy/', '/settings/', '/research/', '/agent-map/', '/agent-map/ai/', '/404.html'];
+  for (const route of routes) {
+    const html = readFileSync(outputFile(route), 'utf8');
+    const start = html.search(/<main\b/);
+    const end = html.indexOf('</main>');
+    // The 404 page has no marker and paints once parsing ends.
+    const painted = html.search(/\bid=["']?site-render-ready\b/);
+    assert.ok(start > 0 && end > start, `Missing main content: ${route}`);
+    assert.ok(painted > end || route === '/404.html', `Missing first-paint marker: ${route}`);
+    for (const pane of ['site-navigation', 'page-outline', 'site-outline-popover']) {
+      const position = html.search(new RegExp(`<\\w+ [^>]*\\bid=["']?${pane}["'\\s>]`));
+      if (pane === 'site-navigation') assert.ok(position > 0, `Missing sidebar: ${route}`);
+      assert.ok(position < 0 || position > end, `The article must precede ${pane}: ${route}`);
+      assert.ok(painted < 0 || position < painted, `The first paint must wait for ${pane}: ${route}`);
+    }
+    const header = html.slice(html.search(/<body\b/), start).replace(/<(script|style|svg|template)\b[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    assert.ok(header.length < 1500, `Only the site header may come before the article (${header.length} characters): ${route}`);
+  }
+});
+
+test('the homepage opens with a map of every collection', () => {
+  const html = readFileSync(outputFile('/'), 'utf8');
+  const content = mainContent(html);
+  const map = content.match(/<section class=["']?homepage-map\b[\s\S]*?<\/section>/)?.[0];
+  assert.ok(map, 'The homepage must contain the site map');
+
+  const paths = extractLinks(map).map((link) => link.pathname);
+  for (const route of ['/agent-map/', '/llms.txt', '/dialogue-systems/', ...[...maps.keys()].filter((key) => key !== '/agent-map/').map((key) => key.replace('/agent-map', ''))]) {
+    assert.ok(paths.includes(route), `The homepage map must link ${route}`);
+  }
+  for (const route of ['/ai-engineering/evaluation/theoretical-methodology/', '/ai/props/concepts/']) {
+    assert.ok(paths.includes(route), `Expanded sections list their subsections: ${route}`);
+  }
+  for (const route of ['/research/', '/ai-engineering/other/', '/ai/props/input/', '/system-design/archive/', '/system-design/to-sort/', '/system-design/integrated-test-pages/']) {
+    assert.ok(!paths.includes(route), `The homepage map leaves out ${route}`);
+  }
+  assert.equal(paths.length, new Set(paths).size, 'Each section appears once');
+  const order = [...map.matchAll(/<h3><a href=["']?([^"'\s>]+)/g)].map(([, route]) => route);
+  assert.deepEqual(order.slice(0, 4), ['/ai/', '/ai-engineering/', '/system-design/', '/projects/'], 'The main collections come first, as in llms.txt');
+});
+
+test('no static mount covers the notes, so the preview shows edits to them', () => {
+  // Hugo's server treats every file below a static mount's folder as static, whatever `files` excludes.
+  const mounts = readFileSync(path.join(root, 'config/_default/module.toml'), 'utf8').split('[[mounts]]').slice(1);
+  const staticSources = mounts.filter((mount) => /^target = "static/m.test(mount)).map((mount) => mount.match(/^source = "([^"]+)"/m)[1]);
+  assert.ok(staticSources.length > 0, 'The static mounts must be readable');
+  assert.deepEqual(staticSources.filter((source) => /^content(?:\/|$)/.test(source)), []);
+});
+
+test('the homepage map stays out of the search index', () => {
+  const home = JSON.parse(readFileSync(path.join(output, 'search-index.json'), 'utf8')).find((entry) => entry.permalink === '/');
+  assert.match(home.content, /I build and explore/);
+  assert.doesNotMatch(home.content, /Theoretical Methodology for AI Evaluation/);
 });

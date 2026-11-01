@@ -1,0 +1,6 @@
+{{- /* Publish the HTML attachments that config/_default/module.toml mounts from content/ at the
+  addresses their notes link to. The homepage renders once per build, so it does this for all. */ -}}
+{{- range resources.Match "content-html/**" -}}
+  {{- $address := strings.TrimPrefix "content-html/" (strings.TrimPrefix "/" .Name) -}}
+  {{- (resources.Copy $address .).Publish -}}
+{{- end -}}

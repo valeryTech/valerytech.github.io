@@ -1,0 +1,6 @@
+{{- /* The collections of the maps: `main_collections` from data/agent_navigation.toml in that
+  order, then the others in sidebar order. */ -}}
+{{- $main := slice -}}
+{{- range hugo.Data.agent_navigation.main_collections }}{{ with site.GetPage . }}{{ $main = $main | append . }}{{ end }}{{ end -}}
+{{- $other := partial "agent-map/outline-sections.html" site.Home | complement $main -}}
+{{- return (dict "main" $main "other" $other) -}}

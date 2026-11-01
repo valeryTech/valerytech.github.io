@@ -14,6 +14,7 @@ function fixture(t) {
   for (const filename of [
     'layouts/home.html', 'layouts/about/single.html', 'layouts/_shortcodes/link-card.html',
     'layouts/_partials/main/page.html', 'layouts/partials/main/article-content.html',
+    'layouts/partials/main/publish-attachments.html',
   ]) {
     mkdirSync(path.dirname(path.join(root, filename)), { recursive: true });
     copyFileSync(path.join(repository, filename), path.join(root, filename));
@@ -35,6 +36,14 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 [[module.mounts]]
 source = "content"
 target = "content"
+files = ["! **/*.assets/*.html"]
+[[module.mounts]]
+source = "content"
+target = "assets/content-html"
+files = ["**/*.assets/*.html"]
+[[module.mounts]]
+source = "assets"
+target = "assets"
 [[module.mounts]]
 source = "layouts"
 target = "layouts"
@@ -49,6 +58,8 @@ target = "layouts"
   writeFileSync(path.join(root, 'content/_index.md'), `---\ntitle: Research notebook\ndescription: Questions, arguments, and implementations.\n---\n\n## Research paths\n\n${card}\n\n{{< card-grid >}}\n${card}\n{{< /card-grid >}}\n`);
   writeFileSync(path.join(root, 'content/about.md'), '---\ntitle: About\ntype: about\ndescription: An engineering and research practice.\n---\n\n## What I work on\n\nResearch questions and source material.\n');
   writeFileSync(path.join(root, 'content/ordinary.md'), `---\ntitle: Ordinary page\n---\n${card}\n`);
+  mkdirSync(path.join(root, 'content/notes/chart.assets'), { recursive: true });
+  writeFileSync(path.join(root, 'content/notes/chart.assets/chart.html'), '<p>Interactive chart</p>');
   const result = spawnSync('hugo', ['--source', root, '--noBuildLock'], { encoding: 'utf8' });
   if (result.error) throw result.error;
   assert.equal(result.status, 0, result.stdout + result.stderr);
@@ -66,6 +77,11 @@ test('home and About expose one main landmark containing their content, excludin
     assert.doesNotMatch(main, /Global navigation|Global footer|\[image\]/);
   }
   assert.match(output('about/index.html'), /<article class="article-content about-content" aria-label="About">/);
+});
+
+test('HTML attachments are published unchanged beside their note', (t) => {
+  const output = fixture(t);
+  assert.equal(output('notes/chart.assets/chart.html'), '<p>Interactive chart</p>');
 });
 
 test('homepage card titles use H3 while preserving non-home headings, card nesting and link attributes', (t) => {

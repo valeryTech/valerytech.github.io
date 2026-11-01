@@ -4,10 +4,12 @@ source = "content"
 target = "content"
 files = ["! **/*.assets/*.html", "! **/*.assets/*.htm"]
 
-# Preserve HTML attachments as resources, rather than standalone Hugo pages.
+# Keep HTML attachments as files, rather than standalone Hugo pages; main/publish-attachments.html
+# publishes them. Don't mount content/ on static: the preview then treats every note edit as a
+# static file, keeps the old page and garbles it at the next template change.
 [[mounts]]
 source = "content"
-target = "static"
+target = "assets/content-html"
 files = ["**/*.assets/*.html", "**/*.assets/*.htm"]
 
 [[mounts]]

@@ -5,7 +5,7 @@
 [valery.tech](https://valery.tech) ("Systems & Engineering") publishes Valery Yuda's working notes on how people, software, data and AI work together: how AI systems are evaluated, how applications are designed around language models, and the engineering and system design underneath.
 
 - **Collections:** AI, AI Engineering (with Evaluation), Engineering, System Design, Functional Programming, Type-driven Design and Projects hold the articles. The header lists AI Engineering, AI, Engineering and Evaluation; the others sit behind More collections. Research holds repo-authored material, alongside the About, Content Use, Privacy and Settings pages.
-- **Readers:** people browse with section menus, page outlines, search and saved reading preferences (theme, font, text size, breadcrumbs and pane layout). Agents get HTML agent maps and `llms.txt` summaries of every collection.
+- **Readers:** people browse with section menus, page outlines, search and saved reading preferences (theme, font, text size, breadcrumbs and pane layout). Agents get HTML agent maps and `llms.txt` summaries of every collection, and the homepage opens with a site map of all collections for both.
 - **Publishing:** most articles are written in a private Markdown vault and imported by the migration pipeline. Moved addresses land on a 404 page that points to the matching collection, and PostHog and Clarity measure reading.
 
 ## Implementation

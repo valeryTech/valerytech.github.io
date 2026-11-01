@@ -1,0 +1,1 @@
+{{- /* Keep the generated map out of the search index: the homepage would match every section name. */ -}}

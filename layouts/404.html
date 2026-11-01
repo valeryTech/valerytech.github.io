@@ -1,6 +1,5 @@
 {{ define "main" }}
 <div class="hx:mx-auto hx:flex hextra-max-page-width">
-  {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
   <main id="content" class="site-not-found content">
     <h1>Page not found</h1>
     <p>This address does not exist anymore. Notes move as the collections are reorganized, so the page is probably still here under a new address.</p>
@@ -36,5 +35,6 @@
     {{- $script := resources.Get "js/not-found.js" | js.Build (dict "target" "es2015" "minify" true) }}
     <script>{{ $script.Content | safeJS }}</script>
   </main>
+  {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
 </div>
 {{ end }}

@@ -1,0 +1,40 @@
+{{- /* Every collection with its sections, generated from the section tree, so readers and
+  agents see the whole structure before any single note. Sections use their full titles:
+  no breadcrumb gives them context here. Their summaries go into the link's title, which
+  text converters keep. */ -}}
+{{- $expanded := hugo.Data.agent_navigation.outline_expanded | default slice -}}
+{{- $collections := partial "agent-map/collections.html" . -}}
+<section class="homepage-map" aria-labelledby="site-map">
+  <h2 id="site-map">Site map</h2>
+  <p>Every collection on this site and its sections, the main collections first. The <a href="{{ partial "agent-map/url.html" site.Home }}">full map</a> lists all notes with summaries, for readers and AI agents{{ with site.Home.OutputFormats.Get "agentText" }}; <a href="{{ .RelPermalink }}">llms.txt</a> is its plain-text index{{ end }}.</p>
+  <ul class="homepage-map-collections not-prose">
+    {{- range $collection := $collections.main | append $collections.other }}
+      <li class="homepage-map-collection">
+        <div>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          {{- with partial "agent-map/first-sentence.html" . }}
+          <p>{{ . }}</p>
+          {{- end }}
+        </div>
+        {{- with partial "agent-map/outline-sections.html" . }}
+        <ul class="homepage-map-sections">
+          {{- range . }}
+          <li>
+            <a href="{{ .RelPermalink }}"{{ with partial "agent-map/first-sentence.html" . }} title="{{ . }}"{{ end }}>{{ strings.TrimPrefix (printf "%s: " $collection.Title) .Title }}</a>
+            {{- if in $expanded .Path }}
+            {{- with partial "agent-map/outline-sections.html" . }}
+            <ul>
+              {{- range . }}
+              <li><a href="{{ .RelPermalink }}"{{ with partial "agent-map/first-sentence.html" . }} title="{{ . }}"{{ end }}>{{ .Title }}</a></li>
+              {{- end }}
+            </ul>
+            {{- end }}
+            {{- end }}
+          </li>
+          {{- end }}
+        </ul>
+        {{- end }}
+      </li>
+    {{- end }}
+  </ul>
+</section>

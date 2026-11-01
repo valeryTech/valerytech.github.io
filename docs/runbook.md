@@ -234,10 +234,11 @@ Sections whose notes quote raw prompt text list their pages in the agent maps by
 
 `scripts/site-map.mjs` uses Hugo's page inventory to assemble eight Markdown sources under `content/agent-map/`, which Hugo renders with `layouts/agent-map.html`:
 
-- `/agent-map/` is the short main index: Evaluation, AI and AI Engineering, the reading map, code examples, section maps and selected notes from `data/agent_navigation.toml`.
-- `/agent-map/{ai,ai-engineering,engineering,system-design,projects,functional-programming,type-driven-design}/` list each collection grouped by subsection, linking current pages only.
+- `/agent-map/` is the short main map. It opens with the main collections from `main_collections` in `data/agent_navigation.toml`, in that order: AI, AI Engineering, System Design and Projects. Each carries its whole description, its sections and their subsections. The notes to read first (`main_documents`) follow, then the other collections with their sections, then site pages. Sections and notes carry the first sentence of their description. A collection without a map of its own, such as Dialogue Systems, lists all its notes here.
+- `/agent-map/{ai,ai-engineering,engineering,system-design,projects,functional-programming,type-driven-design}/` open with an outline of the collection's sections and subsections, then list every note with its description, grouped by subsection, linking current pages only. The outline comes first because the full listings run to hundreds of kilobytes and clients that fetch pages for a model often keep only the first 40,000 characters; the site-map tests cap its size.
+- The homepage opens with a shorter map of every collection and its sections, built from the same section tree when Hugo renders the page. The `main_collections`, `outline_expanded` and `outline_omitted` lists in the same data file shape it together with the main map; see [frontend.md](frontend.md#navigation-contracts).
 
-The collections come from the `cascade` rule in `config/_default/hugo.toml`. `/llms.txt` and `/site-map.md` remain at the root and under each collection and point to the HTML maps. The sources are ignored by Git and refreshed by `task content:migrate` and by the npm `predev` and `prebuild` hooks. After editing repo content during a preview, run `task site:maps`; `task site:maps:check` compares the sources with a fresh assembly.
+The collections come from the `cascade` rule in `config/_default/hugo.toml`. `/llms.txt` and `/site-map.md` remain at the root and under each collection, hold the same text as the HTML maps, and are linked from them. The sources are ignored by Git and refreshed by `task content:migrate` and by the npm `predev` and `prebuild` hooks. After editing repo content during a preview, run `task site:maps`; `task site:maps:check` compares the sources with a fresh assembly.
 
 ## Moving notes
 
@@ -248,8 +249,8 @@ There is no per-URL redirect map. When moving or removing published notes, add a
 - Toolchain: edit `.infra/versions.env`, run `task docker:build`, then `task site:verify`. Keep `PLAYWRIGHT_VERSION` equal to the `playwright-core` pin.
 - npm packages: update in the container, as in [Commands](#commands). Keep KaTeX at the version Hugo embeds.
 - Hextra: check out the release commit in `themes/hextra/`, review the local head, sidebar and heading overrides against it, run `task site:verify` and commit the submodule pointer.
-
 - foliate-js: check out the commit in `vendor/foliate-js/`, follow the compatibility note in [dependencies.md](dependencies.md), run `task site:verify` and commit the submodule pointer.
+
 [dependencies.md](dependencies.md) records the version authorities and compatibility decisions.
 
 ## What to edit

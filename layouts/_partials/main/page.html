@@ -4,18 +4,12 @@
 {{- $sidebar := or $docs $home -}}
 {{- $hasOutline := partial "navigation/has-outline.html" . -}}
 {{- $outlineSpace := and $docs (not $hasOutline) -}}
+{{- /* The article comes first in the source, so agents and other text readers that cut long pages
+  reach it before the collection tree. CSS places the sidebar and outline beside it. */ -}}
 <div class="site-page-layout site-frame{{ if $sidebar }} site-has-sidebar{{ end }}{{ if $hasOutline }} site-has-outline{{ else if $outlineSpace }} site-has-outline-space{{ end }} hx:mx-auto hx:flex hextra-max-page-width">
-  {{ partial "sidebar.html" (dict "context" . "disableSidebar" (not $sidebar) "displayPlaceholder" (and (not $home) (ne .Params.sidebar.hide true))) }}
   {{ if $sidebar }}
-    <aside class="site-pane-rail site-sidebar-rail hx:print:hidden" aria-label="Collapsed navigation">
-      <div class="site-pane-rail-header site-surface-row site-context-surface" data-sidebar-restore-slot></div>
-    </aside>
+    <a href="#site-navigation" class="site-skip-navigation hx:sr-only hx:focus-visible:not-sr-only hx:focus-visible:fixed hx:focus-visible:z-50 hx:focus-visible:top-2 hx:focus-visible:left-2 hx:focus-visible:px-4 hx:focus-visible:py-2 hx:focus-visible:rounded-md hx:focus-visible:text-sm hx:focus-visible:font-medium">Skip to navigation</a>
   {{ end }}
-  {{ if not $home }}{{ partial "toc.html" . }}{{ end }}
-  {{ if $outlineSpace }}
-    <aside class="site-outline-placeholder hx:order-last hx:print:hidden" aria-hidden="true"></aside>
-  {{ end }}
-  {{ if $hasOutline }}{{ partial "main/outline-popover.html" . }}{{ end }}
   <div class="site-article-column hx:w-full hx:min-w-0 hx:flex hx:justify-center hx:pb-8">
     <main id="content" class="site-main hx:w-full hx:min-w-0 hx:pt-4 {{ if $home }}site-home{{ else }}hextra-max-content-width{{ end }}{{ if eq .Params.layout "settings" }} site-settings-page{{ end }}">
       {{ if and (not $home) (ne .Section "agent-map") }}{{ partial "breadcrumb.html" (dict "page" . "enable" true) }}{{ end }}
@@ -32,11 +26,25 @@
         <div data-reading-end aria-hidden="true"></div>
         {{ if .IsPage }}{{ partial "main/docs-navigation.html" . }}{{ end }}
         <div class="site-reading-fade" data-reading-fade aria-hidden="true" hidden></div>
-        {{- $script := resources.Get "js/reading-startup.js" | js.Build (dict "target" "es2015" "minify" true) }}
-        <script>{{ $script.Content | safeJS }}</script>
       {{ end }}
-      {{- /* The head's render-blocking hint waits for this marker. */}}
-      <div id="site-render-ready" hidden></div>
     </main>
   </div>
+  {{ partial "sidebar.html" (dict "context" . "disableSidebar" (not $sidebar) "displayPlaceholder" (and (not $home) (ne .Params.sidebar.hide true))) }}
+  {{ if $sidebar }}
+    <aside class="site-pane-rail site-sidebar-rail hx:print:hidden" aria-label="Collapsed navigation">
+      <div class="site-pane-rail-header site-surface-row site-context-surface" data-sidebar-restore-slot></div>
+    </aside>
+  {{ end }}
+  {{ if not $home }}{{ partial "toc.html" . }}{{ end }}
+  {{ if $outlineSpace }}
+    <aside class="site-outline-placeholder hx:order-last hx:print:hidden" aria-hidden="true"></aside>
+  {{ end }}
+  {{ if $hasOutline }}{{ partial "main/outline-popover.html" . }}{{ end }}
+  {{ if $docs }}
+    {{- /* The panes set the article's width, so its end is measured after them. */ -}}
+    {{- $script := resources.Get "js/reading-startup.js" | js.Build (dict "target" "es2015" "minify" true) }}
+    <script>{{ $script.Content | safeJS }}</script>
+  {{ end }}
+  {{- /* The head's render-blocking hint waits for this marker, so the article and panes appear together. */}}
+  <div id="site-render-ready" hidden></div>
 </div>

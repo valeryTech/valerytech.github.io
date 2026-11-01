@@ -7,14 +7,15 @@ initSectionToggles(sections.storageKey);
 initSectionNavigation();
 syncSidebarFade();
 
-// Breadcrumbs follow the sidebar in the HTML. Measure their wrapping as soon as
-// they are parsed, rather than waiting for the deferred site bundle.
+// The outline follows the sidebar in the HTML and narrows the article, so breadcrumbs can
+// still rewrap. Measure them once the layout is complete, at the marker the first paint
+// waits for, rather than waiting for the deferred site bundle.
 function includeContextHeader() {
-    const breadcrumb = document.querySelector('.breadcrumb');
-    if (!breadcrumb && document.readyState === 'loading') {
+    if (!document.getElementById('site-render-ready') && document.readyState === 'loading') {
         requestAnimationFrame(includeContextHeader);
         return;
     }
+    const breadcrumb = document.querySelector('.breadcrumb');
     const height = breadcrumb?.getBoundingClientRect().height;
     if (height) document.documentElement.style.setProperty('--site-breadcrumb-card-height', `${height}px`);
     initSectionNavigation();
