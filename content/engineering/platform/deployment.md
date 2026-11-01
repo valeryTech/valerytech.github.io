@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Deployment and Progressive Delivery"
-description: "How software reaches an environment and then its users: deployment principles, separating deployment from release, progressive delivery, environments, and choosing a deployment platform."
+description: "Collected excerpts and links on how software reaches an environment and then its users, centered on separating deployment from release. Deployment installs a version of the software in an environment; release makes a system or part of it available to users. Progressive delivery builds on that separation: a feature flag hides deployed functionality behind a toggle, and a canary release raises the share of traffic that sees it while error rates are watched. Other excerpts give five deployment principles, such as isolated execution and zero downtime, and advice on choosing a platform: hand over as much control as you are happy with, and accept something simpler than Kubernetes when it is enough. Unfinished: blue/green deployment and parallel runs are empty headings."
 linkTitle: "Deployment"
 ---
 

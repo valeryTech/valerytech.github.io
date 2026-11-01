@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.8 Comments on Alice Research Scope"
-description: "Clarifies that coordinating existing participants and explaining emergent cognition require separate experiments; proposed artificial-universe conditions do not establish agency or constrain the collaboration runtime."
+description: "Codex's comments on a saved LLM reply that separates two questions: how people, LLMs and programs can work together, and how artificial minds could arise. The first asks how existing participants can contribute to shared work under defined rules. The second belongs to Alice, a separate proposal to study what minimal artificial universe would let agency and cognition emerge. The comments point out that a framework for collaboration does not require building such a universe first. Nor does the Alice proposal establish that persistence, limited resources, mortality or particular causal rules produce cognition: a later experiment would need observable criteria for agency and cognition, comparison conditions and reasons for its interpretation."
 weight: "81"
 linkTitle: "0.8 Comments"
 ---
@@ -32,4 +32,4 @@ The suggested relation to artificial life and other fields remains a source clai
 
 The possible later connection between emerging beings and coordination is conditional. It should not be treated as a required sequence or evidence that either research branch already works.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-8-multiagent-coordination-analysis-and-alice-scope) records the complete correction and its original ending. No experiment, implementation, or theory was selected by the arrangement.
+The mapping log records the complete correction and its original ending. No experiment, implementation, or theory was selected by the arrangement.

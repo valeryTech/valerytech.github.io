@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Partitioning (Sharding)"
-description: "How data is split across machines and found again: key-range, hash and compound partition keys, skew and hot keys, local and global secondary indexes, rebalancing, request routing, sharding for multitenancy and cells, and cross-partition queries."
+description: "Partitions, or shards, split a dataset across machines, and requests must still find the right one as the data and the cluster change. The partition key decides most of the cost: which queries stay on one partition, where hot spots form and how much data moves when the cluster grows. Key-range, hash and compound keys are compared, then remedies for hot keys, local against global secondary indexes, strategies for rebalancing, and ways to route requests when a router's map may be stale. Later sections cover sharding by tenant, cells that limit how many users a failure reaches, and queries and transactions that cross partitions. The advice is to stay on one shard while one machine copes, choose the key from recorded access patterns, never map keys to nodes with hash mod N, and have a person approve large rebalances."
 document_status: "draft"
 linkTitle: "Partitioning"
 ---

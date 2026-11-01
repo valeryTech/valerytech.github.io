@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Production Readiness Model"
-description: "Defines readiness as evidenced sufficiency for a specified production use across the system, technical environment, and responsible organization, within explicit uncertainty and residual risk."
+description: "Production readiness defined as a state of three things together: a system or change, its production environment, and the organization responsible for it. They are ready when they are sufficient for a specified production use, based on the available evidence and within defined limits of uncertainty and residual risk. What counts as sufficient depends on the use, so the definition carries no universal checklist, and it never applies to the software artifact alone. A short concept note that also says what each of the three parts covers; how to interpret sufficiency still has to be made explicit."
 linkTitle: "Model"
 ---
 ## Definition

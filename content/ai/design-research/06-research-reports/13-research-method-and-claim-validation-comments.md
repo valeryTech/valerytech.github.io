@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.13 Comments on Research Method and Claim Validation"
-description: "A critique of the claim-validation proposal distinguishing claim types from confidence levels, source traceability from evidential support, and LLM behavior as experimental data from generated synthesis as authority."
+description: "What claim types, recorded sources and LLM output can and cannot establish: commentary by Codex on a proposed method for validating research claims. The method separates six types of claim, from observation to forecast, and combines ten established practices, such as replication. The six types are kinds of claim, not calibrated levels of confidence or steps every result must pass through. A recorded source can show where a claim came from without showing that the source supports it. LLM output can be data in an experiment about LLM behavior, but generated synthesis does not become independent evidence because another model repeats it. The ten practices are not yet an experimental protocol. A section by Claude compares the six types with the author's notes on the capabilities and propensities of AI systems. Those notes separate what a test showed, what the system can do, what to expect in new cases and what behavior to rely on. The last, a commitment, has no counterpart among the six."
 weight: "131"
 linkTitle: "6.13 Comments"
 ---
@@ -43,4 +43,11 @@ The complete five-artifact proposal remains intact. The reassembly creates no se
 
 The [Alice scope note]({{< ref "ai/design-research/00-overview/08-collaborative-computation-and-alice-research-scope" >}}) keeps the emergence of agency separate from collaboration among existing participants. The closing suggestion that both programs could use the proposed method does not make either program a prerequisite of the other.
 
-Literature claims, novelty judgments, and named-paper interpretations remain attributed source claims. Their citations were retained without live verification. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-10-research-terms-and-claim-validation) records the original blocks and unchanged earlier notes. Plain-writing guided only the new prose.
+Literature claims, novelty judgments, and named-paper interpretations remain attributed source claims. Their citations were retained without live verification. The mapping log records the original blocks and unchanged earlier notes. Plain-writing guided only the new prose.
+
+## A reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. The full reading is in [the comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}#what-a-mechanism-does-to-a-reliance).
+
+The six claim types correspond to the [four statements between a score and a decision]({{< ref "ai/props/the-life-of-a-claim-about-ai-system-behavior" >}}#four-statements-between-a-score-and-a-decision). An observation and an operational result are a result. A construct inference is an ascription, which the property notes single out as the one statement of the four that reports no observation. A generalization and a forecast are projections. A commitment has no counterpart among the six, and it is the statement a design decision makes: which behavior to rely on, which to enforce and how much to allow without review. Mechanism stays a separate claim, as [the note on ascribing dispositions]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}}#how-much-an-ascription-claims-about-the-system) holds.

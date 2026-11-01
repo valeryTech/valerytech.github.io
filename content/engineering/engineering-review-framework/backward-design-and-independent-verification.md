@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Backward Design and Independent Verification"
-description: "Work backward from product outcomes to required behavior, then independently design verification around consequential failures and observable results."
+description: "Two ways to question a software change: derive needed behavior from the product outcome, and derive checks before the implementation defines the answers. Backward design asks what must be true for the outcome to happen correctly, then turns those conditions into system responsibilities before components or technologies are chosen. Independent verification goes from required properties to consequential failure scenarios, and then to test intents that state the expected result and the wrong behavior each would expose. The limitations are stated too. A mistaken requirement passes into both design and tests. A separate agent that starts with a fresh context, without the implementer's reasoning, can still share the same assumptions, so its checks are not automatically independent evidence. Passing checks support conclusions only about what was tested."
 linkTitle: "Backward Design"
 ---
 

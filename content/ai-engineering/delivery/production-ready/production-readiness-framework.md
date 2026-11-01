@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Production Readiness Framework (Draft)"
-description: "A draft organizational framework translating readiness concepts into context-specific requirements, evidence, tailored rigor, lifecycle checkpoints, responsibility, decisions, exceptions, and reassessment."
+description: "How an organization can turn an abstract definition of production readiness into repeatable, scoped decisions about specific systems, releases and changes. From the intended use, the framework derives a readiness profile: promises, risks, required controls and capabilities, expected evidence, and who may accept the remaining risk. Rigor varies with context and risk, which changes the depth of review but not the meaning of readiness. A decision may be conditional, limited or deferred, and an exception accepts a risk without making the unmet criterion true. Material changes, incidents and expired evidence reopen the work, which should reuse existing engineering workflows where possible. A draft about systems in general, with no AI-specific criteria and no worked example."
 linkTitle: "Framework Draft"
 ---
 ## An organizational system for applying the production-readiness model

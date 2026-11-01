@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Progressive Autonomy in AI Workflows"
-description: "Inspectable retrieval, context, and review decisions let people shape a workflow before automating it. Traces and explicit action limits support a path from recommendations to approved or bounded execution."
+description: "An AI workflow can gain autonomy in three levels: the agent recommends, then acts with human approval, then takes low-risk actions inside explicit limits. Before an uncertain decision is automated, such as choosing retrieval candidates or assembling context, it is exposed as an artifact people can inspect. Their feedback is kept as traces, and stable patterns become evaluation criteria, operational controls or automated policies. Sensitive actions should keep an approval mechanism: prompt injection and data leakage become material risks once an agent can access confidential systems and call external tools."
 linkTitle: "Progressive Autonomy"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Causal-Stack Refactoring Record"
-description: "The refactoring replaces overlapping layer taxonomies with cases, claims, debugging, and checks tied to customer tasks. A destination map records which material survived, how it changed, and which evidence claims remain open."
+description: "How the former causal stack, an account that explained AI system failures in layers, was rewritten as a short guide to investigating AI product behavior. The stack held 15 files, and its layers ran from the properties of natural language, through model mechanisms and system features, to families of faults and system controls. Eight problems in the old notes are listed with the change made for each: for example, symptoms assigned to model mechanisms without evidence became observations with competing explanations, and required controls became candidate interventions tied to observed problems. A table shows where the useful material of each retired file went. The record covers documentation only: no customer trial, model comparison, or quantitative improvement was produced, and the proposed questions, interventions, and workflow still need checking in actual use."
 linkTitle: "Refactoring Record"
 ---
 

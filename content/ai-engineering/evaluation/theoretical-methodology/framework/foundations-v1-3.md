@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Foundations v1.3: Assumptions, Invariants, Validity Threats"
-description: "Comparisons of AI behavior depend on assumptions about data, randomness, measurement, dependencies, optimization, and observability. The validity contract connects these assumptions to safeguards and remedies when they fail."
+description: "What must hold before a measured difference between two versions of an LLM or agentic system can be interpreted. This comparability contract rests on six assumptions: inputs come from a distribution that can drift, outcomes are stochastic, measurement is an instrument and not ground truth, the environment is part of system behavior, optimization is constrained and has several objectives, and observability is incomplete and can bias conclusions. Each comes with an invariant, safeguards and signs of its failure. When one is violated, the default outcome is INCONCLUSIVE until a mitigation is applied, such as scoring both versions again with the same deterministic checks or LLM judge. A claim of improvement is accepted only if it states its uncertainty, its constraints and the regime it holds in. A regime is a condition such as the mix of inputs or the health of a tool, and behavior differs materially between regimes. The contract belongs to an early, experimental methodology."
 linkTitle: "Foundations v1.3"
 ---
 

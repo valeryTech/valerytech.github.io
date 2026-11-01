@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Repository Expert: Roadmap"
-description: "The read-only repository expert as a staged build, from a manual-context CLI to an indexed, code-aware and continuously updated system, with the artifacts each stage produces."
+description: "A staged plan for building a read-only assistant that answers questions about one codebase, from a command-line tool to a continuously updated index. Each stage moves more of the context selection from the user to the software. Stage 0 has no retrieval: the user picks the files and the model only reasons over them, so prompt structure and answer quality can be checked before retrieval adds its own failure modes. Later stages add an index, chunks that follow code structure, an agent that decides what to read, and re-indexing when code is pushed. Running tests and proposing patches cross the read-only boundary and are left to the wider Code Intelligence design. Three artifacts come first because they constrain the rest: the behavior contract, the chunking and citation spec, and the golden dataset schema with its scoring spec."
 linkTitle: "Roadmap"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Repository Expert: Deployment"
-description: "Distribution patterns for the repository expert, from a stateless local CLI to a shared retrieval service, with the scaling stages and the interfaces to fix early."
+description: "How to deploy an assistant that answers questions about a repository depends on where the model runs, where the index lives and how people invoke it. Six patterns are compared by strengths, weaknesses and fit, from a local command-line tool without an index to a shared retrieval service, an IDE extension and an air-gapped installation. Four scaling stages, from one developer to a whole company, follow the bottleneck from local indexing to shared state, then throughput, then cost and access control. The project's path starts with the local tool and extracts a service once several users need a shared index. To avoid rewrites, the format of retrieved context, the retriever interface and baseline metrics are fixed early."
 linkTitle: "Deployment"
 ---
 

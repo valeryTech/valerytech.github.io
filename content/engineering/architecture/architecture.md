@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Software Architecture: A Working Outline"
-description: "A working outline of software architecture concepts, quality characteristics, decisions, practices, and resources for developing architectural judgment."
+description: "Draft outline of software architecture as a subject: mostly headings to fill in and an unsorted list of links, videos, books and papers. The one developed part, the Practicality Lens, states the author's priority: being able to adapt the field's many practices, laws, principles and heuristics and use them as a practical toolbox. Because principles can conflict, the question is how to balance and apply them to the problem at hand, not only which to follow. The toolbox section points to the notes on laws, coupling and other heuristics. The author keeps definitions and architectural characteristics out of the toolbox on purpose, treating them as general concepts that underlie the practical work. The section on decisions has a few lines and links on architectural decision-making and decision records (ADRs), while the outline's own sections on definition, ontology and characteristics are still prompts."
 document_status: "draft"
 linkTitle: "Working Outline"
 ---

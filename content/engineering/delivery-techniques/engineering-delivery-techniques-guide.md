@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Delivery Techniques Guide"
-description: "Choose delivery techniques by uncertainty and lifecycle stage, specifying scope, real versus simplified parts, completion evidence, lifespan, and the next decision."
+description: "Choosing a delivery technique, from spike and proof of concept to canary and migration slice, by the question to be answered or the risk to be reduced. Teams use these terms loosely, so a throwaway experiment gets treated as a foundation, or a prototype is mistaken for an MVP. Each of 20 techniques has a primary question, when to use it and when not, what must be real, what can be simplified, completion criteria and common misuses. Two distinctions matter throughout: whether the output is disposable, extendable, shippable or reference-only, decided before starting, and whether a simplification is minimal, keeping the intended structure, or fake, bypassing the risk being tested. For quick use there is a selection table by uncertainty, side-by-side comparisons, playbooks for five situations such as a high-risk integration or a legacy migration, record templates and a one-page reference. Draft guidance for engineering, product and program leads."
 document_status: "draft"
 linkTitle: "Techniques Guide"
 ---

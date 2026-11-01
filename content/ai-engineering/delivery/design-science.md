@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Science Method: Excerpts from Johannesson and Perjons"
-description: "Design-science source material covering problem explication, requirements, alternative designs, artifact construction, design rationale, demonstration, and evaluation."
+description: "Excerpts from Johannesson and Perjons' textbook on design science, following its method from a vague practical problem to an evaluated artefact. The method's five activities are to explicate the problem, define requirements, design and develop the artefact, demonstrate it, and evaluate it. A problem is the gap between the current state and a more desirable one, and requirements bridge the step from problem to solution. The longest part treats design as narrowing a solution space, compares the rational, bounded rationality and garbage can models of decision-making, and calls a documented design rationale potentially one of a project's most valuable outcomes. Showing that an artefact works in one case is only a weak form of evaluation. The evaluation part covers goals and the difference between formative and summative evaluation; evaluation strategies are in a separate excerpt."
 linkTitle: "Design Science Method"
 ---
 

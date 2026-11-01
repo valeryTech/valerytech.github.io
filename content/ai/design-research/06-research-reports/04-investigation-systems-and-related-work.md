@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.4 Investigation Systems and Related Work"
-description: "An annotated map of scientific workflows, provenance, DSPy, evidence agents, and program synthesis, distinguishing executable contracts from empirical quality and reusable investigation procedures."
+description: "Annotated comparisons of existing systems with two proposed applications: evidence-seeking investigation, and compiling LLM behavior into programs. For investigation they cover work such as scientific workflows, DSPy, Palantir and PaperQA2; for behavioral compilation, ReaComp, counterexample-guided inductive synthesis (CEGIS) and Voyager. Each entry says what the work contributes and where the proposal would differ. Scientific workflows are mostly deterministic, while an investigation step may miss evidence, disagree or abstain. DSPy generally starts from a program skeleton a developer wrote, while the proposal would infer the structure from model behavior. Classical CEGIS revises a candidate program after each counterexample and usually checks it against a precise specification, which open-ended text lacks. The review concludes that the pieces have strong precedents but their composition appears underexplored. It is a saved LLM review, and its claims were not independently verified."
 weight: "40"
 linkTitle: "6.4 Investigation Systems"
 ---

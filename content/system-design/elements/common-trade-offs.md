@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Common Trade-offs in System Design"
-description: "The trade-offs that recur across system design problems: what each side gains and costs, the signal that tips the choice, and the hub where the decision is made."
+description: "Fourteen trade-offs come up in almost every system design; each is listed with what its two sides gain and the signal that tips the choice. They include consistency versus availability and latency, SQL versus NoSQL, synchronous versus asynchronous, push versus poll, exact versus approximate, and managed versus self-hosted. Precomputing versus computing on read is worked through with a news feed, where a common design pushes posts from ordinary accounts and merges those from very large accounts at read time. In a design, name the trade-off, the side chosen and the signal from the requirements that chose it, and expect to decide most of them per operation, not per system. A draft list, to be refined with practice."
 document_status: "draft"
 linkTitle: "Common Trade-offs"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Collected System Design Interview Comments"
-description: "Collected practitioner discussions about system design interviews, seniority expectations, technical depth, trade-offs, cost, delivery constraints, and candidate evaluation."
+description: "What interviewers look for in a system design interview, and why they interrupt to drill down, in comments by practitioners. Almost all come from one r/ExperiencedDevs thread and are kept as excerpts with links. The commenters most often ask for depth beyond memorized templates, clarifying questions and clear communication, choices justified by trade-offs, and a design that adapts when a constraint changes. Many say the design does not have to be finished, and several prefer an admitted gap to bluffing. An interruption can mean that the interviewer has heard enough on a topic, wants evidence on another one, or doubts the answer. They disagree about who should lead the conversation and about the format itself, which one rates as probably the best way to judge experience and others dismiss as subjective."
 linkTitle: "Collected Comments"
 ---
 

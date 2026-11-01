@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Sources on Language Design for LLM Agents"
-description: "A survey of agent-language proposals and their use of types, effects, capabilities, protocols, and traces, helping readers compare enforceable properties and limitations."
+description: "Languages proposed for programming LLM agent systems: what each makes explicit, how mature it is, and how far its guarantees reach. This annotated source list by a research sub-agent centers on three: ETAS, an early prototype that makes agents, model calls, tools and human approvals language elements; LSL, a research road map for explicit, analyzable LLM interactions; and Hard-KLAIM, which models the steps from proposal through approval to execution and claims a mechanized proof of trace safety under stated assumptions. A table links eight language features, from schemas to linear resources, to the property each can express and how it is enforced. The report concludes that the richest general-purpose language is not automatically the best for enforcement, because restricted, analyzable policy languages can give stronger practical guarantees."
 linkTitle: "Language Design"
 ---
 

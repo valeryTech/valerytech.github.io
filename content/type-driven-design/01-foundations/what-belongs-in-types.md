@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "What Belongs in the Type System"
-description: "Choosing between types, contracts, runtime checks and tests: what makes a good type-system target, a decision procedure, where types stop matching reality, and the cost of stronger guarantees."
+description: "How to decide whether a property should go into a type or be left to a contract, a runtime check or a test. Types say something about every run, but only what the type language can express; runtime checks are exact about one value at one moment; tests can check anything computable, but only for the cases someone thought of. The principle is to use a type when a property is stable, mechanically checkable and useful throughout the program. A six-question procedure applies it to two cases: a non-empty cart at checkout becomes a type, while a sufficient balance is checked at run time and its failure goes in the result type, because another transaction can change it. The costs include conversion code, types that lie, modeling too early, unreadable encodings and slower builds. The suggested rule of thumb is to capture stable facts that programmers would otherwise have to remember."
 linkTitle: "What Belongs in Types"
 ---
 

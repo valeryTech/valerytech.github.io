@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Sources on Enforceable Guarantees for LLM Agents"
-description: "Research comparing capabilities, runtime enforcement, and information-flow controls for LLM agents, with examples and limits of enforceable permissions."
+description: "Four research systems that constrain what a running LLM agent can do, with the properties each one enforces and the assumptions it depends on. TACIT (Odersky et al.) tracks permissions in the types of the programs an agent writes; CaMeL separates planning from untrusted content; AgentSpec blocks actions or requires human inspection through rules kept outside the model; Fides labels data, because permission to read and permission to send can combine into a leak. A research sub-agent wrote this annotated source list for a saved conversation about the prediction that building with LLMs will bring a boom in expressive programming languages. The list concludes that a no-delete guarantee needs every route to deletion mediated, including shell, API, database and delegated agent. It adds that the papers demonstrate such designs but do not show that any particular language is having such a boom."
 linkTitle: "Agent Guarantees"
 ---
 

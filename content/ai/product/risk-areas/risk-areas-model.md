@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Risk, Assumptions, and Evidence"
-description: "State what must be true, what supports it, and what failure would cost. Separating assumptions about the intended change, candidate solution, and operation keeps evidence tied to the next product commitment."
+description: "A risk model for product decisions: turn uncertainty into specific assumptions, gather evidence for a named decision, and choose the next commitment. The main unit is the assumption, a statement that must be true for an explanation, a solution or a commitment to hold; risk is recorded as the consequence if it is false. Three areas are kept apart because they answer different questions: the current condition and intended change, candidate solutions, and production and operation. Value, usability, feasibility, viability and harm are prompts for finding assumptions about a solution, not a checklist or a score. Evidence can justify a limited commitment without removing all uncertainty. This is the canonical risk model in these notes, with a decision loop and a compact record to fill in."
 linkTitle: "Risks, Assumptions, Evidence"
 ---
 
@@ -153,7 +153,7 @@ Do not investigate every uncertain assumption. Start with the ones that could ch
 ## Learning and implementation
 
 
-Work done mainly to reduce uncertainty is learning work. Work done mainly to meet a known product or production obligation is implementation work. The same concern may produce both kinds of work. The difference is their purpose, not when they happen. See [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}).
+Work done mainly to reduce uncertainty is learning work. Work done mainly to meet a known product or production obligation is implementation work. The same concern may produce both kinds of work. The difference is their purpose, not when they happen. See [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}).
 
 ## Decision loop
 

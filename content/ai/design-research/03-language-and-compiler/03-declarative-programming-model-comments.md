@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.3 Comments on Declarative Programming Model"
-description: "Examines whether declarative collaboration constraints permit completion, meaningful review, and controlled commitment, especially when participants amend a shared specification during ongoing execution."
+description: "Comments by Codex on a proposal that people and LLMs write a shared declarative program of goals and constraints, which a trusted engine then executes. They ask what stays undefined when review, delegation and shared reasoning are expressed as constraints in such a program. Restricting which actions may occur does not establish that the task will finish, and the proposal does not say what happens when the constraints leave no way to the goal. Its review example requires that an architect can inspect a decision proposed by an AI, but does not define whether the inspection took place. A later specification should identify the authorized person and the exact revision accepted, define acceptance separately from permission for an external action, and say which version of the program governs work in progress when participants amend it."
 weight: "31"
 linkTitle: "3.3 Comments"
 ---
@@ -41,4 +41,4 @@ The earlier model treats the program as a shared artifact that participants can 
 
 Adding a constraint may remove every permitted completion. The reply's progressively refined behavior sets should therefore be treated as a model to develop, rather than evidence that every refinement preserves a usable plan.
 
-The [routes comments]({{< ref "ai/design-research/00-overview/07-collaboration-framework-research-routes-comments" >}}) distinguish proposed build strategies from completed research. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-7-collaboration-framework-research-routes) records the new import and exact preservation of all earlier programming-model bytes.
+The [routes comments]({{< ref "ai/design-research/00-overview/07-collaboration-framework-research-routes-comments" >}}) distinguish proposed build strategies from completed research. The mapping log records the new import and exact preservation of all earlier programming-model bytes.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Back-of-the-Envelope Estimates"
-description: "Use back-of-the-envelope estimates and common performance numbers to reason about capacity and judge whether a proposed design can meet its requirements."
+description: "Quick capacity estimates for a system design interview: how many servers, how much memory and how much storage a design would need. The method is to find the limited resource, break its usage into factors such as active users and requests per day, and round hard, for example taking a day as 100,000 seconds instead of 86,400. When in doubt, guess higher. Of two ways to work, from the whole system down to one server or from one server up, the text prefers the second, with a single variable, requests per second. A tweet and a photo upload each count as one request. A worked Twitter example goes from 1,000 requests per second to servers, memory and five years of storage. Practice questions cover network bandwidth, storage space, disk throughput, engineering effort and cost."
 linkTitle: "Envelope Estimates"
 ---
 # Sources

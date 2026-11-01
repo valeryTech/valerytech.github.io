@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Graph Learning and a World Model for Code"
-description: "Research directions beyond deterministic retrieval, with graph machine learning as a probabilistic overlay and a world model that simulates what-if scenarios."
-linkTitle: "Graphs and World Model"
+description: "Two research directions go beyond a deterministic code graph: machine learning that finds patterns in it, and simulation that answers what-if questions. The deterministic graph answers questions of fact, such as who calls a function. Graph learning would add probable answers: which past incidents had the same structural cause, which ticket an unlinked commit belongs to, which function or service to suspect first. Each technique needs data the author doesn't have yet, such as past incidents labeled with their root cause, so the techniques are called research bets, not planned features. The cheapest first test compares structural and text embeddings for finding similar functions. A world model would add causal functions learned from traces and metrics, so that a change such as a shorter timeout could be simulated before it is made. It could be built in stages, from static rules through replay of real requests to learned causal models."
+linkTitle: "Graph Learning and World Model"
 ---
 
 The deterministic graph in [software knowledge graph]({{< ref "projects/code-intelligence/software-knowledge-graph" >}}) answers questions about facts: who calls X, which commit changed Y. Two research directions go further. Graph machine learning adds pattern recognition over the graph, and a world model adds dynamics, so that the system can predict and run counterfactuals.

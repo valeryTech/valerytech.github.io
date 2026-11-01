@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.11 Participant Profiles and Work Allocation"
-description: "Uses evolving human, LLM, and software capability profiles to derive augmentation, delegation, verification, grounding, mixed initiative, escalation, and autonomy proportional to reversibility."
+description: "How people, LLMs and conventional software differ as participants in a system, and which ways of dividing work follow from the differences. The question becomes how to distribute work among participants with different properties, instead of what to automate with AI. A retained LLM dialogue answers it twice. The first version profiles each kind in a table, derives approaches such as augmentation, delegation, verification, escalation and autonomy that grows with reversibility, and proposes seven dimensions for describing any participant, from capability to accountability. The revision drops intelligence as a design dimension and uses twelve, separating capability from competence, grounding, agency and autonomy. It adds that humans are not the reliable component either, and that authority belongs mainly to the system and accountability to the social or organizational structure. In both, verification sets one participant's strength against another's failure mode."
 weight: "110"
 linkTitle: "1.11 Participant Profiles"
 ---

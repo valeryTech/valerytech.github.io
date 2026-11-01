@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Change Detection v1.2: Production Discipline for LLM Systems"
-description: "A metric spike needs integrity checks, comparison with a suitable baseline, and attribution before it supports a response. The detection pipeline packages that evidence with actions and lessons for future incidents."
+description: "How to tell whether a shift in an LLM system's metrics is real, why it happened, and what to do about it. A graph crossing a threshold is only a trigger; the deliverable is a ChangePacket, an incident record with the evidence, the likely cause and a recommended action. Five stages lead to it. Integrity checks come first, so that a drifting judge or missing traces are not mistaken for worse behavior. Then come sensitive detection, confirmation against a known-good baseline, attribution, and action that turns the incident into a lasting defense. Attribution starts with the ruler, the measurement instrument applied to traces (deterministic checks or an LLM judge), and checks observability, inputs and environment before the configuration. The same pipeline serves controlled comparisons of two versions and continuous monitoring in production. The specification also covers alert severity, sampling and backtesting, and is part of an early, experimental methodology."
 linkTitle: "Change Detection v1.2"
 ---
 

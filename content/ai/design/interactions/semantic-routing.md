@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Recipe Bot Patterns: Semantic Routing and Mixed Initiative"
-description: "Uses a recipe workflow to connect semantic routing, mixed-initiative clarification, and candidate selection before expensive generation."
+description: "Three named patterns in one recipe bot: a router in front, shared initiative in the conversation, and a few options before the full recipe. Semantic routing classifies the user's intent to decide which downstream process to trigger, such as the recipe generator or a clarification agent. Mixed initiative lets control shift between user and agent, so \"I'm hungry\" is answered with a question. Offering two or three candidates first holds back the expensive generation step until the user has selected one. The short note ends with example wording for a product requirements document."
 linkTitle: "Semantic Routing"
 ---
 

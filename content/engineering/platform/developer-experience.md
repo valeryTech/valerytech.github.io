@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Platform Engineering and Developer Experience"
-description: "Platform engineering as a product for developers: the narrow-conduit idea, golden paths, self-service and its limits, platform teams, standards and enforcement, measuring delivery and developer experience, and the same ideas in AI work."
+description: "How to make the right way to build, ship and run software also the easiest way, without making every team an expert in infrastructure. The internal platform is treated as a product whose users are developers: find out what slows them down, make adoption optional where possible, and offer golden paths, supported ways to do a common task with logging, security and tracing already included. Self-service has limits: it needs a strong central team, and it fails through approval steps, obscure capabilities, waiting on the platform team's backlog, or mandates in place of adoption. The measures are delivery performance (DORA), developer experience (feedback loops, cognitive load, flow state) and platform adoption. The note draws on several platform engineering books, relates the same ideas to AI platforms, and ends with excerpts on platform teams."
 linkTitle: "Developer Experience"
 ---
 

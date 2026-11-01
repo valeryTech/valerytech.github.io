@@ -4,7 +4,7 @@ toc: true
 title: "Interviewing.io Framework: Concise Notes"
 aliases:
   - "/system-design/to-sort/sd-algo-interviewing-io/"
-description: "Concise interviewing.io framework notes on requirements, objects, mutability, access patterns, quality characteristics, data types, APIs, scale, and storage design."
+description: "Shortened notes on interviewing.io's three-step system design framework, a companion to the full version for quick review. They list what each step should produce and keep the prompts: identify the objects, ask whether they can change, look for access patterns and any that need ranking, then ask which patterns need performance, what downtime would cost and whether a workflow needs special security. Before any boxes are drawn, three questions fix the data types, the API and the volume of requests. The notes are incomplete. Several headings are empty and the text stops at choosing a database, so the microservices part and the end-to-end example are found only in the full version."
 linkTitle: "Interviewing.io Short Notes"
 ---
 

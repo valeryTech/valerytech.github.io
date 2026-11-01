@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reviewing Software Changes"
-description: "A sound review follows the intended change through requirements, surrounding code, design choices, and tests. It checks whether convincing explanations and passing checks could all repeat the same mistaken assumption."
+description: "Deciding whether to merge a software change takes more than reading the diff. The reviewer also needs to know what the change is meant to do, how it fits the existing system and what was checked. The problem is established before the proposed solution is accepted, so that the review asks whether the idea fits and not only how well the code implements it. Explanations are something to check too: AI-generated code, its tests and its PR description may all repeat the same mistake. A table lists the main checks for six kinds of change, from new features to model or retrieval changes. The step-by-step process is in a separate note."
 lastmod: "2026-04-19"
 linkTitle: "Reviewing Software Changes"
 ---

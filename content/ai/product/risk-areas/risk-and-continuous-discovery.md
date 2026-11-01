@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "SVPG Risk Dimensions and Torres's Continuous Discovery"
-description: "SVPG’s risk taxonomy and Torres’s opportunity trees address different parts of product discovery. An invoice-reconciliation case maps their terms and combines assumption tests, evidence, explicit Ethics, and outcome measurement."
+description: "How SVPG's four product risks relate to Teresa Torres's Opportunity Solution Tree and assumption tests, and how one team can use both. This source report finds them mostly complementary. SVPG asks how a proposed solution could fail; Torres structures the path from a desired outcome through customer opportunities and candidate solutions to assumption tests. Four differences need a choice: value or desirability, where feasibility ends and viability begins, whether ethics gets its own category, and how much discovery goes into customer opportunities rather than solutions. The report keeps Value, puts legal and organizational constraints under viability, makes Ethics explicit, and records a concrete assumption, its consequence if false and its evidence instead of a broad risk rating. A longer page, SVPG Risk Dimensions and Continuous Discovery, Reassembled, repeats nearly all of the report with a reason for each choice, but not the timeline of SVPG's and Torres's terms from 2017 to 2026."
 linkTitle: "Risk and Continuous Discovery"
 ---
 

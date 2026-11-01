@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Types as Propositions"
-description: "The Curry-Howard reading of types: types as propositions and programs as proofs, what it means for ordinary code, and how far each kind of type system takes it."
+description: "The Curry-Howard correspondence and what it means for ordinary code: types correspond to propositions, and programs to proofs. A function from A to B can be read as turning evidence of A into evidence of B, a pair as A and B, and a tagged sum as A or B, while an untagged union can't say which side it holds. The account draws mainly on Wadler and Pierce and keeps the correspondence apart from counting the values of a type, which some presentations fold into it. The match is exact only in total languages such as Agda. Elsewhere null, exceptions and infinite loops can stand in for a value of any type, so in Haskell, Scala or TypeScript a type is strong evidence, not a proof."
 linkTitle: "Types as Propositions"
 ---
 

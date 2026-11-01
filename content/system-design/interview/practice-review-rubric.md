@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Senior System Design Practice Review Rubric"
-description: "A personal senior-level practice rubric with weighted criteria, behavioral rating scales, interview timing, scoring guidance, and capacity-estimation patterns."
+description: "A personal rubric for scoring a practice attempt at a 60-minute, senior-level system design interview. Eight weighted constructs, from problem framing to evolution and trade-offs, are each rated from 1 to 5 against examples of observable behavior, with 3 as a solid senior pass. High-level architecture weighs most, at 20 percent. Framing, architecture, and storage with consistency are also gates: a score below 3 on any of them fails the attempt whatever the total. Around the scales are a time plan for the hour, red flags phrased as behaviors, hints for a candidate who is stuck, an interviewer checklist, a scoring sheet and formulas for quick capacity estimates. The weights, gates and pass labels are proposals for practice and have not been calibrated as an assessment instrument."
 linkTitle: "Practice Review Rubric"
 ---
 

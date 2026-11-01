@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Designing LLM Systems: Research Conversation"
-description: "A conversation and research overview about integrating LLMs into work systems, covering candidate representations, domain models, controlled execution, and verification."
+description: "What a software system with an LLM in it is made of, and how its parts combine: an edited research conversation toward a general design model. It starts from two aims, limiting LLM unreliability and using LLM strengths. The LLM is treated as a generator of candidate representations, such as plans, queries and code, which the surrounding system interprets, checks and governs. Validity, acceptance, authorization and execution are kept separate, and the design problem is to find the minimum structure that secures the required properties and leaves enough generative freedom. After a linked research report, the last reply proposes nine building blocks, among them participants, activities, state and control, and four ways to combine them. It treats modes of operation, such as interactive or exploratory, as combinations of independent properties, such as what an operation may change or whether it needs approval. A precise definition of the blocks and their relationships is left for later."
 linkTitle: "Designing LLM Systems"
 ---
 

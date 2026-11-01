@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation in AI Product Development"
-description: "Evaluation connects product decisions with a maintained capability to inspect behavior, develop shared criteria, compare changes, and learn from production while preserving the limits of the evidence."
+description: "Evaluation treated as a maintained capability: finding out how an AI product actually behaves and turning what is observed into justified evidence. One view follows it through product development. In discovery it tests assumptions about candidate solutions. Its evidence about what the system currently does and where its boundaries appear to be informs a production commitment, which states what people may rely on in real use and what the team accepts responsibility for. In delivery, evaluation compares changes and detects regressions, and in production it learns from new cases. The other view describes the evaluation subsystem that produces the evidence, made of people, practices, data, methods, and software. Every result has a limited scope, and evidence that a system behaves as intended does not show that users complete the job or reach the intended outcome. Evaluation informs what to build and support; the people responsible for the product decide."
 linkTitle: "Evaluation"
 ---
 

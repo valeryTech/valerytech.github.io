@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Refinement Types"
-description: "Refinement types as base types restricted by predicates: why bother, how SMT-based checking and Liquid inference work, and the limits of the approach."
+description: "A refinement type restricts a base type with a logical predicate, such as an integer that must be greater than zero, and a solver checks it at compile time. The target is bugs that well-typed programs still have, such as dividing by zero. In the LiquidHaskell tutorial by Jhala, Seidel and Vazou, subtyping is implication, and refined arguments and results are preconditions and postconditions. Liquid Types infers most local refinements, so far less has to be annotated by hand. The limits are practical: the logic has to stay decidable, errors take practice to trace, and specifications of outside code are trusted, not proved. Two Scala libraries, Iron and one called refined, check only literals at compile time, so for real input they are parsing with nicer syntax, not proofs."
 linkTitle: "Refinement Types"
 ---
 

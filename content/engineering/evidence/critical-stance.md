@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Critical Stance and Evidence-Based Practice"
-description: "Critical empirical practice combines skepticism, practical tests, and reflection. Its vocabulary distinguishes checking a claim from examining whether the measurement and interpretation support it."
+description: "Measuring a metric does not by itself answer a question about engineering practice, because the evidence needs questioning as well as the claim. A critical empirical approach also asks whether the metric was appropriate, whether the experiment was biased, which assumptions were hidden, which cases were excluded and whether the conclusion follows. The rest is a rough glossary that sets empirical, evidence-based and hypothesis-driven engineering beside terms such as reflective practice and action research. It separates critical empirical stance, the mindset, from critical empirical practice, the process of testing, evaluating and reflecting."
 linkTitle: "Critical Stance"
 ---
 

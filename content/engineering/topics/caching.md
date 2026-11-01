@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Caching Strategies and Trade-offs"
-description: "Explore cache placement, invalidation, write strategies, freshness, eviction policies, and sharding when weighing performance against consistency and complexity."
+description: "A cache keeps a copy of data, or the result of a computation, so that later requests are served faster than from the original source, the origin. It can cut latency, take load off the origin so that a system scales, and sometimes keep a system working while the origin is down. These notes, largely book passages about microservices, compare where to cache (in the client, in a shared cache, inside the server, or as the answer to a whole request), how to invalidate entries (after a set time or on notification) and how to update them (cache-aside, write-through, write-behind). Each choice trades fresh data against speed and load. The rule they settle on is that caching is an optimization: cache in as few places as possible, ideally none, because every extra cache makes it harder to know how fresh the data is. Eviction by LRU or LFU is covered briefly; sharding and cache warming are only named."
 linkTitle: "Caching"
 ---
 # ontology

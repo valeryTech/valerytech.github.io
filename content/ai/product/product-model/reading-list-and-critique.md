@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Product Management Reading List and Cagan Critique"
-description: "A product-management research agenda combines reference links with a critique of Cagan’s model, emphasizing decision authority, strategic constraints, deployability, and context when adapting it to AI engineering."
+description: "Links on product discovery and delivery, followed by a critique of Marty Cagan's book Inspired and a way to adapt its framework to AI products. The critique, collected with Perplexity, values the book as a normative model of empowered teams but not as a manual that fits everywhere: it describes the destination better than the transition, assumes favorable conditions, and is weak on organizational power, strategy and technical products. For AI it asks that a product also be safe and deployable, meaning that the customer can connect data, pass security review and operate it. It closes by asking which decisions a team can truly own and what evidence it can afford."
 linkTitle: "Reading List and Critique"
 ---
 

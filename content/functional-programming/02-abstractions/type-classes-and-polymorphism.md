@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type Classes and Polymorphism in Haskell and Scala"
-description: "Kinds of polymorphism and parametricity, type classes and their Haskell and Scala encodings compared with Java interfaces, higher-kinded types, GADTs, type-level programming with singletons, and tagless final."
+description: "Kinds of polymorphism, and type classes as the way Haskell and Scala give one name a different implementation per type. Parametric code works the same for every type, so its signature alone limits what it can do, though in Scala that reasoning holds only by convention. Unlike a Java interface, a type class can be implemented for an existing type from outside, and the instance is chosen at compile time, even from the result type. Haskell expects one instance per type in the whole program; Scala allows several and picks by scope and priority. Later parts cover deriving, higher-kinded types, GADTs, type families and singletons. Type-level programming is judged worth its cost where an error is expensive and the invariant is fixed and simple to state; elsewhere a newtype with a smart constructor, or a plain ADT, gets most of the safety. Tagless final is only introduced here."
 weight: "70"
 linkTitle: "Type Classes and Polymorphism"
 ---

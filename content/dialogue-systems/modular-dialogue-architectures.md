@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Modular Dialogue Architectures: Routing, Arbitration and Fusion"
-description: "Dialogue systems built from specialist modules under a central manager: the Alexa Prize response-generator-and-ranker design, its LLM-era continuations, three ways to combine modules, and the evidence comparing modular and monolithic LLM systems."
+description: "Dialogue systems in which a central manager coordinates several specialist modules, followed from the Alexa Prize socialbots to LLM systems. The note distinguishes three ways to combine modules: early routing picks one before anything is generated, late arbitration picks among the responses several of them propose, and fusion merges responses, actions or flows. The evidence on when modularity pays off is mixed. In the clem:todd benchmark, GPT-4o books most accurately with modules under an LLM manager, while open-weight models do better as a single monolithic system, which the authors put down to modules that don't see the full dialogue history. Two studies by Nehring and colleagues find that splitting a system into modules lowers intent-detection accuracy, and that recent turns help in choosing the right module. No study found so far compares the three ways under the same conditions. Claims not yet verified against the papers are marked as unchecked."
 weight: "30"
 linkTitle: "Modular Architectures"
 ---

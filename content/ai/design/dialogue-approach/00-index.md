@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dialogue Approach: Reading Map"
-description: "A reading map from task-assistance framing and authority to hybrid interaction and Quick Add’s concrete transaction-draft architecture, with research comparisons and sources."
+description: "A reading order for the notes on human-AI task assistance, with the question that each of the seventeen notes answers. Start with the argument for looking beyond dialogue, then read the three-layer model for task assistance: assistance purpose and authority, domain and task execution, interaction and surfaces. Continue with the draft refinement loop and the transaction example. Both are about Quick Add, the worked example of an assistant that turns a sentence into a saved expense. It refines a draft, the structured record of a transaction that is not yet saved, until the draft passes readiness checks and the user confirms it. Three tables then list the notes on framing, the draft pipeline and research, with questions such as when a task should use dialogue, forms, tables or direct controls, and what must be true before a draft is saved. The notes rearrange earlier material and keep its proposals and research claims as they were."
 weight: "5"
 linkTitle: "Reading Map"
 ---

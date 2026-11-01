@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "A Reference Example Is Not Ground Truth"
-description: "An approved report can hide an untested definition of good behavior. Separate verifiable facts, binding requirements, reference examples, and evaluator judgments before using an eval result to justify a product decision."
+description: "Why a high score against one approved report doesn't show that an AI product's output is good. Choosing a report, calling it ground truth and scoring new ones by how closely they match is circular: the score never examines whether the chosen report was the right definition of a good result. Ground truth is reserved for a value or label established from an independent source for a specific case; a binding rule is a requirement, and an output someone accepted is a reference example. One example can reveal possible criteria and catch later regressions, but it can't show what happens on other inputs or whether the product is useful. A passing eval supports only a statement about one version, the cases, the criteria, the evaluator and the threshold, and the claim it examines should be stated before the result counts as evidence for a decision."
 linkTitle: "Reference Examples"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Designing the Root AGENTS.md"
-description: "The root AGENTS.md is loaded in every session, so every line costs context. This note derives its design rules: keep the file a short map of project defaults, enforce what matters, and justify each line by a failure or a decision."
+description: "Design rules for a repository's root AGENTS.md, which takes up context in every coding-agent session and guides the agent without enforcing anything. The file has three jobs: where to look, what differs here, and what done means. It is treated as one part of a system of people, agents, the repository and the harness, and the premises are working hypotheses: agents bring generic priors, weigh instructions rather than obey them, and can produce work that only appears complete. Thirteen rules follow, and the first six are explained here: start with the smallest useful file, add only project-specific defaults, treat context as a budget, make it a map and not a manual, name the sources of truth, and define done and when to ask. Open questions cover rare but high-risk constraints, documentation drift, and restrictions that some agent tools can't enforce. The note is marked as an initial version."
 linkTitle: "Design"
 ---
 

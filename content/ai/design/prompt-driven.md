@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Prompt-Specified Systems and Prompt-Only Enforcement"
-description: "Trust in prompt-specified systems depends on requirement classes, acceptance boundaries, and evidence. A knowledge-assistant example turns those distinctions into an architecture review method."
+description: "When a prompt can be trusted to meet a requirement, and when relying on the instruction alone leaves a gap that controls and evidence must close. Specifying behavior in prompts is legitimate; the anti-pattern is prompt-only enforcement, where having an instruction is taken as reason enough to trust the result. Each requirement is classed as hard, statistical or best effort by where in the system it must hold and how much failure is tolerated, not by its subject or wording. A hard property needs a control where results are accepted, a statistical one needs representative evaluation and monitoring, and best-effort behavior can often rest on the prompt. A second model call adds little if it shares the generator's failures. The worked example is a knowledge assistant that promises to find everything relevant in a user's notes: accounting for sources and respecting the user's selection can be enforced, while semantic recall must be measured. A five-step architecture review method follows."
 linkTitle: "Prompt-Specified Systems"
 ---
 

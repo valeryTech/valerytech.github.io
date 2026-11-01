@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dimensions of Type Systems"
-description: "The axes along which type systems differ: static, dynamic and gradual checking, safety and what \\\"strong\\\" means, and nominal versus structural equivalence."
+description: "How type systems differ, taken one dimension at a time: when type errors are checked, whether the language is safe, and when two types count as the same. Pierce would call dynamic typing dynamic checking, Harper treats a dynamic language as a static one with a single type, and gradual typing mixes static and dynamic checking in one program. Safety, meaning that a language protects its own abstractions, is the useful core of strong typing and a separate question from when checking happens. Nominal equivalence compares types by name, structural equivalence by shape, and newtypes rely on the first. Python and TypeScript ignore their type annotations at run time, so in those languages the only check that actually runs is the one made where values enter typed code, for example from JSON or an untyped caller."
 linkTitle: "Dimensions"
 ---
 

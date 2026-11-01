@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Activities"
-description: "The six general activities of engineering work, what each one produces and needs, the problem-solving cycle inside each, which activities each project phase uses most, and what a project's own version of an activity states."
+description: "Six general kinds of engineering work, each defined by what it produces, the context it needs, and what counts as done. The six are: framing the problem; investigation; design decisions; implementation; verification and review; and release, operation and learning. Each one runs through the same cycle: state the question or decision at hand, choose an option, act on it, and look back. A comparison shows how deliberate use of a coding assistant differs from generating code and accepting it: in an investigation, the shortcut is to guess how the system works, while deliberate use checks code and logs and reports what is still unknown. Any project phase can use any activity, and the phase sets how much evidence it needs. The definitions hold for any project; a project's own version of an activity names its sources of truth, commands, checks, owners, and local definition of done."
 linkTitle: "Activities"
 ---
 

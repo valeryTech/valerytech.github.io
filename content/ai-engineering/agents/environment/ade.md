@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Agent Development Environment"
-description: "A proposed term for the project and what it gives the people and agents working in it, described as feedforward and feedback controls, and separated from the harness, the agent customization, and the execution environment."
+description: "A definition of the Agent Development Environment, a proposed term for a project and what it gives the people and agents working in it. The harness determines how an agent operates; this environment determines the resources, conventions and feedback available for engineering work. It is separate from the agent customization, which a team writes for a harness, and from the execution environment, the machine or container where one session runs. Following Birgitta Böckeler, controls are divided into guides, which steer the agent before it acts, and sensors, which check what it did, and a project needs both. A capability belongs in the environment when it can work there as a command, a check or a document, so that it reaches every agent and person, and in the harness only when it depends on the agent loop. The rest covers the environment's goals and parts, principles for building it, and named commands for setup, checks and other workflows."
 linkTitle: "Development Environment"
 ---
 

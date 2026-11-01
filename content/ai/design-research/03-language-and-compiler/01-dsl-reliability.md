@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.1 Unmesh Joshi on DSLs for Reliable LLM Use"
-description: "A captured article argues that small validated DSLs improve LLM generation and repair, illustrated by step-marked PlantUML and YAML for diagram-rich presentations."
+description: "Why small domain-specific languages make LLM output more reliable, in passages from Unmesh Joshi's article \"DSLs Enable Reliable Use of LLMs\". A constrained language leaves few ways to express one intent, so a few in-context examples are enough for the model to produce correct syntax. It almost always ships with a validator, whose domain-level errors let an agent repair its own output without a human in the loop. Joshi limits the claim to DSLs that stay small, because designing and maintaining the language has a real upfront cost. In the example, a presentation tool makes one slide for each step marked in a sequence diagram written in PlantUML. An LLM first helps design the step markers and a small YAML format for the slides, then turns English requests into valid specifications. The article's case study of Tickloom, a small framework for building and testing distributed algorithms, is in a separate note."
 weight: "10"
 linkTitle: "3.1 Joshi on DSLs"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener: NFR Explorations"
-description: "A comparison of URL-shortener quality-target proposals, connecting workload, latency, availability, consistency, lifecycle behavior, measurement, and architectural implications."
+description: "How to choose and state quality targets for a URL shortener, starting from two recorded sets: Hello Interview's and a personal first version. They differ most clearly on redirect availability, 99.99% against 99.9%, and both are practice assumptions, so a design attempt should pick one set explicitly. Each target then needs a user value, a measurement and a design implication, which raises questions such as whether cached and uncached redirects are counted together, what another region sees right after a link is created, and how long a cached mapping may outlive its expiry. An availability percentage alone establishes neither a necessary architecture nor an achieved service level. Requirements are used in two passes: set before the architecture, then revisited to find where the baseline falls short."
 linkTitle: "NFR Explorations"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Stream Processing and Events"
-description: "Explore events, immutable facts, streams, denormalized views, processing patterns, and a streaming-engine example when reasoning about event-based data systems."
+description: "Raw events as immutable facts: why to keep them as the source of truth and treat the database you read from as a cached view of the event log. Raw events allow the most flexible analysis, but reads are fastest from data already summarized into its current state, so it can make sense to separate writing from reading (CQRS). The read side can be rebuilt from the full history and denormalized freely; the hard part is keeping all the copies in sync. A shorter part covers stream processing itself, including an open question about what counts as real time when batches can also run nearly that fast, and the parts of a simple streaming engine. These are study notes, mostly passages from two books, with loose terms and links at the start."
 linkTitle: "Stream Processing"
 ---
 # Dictionary

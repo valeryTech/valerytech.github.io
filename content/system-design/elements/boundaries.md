@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architecture Style and Service Boundaries"
-description: "Design question hub on whether to build one deployable unit or several, where to draw service boundaries, and how to migrate incrementally with the strangler application and anti-corruption layer."
+description: "Should a system be one deployable unit or several, where should the boundaries go, and how do you move from one arrangement to the other? A monolith suits a small team, an early product or a domain whose boundaries are still unclear; microservices fit when several teams need to release independently or parts have very different scaling or availability needs; a modular monolith sits between them. A boundary is judged by which data must change atomically, how often changes need coordination, coupling and data ownership, and one that forces most requests to call several services is probably in the wrong place. For migration the main patterns are the strangler application and the anti-corruption layer, with Newman's argument for not migrating when the goals do not require it. Every other design question in the building blocks section, such as who owns the data or how services talk to each other, depends on the answer to this one."
 linkTitle: "Boundaries"
 ---
 

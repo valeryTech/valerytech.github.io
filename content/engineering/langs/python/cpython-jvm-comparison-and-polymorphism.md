@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "CPython, the JVM, and Polymorphism"
-description: "Compare CPython and JVM execution, bytecode, memory management, and polymorphism, including Python's method lookup, descriptors, and operator dispatch."
+description: "How CPython and the HotSpot JVM differ in bytecode, memory management and JIT compilation, and how CPython finds the code behind a method call or operator. JVM bytecode has explicit operations for primitive types, while Python bytecode generally works on dynamically typed objects, so the objects' actual types decide what an operation does. Annotations alone enforce nothing and do not change dispatch: static checkers analyze them, Pydantic uses them to validate and convert values, and singledispatch uses them to register implementations that it later selects by runtime type. The last part follows ordinary attribute lookup through descriptors and the method resolution order, then shows that operators such as addition bypass instance lookup and dispatch through type slots in C. A reading order for CPython's source code is included."
 linkTitle: "CPython, JVM, Polymorphism"
 ---
 

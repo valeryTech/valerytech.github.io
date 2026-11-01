@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Defaults and Triggers for Design Choices"
-description: "A prototyping path through the design question hubs: the default option to start with, the signal that it no longer fits, the option to move to, and the technique that tests the move."
+description: "A prototype can start from a simple default for each design question, as long as you know which signal means the default no longer fits. For seven questions, from service boundaries to operating services, this draft gives the default, the triggers, the option each trigger leads to, and a technique that tests the move before you commit to it. The starting design is a modular monolith with one database, synchronous requests from clients and a timeout on every remote call. The advice is to build a walking skeleton from all the defaults, write down which triggers you expect to fire soon, and test those moves first. The defaults are proposed starting points to revise as cases show where they fail, not rules."
 document_status: "draft"
 linkTitle: "Defaults and Triggers"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Science: Artefact Evaluation (Book Chapter Excerpt)"
-description: "A design-science source chapter on selecting artifact evaluation goals, contexts, strategies, and methods, distinguishing artificial efficacy tests from naturalistic effectiveness studies."
+description: "How to evaluate a designed artefact, in the text of the evaluation chapter of An Introduction to Design Science by Johannesson and Perjons (2021). Evaluation can be formative, to improve a design still in progress, or summative, to give a final assessment. A strategy combines two choices: ex ante, before the artefact is used, or ex post; and artificial, as in a laboratory, or naturalistic, with real users and real problems. Ex ante and artificial evaluations are quick and inexpensive but prone to false positives. Naturalistic ones suit the study of effectiveness and side effects, but can be expensive and make it hard to separate the artefact's influence from other factors. There is often no single best strategy, so researchers balance their goals against time, budget and access to users."
 linkTitle: "Design Science Evaluation"
 ---
 

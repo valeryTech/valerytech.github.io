@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Systems Require Behavioral Evidence"
-description: "Learned components limit what implementation inspection can establish. An escalation example links requirements, mechanism assurance, behavioral evidence, and decisions about the scope a product can support."
+description: "Why the quality of an AI system has to be shown by observing its behavior, and can't be established by inspecting its implementation alone. The complete system produces the behavior, but learned components encode much of it implicitly, so engineers generally can't derive it from code, prompts, or component specifications. Calling quality empirical doesn't mean that behavior is arbitrary or can only be tested in production, and implementation reasoning stays necessary. An assurance chain connects the two: a requirement, implementation assurance, behavioral evidence, an assessment of what they support together, and an operational decision. In the example, a support assistant that escalates account compromises passes on overall recall but misses its threshold for indirect reports, so explicit cases are released and the rest go to human review."
 linkTitle: "Behavioral Evidence"
 ---
 

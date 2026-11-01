@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Understanding map and flatMap"
-description: "What map preserves in a structure such as Option, the identity and composition laws behind it, and when the next step needs flatMap instead, with Scala examples."
+description: "What map and flatMap do on Scala's Option, and how to tell which one a step needs. map changes the value inside and keeps the existing Some or None; the functor laws make that precise. The type alone is not enough: a map that always returns None compiles, and only the identity law rules it out. flatMap is map followed by flatten, for a step that may itself produce no result, so the step's own Some or None becomes the outcome. It still cannot turn None back into Some, which needs orElse or getOrElse. Operations that lose information, such as filter and collect, are useful but should not go under the name map. For-comprehensions are rewritten into the same calls."
 weight: "10"
 linkTitle: "map and flatMap"
 ---

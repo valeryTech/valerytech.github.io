@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Monads in Haskell and Scala"
-description: "Monads as a way to glue functions into sequential computations, map, flatMap and for expressions in Scala, and the Option, Writer, State, Reader and IO monads, including what IO does and doesn't make pure."
+description: "Why monads exist, and how Option, Writer, State, Reader and IO work as monads in Haskell and Scala. Functions that return their result in a context, because they can fail, log or perform I/O, do not compose directly. Bind, called flatMap in Scala, is the glue between them, and three laws govern it. Monads are called sequential because each step can depend on the previous result, not because steps follow one another in time. The instances have limits: Option(...) does not catch exceptions, Writer is a poor fit for application logging, and Reader's monad adds no power over its applicative. The IO part corrects several quoted explanations. IO does not make I/O pure; it makes the code that builds I/O pure, because an IO value is a description that is performed only when run. Lazy I/O is convenient for small scripts and widely discouraged elsewhere."
 weight: "50"
 linkTitle: "Monads"
 ---

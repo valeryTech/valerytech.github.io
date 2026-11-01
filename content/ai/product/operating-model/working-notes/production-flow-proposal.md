@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Production Flow Proposal"
-description: "Progress in AI delivery is clearer when it names supported situations and behavior thresholds. Product bets become production commitments and slices that cycle through implementation, evaluation, release, and observation."
+description: "A proposal to describe the delivery of an AI product by the behavior a team has committed to, not by the feature it is implementing. A product bet and discovery evidence lead to a production commitment, which states what people may rely on in real use and what the team accepts responsibility for. The commitment leads to a production slice, which is a functional scope at a required quality. That slice is then implemented, evaluated, released, observed and improved. Instead of calling a feature 70% complete, a status report says which behavior is already sufficient and what is still below the release threshold. Delivery then means making a selected behavior safe and dependable enough to operate, and continuing to maintain it. A short working note."
 linkTitle: "Production Flow Proposal"
 ---
 ## 8. The delivery object

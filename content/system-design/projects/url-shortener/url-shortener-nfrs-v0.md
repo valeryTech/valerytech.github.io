@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener: Consistency and NFR Draft"
-description: "An extended URL-shortener draft exploring user workloads, replication, propagation delay, transactional outbox, PACELC, read scaling, latency tiers, and availability."
+description: "Draft reasoning on why a URL shortener's redirects and link creation need different consistency, latency and availability. Consumers, who click links, drive the read traffic; creators need a durable, unique link and tolerate a slower response. That asymmetry is the case for separate read and write services. A new link is written with strong consistency, then propagated asynchronously to replicas and caches, so another region may briefly answer 404. The draft works through what can go wrong (replication lag, lost cache invalidations, links lost in a failover), uses a transactional outbox so that a committed link is never left unpublished, and applies PACELC to each path: redirects favor availability and latency, creation favors consistency. It ends with provisional read-path targets: a peak-load estimate, a 100 ms latency goal that may relax during surges, and 99.9% availability, with 99.99% considered for time-critical campaigns."
 linkTitle: "Consistency and NFR Draft"
 ---
 

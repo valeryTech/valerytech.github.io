@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Intent Environments and Domain Boundaries"
-description: "An LLM architecture proposal separates authoritative domain data, semantics, capabilities, and policy from task-specific interfaces, placing probabilistic intent compilation over checked execution rather than dissolving application boundaries."
+description: "Architecture proposal in which an application stays a boundary for data, security and business rules but matters less as the place where people interact. It separates a domain service, which keeps authoritative data, semantics, typed capabilities and policy, from an intent environment, where a request becomes a plan and a task-specific interface. An LLM acts as intent compiler, while a conventional runtime authorizes, validates and executes, because agents are still too unreliable to own arbitrary workflows. The proposal lists eight layers and finds a precedent in Semantic Web Services, held back partly by the cost of precise ontologies. Its forecast for 10 to 20 years is most confident that fixed interfaces lose some importance and least confident that autonomous agents simply replace applications. All of it, forecast included, is one saved LLM reply."
 linkTitle: "Intent Environments"
 ---
 
@@ -14,7 +14,7 @@ The source contains one LLM reply without the preceding user prompt. First-perso
 
 The related passages now concern [domain semantics and operation contracts]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}), [intent compilation]({{< ref "ai/design-research/03-language-and-compiler/10-program-authoring-and-typed-planning" >}}#intent-compilation-and-bounded-program-synthesis), and [concrete operation authorization]({{< ref "ai/design-research/05-runtime-and-execution/05-trusted-effect-boundaries" >}}#authorization-of-concrete-operations). The interface passages extend [stable controls]({{< ref "ai/design-research/interactive-systems/02-stable-interface-components" >}}#task-specific-views-and-trusted-controls), [temporary-workflow economics]({{< ref "ai/design-research/interactive-systems/08-generated-workspaces-and-application-composition" >}}#economics-of-small-and-temporary-workflows), and [editable interpretation]({{< ref "ai/design-research/interactive-systems/07-language-intent-and-hybrid-interaction" >}}#editable-interpretation-of-ambiguous-requests).
 
-The source overview (archived source 020) links every part, and the [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original order. The cited research, protocol descriptions, security claims, and economic predictions were not independently checked during the split.
+The source overview (archived source 020) links every part, and the stage 8 audit records the original order. The cited research, protocol descriptions, security claims, and economic predictions were not independently checked during the split.
 
 <a id="retained-architecture-reply"></a>
 

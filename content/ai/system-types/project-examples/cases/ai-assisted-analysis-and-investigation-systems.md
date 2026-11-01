@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI-Assisted Analysis and Investigation Systems"
-description: "Predefined assessment can produce findings that redirect an investigation; audit examples show why workpapers need links among observations, calculations, hypotheses, evidence gaps, and expert judgments."
+description: "How should we frame AI products that help people understand complex information and weigh evidence, when a report is only one possible result? Using an audit example, this project case compares three provisional patterns: reporting and synthesis, analytical assessment, and investigation. The last two overlap, and the difference worth examining is how much of the procedure is known beforehand, since in an investigation the questions themselves can evolve. Predefined analysis, investigation and synthesis can still belong to one continuous process. Even with read-only access, such a system can cause problems through wrong conclusions, omitted findings or attention shadowing, where highlighted findings lead the user to overlook what the system missed. Whether assessment and investigation are different products or modes of one is left open."
 linkTitle: "Analysis and Investigation"
 ---
 ## Operating modes

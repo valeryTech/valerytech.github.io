@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.10 Interactive Investigation Position Paper"
-description: "A position-paper proposal connecting interactive retrieval, sensemaking, mixed initiative, and provenance to editable investigation state and hypotheses about diagnosis and correction."
+description: "An outline for a position paper arguing that RAG inherited the wrong interaction: a query and an answer, with the evolving investigation hidden. The LLM that drafted it proposes a synthesis, not a new theory, of decades of work on interactive information retrieval, HCI, sensemaking, mixed initiative, end-user programming and provenance. Seven principles follow, among them externalizing the evolving problem state, making operations incremental, inspectable and reversible, and separating shared state from its views. Five hypotheses make them testable, for example that local correction lowers the cost of recovering from a wrong AI interpretation. The closing argument is that automation makes these principles more important, because more consequential computation is now hidden behind a conversational interface. The paper's two worked examples, a retrieval plan the user can inspect and a query interpretation the user can edit, are in a separate note on retrieval (4.5)."
 weight: "100"
 linkTitle: "6.10 Position Paper"
 ---

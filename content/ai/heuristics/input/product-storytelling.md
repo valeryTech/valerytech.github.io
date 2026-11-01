@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Airbnb Used Storyboards to Shape Its Product (Clipping)"
-description: "Saved Fast Company article on how Airbnb drew storyboards of the guest's and host's experience to decide what to build next, including its mobile product."
+description: "How Airbnb borrowed storyboarding from Disney's Snow White to understand its customers' experience, in a saved Fast Company article by Sarah Kessler. While planning the company's next big move, the team listed the emotional moments of a stay and had a Pixar animator draw three stories: the host's, the guest's and the hiring process. CEO Brian Chesky says realistic drawing forces decisions about who the people are and how they feel. The stories showed the team that most of the experience happens offline and that mobile links the online and offline parts, which led to the company's focus on mobile."
 linkTitle: "Airbnb Storyboards (Clipping)"
 ---
 # How Snow White Helped Airbnb's Mobile Mission

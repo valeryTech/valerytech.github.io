@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architecture and Distributed-Systems Reading Notes"
-description: "Architecture and distributed-systems reading excerpts on trade-offs, coupling, modularity, risk, failure detection, clocks, leader election, data models, and microservices."
+description: "Excerpts on software architecture and distributed systems, mostly from books, with brief personal annotations and grouped by source. The passages from Software Architecture: The Hard Parts and Fundamentals of Software Architecture deal with static and dynamic coupling, keeping the list of architectural characteristics as short as possible, and finding the least worst set of trade-offs. Those from Understanding Distributed Systems cover failure detection, logical and vector clocks, leader election and flow control. Those from Designing Data-Intensive Applications concern data models as layers that hide complexity, and shared-nothing architectures. Shorter parts hold Hohpe's remarks on what an architect does and passages on independently deployable microservices that own their state. For an organized synthesis in place of excerpts, the page points to three other notes, on design principles, scalability and system design building blocks."
 linkTitle: "Reading Notes"
 ---
 

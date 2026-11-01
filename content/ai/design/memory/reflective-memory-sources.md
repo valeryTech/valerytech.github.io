@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reflective Agent Memory: Sources and Historical Background"
-description: "A preliminary reading guide for reflective agent memory, linking CoALA, Generative Agents, complementary learning systems, and Soar while distinguishing historical memory concepts from consciousness claims."
+description: "Reflection and consolidation in agent memory are introduced through a short reading list and a history of why cognitive architectures have memory. The proposed reading order goes from CoALA through Generative Agents and Complementary Learning Systems to Soar, with a line or two on what each source contributes. The history runs from Newell and Simon's information processing and psychology's memory stores, through ACT-R and Soar, to consolidation and continual learning. It makes two points: memory is central to cognition and agency but not necessarily a defining property of consciousness, and calling a vector database long-term memory is a loose analogy, because human memory also consolidates, forgets and revises. The note is much shorter than the research synthesis in the same section."
 linkTitle: "Sources and History"
 ---
 

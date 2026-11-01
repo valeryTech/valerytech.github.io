@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Archive"
-description: "An index of original notes preserved during refactoring, linking historical drafts and reading collections to their organized working versions."
+description: "Original versions of the system design notes, preserved when the collection was rewritten in the March 2026 refactor. They keep their original wording, incomplete ideas and provisional technical claims, so for the organized treatment of a topic go to the working note that replaced each one. A table pairs the main originals with their working notes: the preparation plan, architecture principles, scalability excerpts, interview phrases, mock-interview observations and URL-shortener design variants. Six more are listed below it, on problem solving, API gateways, messaging, URL-shortener quality requirements, learning resources and a practice rubric. The building-block collection is the exception, because its original text is no longer in the archive. The page in its place says which current note covers each topic the collection held, each building block in Educative's course and each fundamental concept in interviewing.io's guide."
 document_status: "archived"
 linkTitle: "Archive"
 ---

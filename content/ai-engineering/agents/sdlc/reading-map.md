@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "SDLC Workflows: Reading Map"
-description: "Links to vault notes on engineering workflows, grouped by topic: the lifecycle, discovery, work with assistants, review, decisions, investigation, evidence, reflection, bottom-up learning, and the agent environment."
+description: "Annotated links to notes across this vault that relate to engineering workflows, with a line on what each note covers. They are grouped by topic: the engineering lifecycle, discovery and prototyping, work with software assistants, review and verification, design decisions, investigation and debugging, evidence, reflection, learning from cases, the agent environment, and agent customization. Discovery has the longest list and names where to start. One table sorts agent skills from several collections by the kind of work they support, from framing a problem through design and implementation to release and upkeep, and warns that some skills edit files, commit or publish tracker items. The last group lists the working notes on engineering work with assistants that this map belongs to."
 linkTitle: "Reading Map"
 ---
 
@@ -11,7 +11,7 @@ This map collects notes related to [Engineering Workflows]({{< ref "ai-engineeri
 ## Engineering lifecycle
 
 
-- [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}): the decision, the evidence needed, and the obligations involved decide whether work is discovery, delivery, or both.
+- [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}): the decision, the evidence needed, and the obligations involved decide whether work is discovery, delivery, or both.
 - [Principles and Decision Logic for AI Product Work]({{< ref "ai/product/operating-model/operating-model" >}}): eight principles that connect the condition to improve, alternatives, assumptions, and production responsibilities to the next commitment.
 - [Production Commitment]({{< ref "ai/product/operating-model/production-commitment" >}}): a production promise includes limits and failure behavior; a commitment record makes accepted uncertainty explicit.
 - [Solution Utility Ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}): steps from valid output to job completion, improvement over alternatives, and the intended change.

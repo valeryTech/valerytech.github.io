@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Programming Languages: Research Conversation"
-description: "A source conversation about expressive languages, inspectable specifications, and enforceable properties in systems with people, software, and LLMs."
+description: "Will building with LLMs bring a boom in rich programming languages, which unlike model weights can be inspected and can enforce required properties? In this exported ChatGPT conversation, the answer finds papers and essays close to the idea, by Odersky and colleagues, Kleppmann, Minsky and others, but calls the boom itself a prediction. It separates verifying software that LLMs write from controlling systems that contain running LLMs, and lists eight language mechanisms with an example of each. The user's own example, an agent that must not delete something, is worked through: either the agent holds no authority that can cause deletion by any route, or trusted software checks an approval tied to the exact request. Such a guarantee does not require understanding the model, but the specification behind it can itself be wrong."
 linkTitle: "Research Conversation"
 ---
 

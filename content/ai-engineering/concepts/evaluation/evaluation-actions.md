@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Actions and Their Results"
-description: "What observing, measuring, exploring, judging, testing, estimating, comparing, monitoring, diagnosing, validating, and auditing each establish about an AI system's behavior, what each needs, and what each produces."
+description: "What each verb of AI evaluation, such as observe, measure, judge, test, estimate, diagnose or audit, can establish about a system's behavior. Each action is defined by what it needs and what it produces, and a result of one kind can't stand in for another: a pass rate on chosen test cases says nothing about how often the system fails in use. A measured value becomes a judgment only when a stated basis supplies a pass mark. What a result needs also depends on how much behavior it covers: one execution can give a verdict, one case needs repeated runs, and a population of use, such as a month of traffic, needs a sample selected to represent it. Validating and auditing are about the evaluation itself: its evaluators and its claims. All these actions leave behavior as it was, while guardrails and release gates change what the system does, so they are part of the system being evaluated."
 linkTitle: "Evaluation Actions"
 ---
 
@@ -38,7 +38,7 @@ Every result is about some unit of behavior, and each wider unit needs something
 - **One case** needs repeats. Its repeats are summarized as all pass, all fail, or mixed, and the difference between repeats with nothing changed is the **spread**.
 - **A set of cases** gives a measurement, which holds for the situations the set represents. A challenge set, a regression set, and a set of typical inputs support different statements.
 - **A population of use** needs an **estimate**: a value, such as how often a failure occurs in a month of traffic, inferred from a sample. It holds only when the sample was selected to represent the population, and its uncertainty should be reported as an error bar ([Miller 2024](#miller-2024)). Correcting an LLM judge's pass rate for the judge's known errors is also an estimate, described in [Evaluator alignment]({{< ref "ai-engineering/concepts/evaluation/evaluator-alignment" >}}).
-- **A property of the system.** A [capability claim]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}#a-score-is-not-the-claim) concerns how a system would behave across a specified range of situations. A score on the tested cases provides evidence for that claim.
+- **A property of the system.** A [capability claim]({{< ref "ai/props/what-is-a-capability-claim" >}}#a-score-is-not-the-claim) concerns how a system would behave across a specified range of situations. A score on the tested cases provides evidence for that claim.
 
 ## Changes in behavior
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Language and Interaction"
-description: "Ambiguity, missing information, contextual references, and corrections pose different engineering questions. Concrete examples connect target binding, clarification cost, state updates, and preservation of meaning."
+description: "Questions for investigating an AI product failure that concerns what the customer meant, which object they referred to, or how a later turn changed the task. Nine situations, each with an example request, separate cases such as ambiguity, a vague boundary, missing information and a reference that depends on context, because each leaves something different to resolve. A correct acknowledgement of a correction does not show that later tools received the update. Clarification has a cost: it is worth asking for information that changes the result and can't be recovered reliably from context. Summaries and extractions should preserve the conditions that affect the decision, such as negation, exceptions and dates."
 linkTitle: "Language and Interaction"
 ---
 

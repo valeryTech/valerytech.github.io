@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Four Layers of Engineering Standards"
-description: "A four-layer sketch connecting engineering standards, repository and pipeline enforcement, service readiness, and delivery measurements."
+description: "An engineering standards system can have four layers, from what engineers must do to how effectiveness is measured. The two in between are how repositories and pipelines enforce it, and what a service must satisfy before production. The note is a short draft sketch that names the layers without developing them. It ties the fourth to delivery measures such as deployment frequency, and the third to the contract between an application and the platform that runs it, which the Twelve-Factor App first defined."
 document_status: "draft"
 linkTitle: "Standards Layers"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Designing LLM Guardrails: Research Conversation"
-description: "A conversation exploring guardrails against overreliance on fluent AI text, including explicit interaction modes, independent checks, and links to a research report."
+description: "How to separate the generation of fluent LLM text from the decision to rely on it: an edited research conversation about guardrails against overreliance. The first reply proposes modes inspired by Vim (Think, Generate, Check, Pause). Text appears only on request, and the claim a decision depends on is then marked supported, rejected or unresolved; the model cannot certify its own answer. Later turns widen the problem. In interviews and meetings a person may read generated replies instead of listening, so a human-first mode shows no suggestions while someone else is speaking. When private chats replace forums, independent criticism can be lost, so an important conversation should have a planned check outside the chat. The modes still need testing. Clinical case reports describe chatbots that appear to reinforce delusional beliefs, and the conversation does not claim that the modes prevent this. The full research report is linked."
 linkTitle: "Designing LLM Guardrails"
 ---
 

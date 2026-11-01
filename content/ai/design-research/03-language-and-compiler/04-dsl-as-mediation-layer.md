@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.4 DSL as a Mediation Layer"
-description: "Proposes whole-program DSL mediation through a deterministic runner and registered adapters, treating sandboxing separately and assigning transactions, retries, and staged commitment to execution infrastructure."
+description: "Where a DSL sits between an AI agent and the business systems it changes, compared with direct access and with individual tool calls. Tools protect each operation, but the model still controls the order, so calls that are valid one by one can form an invalid sequence. With a DSL the model produces an inert program that can be inspected as a whole, and a deterministic runner, deliberately not another agent, executes it through registered adapters. Sandboxing is a separate axis: a sandboxed agent with network access and credentials can still make a damaging call, so the proposal combines both. Transactions belong to the adapters and the runner, and irreversible operations get visible commit points. LangChain's agents, sandboxes and interpreters serve as the comparison. The analysis is an edited LLM reply to the author's opening questions."
 weight: "40"
 linkTitle: "3.4 DSL as Mediation Layer"
 ---

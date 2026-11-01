@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Failure Understanding and Error Analysis"
-description: "Turn raw traces into engineering and product knowledge through the failure ladder, from observations and incidents to codes, categories, taxonomies and failure models, keeping operational checks and causal diagnosis apart."
+description: "Learning how an AI product fails takes three separate paths: understanding recurring patterns, checking chosen ones repeatedly, and diagnosing causes. How far to go depends on the situation: an obvious prompt omission is fixed at once, an unfamiliar workflow calls for reading varied traces, and a failure becomes a repeated check only when the measurement will drive a decision. Scores for single replies miss failures of goal, policy or state, as when Honeycomb's query assistant wrote valid queries that answered a different question. Patterns come from people comparing concrete incidents, moving from codes to categories to a failure model. The first visible mistake in a trace locates a symptom; a root cause has to be established by an intervention or by inspecting the implementation. Part of the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Failure Understanding"
 ---
 
@@ -30,7 +30,7 @@ failure incident or recurring pattern
 ```
 
 
-Not every bug should climb every rung. Match how far you go to your current [discovery or delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) purpose:
+Not every bug should climb every rung. Match how far you go to your current [discovery or delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) purpose:
 
 | Situation | How far to climb | What not to waste time on |
 | --- | --- | --- |

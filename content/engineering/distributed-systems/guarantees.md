@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Consistency Guarantees"
-description: "What a replicated system can promise about the values clients read: consistency models and their latency cost, session guarantees, transaction isolation levels, what CAP proves, PACELC, delay sensitivity, and choosing consistency per operation."
+description: "What a replicated system can promise about the values clients read and write, and how much waiting on the network each promise costs. Models run from linearizable through sequential and causal to eventual, and causal is the strongest that never has to wait. Isolation levels are a separate axis, because they constrain transactions over several objects. Session guarantees such as read-your-writes bind only what one client sees and are often enough. What CAP proves is narrow: it concerns linearizability, and only while a network partition lasts. Kleppmann concludes that CAP should no longer justify design decisions and asks instead whether an operation's latency depends on network delay. Abadi's PACELC adds that replication trades consistency against latency even without a partition. The advice is to choose a consistency model for each operation, and to synchronize only those pairs of operations that could break an invariant if they ran concurrently, with neither seeing the other."
 document_status: "draft"
 linkTitle: "Guarantees"
 ---

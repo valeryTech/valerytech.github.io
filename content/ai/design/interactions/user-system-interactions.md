@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Disciplines for Modeling User-System Interactions"
-description: "Maps the disciplines and artifacts needed to model interactions beyond intent labels, from journeys and service blueprints to workflow contracts, human control, policy, and evaluation."
+description: "Modeling the interaction between a user and an AI product takes more than intent labels, and eleven disciplines each offer tools for part of it. They run from human-centered design, service design and conversation design to requirements engineering, evaluation and governance, each with a table of its tools. The position is that intent is one useful lens and belongs mostly in routing and workflow control: it says what the user seems to want, while delivery also depends on goals, context, state, constraints, risk and success criteria. A request to cancel a booking shows the gap, because it leaves open which booking, whether the user is authorized and whether to ask for confirmation. A closing map gives nine layers, from user goal to evaluation, with the main question and typical discipline of each."
 linkTitle: "Modeling Disciplines"
 ---
 

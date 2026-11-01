@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "DynamoDB Study Notes"
-description: "Study access-pattern-driven DynamoDB modeling, single-table design, consistency, global tables, limits, APIs, and change streams."
+description: "A DynamoDB table is designed around the queries an application will make, unlike a relational schema, which is designed for flexible querying. Queries outside the planned patterns can be slow and expensive, so modeling starts with the entities and a written list of access patterns, then sets the primary key, then serves the remaining patterns through secondary indexes and streams. Items that share a partition key are kept together, and hashing that key to place them is what lets a table scale. Reads are eventually consistent by default; strongly consistent reads cost twice as much and are not available on global secondary indexes or streams. These study notes combine passages from the AWS documentation with short remarks, a list of size and throughput limits, and many links. Single-table design, the API and DynamoDB Streams are barely started."
 linkTitle: "DynamoDB"
 ---
 # Differences between relational data design and NoSQL

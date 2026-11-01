@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Formal Verification for LLM, Human, and Software Systems"
-description: "A referenced review of formal verification for systems with LLMs, people, software, and data, focusing on verified control boundaries, proof assistants, and adoption."
+description: "Where formal verification is most useful in a system built around an LLM: in the control structure that surrounds the model, not in the model itself. The report treats the LLM as an untrusted generator of proposals and has deterministic, checkable components authorize and commit them. It compares seven proof assistants, says which model checkers, solvers and runtime monitors suit which layer, and keeps three kinds of guarantee apart: deductive, bounded or abstract, and statistical. Its cases run from seL4, CompCert and AWS Cedar to recent research on LLM agents such as AgentSpec. The main limit it names is the specification: a proof shows that a theorem follows from the formal model, not that the formal model says what stakeholders meant. A proposed adoption roadmap leads from a threat model to continuous assurance, and the suggested first pilot is a verified gateway for agent actions that no external side effect can bypass."
 linkTitle: "Verification Report"
 ---
 ## Executive summary

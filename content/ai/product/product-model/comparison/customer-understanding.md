@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Customer Understanding: Torres and Cagan"
-description: "A source-linked comparison contrasts Torres’s story-interview, snapshot, and opportunity pipeline with SVPG’s broader customer, behavioral, market, and solution evidence, emphasizing context and switching behavior."
+description: "Teresa Torres and Marty Cagan's SVPG both want evidence of what customers actually do, but they collect different things and organize them differently. Torres gives the more explicit pipeline: weekly interviews about specific recent events, held by the whole product trio, become one-page snapshots and then a structured opportunity space of needs, pain points and desires. SVPG combines interviews, observation in context, prototype and value tests, analytics and market evidence, with no single standard artifact, to build product judgment and reduce product risk. Both trust actual behavior over stated preference, and neither treats a feature request as an instruction. This is a comparison on one topic, with each author's principles listed and a side-by-side table at the end."
 linkTitle: "Customer Understanding"
 ---
 

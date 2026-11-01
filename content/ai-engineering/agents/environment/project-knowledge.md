@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Project Knowledge in the Agent Development Environment"
-description: "What agents need to know about a project and where it's kept: three dimensions of project knowledge, an example layout of repository docs, shared agent docs, task directories, and local files, and how AGENTS.md points to each."
+description: "Which knowledge about a project coding agents need, where a team can keep it, and how agents learn that it is there. It includes product vision, domain concepts, architecture, decisions and conventions, and also the state of a single task. An example layout, based on a repository template and several existing projects, keeps canonical docs apart from work in progress. It keeps conventions shared across projects in a separate repository, which each project reaches through a symlink. It also proposes a directory outside the project's repository for each task, linked in the same way, with the ticket, the plan and working notes; a decision that outlasts the task moves to the project's docs. A directory linked like this helps only when the agent knows it is there. Links break when directories move, and search tools may skip them, so AGENTS.md names each source and says when to read it and how to search it."
 linkTitle: "Project Knowledge"
 ---
 

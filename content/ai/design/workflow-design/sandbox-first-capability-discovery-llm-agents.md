@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Sandbox-First Capability Discovery for LLM Agents"
-description: "Agent capability depends on the environment as well as the model. A minimal sandbox, general tools, repeated trials, and component ablations test which added workflow structures improve results."
+description: "To find out what an LLM agent can do, start it in a safe, general sandbox with a few basic tools, before designing a workflow around it. The proposal is open about method and strict about consequences: the agent chooses how to solve representative tasks, while the sandbox limits what it can reach, damage or spend. Results belong to a configuration of model, environment, tools, instructions and budget, so one failed run does not establish inability and one success does not establish reliability. Planners, reviewers, memory or extra agents are kept only when repeated trials and ablations show that they help, a sequence called progressive formalisation. The closest research support is Cheng et al. 2026 on minimal computer environments; the sources reviewed do not establish a methodology under this name. Six experiments with decision rules are proposed to test it, followed by a prioritised bibliography."
 linkTitle: "Sandbox-First Discovery"
 ---
 ## Executive summary
@@ -355,7 +355,7 @@ The following experiments would test the proposed method directly.
 
 The third and sixth experiments test two central assumptions of the method: whether general primitives already support work that might otherwise require a custom implementation, and whether a recurring need is stable enough to justify a shared component.
 
-The capability record above specifies the system, task class and expected reliability. To measure a [response profile]({{< ref "ai/capabilities/05-measuring-dispositions" >}}#how-to-read-the-notation), vary one property of the task class and record how reliability changes. [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) relates this measurement to the sandbox experiments.
+The capability record above specifies the system, task class and expected reliability. To measure a [response profile]({{< ref "ai/props/measuring-dispositions" >}}#how-to-read-the-notation), vary one property of the task class and record how reliability changes. [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) relates this measurement to the sandbox experiments.
 
 ### Prioritised bibliography
 

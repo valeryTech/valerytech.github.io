@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design: Parsing and Evidence"
-description: "Turning untrusted input into types that carry what was checked: parse, don't validate, how strong a parsed type's evidence is, and the trust boundaries where data enters and leaves."
+description: "How a value earns a stronger type: it is parsed once at a boundary, into a type whose construction is the evidence that it was checked. Start with Parse, Don't Validate, which gives Alexis King's argument and the places where it gets harder. The other two notes build on it. One asks how much the resulting type guarantees, which depends on how the type is built. The other looks at the boundary in a larger system, with its DTOs, database rows and messages, and at formats that change while old data stays as it was written."
 weight: "20"
 linkTitle: "Parsing and Evidence"
 ---

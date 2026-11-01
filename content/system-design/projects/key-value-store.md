@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Key-Value Store System Design"
-description: "Key-value-store notes: write-through, write-around, and write-back cache policies, and a Dynamo-style design with consistent hashing, quorums, hinted handoff, anti-entropy, gossip, and version vectors."
+description: "A distributed key-value store that favors availability, designed after Amazon's Dynamo paper, with what each mechanism costs. Consistent hashing spreads the keys, read and write quorums make consistency tunable, hinted handoff covers temporary failures, Merkle trees repair drift between replicas, and version vectors detect concurrent writes. Quorums that overlap are still not linearizable under concurrent writes. In an interview, state that the design chooses availability during a partition, set the quorum values per workload, and ask whether the application can merge conflicting versions, which decides whether version vectors are worth their cost. A shorter part compares write-through, write-around and write-back caching; which workloads favor each policy is left as an open question."
 linkTitle: "Key-Value Store"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Roles in Discovery"
-description: "An exploration brief gives an LLM purpose, discretion, and a definition of useful progress, while a separate note carries the current situation. Making an example concrete need not settle the product direction."
+description: "How to brief an LLM as a collaborator in early design exploration, when the problem, the useful concepts and the possible solutions may all still change. A short standing brief states its purpose, main contribution, discretion and what counts as progress, such as noticing something, finding a question or reconsidering the frame. A separate, replaceable note holds the current state: the situation, the working idea and its reasons, and what is still open. The LLM should freely make the choices needed to construct an example without treating them as the direction, and keep clear whether what it brings in is general knowledge, a proposed interpretation or something observed in this situation. Sample wording is given for each part, as orientation and not as a procedure."
 linkTitle: "LLM Roles"
 ---
 

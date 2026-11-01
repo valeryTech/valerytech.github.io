@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Failure Modes"
-description: "Workflow failures that response-level metrics miss, examples found by error analysis, and how to build a focused evaluator for each."
+description: "Examples of AI product failures that checks on the final response can miss, and of evaluators and evaluation designs that go wrong themselves. A response can be locally correct and operationally wrong: polite and fluent while it abandons a recoverable conversation or omits a required human handoff. The 35 numbered examples come mostly from published work by Husain, Shankar and Saha, such as a leasing assistant that failed 66% of relative-date requests and a valid query that measured maximum duration instead of finding the slowest trace. Nine steps lead from trace review to a narrow, binary evaluator for each failure mode, aligned with expert labels. A generic LLM judge is then compared with narrow evaluators, using a clinical AI assistant as the example."
 linkTitle: "Evaluation Failure Modes"
 ---
 ## Failures missed by standard metrics

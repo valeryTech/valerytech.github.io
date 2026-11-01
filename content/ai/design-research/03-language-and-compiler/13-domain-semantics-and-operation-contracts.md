@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.13 Domain Semantics and Operation Contracts"
-description: "Argues that API schemas need business definitions and discoverable operation contracts, using account meaning and refunds to connect inputs, preconditions, effects, authority, and retry requirements."
+description: "An API's input types do not tell an agent what the business means by an active account or by revenue, or what an operation will change. A saved LLM reply proposes supplying both. A domain description defines the entities, relations, terms and constraints. An operation contract, illustrated by a payment refund, states what the operation accomplishes, its preconditions and effects, the authority it requires, and whether it can be retried or reversed. Natural language carries the fuzzy meaning, and formal fields carry the properties where correctness matters. The reply's hypothesis is that good schemas become more valuable as models get better at using them. It points to Google's Schema-Guided Dialogue work, OWL-S and the Model Context Protocol; its research and protocol claims are unverified. It calls a described operation a capability, which must be distinguished from authority to invoke it."
 weight: "130"
 linkTitle: "3.13 Operation Contracts"
 ---
@@ -15,7 +15,7 @@ The passage comes from the language-interface architecture reply (archived sourc
 
 The existing [semantic-kernel discussion]({{< ref "ai/design-research/03-language-and-compiler/07-semantic-kernel" >}}) develops typed domain operations, checks, and the boundary between a kernel and execution. The new passage provides a general discussion beyond that note's audit-analytics example. The existing kernel arguments are retained with editorial wording.
 
-Read the [sibling comments]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts-comments" >}}) for business definitions, operation descriptions, and enforcement. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the passage's original range. The cited research and protocol claims remain unverified statements from the saved reply.
+Read the [sibling comments]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts-comments" >}}) for business definitions, operation descriptions, and enforcement. The stage 8 audit records the passage's original range. The cited research and protocol claims remain unverified statements from the saved reply.
 
 ## Retained domain and operation discussion
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Workflow Example: Frame a Problem"
-description: "A concrete workflow for framing a problem with a coding assistant, turning a rough request, idea, or report into a short brief that design or implementation can act on without guessing intent."
+description: "A six-step workflow for turning a rough request, idea or report into a short brief that design or implementation can use without guessing intent. No test suite can prove a brief right, so the main risk is that an agent guesses product intent or turns a suggested solution into a fixed requirement. The agent first records what the system does today, then drafts the brief and lists only the open choices whose answers would change the next decision. An engineer checks its claims against the code, and the owner decides the scope and whether the next step is a prototype, a supported feature, a bug fix or no action. This is a worked example of a workflow format with six parts: scope and starting input, the six steps, decision points, checks, backtracks to an earlier step, and placement. Placement says where each element of the workflow lives: in written practice, in a skill or command, or in an enforced gate. The workflow is a draft to test on actual tasks."
 linkTitle: "Workflow: Frame a Problem"
 ---
 

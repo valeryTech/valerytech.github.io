@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Discovery Vocabulary"
-description: "Design knowledge, inquiry artifacts, and the eventual product are different outcomes. A vocabulary and taxonomy clarify how sketches, frames, prototypes, observations, rationale, and decisions contribute to each."
+description: "Names for what design exploration produces: a table of thirteen kinds of artifact, each with its purpose and an example from work on a knowledge system. They range from sketches, probes and frames to observation records, design rationale, decisions and the working system. Three things that can all be called building are kept apart: design knowledge, meaning better frames, questions, distinctions and justified commitments; inquiry artifacts, which help produce that knowledge; and the product, which comes out of commitments that survived inquiry. A prototype is therefore one class of inquiry artifact, useful when making an idea concrete lets you experience or compare it, and not a name for the whole work."
 linkTitle: "Vocabulary"
 ---
 

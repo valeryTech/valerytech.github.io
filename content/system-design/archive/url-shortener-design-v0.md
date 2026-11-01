@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener Design Alternatives Before the Refactor"
-description: "Archived URL-shortener design alternatives covering API contracts, redirect semantics, read-first and write-first walkthroughs, storage, code generation, and open questions."
+description: "A URL shortener worked through twice from the same requirements, first starting with the read path and then with the write path. The API is a GET on the short code that returns a 302 redirect, with 404 for an unknown code and 410 for an expired one, and a POST that creates a link with an optional alias and expiration date. The draft defaults to 302 because a permanent 301 may stay cached in browsers. The read-first version forgets expired links, so its reflection suggests starting with the write path next time. The write-first version handles them and leaves URL validation to a library. For short codes, it specifies only that the component generating them must return a unique code, and postpones the choice of algorithm. Whether a base62-encoded auto-increment ID is enough, and when to move to a Redis counter, stays unresolved. The later URL Shortener: Working Design settles on one set of error codes and presents both orders as ways to explain the same design."
 document_status: "archived"
 linkTitle: "URL Shortener Alternatives"
 ---
@@ -289,11 +289,7 @@ how we come up to them?
 
 Deep Dives for URL-shortener
 
-Hi Evan, Our DB writes are not very high write throughput, even if we assume some peak it won't cross 1K QPS. Why not use simple auto increment id and take base62 encoding on it? One potential problem with this approach is our counter metrics are exposed outside but it's not a big deal though. You will have less moving parts in the system. What am I missing?
-
--> I think the problem here is that when the RDB is sharded, it is impossible to keep a global counter -- each RDB shard has its own auto increment, if one is down, the new instance wont be able to know which new id to start from.
-
--> Yes, this setup seems quite fine to me too.
+Open question: write throughput is low here; even at peak it won't pass 1K QPS. Why not use a simple auto-increment ID and Base62-encode it? The system would have fewer moving parts. One cost is that the counter is visible from outside. A second is sharding: each shard of a relational database has its own auto-increment, so there is no global counter, and a replacement instance won't know which ID to start from.
 
 **At which point should we pass from auto-incremented ID to a Redis counter** (..?) -- this would be nice to have this idea discussed above as it's the simplest of all.
 

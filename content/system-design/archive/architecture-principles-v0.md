@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architecture Principles Before the Refactor"
-description: "Archived principles and references covering architectural context, modularity, feedback loops, microservices, design practices, and modeling approaches."
+description: "Five principles for thinking about architecture: feedback loops, modularity, interactions, contextual design, and design across time. System design is taken to be contextual: it is about boundaries and trade-offs, and it reshapes what is outside a system just as it shapes what is inside. Short entries follow on microservices, frameworks such as C4 and Zachman, and heuristics such as whole-team whiteboard sessions, leading questions and flash cards, with links to architecture writers. Most entries are a line or a link. This is the original list; the working note on design principles reduces it to four principles and explains each one."
 document_status: "archived"
 linkTitle: "Architecture Principles"
 ---

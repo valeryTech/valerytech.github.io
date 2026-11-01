@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.7 Comments on Collaboration Patterns Synthesis"
-description: "Questions evidence behind the proposed modes, transitions, and mechanics taxonomy, noting that diverse studies and product examples do not establish common definitions or effective oversight."
+description: "How far to rely on an LLM-written report that classifies the ways people and AI divide work and judgment: commentary by Codex. The report proposes six modes, which describe how information, work and judgment are distributed; transitions such as handoff, which move responsibility; and mechanics, such as shared understanding and review, which every mode needs. The commentary reads this classification as a proposal and leaves open whether it should govern a later design. The report records no reproducible search. Its sources range from decision-support studies and teamwork accounts to interface guidelines and product examples, so similar terms do not establish identical definitions or a common empirical basis. Product examples illustrate the categories without showing that the described controls give effective oversight, and figures such as the share of permission prompts that users of a coding agent approved remain the report's claims until the original studies are checked."
 weight: "71"
 linkTitle: "2.7 Comments"
 ---
@@ -43,7 +43,7 @@ The report's references are retained for inspection. Their presence does not ver
 
 The original bibliography is moved once into the synthesis note. Clearly labelled local copies provide definitions for the unchanged footnote labels in the other destinations. The citation index in the synthesis note refers to all original entries, including entries cited only elsewhere.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) distinguishes those reference copies from original moved text. The copies do not represent additional sources or independent confirmation.
+The mapping log distinguishes those reference copies from original moved text. The copies do not represent additional sources or independent confirmation.
 
 ## Relation to the design system
 

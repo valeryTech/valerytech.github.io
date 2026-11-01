@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.8 Collaborative-System Design Practices"
-description: "Proposes designing around progress in shared work: explicit participants and state, initiative rules, human steering, operational uncertainty, inspectable contributions, recovery, and graduated autonomy."
+description: "Practices for designing products in which people and AI share work, with progress toward a goal as the unit of design in place of a chat turn. The proposal, from a saved LLM dialogue, develops three shifts. From interaction to collaboration: goals, decisions and tasks become durable shared state, separate from conversation history. From tool to participant: awareness, initiative, action and authority are set apart, because recommending a change differs from making it. From automation to augmentation: the question becomes which division of work gives the best overall outcome. Ten practices apply across all three, among them explicit initiative rules, autonomy set for each action and not for the whole AI, uncertainty that changes what the system does next, and design for recovery. A closing test asks five questions about goal, state, role, initiative and control."
 weight: "80"
 linkTitle: "2.8 Design Practices"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Layer 3: System Controls and System Faults"
-description: "Restored draft of the causal stack's Layer 3: the controls, safeguards, monitoring and processes that decide whether behavioral fault modes are prevented, detected, bounded or recovered from."
+description: "How the system around a language model prevents, detects or recovers from the model's recurring faults, or lets them reach users. This is a restored overview of Layer 3 in the former causal stack, an earlier account that explained AI system failures in layers (causes, behavioral faults, controls, impact) and has since been rewritten as a short guide. A system control is a mechanism that acts on a behavioral fault or gives evidence about it; a system fault is a control that is missing, weak, stale or bypassed. An unsupported claim is therefore a behavioral fault, and the absence of a check on claims is the system fault. An evaluation counts as a control only when its result has an effect, such as blocking a release. Fifteen control families are set out with the faults they address and their limitations, followed by ten ways a control can be inadequate, record templates, and seven worked examples, among them prompt injection and an agent calling the wrong tool."
 linkTitle: "Layer 3: Controls and Faults"
 ---
 ## Purpose

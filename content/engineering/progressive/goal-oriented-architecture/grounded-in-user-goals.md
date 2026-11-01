@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architecture Grounded in User Goals"
-description: "Research notes on how user goals and workflows can ground architectural responsibilities and provide context beyond structural diagrams."
+description: "How to justify each part of an architecture by a user goal, and how to keep out concepts that no requirement calls for yet. The first half orders existing methods roughly by how well they match reasoning that starts from goals and scenarios and lets components follow. User Requirements Notation (URN), which combines a goal language with a scenario language, is probably the closest formally defined one, followed by KAOS and Tropos. The second half proposes a discipline called derivation under least commitment: a concept enters the model only when a requirement creates a distinction the model needs, so a delivery channel appears once users can choose one. A failed-payment example works from outcome to responsibilities before it names any concept or technology. The proposed test asks every element for a path from product concern through scenario and responsibility. An element without one carries a justification debt, and a C4 diagram becomes one view of a larger justification graph."
 linkTitle: "Grounded in User Goals"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Development Approaches and Modes"
-description: "Distinguishes experiments, baselines, prototypes, and walking skeletons as optional development modes, choosing each according to uncertainty and the evidence needed for decisions."
+description: "Experiments, baselines, prototypes and walking skeletons as modes of work that a team brings in when an uncertainty calls for them, not as mandatory phases. Each has its own primary purpose: an experiment produces evidence about an uncertainty, a baseline sets a stable comparison point, a prototype explores a proposed experience or solution, and a walking skeleton proves that the system can operate end to end. One implementation may serve several of these, but the intended purpose should be explicit. Roadmap units should match the uncertainty too, from hypotheses and timeboxes while feasibility is unknown to features and increments once the solution is understood."
 linkTitle: "Development Approaches"
 ---
 
@@ -159,7 +159,7 @@ For example, a team may:
 
 The framework should help teams identify which approach is appropriate for each uncertainty rather than prescribing one approach for the entire project.
 
-See [Structured AI development approach]({{< ref "ai-engineering/approach/structured-development-outline" >}}) and [Cross-domain mindset]({{< ref "ai-engineering/approach/swe-skills-in-ml" >}}).
+See [Structured AI development approach]({{< ref "ai-engineering/approach/structured-development-outline" >}}) and [Cross-domain mindset]({{< ref "ai-engineering/teams-and-practice/swe-skills-in-ml" >}}).
 
 ## Library sources
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Aligning on AI Product Engineering"
-description: "The work and support I seek in AI product engineering: hands-on responsibility, room to apply and develop judgment, and time, access, and authority to turn findings into product decisions."
+description: "What the author looks for in an AI product engineering role, written for early conversations with companies and recruiters. The contribution offered is help with practical decisions: which approach to pursue, what behavior users can depend on, where to invest effort, and what to improve next. A company doesn't need a finished evaluation platform, but it does need to agree from the start that investigating the system and improving how the team develops it are supported work, with time, access, and capacity to act on findings. The way to establish the fit is to discuss the company's actual problems and name the work concretely, because owning evaluation might mean maintaining existing tests or questioning whether they capture the required behavior."
 linkTitle: "Aligning on the Work"
 ---
 
@@ -32,7 +32,7 @@ My concern is that language can make the practice sound more settled than it is.
 
 I expect a scientific mindset in practical terms: distinguish observations from assumptions, investigate consequential questions, and revise conclusions when the evidence calls for it. Shared language helps people understand and challenge the reasoning. Discipline makes this part of everyday work. My own methods must remain open to the same examination.
 
-[Language, mindset, and discipline in AI product development]({{< ref "ai-engineering/approach/language-mindset-discipline-0" >}}) explains this position in more detail.
+[Language, mindset, and discipline in AI product development]({{< ref "ai-engineering/teams-and-practice/language-mindset-discipline-0" >}}) explains this position in more detail.
 
 Evaluation is one foundation for that work. It helps us compare approaches, investigate failures, assess changes, and establish what the product can support. A continuing evaluation capability includes people, methods, data, and software, with shared criteria that make results understandable. Those results inform decisions; delivering a useful product also requires user understanding and the engineering needed to act on the findings.
 

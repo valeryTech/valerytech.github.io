@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cagan's Delivery Principles"
-description: "Working interpretation of Cagan’s delivery principles derives small changes, fast feedback, and safe recovery from customer protection, responsiveness, and trust, treating deployment frequency as supporting evidence."
+description: "What a software delivery system is for, in a short reading of Marty Cagan: protect customers and the business, respond quickly to needs, and earn trust. These are goals, so Scrum, trunk-based development or release trains are choices a team keeps only while they help. Deployment frequency is evidence of low friction and not the goal. The task underneath is to manage uncertainty, not to run a production line, and three supporting principles follow: keep changes small and independently deployable, seek feedback quickly, and make production changes safe to observe and recover from."
 linkTitle: "Delivery Principles"
 ---
 

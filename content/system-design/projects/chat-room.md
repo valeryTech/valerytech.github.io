@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Public Chat Room: Interview Report"
-description: "An interview report on a public chat-room design, highlighting message delivery, caching, client tracking, and an unresolved burst-handling problem."
+description: "A candidate's report of an interview question: design a large-scale public chat room where users drop in, read, send and like messages, then leave. The proposed design keeps immutable messages in an append-only store sharded by room, holds the last 500 or so in a write-through cache, and uses a timer to send them over web sockets every two seconds. The candidate could not explain what happens when more than 500 messages arrive in under two seconds, and proposed a cache bounded by time instead of by count. The report ends by asking for ideas, and no answer is recorded."
 linkTitle: "Public Chat Room"
 ---
 

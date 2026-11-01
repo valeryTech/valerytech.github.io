@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Further Research Handoff: Torres and Cagan"
-description: "A follow-on research brief prioritizes unresolved links between strategy and team discovery, especially problem-selection authority, prioritization, outcome causality, and judgment, with source lists and expected comparison outputs."
+description: "A brief for further research on what a first comparison of Teresa Torres and Marty Cagan left open; it sets out questions and contains no findings. The central question is how two decision systems connect: Cagan's Silicon Valley Product Group (SVPG) explains how an organization selects strategically important problems, Torres explains how a team explores customer opportunities and solution assumptions, and it is unclear what happens when they disagree. Of 22 topics, six come first, all about the link from strategy to team discovery, including who has authority to select the problem, how opportunities are prioritized, and how a product outcome is shown to lead to a business result. The rules for the research are to treat an author's writing as evidence of what the author recommends, not that it works, and not to manufacture disagreement where the two frameworks only differ in scope."
 linkTitle: "Research Handoff"
 ---
 ## Status

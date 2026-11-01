@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Resources"
-description: "A catalog of system design courses, guides, topic maps, technical talks, video channels, engineering blogs, papers, and communities."
+description: "A link catalog for studying system design: courses, guides and topic maps, engineering talks, video channels, technical blogs, papers and communities. Many of the courses and guides prepare for interviews, among them Hello Interview, System Design for Interviews and Beyond, and interviewing.io, and a separate group of links covers the System Design Fight Club roadmap. The talks are mostly about systems at Facebook, Instagram, Netflix and Amazon, and the paper reading queue holds Dynamo, MapReduce, GFS and TAO. Some entries are kept only as sources to look into or topics to review. The advice is to choose a source for a specific study question and bring what you learn from it back into your practice on design cases."
 linkTitle: "Resources"
 ---
 

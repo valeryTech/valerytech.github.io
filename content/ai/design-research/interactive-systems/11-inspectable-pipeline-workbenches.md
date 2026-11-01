@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Inspectable Pipeline Workbenches"
-description: "A proposed pipeline laboratory links scenarios, variants, stage artifacts, interventions, judgments, and traces; its RAG example records why evidence is selected, reordered, expanded, or judged insufficient."
+description: "What a workbench for developing an AI pipeline should record, so that each manual change to a run also shows how the pipeline ought to work. The proposed domain model covers pipeline variants, stage artifacts, interventions, traces, judgments and the policies drawn from repeated judgments, not just prompts and responses. In the RAG example, promoting a chunk, adding a neighboring section or marking an answer unsupported each has a reason, and that reason is an observation for evaluation and design. Traces should be captured early, or the team will discover useful behavior by hand and lose it. These are proposed concepts from a saved LLM reply, not an implemented system."
 linkTitle: "Pipeline Workbenches"
 ---
 
@@ -14,7 +14,7 @@ The [method note]({{< ref "ai/design-research/interactive-systems/10-exploratory
 
 The existing [retrieval note]({{< ref "ai/design-research/04-investigation-and-epistemics/05-multirepresentation-retrieval-and-projections" >}}#interactive-rag-and-query-understanding) concerns evidence representations and inspection. The [program and run history]({{< ref "ai/design-research/05-runtime-and-execution/06-program-versions-runs-and-results" >}}) and [application-state note]({{< ref "ai/design-research/interactive-systems/05-application-state-and-computation" >}}) provide related distinctions about revisions, runs, and views. Their existing arguments are retained with editorial wording.
 
-The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the surrounding formulations, and the [stage 9 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-9-exploratory-pipeline-design) records the original position. Cited metrics and product descriptions were not independently checked during the split.
+The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the surrounding formulations, and the stage 9 audit records the original position. Cited metrics and product descriptions were not independently checked during the split.
 
 ## Retained workbench model and example
 

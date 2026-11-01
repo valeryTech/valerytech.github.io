@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Introduction to AI Evaluation"
-description: "AI evaluation starts with a question and examines whole-product behavior in defined situations, preserving the evidence and limits needed to inform discovery, delivery, and production decisions."
+description: "What evaluating an AI product is for, what it leaves to people, and how small the first evaluation can be. Evaluation helps discovery learn what the team does not yet know, helps delivery check committed behavior, and continues in production, which shows things that pre-release tests cannot. It ends in a finding, not a decision. A failed evaluation does not automatically mean the model needs fixing: the problem may be the criterion, the sample, the evidence capture or the production commitment, which states what people may rely on in real use and what the team accepts responsibility for. A first evaluation needs a question, a few relevant situations and expert review, not a platform, a large dataset or automated judges. This is the overview of Version 1 of the author's framework for evaluating AI products, kept as it was written. It also lists the framework's other documents."
 linkTitle: "Introduction"
 ---
 ## Framework and subsystem

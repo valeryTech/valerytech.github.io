@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.10 Comments on Complexity and Work Structure"
-description: "Critiques unvalidated work-complexity dimensions and task taxonomies, distinguishing clock duration, continuity, coupling, goal compatibility, and distributed information before inferring runtime requirements."
+description: "Codex's review of a proposal to describe a task by a profile of ten kinds of complexity, such as coordination and recovery, not by how long it takes. The ten dimensions are a proposed checklist, not a validated scale or parts of a single score. The ratings in the examples are illustrative, and a missing rating should not be read as a low one. The proposal calls work long-running when it is too complex for one execution episode, which is not the same as taking many hours. The term episode needs a definition before any experiment, because a model call, a process session and a period of human attention are different boundaries. Two further proposals are unproven too: three additions to the profile, such as goal compatibility, have not been shown to be independent, complete or measurable, and six types of work, such as monitoring, can overlap. Automatically deriving a system's runtime behavior from a profile of its work remains a proposed direction without an algorithm or evaluation."
 weight: "101"
 linkTitle: "1.10 Comments"
 ---
@@ -53,7 +53,7 @@ The claim that a requirement survives future model improvements is a hypothesis 
 
 Automatic derivation of collaboration or runtime behavior is a proposed framework direction. The reply supplies examples, but no derivation algorithm, completeness argument, or evaluation. The related work-structure reply (archived source 004) is the next source to analyse separately, not evidence that the proposal already works.
 
-The reassembly selects no experiment or implementation. Original source text and new navigation are distinguished in the [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-1-complexity-and-work-structure).
+The reassembly selects no experiment or implementation. Original source text and new navigation are distinguished in the mapping log.
 
 Plain-writing (archived source 003) guided only the new commentary and navigation. It did not change the retained reply.
 
@@ -66,7 +66,7 @@ Coupling, goal compatibility, and behavioral correlation are proposed distinctio
 
 The distinction between unknown, distributed, and unreliable information can help define different experiments. The captured article's reported failures and the reply's interpretation of them remain source claims, not empirical validation of the work profile.
 
-The earlier examples, qualifications, and closing hierarchy remain unchanged. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-8-multiagent-coordination-analysis-and-alice-scope) records the imported block and the added boundary newline after the earlier note.
+The earlier examples, qualifications, and closing hierarchy remain unchanged. The mapping log records the imported block and the added boundary newline after the earlier note.
 
 ## Imported work types and task dimensions
 
@@ -79,4 +79,4 @@ The opening five layers, earlier work-model hierarchy, and closing [consolidated
 
 The earlier "next source" wording above records the previous review state. The long-running-work reply (archived source 004) has now been redistributed, and its source path links all destinations. Its complete [goal-revision passage]({{< ref "ai/design-research/05-runtime-and-execution/06-program-versions-runs-and-results" >}}#goal-revisions-and-dependent-work) joins the version-history note because it concerns accepted changes and dependent work, rather than task difficulty.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-9-long-running-work-model-and-field-study) records the imported range and exact preservation of the earlier complexity note and comments. The literature claims remain attributed source claims, not independently verified findings.
+The mapping log records the imported range and exact preservation of the earlier complexity note and comments. The literature claims remain attributed source claims, not independently verified findings.

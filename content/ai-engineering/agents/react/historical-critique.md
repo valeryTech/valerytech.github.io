@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "ReAct in Context: A Critical Historical Analysis"
-description: "ReAct read as an LLM implementation of a much older agent architecture: its claims set against decades of work on planning, BDI agents, cognitive architectures, and epistemic action, and what its own and later results show."
+description: "A critical history of ReAct, the prompting pattern in which a language model alternates written reasoning with actions and observations. This research report places its novelty at the LLM interface: one pretrained model generates free-form thoughts and environment actions in a single text sequence, after a few examples. The design underneath, a closed loop with plans revised after observations and actions taken to gain information, had been developed for decades in PRS and BDI agents, Soar, Dyna, POMDPs, and Kirsh and Maglio's epistemic action. The ReAct paper cites none of these, and 32 of its 40 references date from 2020 to 2022. Later studies limit what the method can be taken to show: readable thoughts may not be faithful explanations, a plan in prose isn't a verified plan, and tool output in the same text stream exposes the agent to prompt injection. The report recommends keeping goals, permissions, and untrusted observations separate."
 linkTitle: "Historical Critique"
 ---
 ## Executive summary
@@ -435,7 +435,7 @@ Recovering that history changes what the next research questions should be. The 
 
 Those are old questions. ReAct gives AI a new and powerful component with which to answer them. The literature before 2020 gives researchers several decades of theory, algorithms, negative results, and vocabulary that can make those answers considerably better.
 
-The fair-comparison rule in this report (same base model, tools, demonstrations, and budget held fixed) and its distinction between plan-shaped text and model-based planning are two instances of a general problem: telling a capability from the conditions that produce or imitate it. [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) places them in that frame.
+The fair-comparison rule in this report (same base model, tools, demonstrations, and budget held fixed) and its distinction between plan-shaped text and model-based planning are two instances of a general problem: telling a capability from the conditions that produce or imitate it. [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) places them in that frame.
 
 ## Library sources
 

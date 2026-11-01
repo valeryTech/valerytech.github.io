@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Claims Without Evidence"
-description: "Essays and practitioner retrospectives question whether software development methodologies improve practice, and Bossavit traces how software engineering 'facts' spread by citation without evidence."
+description: "Software engineering has many confident claims with little tested evidence behind them, from prescribed methodologies to widely quoted numbers. The problem, which evidence-based software engineering responds to, is stated briefly and followed by links. One group collects essays and discussions arguing that development methodologies do not deliver what they promise. The other concerns folklore: Bossavit's \"leprechauns\", such as the 10x programmer and the rising cost of defects, which he follows back through their citations. The waterfall model is argued over without going back to the source: Royce's 1970 paper itself warns that the staged sequence is risky to implement, and adds iteration and feedback."
 linkTitle: "Claims Without Evidence"
 ---
 

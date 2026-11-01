@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Technical Review Guide"
-description: "Review implementation logic, APIs, state, data, dependencies, security, and operability using project context and relevant technical checklists."
+description: "Ten technical areas to consider when reviewing the implementation of a software change, from business logic, APIs and stored data to security and rollback. They form a table of reminders to select from; the detailed checks come from the language, framework, database and security checklists a project already uses. A function should describe its work at a consistent level of detail, so detailed parsing, storage mechanics or calculations belong behind meaningful operations when they obscure its purpose. A review starts from the diff and follows the changed behavior into callers, consumers, configuration and data written by earlier versions, without becoming an audit of the whole repository."
 linkTitle: "Technical Review"
 ---
 ## Main technical areas

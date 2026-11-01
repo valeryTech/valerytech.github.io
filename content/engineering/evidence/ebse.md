@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence-Based Software Engineering"
-description: "Evidence-based software engineering connects answerable questions, literature search, critical appraisal, practitioner expertise, and stakeholder values, then evaluates the effects of the chosen practice."
+description: "Engineering decisions should rest on critically evaluated evidence with stated limits: the principle of evidence-based software engineering (EBSE). Kitchenham, Dybå and Jørgensen proposed it in 2004-2005, adapting evidence-based medicine. Its five steps turn a practical problem into an answerable question, find the best available evidence, evaluate it critically, combine it with experience and context, and evaluate what happened after the decision. The authors also named a skill factor, because outcomes depend heavily on the people involved, and a lifecycle factor, because behavior after deployment is hard to know in advance; coding agents amplify both. EBSE mainly guides using and synthesizing evidence, not producing it. One company's study is a finding, not an industry truth: confidence comes from independent replication and systematic reviews, not from frequent citation."
 linkTitle: "EBSE"
 ---
 
@@ -82,7 +82,7 @@ Other starting points:
 - [Critical stance and evidence-based practice]({{< ref "engineering/evidence/critical-stance" >}}) -- EBSE among its neighbouring terms, and scrutiny of the evidence itself.
 - [A practical way to study coding-agent improvements]({{< ref "ai-engineering/agents/evaluation/coding-agent-experimentation-primer" >}}) -- EBSE as the first method for testing `AGENTS.md` recommendations: check the existing evidence before running new evaluations.
 - [Claims to check in product work]({{< ref "ai-engineering/causal-stack/claims" >}}) and [Learning through real product use]({{< ref "ai-engineering/causal-stack/learning-from-real-use" >}}) -- EBSE as the broader method behind reviewing recommendations before treating them as established practice.
-- [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) -- EBSE as the outer loop around a capability study, and "productivity" as a construct in the same position as "reasoning".
+- [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) -- EBSE as the outer loop around a capability study, and "productivity" as a construct in the same position as "reasoning".
 
 ## Library sources
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Spotify: Queued Design Prompt"
-description: "A queued Spotify design prompt, with links to related transcript fragments and the template for recording an independent design."
+description: "Designing Spotify is queued as a practice exercise, and no design is recorded yet. The prompt points to one piece of related material: a few transcript lines from an interview on designing Spotify, kept in an archived collection of phrases to use in system design interviews. The case template is linked for recording an attempt."
 linkTitle: "Spotify"
 ---
 

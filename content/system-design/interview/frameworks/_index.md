@@ -4,7 +4,7 @@ toc: true
 title: "System Design Interview Frameworks"
 aliases:
   - "/system-design/frameworks/"
-description: "A comparison of competing system design interview frameworks, their stages and emphases, and shared reasoning tools for trying them in practice."
+description: "Five ways to organize the discussion in a system design interview, compared by structure, emphasis and the situation each one suits. Hello Interview gives approximate timings and completes a working design before refining it. The interviewing.io framework, kept in a full and a short version, derives storage and services from objects, mutability and access patterns. A four-step outline adds agreement checkpoints and an explicit wrap-up, a personal requirements-first draft puts core user value ahead of enabling features and enhancements, and an extended collection is a larger checklist for use outside the timed interview. None is named the best: choose by the problem and the conversation, and compare two by trying them on the same case."
 linkTitle: "Frameworks"
 ---
 

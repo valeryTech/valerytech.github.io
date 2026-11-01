@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Platform Components and Reuse"
-description: "Reusable AI infrastructure separates common access, retrieval, tool, and evaluation capabilities from application workflows, with a build plan that establishes attribution, versioning, and policy before agent orchestration."
+description: "A build order for the shared components of a reusable enterprise AI platform: what has to come first, what depends on it, and what to put off. The proposal is a set of separate platform primitives, not one monolithic AI service. The platform provides model access, retrieval, prompt management, tool execution, evaluation, logging and cost control, while applications keep their domain workflow, business rules and product metrics. The build order follows dependencies: the AI gateway, a thin SDK and observability with cost tracking come first, then prompt versioning and basic guardrails, then retrieval over two or three known source types, and an agent runtime only after the tool registry, policy, tracing and evaluation it relies on. Most steps list a minimum useful version. A fully autonomous agent framework, a fine-tuning platform and complex multi-provider optimization wait until the platform has real adoption."
 linkTitle: "Reuse"
 ---
 

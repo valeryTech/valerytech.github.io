@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Security in AI System Design"
-description: "Security in AI design asks which access, information, and authority boundaries survive hostile inputs, separating behavioral detection, architectural enforcement, and evidence checks by the properties each can support."
+description: "Why security needs an explicit place in the design of an AI system, with its own threat models, controls and evaluation, beside reliability and safety. It asks whether access, information and authority boundaries hold, including under hostile input. Mechanisms called guardrails are sorted into three kinds: behavioral guidance and detection, whose effectiveness has to be tested; architectural enforcement, which can hold specific properties within its technical assumptions; and checks on evidence and results. The common idea is to put checks between what a model proposes and its consequential use. The example is CaMeL, a design that protects tool-using LLMs from prompt injection by separating trusted control flow from untrusted data and enforcing policies around tool calls. The rest recommends how three other sets of the author's notes should take security up: the AI project examples, the classification of AI systems, and the research notebook on how to design them."
 linkTitle: "Security"
 ---
 

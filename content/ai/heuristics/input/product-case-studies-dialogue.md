@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Product Case Studies and Commercialization (Saved Dialogue)"
-description: "Saved dialogue on who publishes detailed analyses of how ordinary products such as Slack were found, framed, and sold, and how technical inventions relate to startup commercialization."
-linkTitle: "Product Case Studies (Dialogue)"
+description: "Where to read how ordinary products such as Slack were conceived, framed, sold to investors and bought, in a saved question and LLM answer. It says what each of six sources is best for, First Round Review, Acquired and Stratechery among them, and retells Slack's story: an internal tool built at a game company became the product after the game failed, and many customers had to be helped to recognize the problem. Six questions for studying any product follow, from why someone started building it to why it could become a large company. A second part reviews papers and essays on commercializing inventions and concludes that a startup is only one of several paths, so whether you have created a useful capability and whether it is worth commercializing are separate questions."
+linkTitle: "Case Studies (Dialogue)"
 ---
 # Product case studies (saved dialogue)
 

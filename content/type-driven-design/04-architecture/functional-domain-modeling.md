@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Domain Modeling"
-description: "A domain model built from pure functions over domain types, with side effects kept out of the domain logic and behavior described as algebras with separate interpreters."
+description: "Organizing a domain's behaviour as pure functions, with side effects pushed to the edge and each module described as an algebra apart from its interpreter. The note is built on Debasish Ghosh's Functional and Reactive Domain Modeling and its banking domain in Scala. An algebra is a set of types, operations and laws, and the laws are what make it more than an interface; Ghosh checks them with property-based tests. Independent checks compose applicatively, so every failure is reported, while dependent steps compose monadically and stop at the first. Failures travel as values and are usually handled at the edge; commands can be rejected, while events record what has already happened. Also covers streams as domain pipelines, why Ghosh keeps actors out of the API, and how modules group into bounded contexts. The shape of the domain's data is covered separately, in Domain Modeling with Types."
 linkTitle: "Functional Domain Modeling"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Instagram: Collected Design Discussion"
-description: "Collected critiques of Instagram design examples, exploring interview realism, product scope, business context, requirements, and architectural subproblems."
+description: "Critiques of a video that designs Instagram as a mock system design interview, followed by sources still to process; no finished design is recorded. The critiques say that it is not a real mock interview, because its only participant makes up the requirements, and that it spends almost the first 15 minutes on APIs and data models that should come up only as needed. The longest one first asks what designing Instagram means: several products side by side, an ads business, the choice of which content to show, and creators who need tools. It then suggests subproblems with more to discuss than the columns of a post table, such as fast feed delivery, the CDN, the social graph and the path of an uploaded image. The sources to process cover sharding, caching and scaling at Instagram."
 linkTitle: "Instagram"
 ---
 

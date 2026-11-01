@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Structured AI Development: Outline of Components"
-description: "Evaluation, observability, test layers, and product investigations reveal different parts of the same delivery system. Connecting them helps a team choose what to build, inspect, change, and release."
+description: "Test pyramid, evaluation harness, observability and operating model seen as connected parts of one AI delivery system, not as separate initiatives. This short outline names the components of a structured approach to AI development, most of them without explanation. Its one argument is that these parts give different views of the same control system and can be combined into one quality system for LLM products. The approach is meant to help a team decide what to build first, which risks matter, what to evaluate, what blocks a release, and where a failure comes from: retrieval, model, tool, data, product or control."
 linkTitle: "Development Outline"
 ---
 

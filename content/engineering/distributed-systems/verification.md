@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Verifying Distributed Systems"
-description: "How to gain confidence that a distributed system is correct: why ordinary tests miss distributed bugs, randomized testing, fault injection and Jepsen checks, deterministic simulation testing, TLA+ model checking, proofs, and how to combine them."
+description: "Ways to gain confidence that a distributed protocol or system is correct, compared by what each one checks, what it misses and what it costs to adopt. Ordinary tests fall short because the bugs that matter depend on specific timings and failures that a test will probably not reproduce. Fault injection and Jepsen-style history checks exercise the real system but cannot replay a failure exactly; deterministic simulation can, if every source of nondeterminism in the code is controlled. Model checking, with TLA+ as the main example, covers a bounded model of the design, and proof covers every state of the design, but neither shows that the implementation is correct. The recommendation is to combine them: model-check the protocol design, test the implementation with simulation or fault injection, and keep checking the running system, as DynamoDB does. One section explains the proof rule of Gotsman et al. for checking per-operation consistency choices."
 document_status: "draft"
 linkTitle: "Verification"
 ---

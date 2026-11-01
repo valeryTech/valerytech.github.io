@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reframing the Command Layer"
-description: "Working notes on the command layer in ADE: separating solid base structures and practical consequences from system-wide dimensions in a holding space and explicit, optional design prototypes."
+description: "Which ideas about a repository's command layer, the named task-runner commands that people, coding agents and CI share, are settled and which should wait. These working notes step back from a survey of eight projects. The settled part is a division of labor: documentation states what the system should do and holds the decisions that need judgment, while commands show what it does now and run the steps that repeat. A namespace for risky commands is not a security boundary, because an agent that can read the credentials can bypass the command. Two questions stay open for the whole environment, since agents also act through file edits and raw shell calls. One is which ways of observing the system deserve a named command. The other is how an agent's role, such as investigation or implementation, should limit what it can affect. Five optional prototypes, such as start commands that return once services are ready, are to be adopted only when observed agent failures justify their upkeep."
 linkTitle: "Command Layer (Working Model)"
 ---
 

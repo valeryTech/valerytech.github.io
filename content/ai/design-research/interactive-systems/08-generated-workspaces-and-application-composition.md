@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Generated Workspaces and Application Composition"
-description: "A speculative argument proposes language-driven capability composition and temporary review interfaces, lowering the economic threshold for one-off software while retaining domain operations, semantics, and business constraints."
+description: "What could change in software if a model can interpret a request and combine existing operations to meet it: three consequences, argued as hypotheses. Fewer screens would be built in advance, because the model could construct a workflow from capabilities the application exposes; schemas, permissions and invariants would matter more. One-off programs with a temporary review interface would become cheap enough to make for one team or one task and then discard. A model could translate one request into the schemas of several applications, where integration today is mainly custom code. The main economic claim is that the minimum economic size of a software problem falls dramatically. The argument comes from saved LLM replies and includes no measured costs."
 linkTitle: "Generated Workspaces"
 ---
 
@@ -12,7 +12,7 @@ The [opening request and central argument]({{< ref "ai/design-research/interacti
 
 Related notes propose [stable interface components]({{< ref "ai/design-research/interactive-systems/02-stable-interface-components" >}}), [composable investigation workspaces]({{< ref "ai/design-research/interactive-systems/03-composable-investigation-workspaces" >}}), and [application state and computation]({{< ref "ai/design-research/interactive-systems/05-application-state-and-computation" >}}). The retained passage does not settle how generated interfaces should relate to those proposals.
 
-The source overview (archived source 019) links the complete split, and the [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-7-natural-language-interface-dialogue) records the original positions. Product and research claims were not independently checked during the split.
+The source overview (archived source 019) links the complete split, and the audit map records the original positions. Product and research claims were not independently checked during the split.
 
 ## Retained consequences
 
@@ -214,7 +214,7 @@ Toolformer and ReAct are early demonstrations of the underlying mechanism. ([arX
 
 The following passage from the language-interface architecture reply (archived source 020) extends the earlier cost argument. The complete staffing example, cost diagrams, proposed uses, and Flash Fill reference remain unchanged. The source supplies an illustration rather than a measured cost comparison.
 
-The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the domain-boundary and engineering discussion. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original range.
+The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the domain-boundary and engineering discussion. The stage 8 audit records the original range.
 
 ### The economic consequence: the long tail of software gets much larger
 

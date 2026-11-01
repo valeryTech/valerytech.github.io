@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Investigating AI Product Behavior"
-description: "A customer task connects the investigation: record what happened, compare explanations, test a change, and follow its effect on the work. Cases, claims, and checks keep observations and decisions traceable."
+description: "A working guide for looking into a customer's difficulty with an AI product, choosing a change, and checking whether the change helps. It keeps four things separate: the observation, a possible explanation, the proposed change, and the customer outcome. An observation does not establish its explanation, and a successful technical change does not establish customer value. Start with the one of five notes that matches the situation: starting or improving a product, recording something that deserves investigation, debugging a failed task, examining an explanation or a practice that someone proposes, or judging the product's behavior or a change to it. Three reference notes support these, and a record shows how the former causal stack, an earlier account that explained AI system failures in layers, was rewritten as this short guide. The practices are proposals that still need evaluation in real products."
 linkTitle: "Causal Stack"
 ---
 
@@ -32,7 +32,7 @@ Keep detailed cases and results with the product. Link them to relevant claims h
 
 The product methodology remains in [Evaluation in AI Product Development]({{< ref "ai-engineering/approach/evaluations" >}}) and [Disciplined AI Experimentation]({{< ref "ai-engineering/approach/experimentation" >}}). This guide supplies practical investigation steps within that approach.
 
-[Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) compares the separations kept here with the levels of claim in the capability notes, from observed behavior to a claim about what a system can do.
+[Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) compares the separations kept here with the levels of claim in the capability notes, from observed behavior to a claim about what a system can do.
 
 ## Keep four things separate
 

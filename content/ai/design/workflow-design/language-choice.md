@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Language Choice and Semantic Guarantees for AI Systems"
-description: "Go, Scala, Haskell, and BEAM expose different trade-offs in compiler feedback and fault isolation. Semantic substrates extend the question to guarantees preserved when people, models, and programs compose behavior."
+description: "A response to the article The Boring Future of AI Coding asks which languages suit AI-written code, and what an AI system should guarantee in any language. The first part treats guarantees as the larger question and proposes constrained generativity: people, LLMs and programs generate and compose new behavior, while a small semantic substrate, the shared rules of the system, preserves selected guarantees. The second part separates how easily AI generates code in a language, how easily the code is verified, and how much damage wrong code can do. Go offers fast feedback and a predictable toolchain, Scala and Haskell can reject invalid implementations through types, and BEAM contains failures at run time. No language wins on every count, and the article is criticized because its predictions appear to favor containing failures over preventing them. The architecture is a proposal, and the comparison is a qualitative judgment, not a benchmark."
 linkTitle: "Language Choice"
 ---
 

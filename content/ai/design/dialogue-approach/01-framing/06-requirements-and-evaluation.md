@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Requirements and Evaluation for Task Assistants"
-description: "Extends assistant requirements and evaluation beyond conversation quality to resource selection, proposed changes, authority, correction effort, recovery, and final application state."
+description: "What changes in requirements and evaluation when a product is framed as a task assistant instead of a dialogue system. Requirements must also say which domain objects can be inspected or changed, how much process control belongs to the model, when the system may initiate work and what the user must review. Evaluation adds correct target selection, authorization, unintended side effects, human correction effort, recovery and final application state to response quality and goal completion. A proposed naming scheme describes a concrete system by its authority, its execution control and its form of interaction."
 weight: "60"
 linkTitle: "Requirements and Evaluation"
 ---

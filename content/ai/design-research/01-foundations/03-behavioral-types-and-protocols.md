@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "1.3 Behavioral Types and Protocols"
-description: "Compares session-type choreography with information protocols and social commitments, proposing hybrid work-unit contracts checked at interaction boundaries for opaque human and LLM participants."
+description: "How to specify what people, LLMs and tools may do over time, using behavioral types, which describe permitted interactions and not values. The basic unit is a piece of work with a contract, which a person, a model or ordinary software can fill if it meets the requirements. Session types supply a construction recipe: write one global protocol, then derive and check what each role may do. They may be too operational for people and agents, whose work can validly proceed in many ways. The proposal, from an LLM dialogue, therefore puts social commitments on top, stating who owes what to whom, uses session types or automata as one executable form beneath, and places runtime monitors around the LLM, whose behavior generally cannot be proved in advance. Scribble, a protocol language, and Clouseau, which generates protocols from social commitments, are among the existing work described. One type system for people, LLMs, code, tools and organizations is presented as an open research area."
 weight: "30"
-linkTitle: "1.3 Behavioral Types and Protocols"
+linkTitle: "1.3 Behavioral Types"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

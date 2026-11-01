@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Pure Functions, Referential Transparency and Effects"
-description: "Referential transparency and where substitution breaks, side effects, immutability and persistent data structures, and the functional core with an imperative shell."
+description: "What makes a function pure, what breaks referential transparency, and how functional code keeps effects visible and apart from its decisions. An expression is referentially transparent when it can be replaced by its value without changing the program. Having no side effects is not enough: a function that only reads changing state fails the test too. Short Scala examples show printing, mutation and exceptions breaking the substitution, while mutation that nobody outside can observe does no harm. Functional code returns modified copies instead of changing its arguments, and immutable collections keep this affordable by sharing structure between versions. Effect types such as IO describe an effect instead of performing it, and a functional core with an imperative shell leaves most functions working on plain data that is easy to test."
 weight: "10"
 linkTitle: "Pure Functions and Effects"
 ---

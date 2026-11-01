@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Transaction Example: From Utterance to Execution"
-description: "A worked expense-entry example following a transaction from utterance through draft updates, account resolution, duplicate checks, confirmation, and saving."
+description: "One expense, \"Coffee yesterday\", followed from the user's words to the saved record, with the JSON produced along the way. The first draft, the structured record of a transaction that is not yet saved, has no amount, so the assistant asks for it. The answer updates the draft, a tool fills in the default account, and a duplicate check warns of a similar transaction. The action policy, the component that decides the next step, then chooses to show a confirmation, and only after the user taps Save does the backend write the transaction. This worked example shows in sequence the parts of the proposed draft pipeline, which refines a draft until it passes readiness checks and the user confirms it."
 weight: "70"
 linkTitle: "Transaction Example"
 ---

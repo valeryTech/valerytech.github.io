@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Code Representation for Retrieval and Reasoning"
-description: "How to model code for retrieval and reasoning, from AST units and repository graphs to compiler-grade analysis and the code property graph."
+description: "To let an assistant retrieve and reason over code, source code has to be modeled as symbols and relationships, not as chunks of text. Character or paragraph chunks can cut a method off from its class, so the proposed unit is a symbol cut along the syntax tree and kept with its enclosing class signature, linked to other units by imports, calls and tests. Compiler-grade analysis adds name resolution, program slices, data-flow chains and inferred types. Static languages show most of this in the text; dynamic ones also need runtime evidence. The code property graph, which joins syntax tree, control flow and program dependence, is treated as the most reliable layer, although static analysis still misses dynamic behavior. The evidence is mixed in places: in controlled benchmarks, line-based chunks match or beat syntax-aware ones for code completion."
 linkTitle: "Code Representation"
 ---
 

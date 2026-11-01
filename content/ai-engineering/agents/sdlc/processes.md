@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Processes Derived from the Goals and the Participants"
-description: "How work is coordinated across people, coding agents, and automated checks: what multi-participant work adds on top of individual reasoning, which features of the participants and the work make the goals hard, and ten processes derived from them."
+title: "Engineering Processes Derived from Goals and Participants"
+description: "Ten processes that coordinate engineering work once it is shared among people, coding agents and automated checks. Each one is there because a goal can't be reached without it, given how the participants behave: people hold the intent and answer for the result but have little time, agents work fast but remember nothing between sessions, and checks cover only what they were written for. Six processes turn a practice one person can follow alone into a handoff or gate between participants, such as independent judging. Four appear only when work is shared: allocating work and autonomy, keeping understanding, keeping continuity, and checking whether a change helped."
 linkTitle: "Processes"
 ---
 

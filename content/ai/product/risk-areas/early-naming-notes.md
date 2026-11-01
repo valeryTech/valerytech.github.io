@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Naming the Solution-Risk Dimensions: Early Notes"
-description: "Value, usability, feasibility, and viability describe areas to investigate rather than four testable claims. These arguments derive concrete risks and assumptions, define the boundaries, and identify uncertainty the four omit."
+description: "Why value, usability, feasibility and viability, the four product risks named by SVPG, are better understood as dimensions of solution risk. A dimension says where uncertainty lies; only a specific risk within it, such as customers not switching because the gain is too small to justify retraining, can be tested. These early working notes define each dimension and its boundary with the next, and name what the four leave out: problem selection, problem understanding, outcome and delivery. Teresa Torres, Roman Pichler and IDEO are cited in support, but the chain from dimension to risk, assumption, test and evidence is the notes' own synthesis. The notes are kept as source material, and some positions here may not have been selected for the author's later risk model for product decisions, described in Risk, Assumptions, and Evidence."
 linkTitle: "Early Naming Notes"
 ---
 

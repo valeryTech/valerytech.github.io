@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Workflows and States"
-description: "Modeling a value that moves through states: a workflow as a function type, one type per state, state machines, typestate encodings with phantom types, and long-running workflows."
+description: "How to model a value that moves through states, such as an order from draft to paid, so that its type records what has already happened. Following Wlaschin, a business process is first written as one function type, then split into steps that each produce a stronger type. One type per state replaces a record of flags and optional fields: each state holds exactly its own data, and each transition accepts only the states it applies to. Typestate, which marks the state in a phantom type parameter, suits short, local protocols but works badly for state that comes from outside, such as a database row. Long-running workflows save their state and reload it between steps, and a saga, a linear chain of reactions with compensating actions, is told apart from a process manager, a central unit with its own persisted state."
 linkTitle: "Workflows and States"
 ---
 

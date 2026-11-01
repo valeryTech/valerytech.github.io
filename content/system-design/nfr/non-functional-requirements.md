@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reasoning About Non-Functional Requirements"
-description: "A method for translating user needs into prioritized quality requirements, measurable targets, explicit assumptions, and concrete architectural consequences."
+description: "How to turn a quality such as latency, availability or consistency into a requirement that shapes a design decision. For each of the few qualities that change the design, record the operation and what goes wrong for the user if it fails, the target and how it is measured, whether it is given, agreed or proposed, the choice it influences, and what can be relaxed. A number without its scope and measurement is not yet a useful constraint. Targets belong to individual paths, because a read path and a background job may need different behavior, and an availability percentage alone does not determine the architecture. A table gives questions to clarify for each quality, including durability, security and cost."
 linkTitle: "NFR Reasoning"
 ---
 

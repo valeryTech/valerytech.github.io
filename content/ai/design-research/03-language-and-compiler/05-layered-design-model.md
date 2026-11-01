@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.5 Layered Design Model"
-description: "Develops staged mediation from ambiguous intent to committed effects, placing each check at the earliest suitable layer while separating representation, authority, isolation, validation, and commitment."
+description: "Staged mediation for AI agents: uncertain model output becomes a more precise artifact at each stage, and gets authority only after the checks pass. The aim is to make the model's mistakes cheap, local, observable and recoverable, not to make it consistently correct. Each check belongs to the earliest suitable layer: syntax to the parser, a user's current authorization to preflight or runtime, support for an answer to an evaluator. The stages apply to the form of the artifact, from free text to a checked DSL program. How much authority the agent has, how it is isolated and how its writes are committed are separate scales, so a sandbox is not necessarily a later step than a DSL. In a fast loop without side effects, the model writes a program and repairs it from compiler errors; in a second loop, with stricter authority, a runner executes the accepted program. The layered design comes from an LLM's answer to the author's question about general principles of abstraction layers."
 weight: "50"
 linkTitle: "3.5 Layered Design Model"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original Problem-Solving Notes"
-description: "Archived draft questions about structuring complex design problems, considering trade-offs, and keeping end users and service clients in view."
+description: "Draft questions about how to break down a complex problem in a structured way when designing a system. They ask how to adapt a common problem-solving framework to design work, how to evaluate the available options, how to be sure that all trade-offs are considered, and how to keep users in view, perhaps with other services counted as clients too. The one warning is that skipping the problem definition leads to over-engineering or missed trade-offs. The questions stay open here; the System Design Problem-Solving Checklist is the later, usable version."
 document_status: "archived"
 linkTitle: "Problem-Solving Notes"
 ---

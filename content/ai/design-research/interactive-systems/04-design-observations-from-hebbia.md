@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Observations Prompted by Hebbia"
-description: "The author’s original Hebbia reaction values visible, adjustable pipelines for domain experts and proposes extending them into hybrid workspaces and collaborative investigation with teams of agents."
+description: "The author's own reaction to Hebbia's Matrix, a product interface in which rows are things such as documents, columns are operations such as questions, and cells hold results. Four short observations, offered for critique, say what impressed the author and how they would extend the product. The matrix seems to them an effective visual account of what is happening in the research process, and a way to manage that process and change its parameters. Because the work is a whole pipeline and not one question, they propose a collaborative investigation that supports further questions and includes teams of agents as well as people, with hybrid interfaces assembled from blocks on demand. The text comes from a saved LLM dialogue and has been edited; the LLM's replies are in other notes."
 linkTitle: "Hebbia Observations"
 ---
 
@@ -14,7 +14,7 @@ The opening LLM critique remains a separate case note. Its reply continues in [s
 
 The later [composition dialogue]({{< ref "ai/design-research/interactive-systems/03-composable-investigation-workspaces" >}}) preserves the author's concern that a fixed matrix or graph could restrict how people combine operations.
 
-The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-3-authors-design-observations) records the extraction and current locations.
+The audit map records the extraction and current locations.
 
 ## Original author observation
 

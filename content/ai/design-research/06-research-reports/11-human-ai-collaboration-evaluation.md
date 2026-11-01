@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.11 Human-AI Collaboration Evaluation"
-description: "A proposed evaluation checklist for the human–AI unit, combining pattern-specific hidden-fact/error tests with audits of grounding, directability, review, authorization, recovery, appropriate reliance, and complementary performance."
+description: "A proposed checklist for testing the human-AI unit, a person and an AI working together, and not only the quality of the model. Adding AI assistance does not guarantee complementary performance, so a claim that the two are better together has to be tested against meaningful baselines. Each of seven collaboration patterns gets its most revealing test: hide a necessary fact and see whether the AI asks for it, or seed plausible errors in its proposals and see whether people approve them anyway. A ten-part audit then goes beyond the happy path, for example by interrupting the system with a changed constraint, breaking a tool, or varying AI quality to see whether people's reliance follows it. A short review rubric, from Align to Recover, condenses the checklist. The tests come from an LLM's research synthesis, and no results are reported."
 weight: "110"
 linkTitle: "6.11 Collaboration Evaluation"
 ---

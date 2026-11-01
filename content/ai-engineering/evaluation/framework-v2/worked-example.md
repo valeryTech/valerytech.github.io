@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Worked Example: Shipping an Expense-Capture Workflow"
-description: "One end-to-end evaluation pass with copyable artifacts: production commitment slice, SUT manifest, case and trace excerpt, narrow LLM judge prompt, 2-arm × 3-repeat case summaries, finding rule, and 3-loop shipping actions."
+description: "An example evaluation decides whether a new prompt for an expense-capture assistant is ready for a pilot with 25 employees. It splits the expected behavior into one property enforced in code and two measured claims, sets the required levels before any run, and compares the old and new prompts on 12 cases, each repeated three times. It shows artifacts a team can adapt: a trace excerpt, an LLM judge prompt, the case-by-case results and the finding rule, a set of conditions written before the runs that turns the results into an answer such as Supported. Here the finding is Supported and the pilot is accepted, but only on the assumption that employees' messages resemble the tested ones, and one case stays incomplete because the judge contradicted itself. The text names no project behind the figures. Part of the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Worked Example"
 ---
 

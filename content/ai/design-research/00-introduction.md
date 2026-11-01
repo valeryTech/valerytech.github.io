@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Research: Purpose and Reading Map"
-description: "Why these working notes are being shared, what they aim to offer practitioners, and how to navigate the earlier DSL exploration, reorganized research, source conversations, and next stage of work."
+description: "Why the design research notes are shared, what practitioners may gain from them, and where to start according to your interest. The author's considered position is meant to follow separately; the notebook shows the exploration while it is in progress. Two interests run together: how to design useful systems of humans, software, data, models and LLMs, and how people come to understand the situation they are designing for, where a sharper question can be a result even before a system is built. Four reading routes are offered: designing an AI system, thinking and learning through LLM dialogue, supporting human understanding through interaction, and developing a research contribution. The introduction also explains how to use the labels that tell captured exchanges, edited accounts and later commentary apart."
 linkTitle: "Purpose and Reading Map"
 ---
 
@@ -27,7 +27,7 @@ The material is spread across the following places:
 | Conversations and other inputs | [Saved-conversation index]({{< ref "ai/design-research/input/pinned-chats-index" >}}) | An entry into the exported dialogues and their accompanying generated reports. The wider `input/` directory also holds earlier reports and reading material; source and authorship labels distinguish them. |
 | The next stage | [AI systems design]({{< ref "ai/design/ai-system-design" >}}) | A neighboring workspace where I intend to develop clearer explanations, worked examples, and more focused questions from this exploration. |
 
-V0 names an earlier stage of the investigation. Its material was moved into `design-research`, and some dialogues were subsequently edited for standalone reading. The [reassembly history]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records that reorganization. The current folder is arranged by topic, so its reading order differs from the order in which the conversations happened.
+V0 names an earlier stage of the investigation. Its material was moved into `design-research`, and some dialogues were subsequently edited for standalone reading. The reassembly history records that reorganization. The current folder is arranged by topic, so its reading order differs from the order in which the conversations happened.
 
 The DSL thread remains one part of the broader question. It explores how a language, domain model, or compiler can make certain operations expressible and certain checks possible. The collection also asks how people and software share work, how interfaces support investigation, and how a proposed explanation becomes something a person is willing to rely on. The [research-scope note]({{< ref "ai/design-research/00-overview/06-research-scope-and-hierarchy" >}}) explains the relationships between these questions.
 

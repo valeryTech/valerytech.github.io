@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Exploratory Pipeline Design and Progressive Automation"
-description: "Successive design proposals use inspectable pipeline artifacts, targeted interventions, traces, and controlled comparisons to discover uncertain algorithmic decisions before formalizing reusable policies, extending the initial RAG example."
+description: "How to develop an AI pipeline whose right algorithm is not yet known: expose uncertain decisions, trace interventions, and automate only what is understood. It starts from the author's question whether passing vector search results straight to an LLM is premature optimization, and which engineering practices correspond to experimenting first. Two successive LLM replies relate the idea to Design Science Research, interactive machine learning and empirical software engineering, among others. They find human-in-the-loop too narrow a name: there the pipeline exists and a person corrects it, while here the interaction serves to discover the pipeline. A decision deserves an interaction point when, for example, it is uncertain, strongly affects quality or is hard to evaluate automatically. Anti-patterns include treating manual control as the product and evaluating only final answers. RAG is the running example."
 linkTitle: "Exploratory Pipelines"
 ---
 
@@ -14,7 +14,7 @@ The second formulation's intervening artifact model, complete RAG example, inter
 
 The existing [builder method]({{< ref "ai/design-research/01-foundations/08-semantic-substrate-builder-method" >}}#design-and-llm-roles-from-the-captured-dsl-article) and [framework research routes]({{< ref "ai/design-research/00-overview/07-collaboration-framework-research-routes" >}}#how-i-would-investigate-it) provide related discussion of learning through implementation and comparing prototypes. They remain separate from the retained pipeline-design proposal.
 
-The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the full split, and the [stage 9 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-9-exploratory-pipeline-design) records every original range. References to attachments, project documents, research, and products remain unverified statements in the saved material.
+The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the full split, and the stage 9 audit records every original range. References to attachments, project documents, research, and products remain unverified statements in the saved material.
 
 <a id="retained-context-and-method-formulations"></a>
 

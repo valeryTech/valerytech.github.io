@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Search for Domains: Variable Procedures and Design Claims (Dialogue 2)"
-description: "Saved second-round dialogue widening domain selection from static requirement checks to task families with stable domain meanings, variable procedures, composition constraints, and early failure detection."
+description: "Choosing domains for AI research by whether their tasks can test a claim about system design, in the second of two saved LLM answers on the search. The question is whether explicit domain semantics, constrained composition and controlled execution improve a system's correctness, adaptability and cost. The first answer looked for workflows that turn requirements and evidence into a reviewed assessment. This one widens the search to task families whose meanings are stable but whose procedure can't always be chosen in advance, and where steps that are valid one by one can form an invalid whole. A candidate no longer needs regulation, an external specification or a final human adjudicator. Each candidate is matched to a particular hypothesis, because no single domain is expected to demonstrate the whole approach. Six task families are shortlisted for research, not for market size, with interactive analytical investigation over structured data and documents first."
 linkTitle: "Search for Domains (2)"
 ---
 # Search for domains: variable procedures and design claims

@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "3.3 Declarative Programming Model"
-description: "Proposes jointly edited declarative programs that define spaces of valid behavior, expressing delegation, review, and shared reasoning as constraints while retaining DSL programs as enduring artifacts."
+description: "Programs that people and LLMs write together as declarations of goals, constraints and allowed effects, while a trusted engine finds an execution. Such a program describes a space of valid executions, and a fixed workflow is the extreme case that allows only one. It is a persistent shared artifact and may be incomplete: participants fill its holes and narrow the set of acceptable behaviors until it can run. Collaboration patterns such as proposal and review, delegation and shared reasoning become constraints on responsibility, authority and commitment that leave open who acts when. Whether coordination can stay open-ended while every accepted change still satisfies global contracts is left as the research question. These proposals come from an edited LLM dialogue. A passage from an article by Unmesh Joshi follows it and argues that a DSL and its semantic model, not the prompt, are the lasting asset."
 weight: "30"
-linkTitle: "3.3 Declarative Programming Model"
+linkTitle: "3.3 Declarative Model"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

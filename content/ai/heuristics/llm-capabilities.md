@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Capabilities"
-description: "Fourteen reusable user-facing capabilities that LLM applications offer across consumer and B2B products, with the primitives underneath each, what makes it hard, how to evaluate it, and market examples."
+description: "Fourteen user-facing jobs an LLM can do inside a product, from turning a photo or voice note into a record to coordinating work across people and systems. Each entry says what the model does, what makes the job hard, what to evaluate and which market products are examples. The difficulties are concrete: a missing field gets guessed, a summary drops the one open fault, a false merge hides a second problem, a quoted passage doesn't prove the claim. Grouping ideas this way lets engineering and evaluation work on one application carry over to others that use the same capability. Two-letter codes defined here mark which aspects of evaluation each job stresses, such as whether claims rest on supplied sources and what an action changed in stored records. Capability means a job inside a product; a note linked at the end treats it as a property of a model and asks what evidence supports it."
 linkTitle: "LLM Capabilities"
 ---
 
@@ -282,4 +282,6 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## Related notes
 
 
-- [What a capability claim says]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) treats a capability as a dispositional property of a model and examines what evidence is required to carry a capability claim from one task or setting to another.
+- [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) treats a capability as a dispositional property of a model and examines what evidence is required to carry a capability claim from one task or setting to another.
+- [From a catalogue entry to a testable claim]({{< ref "ai/product/from-product-framing-to-behavioral-properties" >}}#from-a-catalogue-entry-to-a-testable-claim) distinguishes a possible use, a requirement for a proposed design and evidence about a particular product.
+- [Defining and evaluating product-specific properties]({{< ref "ai/product/defining-and-evaluating-product-specific-properties" >}}) develops the evidence review example in C12 and shows which comparisons other applications can reuse.

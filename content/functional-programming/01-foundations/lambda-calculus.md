@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Lambda Calculus for Functional Programmers"
-description: "The lambda calculus as a programmer needs it: terms and binding, β-reduction, currying, reduction strategies, and Church encodings of booleans and numbers."
+description: "The untyped lambda calculus is the core model of functional programming, with only three kinds of term and one computation rule, β-reduction. That is enough to explain binding, function application, evaluation strategies and how data can be built from functions. Five reduction strategies are compared, from normal order to call-by-need: they can differ in whether they finish at all, but any two that reach a normal form reach the same one. Church encodings then represent booleans and numbers as functions, and the Y combinator supplies recursion to terms that have no names to call. A short introduction to the formal model, with resources for working through reductions by hand; how Haskell and Scala evaluate programs is in Evaluation and Laziness."
 weight: "30"
 linkTitle: "Lambda Calculus"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Twelve-Factor and Its Descendants"
-description: "The Twelve-Factor App as a contract between an application and its platform, and the frameworks that rewrote it for containers, Kubernetes, ML pipelines, and LLM agents: their decisions, justifications, and flaws."
+description: "The Twelve-Factor App set a contract between an application and its platform in 2011, and six later frameworks rewrote it for new units of deployment. They are 12 Fractured Apps, Beyond the Twelve-Factor App, the container design principles for Kubernetes, ZenML's factors for reproducible ML, the community refresh begun in 2024, and 12-Factor Agents. Each is read for what prompted it, what it asks for, which failures that prevents, and where it is wrong, dated or silent. A matrix then compares all seven by concern, with the ML and agent mappings offered as analogies. The conclusion is that each re-solved the same short list: observability, identity, contracts between parts, and lifecycle signals. It also says which framework to start from for a web service, services on Kubernetes, ML or LLM agents, and applies the refresh's scope test to any new rule: if it isn't about the app-platform interface, it is team practice, not a factor."
 linkTitle: "Twelve-Factor"
 ---
 

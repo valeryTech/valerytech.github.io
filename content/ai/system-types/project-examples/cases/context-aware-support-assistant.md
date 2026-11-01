@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Context-Aware Support Assistant"
-description: "A support assistant can diagnose a case from product rules and authorized account observations, then hand a correction to a bounded workflow whose permissions remain independent of the conversation."
+description: "An AI assistant for customer support explains and diagnoses an issue from product knowledge and the actual state of the user's account. In the architecture this project case proposes, the assistant has read-only access to business systems: it can recommend a resolution, but a refund or a configuration change is left to a separate bounded workflow with its own authorization. It should distinguish observed system state from possible explanations and recognize when the information is insufficient to establish a cause. Whether support is a distinct product type, or a recurring configuration of capabilities and architectural constraints, is left open."
 linkTitle: "Support Assistant"
 ---
 

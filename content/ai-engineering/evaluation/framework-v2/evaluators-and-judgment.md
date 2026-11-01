@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Criteria, Evaluators, and Calibration"
-description: "Write narrow behavioral criteria, check judgeability before scoring, choose between code checks, references, LLM judges, and human review, align annotators with Cohen's kappa, and calibrate automated judges with TPR and TNR."
+description: "Judging an AI product's behavior takes a stated basis, a narrow criterion and a trace with enough records to apply it, all before any score is computed. When records are missing, the result is NOT JUDGEABLE, which never counts as a pass. Code checks, reference checks, LLM judges and human review are compared by what each one misses, and an LLM judge should give a binary verdict on one failure mode, never a score for overall quality. An automated judge can't beat the consistency of the people it is calibrated against, so agreement on human labels comes first. The judge is then validated on held-out expert labels, with the share of passes it accepts (TPR) and the share of failures it catches (TNR) reported separately, because a judge that passes everything can still show high agreement. Part of the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Evaluators and Calibration"
 ---
 

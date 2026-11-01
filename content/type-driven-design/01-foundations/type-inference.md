@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type Inference"
-description: "Type inference as ergonomics rather than a guarantee: what inference saves, where it stops (System F, type families, refinement qualifiers), and why signatures are still worth writing."
+description: "How inferring types lowers the cost of using a type system, and why the more a type system can express, the harder inference becomes. Inference doesn't define what the compiler proves, only how much has to be written to get there. Hindley-Milner infers every type without annotations, full inference for System F is undecidable, and Liquid Types keeps inference possible by limiting refinements to predicates the programmer supplies. Annotations become mandatory where expressiveness outruns inference. Even where inference succeeds, top-level signatures are worth writing, because they pin down what was meant, localize errors and document module boundaries."
 linkTitle: "Type Inference"
 ---
 

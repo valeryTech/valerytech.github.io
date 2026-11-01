@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Guarantee-Driven Partitioning and Relational Pushdown"
-description: "Moving deterministic sub-algorithms and relational key joins out of an LLM component into code, driven by system guarantees and justified by targeted evaluations, with the phased audit-planning join case study."
+description: "When to move an exact sub-task out of an LLM component and into code: once a required guarantee or a targeted evaluation gives the reason. At first the LLM performs the whole task. The sub-tasks that need zero variance or degrade as tables grow are then lowered into deterministic code, while the external input and output contract stays fixed. The pattern has a name at each of three scopes: guarantee-driven partitioning as a design method, deterministic lowering as a refactoring, and relational pushdown for joins over tables and prose. The worked case is Phased, an audit-planning prototype whose baseline still leaves exact key joins to the model alongside joins that need interpretation. Two earlier sub-problems have already moved into code; the comparison that would justify moving the key joins is a plan without results. Related work includes LOTUS, BlendSQL and LLM-Modulo."
 linkTitle: "Guarantee-Driven Partitioning"
 ---
 

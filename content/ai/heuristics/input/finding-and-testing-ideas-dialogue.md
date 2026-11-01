@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Finding and Testing Startup Ideas (Saved Dialogue)"
-description: "Two answers kept as they were written, on which startup methods to combine when starting from an idea, and on how to generate ideas from problems you know and from what has recently become possible."
-linkTitle: "Finding and Testing Ideas (Dialogue)"
+description: "Two saved LLM answers on startup ideas: which methods to combine once you have one, and how to notice valuable problems in the first place. The first rates nine approaches by how well each suits a startup that has only a raw idea. It makes Customer Development and Lean LaunchPad the spine, because they cover questions that Marty Cagan's product discovery leaves open, such as who the customer is and who pays, and fits Strategyzer, The Mom Test, Teresa Torres, Cagan and Lean Startup into it. The second draws on Paul Graham and on Sarasvathy's effectuation: list problems you have seen and abilities that have recently become practical, look where they meet, write each candidate as an eight-field problem hypothesis, and only then think of solutions. Source of the distilled guide to finding and testing product ideas."
+linkTitle: "Startup Ideas (Dialogue)"
 ---
 
 Two answers kept as they were written. The distilled guide version is in [Finding and testing product ideas]({{< ref "ai/heuristics/finding-and-testing-ideas" >}}), and the short rules drawn from both are in [Heuristics for finding LLM product ideas]({{< ref "ai/heuristics" >}}).

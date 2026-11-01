@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Test Data"
-description: "Where evaluation inputs come from: production traces and how to sample them, synthetic queries from dimensions and tuples, golden datasets for regression checks, and how test data goes stale."
+description: "Where the inputs for evaluating an AI application come from, and what each source can and can't show. Production traces are preferred where they exist; five ways of choosing them are compared, and every batch keeps some random ones so that failures no signal describes can still appear. Synthetic queries fill the gap before there is enough traffic: Shankar and Husain's method defines dimensions along which requests differ, combines their values into tuples, and turns each tuple into a query. They can't show how common a failure is in production. A golden dataset, curated inputs with reference outputs, catches regressions in continuous integration but says little about overall quality. Test data goes stale as the product and its users change."
 linkTitle: "Test Data"
 ---
 

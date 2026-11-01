@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Object-Oriented Harness: Evolving Agent Harnesses"
-description: "A formatted paper on evolving agent harness hierarchies through inheritance and routing, including the training method, evaluation, ablations, and limitations."
+description: "Evolving a hierarchy of specialized agent harnesses and choosing one for each task: a formatted copy of the paper by Li et al. 2026. A harness here is the executable code that sets the prompts, tools and control flow around a language model. Training tasks are clustered by shared execution needs, and an evolution agent writes subclasses that inherit from the base harness or from an earlier specialized one. At test time a router reads the task, a base run and lessons from training, then picks a specialized harness or keeps the base result. On AutomationBench, Workspace-Bench and Toolathlon-GYM the method has the best primary score among those compared, up to 15.79 points above the base harness. Ablations favor inheritance over copying code or starting afresh, tested on Workspace-Bench only, and favor routing that sees a base run over routing from the task description alone. Appendices give prompts, settings and case studies."
 linkTitle: "Object-Oriented Harness"
 ---
 

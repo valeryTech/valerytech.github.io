@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.8 Comments on Collaborative-System Design Practices"
-description: "Critiques initiative, confidence, autonomy, and inspection practices, calling for explicit triggers, task scope, authority, consequence boundaries, and outcome evidence before implementing collaborative features."
+description: "Limits of a proposed guide to designing human-AI collaborative systems: an AI's reason to notice a problem is not permission to act on it. Codex's commentary asks that an initiative rule state its trigger, task scope, permitted contribution and conditions for stopping or asking. High reported confidence should not let an AI exceed its permissions or pass the limits set for actions with serious consequences, and the guide does not define confidence. Undoing a workspace change differs from reversing an external effect, and a generated explanation is not automatically a faithful record of how an output was produced. The guide's closing questions, such as how people can correct the AI, are a review aid, not evidence that a design works."
 weight: "81"
 linkTitle: "2.8 Comments"
 ---
@@ -52,4 +52,4 @@ Inspectability can be supported by actual sources, assumptions, changes, planned
 
 The final five-question test is a proposed review aid, not evidence that a design works. The [collaboration evaluation note]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) suggests additional tests of interruption, review, handoff, and recovery.
 
-The guide supplies no experiment or measured benefit. No interface, runtime, or study is selected by the split. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-5-participant-profiles-and-design-practices) records preservation of the complete dialogue.
+The guide supplies no experiment or measured benefit. No interface, runtime, or study is selected by the split. The mapping log records preservation of the complete dialogue.

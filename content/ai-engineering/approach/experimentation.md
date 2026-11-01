@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Disciplined AI Experimentation"
-description: "A useful AI experiment names the decision, baseline, change, cases, and judgment rule. Versioned evidence and production follow-up test whether quality gains justify their cost, latency, and workflow effects."
+description: "The difference between ad hoc and disciplined experiments in AI development, and ten reasons why building AI systems needs experiments at all. The problem is not experimentation but uncontrolled experimentation: with no baseline, test set, success metric, or versioning, nobody can tell whether a change improved the system or only a few examples. The aim is work that is controlled, observable, reproducible, and decision-grade. A table sets ad hoc habits against more engineered ones. The reasons include probabilistic behavior, underspecified requirements, offline metrics that miss what happens in production, failures that look plausible, and model scores that differ from what users value."
 linkTitle: "Disciplined AI Experimentation"
 ---
 

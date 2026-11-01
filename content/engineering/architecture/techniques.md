@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Lifecycle Techniques"
-description: "Choose spikes, proofs of concept, prototypes, walking skeletons, vertical slices, and rollout techniques according to the uncertainty being resolved."
+description: "Short overview of engineering techniques from spike to refactoring, and how to choose one by the question it answers or the risk it reduces. A table of fifteen entries gives each technique's lifecycle goal, main question and typical output, and a second mapping places them in five phases from discovery to maturity. The techniques are not interchangeable. A spike is for learning, while a proof of concept tests feasibility. A prototype may fake the backend, but a walking skeleton should run the real system path. An MVP validates product value, not system structure. Every walking skeleton is a thin vertical slice, but not every slice is a walking skeleton. A closing table matches common risks, such as not knowing whether the architecture works end to end, to a technique."
 linkTitle: "Lifecycle Techniques"
 ---
 These techniques map well to different **engineering lifecycle goals**. The important point is that they are not interchangeable: each answers a different kind of question.

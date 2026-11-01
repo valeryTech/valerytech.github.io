@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Platform Product Framing"
-description: "How to define what an internal platform is for (its role, users, outcomes, goals, boundaries, and principles), how to build that framing from existing inputs, and why making it explicit improves platform decisions."
+description: "How to decide what an internal platform is for, so that product and technical decisions about it rest on the same assumptions. This is the step before building capabilities, and it starts from goals tied to how teams deliver products, not from capabilities that seem useful. A framing states the platform's role, users, outcomes, goals and boundaries. It is built through discovery, validation, synthesis, articulation and alignment; prioritization is not part of that work but a use of its result. A framing is justified by the decisions it improves, such as whether the platform should own a capability. Without one, teams optimize for different readings of the platform, and their roadmap requests conflict. The last part derives the platform from real product delivery needs. Draft; its examples come from an AI platform, but nothing in it is specific to AI."
 document_status: "draft"
 linkTitle: "Product Framing"
 ---

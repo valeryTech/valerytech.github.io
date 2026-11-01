@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.3 Programmable Environments for Human-AI Collaboration"
-description: "A literature synthesis proposing a programming model and trusted runtime for heterogeneous collaboration, separating generated proposals, authenticated approvals, durable shared state, and external effects."
+description: "How people, language models, programs and services could share one durable workspace while a small trusted runtime controls what takes effect. This LLM-generated research report finds no established name for such a system and assembles it from older traditions, among them blackboards, workflow, effect systems, operating-system security and mixed initiative. Its main advice is to constrain commitments more strongly than cognition: identity, authority, durable state, provenance and external effects belong to the trusted part, while search strategy, reasoning and choice of specialist stay open. Five rules follow, among them that nothing a participant generates becomes an external effect merely because it was emitted, and that a person is a participant with several possible roles, not a fallback. Ten boundary questions serve to evaluate a proposed architecture. The report's bibliography is here; its historical survey, current systems and effect boundaries are in other notes."
 weight: "30"
 linkTitle: "2.3 Programmable Environments"
 ---

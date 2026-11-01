@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Domain Modeling with Types"
-description: "An overview of modeling a domain with types, following Wlaschin and Kurt: type-first design, how the vocabulary translates across languages, values, entities and aggregates, and errors as values."
+description: "Designing a domain model from its types first, then deciding where identity, consistency boundaries and errors belong. An overview of the domain-modeling notes, following Wlaschin, with Kurt on planning a program as a chain of type signatures. It translates F#'s building blocks into Rust, Scala and TypeScript and shows how far Java, Go and Python get. Value objects are compared by content and entities by ID. An aggregate marks a limit of the approach: types keep one value consistent, while a rule that spans two aggregates needs a transaction or eventual consistency. Expected business failures go in the return type as domain errors, while panics stay exceptions and infrastructure errors stay out of the domain model. Parsons adds a warning: once small error types are merged into one large sum, functions claim failures they can't have."
 linkTitle: "Domain Types"
 ---
 

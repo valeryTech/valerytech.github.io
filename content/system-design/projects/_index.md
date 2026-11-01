@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Practice Cases"
-description: "A catalog of system design exercises distinguishing substantial walkthroughs, partial designs, focused examples, and queued prompts, with links to reusable references."
+description: "Practice exercises that each ask you to design one named system, grouped by how much material has been collected for it. The URL shortener, Dropbox, Ticketmaster, the rate limiter and Instagram have substantial material. The focused and partial exercises include TikTok, code deployment, a job scheduler, a public chat room and a key-value store, and five more systems are only queued prompts with no design yet. The grouping describes the notes and is not a judgment that a design is complete or validated. Attempt a case before reading its walkthrough, record your own design with the case template, and use the mock-review questions to find the next gap."
 linkTitle: "Practice Cases"
 ---
 

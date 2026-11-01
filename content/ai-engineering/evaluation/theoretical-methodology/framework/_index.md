@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Theoretical Methodology Framework"
-description: "Specifications for comparable AI evaluation across offline discovery and online delivery: two-stage traces and results, CIERO planes, repeatable state keys, small-n and large-n estimators, and four-way decision rules."
+description: "Specifications for evaluating and improving LLM and agentic systems when the system, the LLM judge and the serving environment can all vary between calls. They form an early, experimental methodology, revised in December 2026 with six lessons from Phased, the author's public prototype that builds an AI product together with its evaluation subsystem. Among the lessons: keep running the system apart from judging its traces, so that kept traces can be judged again without new runs; treat an LLM judge as a second stochastic system; and conclude supported, contradicted, inconclusive or undetermined, so that an interval too wide to decide is not confused with a broken measurement. Twelve specifications are listed in reading order, starting with Methodology Principles for the vocabulary and Foundations for the comparability assumptions. A critique of the methodology closes the list, and the Usage subfolder adds guides and adoption proposals."
 linkTitle: "Framework"
 ---
 

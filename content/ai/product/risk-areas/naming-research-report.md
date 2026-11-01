@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Naming SVPG's Four Product Risk Areas: Research Report"
-description: "Practitioners manage uncertainty through risk categories, assumptions, design lenses, or hypotheses. This survey compares those choices and derives a chain from product-risk dimensions through tests to evidence and decisions."
+description: "What practitioners call SVPG's four product risk areas (value, usability, feasibility and viability), and which name a product team should use. The report compares fourteen sources, among them Marty Cagan, Teresa Torres, Roman Pichler, IDEO, Lean Startup and McKinsey, and finds broad agreement on the concerns but much less on the names. Much of the disagreement disappears once two choices are separated: coverage, or which kinds of failure get their own category, and unit of work, or whether a team manages lenses, risks, assumptions or hypotheses. It recommends Product Risk Dimensions as the default, with Ethics/Safety added where potential harm is material. Four hypothetical examples, one per dimension, show how a broad label becomes a specific risk, an assumption and a test. The report is kept as source material. The risk model the author selected instead is described in Risk, Assumptions, and Evidence; it takes the assumption as its main unit and makes harm a fifth dimension."
 linkTitle: "Naming Research Report"
 ---
 

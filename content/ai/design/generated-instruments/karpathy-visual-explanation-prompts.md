@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Karpathy's Visual Explanation Prompts: Chat Thread"
-description: "A conversation about Andrej Karpathy's advice to ask LLMs for diagrams, interactive HTML, and animated explainers instead of text, with prompting practices and a reusable prompt."
+description: "Andrej Karpathy's advice to ask an LLM for visuals instead of plain text: an exported ChatGPT conversation, with summaries of the three posts it cites. Karpathy's ladder goes from controlled English (ASD-STE100) to a diagram, an HTML page and a narrated explainer video, and the simplest tip is to end a query by asking for the response as HTML. The assistant adds practices that it marks as its own: state the learning goal, name a concrete visual format, make interactions meaningful, limit visual complexity and require validation. It also gives a reusable prompt and recommends starting with interactive HTML for technical concepts. The summaries, made from the full posts, give Karpathy's reasons: vision is the highest-bandwidth way into the brain, human work is moving toward oversight and understanding, and cheap code makes discardable explainers worth building."
 linkTitle: "Karpathy Visual Prompts"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Coding Agents and Software Engineering Workspaces"
-description: "A coding agent's engineering loop links repository changes to execution feedback and review; harnesses manage tools, context, permissions, and session state as the work moves toward integration and delivery."
+description: "Coding agents work directly in a repository, run commands and tests, and use the execution feedback to decide what to do next. This project case distinguishes the harness from the execution environment. The harness is the runtime that connects the LLM to its tools and can manage context, approvals and session state. The execution environment provides the resources the agent works on. General-purpose tools such as shells give the agent flexibility that calls for isolation, permissions and control over changes. Passing tests is evidence about the result, but doesn't establish correctness beyond what the tests cover. Open questions remain about how much to specify before implementation, how to make a repository legible to an agent, and how an agent can tell that the work is complete."
 linkTitle: "Coding Agents"
 ---
 

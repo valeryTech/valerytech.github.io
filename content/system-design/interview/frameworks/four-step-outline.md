@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Four-Step System Design Outline"
-description: "A four-step interview outline covering scope, high-level design, deep dives, and wrap-up, with expected artifacts and agreement checkpoints."
+description: "A one-page scaffold for answering a system design question in four steps: scope, high-level design, deep dive and wrap-up. Its emphasis is on what closes a step. Scoping ends with user stories, corner cases and quantitative characteristics, and the high-level design with a blueprint of the main components; both need the interviewer's agreement before moving on. The deep dive examines two or three components, compares approaches, and is checked against all functional and non-functional requirements. The wrap-up can cover bottlenecks, a recap, error cases, operations and the next increase in scale. The outline leaves open where estimates and the data model belong and what the deep dive should produce."
 linkTitle: "Four-Step Outline"
 ---
 

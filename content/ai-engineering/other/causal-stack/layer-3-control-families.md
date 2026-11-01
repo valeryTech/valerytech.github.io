@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Layer 3: System Control Families"
-description: "Restored draft of the canonical Layer 3 control families for AI systems, grouped by architectural boundary, with core definitions and observability requirements for each family."
+description: "A reference catalog of 34 families of controls that contain faults in AI systems. It belongs to Layer 3 of the former causal stack, an earlier account that explained AI system failures in layers (causes, behavioral faults, controls, impact). A system control reduces the chance, severity or recurrence of a behavioral fault; a system fault is a control that is missing, weak, misconfigured or bypassed. The families are grouped by the boundary where they operate: interfaces and contracts; knowledge and grounding; state, process and action; policy, reliability and operating limits; and a cross-cutting group for traces, evaluation gates, monitoring, incident review and human escalation. The entry for each family gives the faults it addresses, typical controls, limitations and an example. No control is a guarantee, and an evaluation counts as a control only when it has an operational effect, such as blocking a release. A later part suggests minimal control sets for seven types of system."
 linkTitle: "Layer 3: Control Families"
 ---
 ## Purpose

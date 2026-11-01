@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Recursion and Folds in Functional Programming"
-description: "Writing recursive functions with pattern matching and accumulators, map as abstracted recursion, foldr and foldl with their corner cases, Foldable, and combinators built from folds."
+description: "How to write recursive functions, and how map, folds and Foldable abstract the recursion away, with examples mostly in Haskell and some in Scala. Will Kurt's five rules lead from the base case to the argument that the recursion ends, and an accumulator makes a function tail-recursive, though a lazy one can grow into a chain of thunks. In a fold, the type of the initial value fixes the type of the result. Hutton's universal property lets you derive a fold's initial value and folding function from what the finished function must return for an empty and for a non-empty list. In practice, use foldr to build lazy results or stop early, foldl' to compute one strict value, and plain foldl almost never. Foldable extends folding from lists to sets, maps and trees, foldMap combines the elements through a monoid, and foldM lets each step fail, log or do I/O."
 weight: "50"
 linkTitle: "Recursion and Folds"
 ---

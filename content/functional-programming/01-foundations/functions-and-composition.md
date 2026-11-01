@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functions and Composition in Haskell and Scala"
-description: "Functions as values in Haskell and Scala: lambdas and closures, returning functions for API design, currying and partial application, custom control structures, and composition into pipelines."
+description: "Functions as values in everyday Haskell and Scala code: passing them as parameters, returning them, applying them partially and composing them. When two functions differ in only one piece of behaviour, that piece can become a function parameter. Returning a function lets a caller fix some parameters now and supply the rest later, which Płachta calls a foundation of flexible APIs. Currying changes a function's type, while partial application supplies some of its arguments and is the reason to curry at all; ordering arguments from most to least general makes it work well. Other parts cover closures, which in Scala capture the variable and not its value, the loan pattern, which opens a resource, lends it to a function and closes it, and pipelines of small functions. Functions that return different effects do not compose directly and need a conversion, a monad transformer or an effect type that covers both."
 weight: "40"
 linkTitle: "Functions and Composition"
 ---

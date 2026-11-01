@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Test Strategy Playbook Adoption RFC"
-description: "A draft RFC for adopting the test-strategy playbook across teams, covering evidence maps, CI gates, determinism, ownership, implementation phases, and rollout."
+description: "Draft proposal (RFC) that five or six product teams adopt Test Strategy Playbook v3 as their shared framework for automated tests and CI gates. The problem is suite drift: as a system grows, its tests take in more real dependencies, become slower and less reliable, and make it harder to find where a failure began. The playbook's principles would become enforced policy, and pull request gates could not rely on sleeps or shared staging. Each service would keep two documents: a test basis with its acceptance criteria, invariants and contracts, and an evidence map that links each requirement and risk to a test suite, a CI gate and an owner. Nothing would count as done until every acceptance criterion and major risk had evidence or a documented exception. The proposal adds a reviewer checklist for nine kinds of change, a four-phase rollout and metrics. Still open are the time budget for pull requests, who owns the shared test infrastructure, and which journeys get end-to-end tests first."
 document_status: "draft"
 linkTitle: "Adoption RFC"
 ---

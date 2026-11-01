@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.9 Long-Running Work Failures and Field Study"
-description: "A proposed field study of diverse long-running tasks, using eight candidate failure categories to derive persistent state, evolving roles, authority, recovery, and a broader model of collaborative work."
+description: "Eight kinds of failure in long-running work, and a proposed field study to build a model of such work from real tasks instead of agent infrastructure. The proposal, from a saved LLM reply, sorts failures into intent, state, coordination, execution, verification, adaptation, oversight and resources, with examples such as a missed goal revision or a person asked too late. It then suggests taking perhaps 30 to 50 tasks from different domains, such as a migration, an insurance claim or a financial close, and recording for each what state must persist, what can change, who has authority and how completion is established. The deeper abstraction may be persistent collaborative work, of which a long-running agent is only one implementation. The study has not been carried out."
 weight: "90"
 linkTitle: "6.9 Long-Running Work Failures"
 ---

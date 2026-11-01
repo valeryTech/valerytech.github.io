@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Learning Through Real Product Use"
-description: "Start from an existing customer job, build one usable path, inspect real attempts, compare changes, and observe repeat use. Record which investigation questions improve decisions and how much effort the guide adds."
+description: "A proposed seven-step cycle for improving a customer's job with an AI product, starting with observing how the work is done now. Difficulties met along the way are investigated with the guide that the cycle belongs to, a set of working notes on AI product behavior. The last step revises that guide according to what in it changed an investigation or a decision. Three questions stay separate: whether the product improves the customer's work, whether an engineering change improves behavior, and whether the guide leads to better decisions at a reasonable cost. The example, an illustrative product that drafts support replies, counts total work, including hidden help from the builder, and does not take an accepted draft as proof that the customer's problem was resolved. A positive response to a demonstration is limited evidence, so the cycle looks at whether people choose the product when the job recurs. No customer results are reported."
 linkTitle: "Learning from Real Use"
 ---
 

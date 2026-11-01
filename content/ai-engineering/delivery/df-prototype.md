@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Baseline, Prototype, and Feasibility"
-description: "Defines a thin, instrumented end-to-end baseline for testing feasibility, establishing deterministic foundations, and comparing later changes before production hardening."
+description: "Building a thin, instrumented baseline that runs the real workflow end to end, to test whether an AI system is feasible before production hardening. The baseline may use no ML or a deliberately simple model, because its job is to answer feasibility questions and give later experiments a stable reference, not to maximize model quality. The work covers the deterministic foundations, such as the API, storage, validation and permission code, and the smallest vertical slice through the actual user workflow. It leaves a generalized AI platform until the slice requires one. Requirements are validated here too, so a finding can send the team back to product framing or system design. Exit evidence and re-entry conditions say when to move on and when to come back."
 linkTitle: "Baseline and Prototype"
 ---
 ### Objective

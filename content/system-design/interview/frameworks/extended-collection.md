@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Extended System Design Framework Collection"
-description: "An extended collection of design steps, architectural principles, staff-level considerations, follow-up questions, technical checklists, and examples."
+description: "A broad, partly unsorted collection of steps, questions and advice for system design interviews, to consult rather than follow in order. It expands a four-stage outline (scope, high-level design, deep dive, wrap-up) with questions to ask at each stage, including requirements, API, data model and estimates. It then lists what is expected at staff level and describes two ways to iterate: start with a minimal product and add complexity only when justified, or find the biggest bottleneck first and fix that. The later parts pair common errors, such as over-engineering or choosing a tool without a reason, with ways to avoid them, list 50 cognitive biases, and compare seven names for approaches that start from users' needs. The advice that recurs is that there is no single right answer, so begin simple, explain each choice and agree with the interviewer before moving on. It remains a draft: source excerpts are mixed with incomplete ideas, and some headings are empty."
 linkTitle: "Extended Collection"
 ---
 

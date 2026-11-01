@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Bottom-Up Approach to Building Engineering Workflows"
-description: "Our approach to building engineering workflows with software assistants: describe how the team works now, construct a workflow with agents, test it on real tasks from a minimal setup, and keep only the structure that proves its value."
+description: "How to build engineering workflows with software assistants from real tasks, adding structure only after several cases show the same need. The approach joins case comparison from grounded theory with sandbox-first discovery: give the agent a goal, context, and hard limits, leave the order of work open, and keep a skill, command, or check only if results are better with it than without it. For each task type, the team first describes how it works now and why each step exists, then constructs a workflow around what agents allow and require. This part is a proposal that no case has tested yet; it follows an order Lipenkova describes for adding AI to products. Proving that a change helped is hard, because a task's result depends on many parameters and some of them are hidden. So the setup is recorded with each case, and a change with a small effect may stay unproven."
 linkTitle: "Bottom-Up Approach"
 ---
 

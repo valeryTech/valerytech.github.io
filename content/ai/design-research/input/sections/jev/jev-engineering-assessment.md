@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Jev Decision Model: Engineering and Evidence Assessment"
-description: "A referenced review of Jev decision models, covering typed probabilistic questions, published evidence, alternatives, software integration, and evaluation practices."
+description: "Evidence review of Jev, TypeSafe AI's probabilistic decision model, weighing claims about speed, cost and calibration against independent studies. The report argues that Jev represents a useful software architecture, not a replacement for an LLM: the model estimates probabilities over answers supplied in advance, and application code decides what to do with them. The studies, almost all of an earlier version, support low latency and strong results on one-pass decisions. The cost advantage depends on the workload, calibration varies by task, and performance falls when an answer needs state tracking or intermediate reasoning. What the vendor's training method, RLCD, contributes remains unverified, because it is not described reproducibly. The report also compares alternatives, from Kev and GLiClass to structured-output LLMs, and covers operations and failure tests. Its advice is to test Jev on your own decisions against a cheap structured-output LLM and a dedicated classifier."
 linkTitle: "Engineering Assessment"
 ---
 ## Executive summary

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.8 Behavioral Compilation Evaluation and Failure Modes"
-description: "A behavioral-compilation failure analysis separating teacher imitation from task correctness, addressing underdetermination and semantic equivalence, and proposing transformed transcript cases to test source fidelity and revision handling."
+description: "How behavioral compilation, which turns results an LLM produced into a checkable program, can fail, and a proposed first experiment to test it. Three problems are treated as fundamental. Underdetermination: one result fits infinitely many programs, including one that only returns the observed answer, so more cases, held-out inputs, a constrained language or explicit invariants are needed. The oracle problem: teacher fidelity, reproducing the model's behavior, is not task correctness, which needs evidence independent of the teacher. Semantic equivalence: exact text equality is too strict and embedding similarity too weak. Ten failure modes are also listed, most with a countermeasure, such as citations unrelated to the evidence used and repair that never ends. The experiment would compile draft notes from a synthetic medical transcript and check changed cases, such as a swapped subject or a removed negation."
 weight: "80"
 linkTitle: "6.8 Compilation Failure Modes"
 ---

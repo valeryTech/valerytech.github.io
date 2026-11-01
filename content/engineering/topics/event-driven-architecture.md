@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Event-Driven Architecture Resources"
-description: "Collected event-driven architecture resources, patterns, and excerpts for exploring pub/sub, events, and messaging-based system design."
+description: "Links for learning event-driven architecture, with no explanatory text of their own. They lead to overview articles, two curated lists on GitHub, Confluent courses, the Event-Driven.io guides, and pattern references, such as the Enterprise Integration Patterns catalog and the transactional outbox. A few books and conference sessions are named as well."
 linkTitle: "Event-Driven Architecture"
 ---
 ## EDA

@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Participants and Substrates"
-description: "Who takes part in engineering work with agents, described by four responsibilities, capability, authority, and accountability, and the layers (substrates) that hold shared state and enforce commitments."
+title: "Participants and Substrates in Engineering Work"
+description: "Who takes part in engineering work with coding agents, and which layers hold the shared state, tools and limits they work with. People, agents and automated checks are all participants, and each task assigns four responsibilities among them: supplying information, doing the work, judging the result and committing it. Accountability always stays with a person. The five layers are called substrates. The agent harness is the software that runs an agent session, and agent customization is the instructions, skills and settings a team adds to it. The Agent Development Environment is a proposed term for a project and what it gives the people and agents working in it. The execution environment is the machine or container where one session runs. The authority layer is branch protection, required review, CI gates and deploy rights. Such strict gates belong at commitment points, where work becomes shared or has an effect outside, while work inside a workspace can stay flexible."
 linkTitle: "Participants and Substrates"
 ---
 

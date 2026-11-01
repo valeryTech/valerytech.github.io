@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Service Communication"
-description: "Design question hub on how services communicate: synchronous and asynchronous styles, remote procedure invocation, messaging, domain-specific protocols, push versus poll, idempotent consumers, and API contracts."
+description: "How services talk to each other is a choice of interaction style first and of technology second. A sender either asks for something and expects an answer or announces that something happened, and that choice determines who depends on whom. Remote procedure invocation, such as REST, gRPC or GraphQL, fits when the caller needs the answer to continue. Messaging through a broker fits when work can finish later, several consumers react to one event or bursts must be buffered, but it brings eventual consistency, harder tracing and duplicate delivery, so consumers must be idempotent. The note also weighs push against poll for clients that need updates, and lists questions still to develop on API contracts."
 linkTitle: "Communication"
 ---
 

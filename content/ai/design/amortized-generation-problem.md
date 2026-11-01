@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "The Amortized Generation Problem"
-description: "Task-specific deliberation asks whether an AI system performs the research, decomposition, and verification its answer requires, making skipped work visible behind otherwise plausible outputs."
+description: "An LLM can produce what looks like the result of planning, research or analysis without having done that work for the problem at hand. The name comes from amortized optimization and inference, where a learned mapping replaces solving each instance. One example of the failure is a recommendation that depends on an evaluation nobody ran: the model has skipped a computation that the task requires. The final prose generally does not reveal what was computed internally. What can be observed is whether the system broke the problem into subtasks with their dependencies, carried the subtasks out and verified the results before stating them in its answer. The proposed evaluation criterion is task-specific deliberation: whether the system identifies and performs the work needed to justify its answer."
 linkTitle: "Amortized Generation"
 ---
 

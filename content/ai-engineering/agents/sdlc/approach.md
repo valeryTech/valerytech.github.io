@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Features of a Good Approach to Engineering Work"
-description: "Ten practices for reasoning and deciding in any engineering task, grouped by the four parts of the problem-solving cycle, with one rule for scaling their depth, examples for each of the six activities, and why assistants need them."
+description: "Ten practices for reasoning and deciding inside any engineering task, useful even to one engineer working without an assistant. They counter a habit that LLMs have by default and people fall into under time pressure: committing to the first plausible interpretation or design, treating unchecked assumptions as facts, and writing checks that confirm them. The practices follow the four parts of problem solving: frame, choose, act, and look back. Among them are separating what is known, assumed, and unknown, considering more than one option or explanation, giving each decision an owner, and checking a result independently of the explanation that comes with it. How deep to go depends on the consequence, uncertainty, and reversibility of the work. A table shows what each practice looks like in six activities, from framing to release and operation. The practices are hypotheses for real tasks to test."
 linkTitle: "Approach"
 ---
 
@@ -84,7 +84,7 @@ Notes on review and design:
 General notes:
 
 - Problem-solving framework: the four parts of the cycle, with trade-off analysis and the decision in the second part.
-- [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}): frame before acting, learn after acting, and use evidence to choose the next commitment.
+- [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}): frame before acting, learn after acting, and use evidence to choose the next commitment.
 - [My Perspective on AI Engineering]({{< ref "ai-engineering/approach/my-perspective" >}}): the enabling principles, including honesty about what we know and willingness to learn and change.
 - [AI Engineering Working Assumptions]({{< ref "ai-engineering/working-assumptions" >}}): LLMs generate proposals, and evidence decides which ones to keep.
 - [Cycles in Engineering Work]({{< ref "ai-engineering/agents/sdlc/cycles" >}}): the problem-solving cycle and the other cycles of engineering work.

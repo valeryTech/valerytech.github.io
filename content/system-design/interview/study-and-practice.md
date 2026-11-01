@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design: Study and Practice"
-description: "A study and practice plan combining technical foundations, toolbox development, design exercises, mock interviews, feedback, and reflection beyond interview preparation."
+description: "How to prepare for system design interviews over time: learn the foundations, build a small toolbox, and refine it through repeated cases. In the practice loop you attempt a case before reading its walkthrough, compare your design with a source or in a mock interview, record the decision you struggled with, and repeat the case to check that the gap is closed. Depth means being able to explain how a component works, why it belongs in the design, what it costs and what happens when it fails. Start mock interviews early, because the format itself needs practice. Real work goes further, into delivery, team ownership, migration and operation."
 document_status: "canonical"
 linkTitle: "Study and Practice"
 ---

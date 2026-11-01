@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Production Commitment: What Users Can Rely On"
-description: "A production promise includes limits and failure behavior as well as useful behavior. A Wallet example and commitment record make accepted uncertainty, harm controls, and ongoing responsibilities explicit."
+description: "How to state what people may rely on when a product is in real use, and what the team accepts responsibility for. A commitment describes behavior a user can observe, not a feature or an implementation. It covers the supported situations, the limits, what happens on failure, possible harm, operating conditions and the assumptions that remain, and no part can stand in for another. Committing doesn't mean that all uncertainty is gone, only that it is understood well enough to accept responsibility within a limited scope, and the commitment can later be expanded, narrowed or withdrawn. A draft for Wallet, a product for recording expenses, shows the wording without claiming that Wallet is ready for production, and a blank commitment record follows."
 linkTitle: "Production Commitment"
 ---
 

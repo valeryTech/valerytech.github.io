@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Choosing a Method"
-description: "Different claims need different methods: benchmarks for capability under set conditions, experiments for causes, case studies for how and why, longitudinal studies for change, and reviews for the total evidence. Experience reports are none of these."
+description: "Different claims about software engineering practice need different research methods, so a randomized controlled trial is not always the right one. A benchmark can establish capability under defined conditions, a controlled experiment can support a causal claim, a case study can establish how and why a workflow behaves as it does, a longitudinal study can follow outcomes over time, and a systematic review can say what the total evidence supports. A benchmark score is not enough without a description of the benchmark and its limits, qualitative work can explain why a quantitative result exists, and measuring for months after a merge can reveal that a coding agent moved work into later maintenance. Experience reports are not case studies: they can describe what happened but rarely show what caused it."
 linkTitle: "Choosing a Method"
 ---
 

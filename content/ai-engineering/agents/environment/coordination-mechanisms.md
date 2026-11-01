@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Coordination Mechanisms Between People and Agents"
-description: "Five ways people and agents keep their work coordinated in a project: progressive disclosure, a source-of-truth hierarchy, guidance and mechanical enforcement, decision ownership and escalation, and continuity across sessions and tools."
+description: "Five ways people and coding agents keep their work coordinated through a project's environment and AGENTS.md, in a brief list. Detailed knowledge loads only when a task needs it. Explicit rules say which source wins when files disagree. Prose guides the first attempt, while permissions, hooks and tests enforce what is mandatory. Agents make routine choices, and people own product, architecture, contract and high-risk ones. A shared core of instructions and commands, handoff files, and a log of why the environment changed carry work across sessions and tools."
 linkTitle: "Coordination"
 ---
 

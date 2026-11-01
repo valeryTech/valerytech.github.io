@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Representation Design for Task-Relevant Retrieval"
-description: "Design searchable views around a demonstrated access problem, then recover the original material needed to read a match. Test whether added access outweighs information loss, source-mapping errors, and upkeep."
+description: "How to choose the searchable views of a corpus, such as passages, embeddings, normalized fields, summaries or generated questions, for a family of tasks. The method starts from a demonstrated failure of the current access method and proposes the smallest change that could address it. A view is described along seven independent dimensions, from its source unit to its intended use, and has a contract that records how it was derived and how a match leads back to the original. A generated question or summary can help locate a source but does not establish what the source says. A new view is kept only when a comparison with the baseline shows that the access it adds justifies its losses and costs. Three illustrative designs cover exact identifier lookup, concept discovery across notes, and comparison of policy revisions."
 linkTitle: "Representation Design"
 ---
 

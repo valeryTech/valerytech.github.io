@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence Model Reference"
-description: "Compact reference of every core object, status, failure-ladder level, acceptance record, and counterfactual support rule in the AI evaluation framework."
+description: "A glossary and schema reference for AI evaluation records: what counts as a case, execution, trajectory, trace, label, finding and decision. It is meant for looking up terms while designing runners, storage tables, evaluators or claim records. A trace becomes evidence only in relation to a named claim, and a result supports the claim only as far as the procedure would have given a different result had the claim been false. Four properties of one execution stay separate: whether it finished, whether the required records were captured, whether they suffice for the criterion, and whether the behavior met it. A closing table lists the boundaries most worth keeping, such as a recurring failure pattern against its root cause. Belongs to the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Evidence Model"
 ---
 

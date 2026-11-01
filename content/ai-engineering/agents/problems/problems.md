@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Problems in Engineering Work with Agents"
-description: "A list of 94 problems in engineering work with coding agents in three layers: problems a team has without agents, problems that appear with agents, and problems of telling whether a change helps."
-linkTitle: "Problems"
+description: "A numbered list of 94 problems in engineering work with coding agents, with who meets each one and whether it is older than agents. It has three layers: problems a team has before any agent is involved, with what agents change in each; problems that appear once agents do part of the work; and problems of telling whether a change to the setup helped or the whole thing pays off. Below the tables, the problems are told again in the voice of each role, from developer and reviewer to operations, and of the agent itself. The last part matches them to older research by Brooks, Naur, Lehman, Bainbridge and others. It concludes that most problems shared by several roles are old: their cause is in how the team decides what to build, reviews and tests, and the agent only made it show. Among the few that look new are an author that forgets everything and instructions followed only some of the time. Few of the problems have a recorded case behind them, and nothing here says how to solve them."
+linkTitle: "Problem List"
 ---
 
 The problems are in three layers: problems a team has without agents, problems that appear with agents, and problems of telling whether a change helps.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "State Definition v1.1 for LLM and Agentic Systems"
-description: "A system’s identity and its measured behavior are different objects. State keys track configuration, inputs, dependencies, and evaluators; estimates and delta reports add outcomes, uncertainty, and comparison context."
+description: "The state of an LLM or agentic system is defined as the smallest set of variables and estimates that makes a decision about it well-posed. The specification, part of an experimental evaluation methodology, splits state into five planes: configuration, input regime, environment, ruler (the measuring instrument) and observed behavior. Fingerprints of the first four identify the state; estimates of the fifth, always with uncertainty, say how the system behaved. An ExecutionKey records what ran and an EvaluationKey adds how it was judged, so kept traces can be re-scored without running the system again. Tool health is measured and reported with the estimates but kept out of the identity, because otherwise every hour would be a new state. State is kept at two resolutions: a snapshot aggregated over many runs, for gates and monitoring, and a trajectory, the full trace of one run, for debugging and attribution. A delta report compares two states for a PASS, FAIL or INCONCLUSIVE verdict."
 linkTitle: "State Definition v1.1"
 ---
 

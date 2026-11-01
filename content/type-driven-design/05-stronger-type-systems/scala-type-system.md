@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Scala Type System"
-description: "The Scala type features type-driven design relies on: abstract type members, nominal and structural subtyping, union and intersection types, path-dependent types, multiversal equality and contracts."
+description: "A reference on the Scala type features that let the compiler enforce a program's invariants, at the price of making some programs harder to write. A type parameter suits a type the user picks. An abstract type member is declared in a class and defined in its subclasses, and it suits a type the implementation fixes; Odersky's currency case study uses such members to keep dollars and euros apart. Structural types are checked at compile time, but their members are called through reflection on the JVM, and they suit a function's parameters better than domain types. A union is not a sum type, because it carries no tag of its own. Path-dependent types stop a handle from one object being used with another. Needing a type tag is often a sign that the design is fighting erasure. Later sections cover multiversal equality, how Unit differs from Nothing, and ways to encode contracts in types. Variance and givens are left to the Scala language note."
 linkTitle: "Scala Type System"
 ---
 

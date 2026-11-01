@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Problem-Solving Checklist"
-description: "A reusable checklist for framing a design problem, tracing behavior, comparing alternatives, checking failures, and evaluating the complete system."
+description: "Questions to ask while working on a system design, in four groups: frame the problem, trace concrete behavior, compare and choose, check the whole design. They fit inside whichever framework you choose and make the reasoning explicit without becoming a mandatory sequence. Among them are what the users want to accomplish, what the client observes on success, failure or retry, what simpler alternative is available, and what happens when a dependency is slow or unavailable. The advice between the questions is to confirm the scope before committing to a detailed solution, decide when the evidence supports it, and say what remains uncertain and what would change the decision."
 linkTitle: "Problem-Solving Checklist"
 ---
 

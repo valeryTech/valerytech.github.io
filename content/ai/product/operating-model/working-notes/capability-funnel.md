@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Capability Funnel"
-description: "A query can be syntactically valid and execute successfully while still answering the wrong question. Five levels trace the gap from query generation to understanding intent and completing an analytical job."
+description: "Five levels show how far an AI solution has progressed toward doing the user's job, worked out for an assistant that answers questions from company data. They run from a valid query, through one that executes, a correct and relevant result, and an answer that matches the user's intent, to a user who can complete the analytical task. The funnel evaluates a solution while it is being discovered and improved; it is not a phase of the lifecycle. This working note is superseded by the solution utility ladder, which separates utility from coverage, required conditions and production operation."
 linkTitle: "Capability Funnel"
 ---
 

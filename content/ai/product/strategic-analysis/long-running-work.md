@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Perspective: Long-Running Delegated Work"
-description: "An initial agent-platform outlook is reworked into a computational-platform proposal centered on typed programs, durable authoritative state, contracts, provenance, and verification, with harnesses treated as replaceable execution policies."
+description: "What an AI agent platform should be built around as people delegate work that takes hours or days: a forecast for 2026 and 2027, then its revision. The first part puts that work at the center together with the harness, which is everything around the model that lets it repeatedly observe, reason, act, verify and continue. The longer second part keeps the workload but moves the center one layer lower. Harnesses will change as models improve and are treated as replaceable; the stable platform is a typed, durable state machine with contracts, provenance and verification. Durable execution can show that a refund resumed after a crash, but not that it was permitted. The product advice is to avoid selling a better harness or a durable agent runtime, since those markets will be crowded, and to solve one consequential workflow, such as safe customer-support actions."
 linkTitle: "Long-Running Work"
 ---
 
@@ -378,7 +378,7 @@ That leads naturally to **harnesses, durable execution, state/memory, skills, ev
 
 The strongest 2027 bets in this forecast are **long-horizon execution + harness/loop engineering + externalized state + eval-driven improvement**. "Memory" is absolutely part of it, but the forecast is that memory as a single product category will fragment into these more precise concepts.
 
-# analysis One (before fund)
+# Earlier Analysis
 
 ## Overall assessment
 

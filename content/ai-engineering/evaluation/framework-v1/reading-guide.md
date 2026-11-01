@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Evaluation Reading Guide"
-description: "The AI evaluation guide routes practical questions to methods for case design, evidence capture, failure analysis, evaluator validation, controlled comparisons, and learning from real use."
+description: "A guide to Version 1 of the author's framework for evaluating AI products, showing which document to read for a given question. A table matches each need, such as choosing test situations, defining criteria or finding recurring failures, with a document. A diagram shows the reasoning the documents share, from a question that matters to a decision; it is not a required project sequence. Version 1 is kept as it was written."
 linkTitle: "Reading Guide"
 ---
 

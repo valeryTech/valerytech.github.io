@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "1.10 Complexity and Work Structure"
-description: "Proposes profiling work by uncertainty, dependencies, state, coordination, authority, and recovery, treating long-running work as continuity across execution boundaries rather than elapsed time."
+description: "Why work becomes long-running: because of how much structure must be maintained while doing it, not because of how many hours it takes. A task can wait three days for approval and stay simple, while twenty minutes of work can involve many interacting hypotheses, participants and irreversible decisions. The note keeps apart three proposals from saved LLM dialogues: a profile of ten kinds of complexity, compared for a refactor, an incident and an approval process; refinements drawn from Anthropic's multiagent experiments, such as goal compatibility; and six types of work, from construction to goal pursuit, plus separate dimensions for describing one task, such as how reversible its effects are. Complexity of the task itself is told apart from complexity added by the implementation. Design is meant to start from the complexity of the work, derive what must persist and remain true while it is done, and only then choose runtime mechanisms. None of this is a validated measure."
 weight: "100"
-linkTitle: "1.10 Complexity and Work Structure"
+linkTitle: "1.10 Complexity and Work"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

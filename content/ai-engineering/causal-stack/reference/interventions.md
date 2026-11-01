@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Possible Interventions"
-description: "A diagnosed boundary suggests changes to compare, from source selection and context assembly to permissions, retries, and recovery. Each option carries a check, a cost, and a limit on what it can establish."
+title: "Possible Interventions in AI Product Behavior"
+description: "Candidate changes to an AI product for a problem that debugging has already identified, each to be compared with the product as it is now. Twelve observed problems, such as required information that never reaches the model, a retry that repeats an effect, or an action outside permitted scope, each come with a candidate change, a check to run before adopting it, and its cost or limitation. These are options, not required components: the absence of a validator, memory system or router is not itself a defect. A fallback should leave the customer an understandable next step, and undo helps only where the effect can be reversed. Labeling retrieved text as data is not a permission boundary, so the application has to enforce its allowed operations independently."
 linkTitle: "Possible Interventions"
 ---
 

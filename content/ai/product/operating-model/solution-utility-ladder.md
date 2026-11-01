@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Solution Utility Ladder"
-description: "Valid output is only one claim about a solution. Build a ladder through job completion, improvement over alternatives, and the intended change, while recording coverage and production conditions separately."
+description: "A way to split the statement that an AI solution works into separate claims, each needing its own evidence. The suggested pattern has seven levels: valid output, correct behavior in clear cases, handling of uncertainty, stable behavior across variation, completion of the user's job, improvement on the alternative, and a change in the target condition. The target condition is the condition the solution was meant to affect, for example that people put off recording their expenses. Utility is kept apart from coverage, which says which users and situations are handled, and from safety and operation, which are not levels of usefulness. Each ladder belongs to one solution in one stated scope and is not a set of release stages. A draft ladder for recording expenses in natural language lists claims to establish, not results. A production commitment may leave the last two levels open, since they are not behavior the product can promise."
 linkTitle: "Solution Utility Ladder"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Broadcast and Consensus"
-description: "Broadcast from best-effort to total order, consensus and its equivalence with total-order broadcast, the FLP result and how systems escape it, quorums, Paxos, Raft, Viewstamped Replication and Zab, Byzantine consensus, and coordination services."
+description: "Agreement among nodes on one value, or on one order of operations, when some may crash and a crashed node looks like a slow one. Delivering messages in the same order everywhere (total-order broadcast) and deciding one value (consensus) turn out to be the same problem. The FLP result shows that no deterministic algorithm can guarantee a decision in an asynchronous network if even one node may crash, so practical protocols stay safe under any timing and make progress once the network behaves for long enough. Paxos, Raft, Viewstamped Replication and Zab share one structure, a quorum vote that elects a leader and an overlapping one that accepts each entry, and differ in how they handle a leader change. Byzantine faults need more replicas, and two-phase commit blocks when its coordinator fails, where consensus elects a new leader. In a design, use consensus as a component, such as etcd or ZooKeeper, and keep it off the per-request path where possible."
 document_status: "draft"
 linkTitle: "Consensus"
 ---

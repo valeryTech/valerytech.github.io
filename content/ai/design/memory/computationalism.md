@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Computationalism and a Computational Cognition Curriculum"
-description: "A conceptual analysis distinguishing computational models, computationalism, functionalism, and computational ontology, followed by a proposed curriculum for testing accounts of cognition through implemented behavioral models."
+description: "Is cognition literally computation, or only describable as computation? Positions range from computational modeling to digital physics. The weakest uses computations as descriptions, the computational theory of mind says that cognition is computation, and the strongest says that physical reality itself is. One problem is left unresolved: if any change of state can count as a computation, the claim risks becoming empty. The second half proposes a part-time curriculum of 9 to 12 months, from mathematics and neuroscience through computational cognitive science, reinforcement learning and dynamical systems to philosophy, which is deliberately placed after the computational work. It ends by fitting several models to human behavioral data and asking which predicts it best, the point where the philosophical idea becomes experimentally meaningful."
 linkTitle: "Computationalism"
 ---
 

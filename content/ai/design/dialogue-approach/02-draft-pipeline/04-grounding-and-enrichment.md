@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Tool Grounding and Enrichment of Transaction Drafts"
-description: "A tool-grounding example resolving merchant, account, category, date, and duplicates, with a clear division between model proposals, backend validation, user confirmation, and writes."
+description: "How tools and APIs match the words in a user's sentence to real accounts, categories and dates in an expense app. A table pairs each need with its source, such as merchant memory, user defaults or a deterministic date parser, and one example follows \"Whole Foods 42 yesterday on Chase\" to a draft ready for confirmation. The division of work is that the LLM proposes, tools ground, the backend validates, the user confirms and the executor writes."
 weight: "40"
 linkTitle: "Grounding and Enrichment"
 ---

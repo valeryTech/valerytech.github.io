@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.7 Comments on Investigation Evaluation and Benchmarks"
-description: "A critique of the multiagent evidence experiment distinguishing undisclosed, unregistered, and unused evidence, and requiring ground truth and controlled ablations to assess provenance, dissent, and contradiction handling."
+description: "Limits of a typed, shared evidence record as an alternative to free-form multiagent discussion: comments by Codex on a proposed experiment. In the experiment, a decision would require that registered evidence, meaning evidence entered in this record, has been considered. Such a rule governs only what was registered, so the experiment should separate three failures: information never disclosed, a disclosed report never registered, and a registered report never used. Provenance shows where a report came from, not that it is true, and recording a contradiction as resolved does not show that the conclusion follows from the evidence. A later study would need a defined ground truth, control over who receives which information, and ablations that separate the effect of evidence records from that of extra prompts, review steps or computation."
 weight: "71"
 linkTitle: "6.7 Comments"
 ---
@@ -32,4 +32,4 @@ A later study should define the ground truth and control which participant recei
 
 The listed metrics need rules for identifying a critical omission, correct abstention, unsupported conclusion, and preserved decisive dissent. No experiment was run or selected by the reassembly.
 
-The [coordination report]({{< ref "ai/design-research/06-research-reports/12-multiagent-coordination-and-system-semantics" >}}) retains the surrounding framework argument and critique. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-8-multiagent-coordination-analysis-and-alice-scope) records the imported range and exact preservation of the earlier evaluation note.
+The [coordination report]({{< ref "ai/design-research/06-research-reports/12-multiagent-coordination-and-system-semantics" >}}) retains the surrounding framework argument and critique. The mapping log records the imported range and exact preservation of the earlier evaluation note.

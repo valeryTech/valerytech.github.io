@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Assistant Product Comparison"
-description: "Compares eight assistant products by authority, execution, proactive behavior, and UI, showing why action capability, agentic control, and conversational presentation must be described separately."
+description: "How the vendors of eight assistant products describe them, from Gemini, Siri AI and Alexa+ to Microsoft 365 Copilot, ChatGPT apps and Bank of America's Erica. Slack's agents and Intercom's Fin complete the set. Each product is described by its purpose, surfaces, task execution, proactive behavior, integration and vocabulary, in the vendor's emphasis and not by one academic definition. Three observations follow. Action capability does not imply agentic architecture: Erica can initiate transfers and payments, while its terms describe predefined responses and not a generative LLM. A hybrid UI does not make a system less conversational in vendor terminology. And the newest products increasingly keep working outside the immediate turn, through daily briefs, behavioral triggers and proactive events, which a turn-taking model of dialogue cannot adequately describe on its own."
 weight: "10"
 linkTitle: "Product Comparison"
 ---

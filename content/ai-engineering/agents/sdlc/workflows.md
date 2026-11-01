@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Workflows"
-description: "What an engineering workflow is, the six parts a workflow specifies for a task type, how workflows live in a project's setup, and why teams fall into the generate-and-accept shortcut without them."
+description: "A workflow is the concrete recipe a team uses to carry out one type of software engineering task with people, agents, and automated checks. It specifies six parts: scope and starting input, steps, decision points, checks, backtracks to an earlier step, and placement. Placement says where each element lives: in written practice, a skill or command, or an enforced gate. Depending on risk and how often the task repeats, a workflow is a written practice, a skill or agent role, or an orchestrated pipeline; in all three, rules for merging and deploying belong in enforced controls. When a team adds a coding assistant without adapting its workflows, people take the generate-and-accept shortcut, which skips stating the problem, comparing options and inspecting the result, and the team's understanding of its system fades."
 linkTitle: "Workflows"
 ---
 

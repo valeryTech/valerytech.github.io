@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener: Estimates, Checklist, and Design Skeleton"
-description: "Supplementary URL-shortener estimation, functional completion checks, a design skeleton, and a degradation plan for the core redirect path."
+description: "Interview aids that supplement the URL shortener's working design: quick estimates, a completion checklist, a skeleton to draw and a degradation plan. The estimates assume a billion codes and 100 million daily users, which gives codes of at least six characters and a peak of about 58,000 reads per second, and use these numbers to justify caches and partitioning. The checklist says when a functional requirement is fully specified, from status codes and validation to collisions, expiration and acceptance tests. The skeleton puts an edge cache and a stateless service in front of a sharded key-value store. The degradation plan protects the redirect path: serve cached redirects when the database is overloaded, and tolerate briefly stale links when expiration lags."
 linkTitle: "Checklist and Skeleton"
 ---
 

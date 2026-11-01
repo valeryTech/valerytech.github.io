@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Framework, Version 1"
-description: "The first version of the evaluation framework, kept so earlier links keep working: defining cases, recording executions, applying criteria, investigating failures, and drawing conclusions."
+description: "The first version of a framework for evaluating AI products, from the initial question through cases and recorded behavior to judgments and findings. It is kept as it was so that pages and repositories linking to it keep working; Version 2 is a later, AI-generated rewrite, kept as an example of where AI is still unreliable. A table matches five topics to notes, beginning with the introduction on purpose and scope. The section also holds notes that the table leaves out: a reading guide, the conceptual model behind the framework, a procedure for a first set of inputs, the evaluation subsystem, learning from production, and the product improvement system."
 linkTitle: "Framework v1"
 ---
 

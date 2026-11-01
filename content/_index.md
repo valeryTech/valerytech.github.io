@@ -40,6 +40,38 @@ Some are working drafts, open questions, or conversations with LLMs. I don't wan
 
 {{< card-grid >}}
 {{< link-card
+  title="Capabilities and dispositions"
+  description="What it means for an AI system to have a capability, and what evidence supports a claim about its behavior."
+  href="/ai/props/"
+>}}
+{{< /card-grid >}}
+
+{{< card-grid >}}
+{{< link-card
+  title="AI product work"
+  description="Discovery and delivery, product risk, and when a team can let people rely on an AI product's behavior."
+  href="/ai/product/"
+>}}
+{{< /card-grid >}}
+
+{{< card-grid >}}
+{{< link-card
+  title="Coding agents"
+  description="How a team works with coding agents and what it builds around them, while staying responsible for the project."
+  href="/ai-engineering/agents/"
+>}}
+{{< /card-grid >}}
+
+{{< card-grid >}}
+{{< link-card
+  title="Beyond RAG"
+  description="RAG as one pattern, not an architecture: design and judge retrieval by the task that uses its results."
+  href="/ai-engineering/context/retrieval/beyond-rag/"
+>}}
+{{< /card-grid >}}
+
+{{< card-grid >}}
+{{< link-card
   title="AI"
   description="Notes on AI product design, human–AI collaboration, interfaces, and research questions."
   href="/ai/"

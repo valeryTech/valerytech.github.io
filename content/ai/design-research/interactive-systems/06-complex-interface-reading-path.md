@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Complex Interface Reading Path"
-description: "A saved research dialogue shifts from UI theory to builders’ editor architectures, using tldraw, ProseMirror, Figma, and xi to examine state, transactions, synchronization, and costly asynchronous boundaries."
+description: "What to read before building a complex interactive interface with heavy processing: two lists from one dialogue, first theory, then builders' accounts. The first includes Harel's Statecharts, the Elm Architecture, Out of the Tar Pit and Designing Interfaces. When the author asks for practitioners who show what they have built, the LLM turns to working editors and tools: tldraw, ProseMirror, Figma, Raph Levien's xi retrospective, Linear's sync engine, James Long's Actual, and the book Web Browser Engineering. Each entry says what to study there, such as transactions in ProseMirror or, in xi, architectural boundaries that added more complexity than they were worth. The reply advises largely skipping generic React architecture books, because the harder questions are how to represent the document, operations, derived state, jobs, undo and synchronization. The descriptions of the resources were not independently checked."
 linkTitle: "Complex Interface Reading Path"
 ---
 
@@ -14,7 +14,7 @@ The [architecture passage]({{< ref "ai/design-research/interactive-systems/05-ap
 
 The saved descriptions include the tldraw and ProseMirror diagrams, other application cases, and the revised reading sequence. Resource descriptions, product claims, publication dates, and author roles were not independently checked during the split.
 
-The source overview (archived source 018) links the complete split. The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-6-complex-ui-design-dialogue) records the original positions.
+The source overview (archived source 018) links the complete split. The audit map records the original positions.
 
 <a id="retained-reading-dialogue"></a>
 

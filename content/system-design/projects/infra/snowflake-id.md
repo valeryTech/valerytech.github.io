@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Snowflake ID Generation: Sources"
-description: "A source collection for studying Snowflake identifier generation, its implementation, and comparisons with UUIDs in system design."
+description: "Three links for studying how Snowflake IDs are generated: a Wikipedia overview, Twitter's archived implementation on GitHub, and a comparison with UUIDs. The list doesn't explain the mechanism or its trade-offs itself. It suggests connecting them to the author's design of a URL shortener, a practice case on this site, where ways of allocating short codes are listed for comparison."
 linkTitle: "Snowflake ID"
 ---
 

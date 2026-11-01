@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.7 Constraint, Guarantee, and Composition Models"
-description: "Formalizes the search for least restrictive constraints preserving guarantees under compatible composition and replacement, with proposal-and-commit, CRDT, capability, and extension-set models."
+description: "A formal model of how restricting components yields guarantees that survive composition, and how to find the least restrictive constraint that is enough. A component is the set of behaviors it can show at its boundary, and a constraint is an allowed subset. Conformance is not enough: components must be compatible, the property must hold for the composite, and a replacement must not invalidate earlier reasoning. Working backwards from a guarantee to its constraint may give several incomparable answers or no computable one. In one worked model, any participant may propose a change, but only validated ones are committed. This preserves an invariant but does not cover external effects that escape validation. Others cover CRDTs and capability-based access control. Taken from a generated report, the note ends with a suggested comparison, not an established metric: a constraint is at least as permissive as another with the same guarantee if it admits every future component the other does."
 weight: "70"
 linkTitle: "1.7 Constraint and Composition"
 ---

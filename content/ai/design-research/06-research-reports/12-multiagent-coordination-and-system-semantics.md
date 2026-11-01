@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.12 Multiagent Coordination and System Semantics"
-description: "A dialogue interpreting Anthropic multiagent failures as motivation for shared coordination semantics, then critiquing agency and understanding claims through system configuration, prior institutions research, and construct validity."
+description: "Two opposed LLM readings of Anthropic's article on multiagent systems, and what its coordination failures do and do not show about agents. The first takes the failures as support for a proposed collaboration framework, whose basic abstractions come from human-AI collaboration and not from agents. Capable participants do not automatically make a well-behaved system, it argues, so ownership, arbitration and commitment should be enforced by the shared environment and not only written in a prompt. The second objects that the behavior of a whole configuration (model, context, scaffold, permissions, environment) is attributed to agents with trust, goals and dispositions, and that work on social laws and mechanism design covered much of this ground earlier. A separate reply criticizes capability-first AI research and suggests that an AI company's public narrative may bias its researchers' choice of theories and terms, without claiming to know their motives. These claims were not verified."
 weight: "120"
 linkTitle: "6.12 Multiagent Coordination"
 ---

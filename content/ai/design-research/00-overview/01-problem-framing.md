@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.1 Original Framing Question"
-description: "The original question about framing collaboration among humans, models, and software while balancing useful constraints with architectural freedom."
+description: "The questions that opened the design research: how to frame a system in which people, models and software collaborate on tasks. LLMs are treated as both probabilistic and generative, and some components may be people whose workflows the system augments. Two questions are left open: what counts as behavior in such a system, and whether to constrain selected aspects of the system, as Unix-style composition does by giving small components strict interfaces."
 weight: "10"
 linkTitle: "0.1 Original Framing Question"
 ---

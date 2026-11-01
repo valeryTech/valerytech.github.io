@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.6 Architectural Least Commitment and Precedents"
-description: "Surveys minimal semantic boundaries through refinement, contracts, Unix, SQL, Kubernetes, capabilities, CRDTs, and schema evolution, comparing how restrictions preserve unknown future implementations and compositions."
+description: "What to fix in advance when nobody knows which architecture will suit a class of problems: only the rules that components must share to combine safely. An LLM dialogue names this stance architectural least commitment; it leaves organization, coordination and control open, so an architecture becomes a hypothesis to test. No established term covers the whole idea, but the dialogue traces a lineage: least-commitment planning, data abstraction in SICP, mechanism-policy separation in HYDRA, the minimal kernels of Exokernel and L4, and the Internet's narrow waist. The longer second part is a report's survey of refinement, contracts, effects, capabilities, consensus and CRDTs. One table shows what systems such as Unix pipes, SQL, Kubernetes and Raft constrain, guarantee and leave open; another compares approaches by enforcement, openness and trade-offs. The survey concludes that a semantic substrate, the shared rules of a system, can be thin in some dimensions and strict in others."
 weight: "60"
 linkTitle: "1.6 Least Commitment"
 ---

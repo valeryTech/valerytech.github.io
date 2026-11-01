@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Systems Design"
-description: "Notes on representations and composition in AI systems, with proposed prototype studies and links to the earlier design research and source conversations."
+description: "How the representation that people and models work in, such as a language, a domain model or a diagram, affects what they can build. Two more questions go with this one: what must hold when components are combined, and how people can understand and change the resulting system. This folder is meant to carry forward the earlier design research, the author's research notebook on how to design systems that combine people, conventional software, data, models and LLMs. Start with the note on representations, composition and understanding, which develops these questions and the proposed principles behind them. The second note proposes twenty research problems with prototype comparisons to examine those principles; the studies are planned work. Links lead on to the earlier research with its source conversations, and to notes on generated instruments, where a model builds a diagram, page, simulation or tool instead of writing an answer."
 linkTitle: "AI Systems Design"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Coding Agents Check Actions"
-description: "When and how six coding agents check an action before, during and after it runs: commands, file actions, network and integration calls, and limits on a whole run. Separates deterministic checks from checks where a model judges the action."
+description: "Where six coding agents check an action before, during and after it runs, and whether a rule decides or a model judges. The agents are Codex, Claude Code, OpenCode, Zoo Code, Cline and Roomote, and the checks fall into five stages, from the list of tools the model sees to limits on the whole run. All six use deterministic checks. Codex, Claude Code and Roomote also ask a separate model to judge some actions, but only those the rules leave open: no agent lets a model override a deny rule. Parsing the command is the main deterministic technique and the weakest point, since prefix rules can be bypassed and only an operating-system sandbox holds against commands a parser misreads. Gaps found in the source are listed, along with places where the docs describe checks the source doesn't have. Five agents were read from source in November 2026; Claude Code comes from its docs, only partly read."
 linkTitle: "Action Checks"
 ---
 

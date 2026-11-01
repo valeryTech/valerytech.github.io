@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation v1 Notes on Observability (Restored Copy)"
-description: "Two early evaluation notes that define observability for AI systems, restored from the 2026-08-30 snapshot because they are not in later snapshots, the vault, or its git history."
+description: "Two early notes on evaluating AI systems, restored and kept for reference: a guide to evaluation harnesses and a taxonomy of traces. The v1 in the title is the name of the old folder they were copied from; Version 1 of the author's framework for evaluating AI products does not include them. The guide says why a team needs a harness and how it supports release decisions; the taxonomy defines what a trace should record. This page links to what both notes say about observability, which here means the evidence recorded while a system runs, such as traces. Observability helps explain a change that the harness detects, and covers whether a user's need was met, not only whether a request succeeded. The page also links to the notes on evidence and harnesses in Version 2 of the framework, an AI-generated rewrite kept as an example of where AI is still unreliable."
 linkTitle: "Evaluation v1"
 ---
 These two notes come from `ai-engineering/evaluation/v1/` in the 2026-08-30 snapshot of the notes. That snapshot is damaged, and its notes were recovered on 2026-11-16. They were copied unchanged, with their original file dates. By the 2026-09-28 snapshot, `why-use-evaluation-harness.md` had been rewritten as a 3 KB note with the title "Why Use an Evaluation Harness?" and `taxonomy.md` had been removed; no other snapshot, commit, or current note contains their text. The current evaluation notes are in [Evaluating AI Products]({{< ref "ai-engineering/evaluation" >}}).

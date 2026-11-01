@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Containing Failure in Distributed Systems"
-description: "Design question hub on stopping a slow or failing dependency from spreading: timeouts, retries with backoff, circuit breakers, bulkheads, load shedding, back pressure, degraded operation, and testing these controls with fault injection."
+description: "When a dependency is slow or failing, its callers need controls that keep the failure from spreading to the rest of the system. A slow dependency is often worse than a failed one, because waiting callers hold threads and connections until they run out. The options are timeouts, retries with backoff and jitter, circuit breakers, bulkheads, load shedding and back pressure, failing fast, and fallbacks. Choose them together, because retries at several layers multiply. A control that has never fired is a guess, so make it fire on purpose with fault injection or a chaos experiment that starts small, fallbacks above all, because they rarely run otherwise. The subject is how a caller behaves; redundancy and failover belong to reliability and availability."
 linkTitle: "Containing Failure"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Roomote"
-description: "Analysis of Roomote, a self-hosted cloud coding agent built on OpenCode. Covers its building blocks, how work enters it and how results return, where each part is deployed, and how it maps to the Agent Development Environment."
+description: "A product overview of Roomote, a self-hosted server that takes work from chat, tickets, pull requests and schedules and gives it to a coding agent. The agent is OpenCode, extended with plugins. A session holds the conversation and decides what to do, while a task does the work that needs a workspace, in its own sandbox. Based on the docs and repository, the overview says how tickets enter (Linear and Azure DevOps can start work, Jira only gives context), how service credentials stay outside the sandbox, and where each part can run. It compares Roomote with the Agent Development Environment, a proposed term for a project and what it gives the people and agents working in it. That environment should be the same for every agent, but only Roomote reads the YAML definitions that set up its workspaces. The author's outline of engineering with agents has no layer for taking in and delegating work, which is most of what Roomote does."
 linkTitle: "Roomote"
 ---
 

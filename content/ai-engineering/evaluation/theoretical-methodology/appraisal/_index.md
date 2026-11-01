@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence Appraisal"
-description: "Claims that AI tools improve engineering need evidence about outcomes, causes, and hidden costs. These notes connect critical appraisal, empirical methods, and evaluation protocols to that investigation."
+description: "Claims about AI tools can be judged with methods from established sciences, adapted to stochastic systems and human participation. The proposed combination is evidence-based and empirical software engineering, causal inference and experiment design from the social sciences, open-science practices, and qualitative methods. Different claims require different methods, so a randomized trial isn't always prescribed. The section has two notes: a protocol for what a claim about coding agents must report, and a claim-by-claim critique of one company's report on agentic engineering."
 linkTitle: "Evidence Appraisal"
 ---
 

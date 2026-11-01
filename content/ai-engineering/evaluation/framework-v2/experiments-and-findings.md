@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Experiments, Comparisons, and Shipping Decisions"
-description: "Plan controlled evaluation runs before executing them, summarize cases across repeats, separate evaluator noise from product spread, apply pre-committed finding rules and latency/cost budgets, and route findings into product or evaluation changes."
+description: "To compare AI product versions, write the experiment before the runs, with a finding rule: conditions on quality, latency and cost that decide its answer. Each case is repeated on the same configuration, because results can vary even at temperature 0. Three repeats of 10 cases count as 10 cases, not 30, and a difference between versions counts only when it exceeds the spread between repeats. The answer is supported, contradicted, inconclusive (the difference stays within that spread, or there were too few cases or repeats) or undetermined (a required result is missing or has no settled judgment). A finding is less than a product decision, so a separate decision rule says whether it only informs, triggers a review, blocks a release or controls a live request. A routing table sends each finding to what has to change: delivery, discovery, evaluation knowledge (such as criteria) or infrastructure. Part of the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Experiments and Findings"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Workflow Example: Fix a Bug"
-description: "A concrete workflow for fixing a bug with a coding assistant, written in the six-part workflow format and ready to test on actual tasks."
+description: "A seven-step workflow for fixing a bug with a coding agent, from a failing test that reproduces it to a merged pull request. The agent reproduces the bug, traces the cause, lists fix options and implements the chosen one. Work stops for a person at three points: to confirm the reproduction before any fix is written, to choose the fix, and to merge. Small, local, reversible bugs can pass the first two stops briefly; bugs that touch authentication, permissions, money, security or stored data need full review. Production emergencies are out of scope. This is a worked example of a workflow format with six parts: scope and starting input, the seven steps, decision points, checks, backtracks to an earlier step, and placement. Placement says where each element of the workflow lives: in written practice, in a skill or command, or in an enforced gate. The workflow is a draft hypothesis, to be tested and trimmed on actual bug fixes."
 linkTitle: "Workflow: Fix a Bug"
 ---
 

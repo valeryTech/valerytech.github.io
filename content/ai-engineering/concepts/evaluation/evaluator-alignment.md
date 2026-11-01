@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluator Alignment"
-description: "How far an evaluator agrees with a domain expert, measured by TPR and TNR, how an LLM judge is tuned against labeled traces, and how its errors are corrected when estimating a pass rate."
+description: "How far to trust an automated evaluator, such as an LLM judge: its agreement with a domain expert on traces both have judged. A single agreement rate misleads: if 5% of traces fail, an evaluator that always says Pass agrees on 95% of them and catches nothing. So alignment is measured as two rates, the share of the expert's Passes it also passes (TPR) and the share of the expert's Fails it also fails (TNR). The method is from Shankar and Husain's Evals for AI Engineers: tune the judge on one set of labeled traces, measure the rates on another, and use them to correct the pass rate on unlabeled production traces. The rates hold only for the prompt, model and kind of traces they were measured on."
 linkTitle: "Evaluator Alignment"
 ---
 

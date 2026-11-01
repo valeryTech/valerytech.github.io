@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interaction Forms and Hybrid UI"
-description: "Matches interaction forms to task needs: language for intent, structured views for review, direct controls for precision, and explicit confirmation for consequential actions."
+description: "When an AI task assistant should use dialogue, tables, forms, direct manipulation or notifications, decided within a task and sometimes step by step. Guidance from Microsoft, Amazon, Apple and Nielsen Norman Group is condensed into a table that matches seven task properties to an interaction. The resulting pattern is language for intent, structured representation for review, direct interaction for precision and explicit authority for consequential action. Conversation doesn't have to come first: a selected object, a detected event or a button can start the same task. Dialogue is treated as an interaction structure that can span speech, text and touch, not as a modality."
 weight: "50"
 linkTitle: "Interaction Forms"
 ---

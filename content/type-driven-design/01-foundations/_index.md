@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design: Foundations"
-description: "What a type system is and proves, the dimensions along which type systems differ, inference, types as propositions, and how to decide what belongs in the types at all."
+description: "What a type system proves and how, and how to decide which properties are worth putting into types. Five notes, in reading order: what a type system is and what soundness means; the ways type systems differ, such as static, dynamic and gradual checking; type inference as a convenience, and where it stops as types become more expressive; the Curry-Howard correspondence, and how far ordinary languages honour it; and a decision procedure for choosing between types, contracts, runtime checks and tests. The last one is the place to start for a practical design decision."
 weight: "10"
 linkTitle: "Foundations"
 ---

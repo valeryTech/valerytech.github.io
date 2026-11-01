@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.7 Collaboration Framework"
-description: "Proposes a Spring-like framework of collaboration primitives, composable interaction patterns, and runtime interceptors that turn responsibility, review, authority, observability, and recovery into application infrastructure."
+description: "Proposal for a Spring-like application framework whose basic abstractions come from human-AI collaboration, not from agents, prompts or tools. Primitives such as Proposal, Decision, Authority and Handoff carry semantics, so approving a change differs from sending a message that says it looks good. Patterns such as proposal review, elicitation and delegation are reusable compositions of primitives. A runtime would enforce the shared mechanics through interceptors for grounding, authority, review, evidence and recovery, so that declaring a human commit, a person's explicit decision to accept a proposed change, guarantees that the AI cannot silently commit the change. The developer starts by asking who knows, does and judges what, and who has authority; the LLM becomes an implementation detail underneath. The text is a saved LLM reply, kept as a proposal and not as a decision."
 weight: "70"
 linkTitle: "5.7 Collaboration Framework"
 ---

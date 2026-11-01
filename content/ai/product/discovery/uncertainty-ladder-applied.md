@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Uncertainty Ladder Applied to the Cases"
-description: "The uncertainty ladder placed on the owner's own cases: worked claim records for Wallet capture and the Still companion, the operation rung in the recruiting coordinator, and a table of open rungs. Placements are to check, not evidence."
+description: "What is still unknown about a set of AI projects, judged claim by claim and sorted into five kinds. The kinds are the rungs of the uncertainty ladder, five different things that \"we do not know whether this will work\" can mean: possibility (can it be done at all), approach (is there a repeatable method), feasibility (does the method meet the constraints), operation (does it survive the real environment, and can its outcome be verified) and value (is it used, and does it change anything). Claim records cover Wallet, an expense-recording product, and Still, a fasting companion app, and a table places eleven more cases. Another project, an AI recruiting coordinator, shows why operation is an unknown and not a release stage: the AI can send an email and not know whether the recipient responded. Possibility is open in a minority of claims, usually on one property, such as whether Wallet refuses to guess missing information. The placements are a reading of existing notes, not evidence."
 linkTitle: "Ladder Applied to Cases"
 ---
 
@@ -117,9 +117,9 @@ Possibility:  open. Three properties, each possibly open:
 Approach:     open. No recipe can be tested until the bar is judgeable.
 Feasibility:  open. Local or small models for a personal app; latency in a
               conversation someone is having while struggling.
-Operation:    open; distinctive. The production sample is the owner's own
-              health data; traces need access and retention rules before
-              anyone else can review them.
+Operation:    open. There is no production sample; the data so far was all
+              created by the author. Traces from real use would need access
+              and retention rules before anyone else can review them.
 Value:        open. F19's intent is support in the moment; whether a person
               in a hard moment opens the app at all is a value question
               that a stand-in (a human replying by message) could probe

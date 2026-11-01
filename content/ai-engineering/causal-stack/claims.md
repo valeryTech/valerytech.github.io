@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Claims to Check in Product Work"
-description: "A definition, incident explanation, and product recommendation need different support. Scoped expectations, counterexamples, and revision rules let product evidence strengthen, narrow, or overturn engineering claims."
+description: "How to state an expectation about an AI product so that evidence for or against it can change a decision. Definitions, general claims about models, explanations of a local incident, and recommendations each need different evidence: an architectural description can suggest a hypothesis, but it cannot by itself explain a particular failed run. A claim is recorded in five fields, ending with a revision rule that says what would justify retaining, qualifying, rejecting, or investigating it further. Six candidate claims come from the former causal stack, an earlier account that explained AI system failures in layers and has since been rewritten as a short guide. They are kept as starting hypotheses, not findings, and include asking one specific question when the target of an action is unresolved and selecting sources by explicit applicability rules."
 linkTitle: "Claims to Check"
 ---
 

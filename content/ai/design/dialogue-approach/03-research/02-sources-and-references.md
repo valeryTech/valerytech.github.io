@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dialogue Approach: Sources and References"
-description: "An annotated source guide and bibliography for the task-assistance framing, explaining what practitioner platforms, mixed-initiative research, and dialogue frameworks contribute and where source access was limited."
+description: "Annotated sources and a bibliography behind the case for task assistance over dialogue as the frame for AI assistants. A table gives the reason each main source is useful: official documentation and design guidance from Google, Microsoft, Apple, Amazon, IBM and OpenAI, practitioner views from Rasa and Nielsen Norman Group, and academic work on task-oriented dialogue and mixed initiative, including Horvitz's 1999 paper. The conclusion drawn from them is that the term dialogue system suits a dialogue-centered interaction system or subsystem but is an increasingly poor umbrella for systems that help people understand, decide and change domain state across several interfaces. Two limits of the sources are recorded: Apple's interface guidelines were hard for a web crawler to read, and some of Google's guidance was written for a platform that has since been shut down. The reading list adds product pages, Rasa and Amazon Lex documentation, and papers on dialogue state tracking."
 weight: "20"
 linkTitle: "Sources and References"
 ---

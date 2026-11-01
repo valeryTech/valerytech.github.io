@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Three-Layer Model for Task Assistance"
-description: "A three-layer model separating assistance purpose and authority, domain execution, and interaction surfaces, so initiative, workflow control, and UI choices can be described independently."
+description: "A proposed classification of AI task assistants by purpose and authority, domain and execution, and interaction and surfaces. The first layer runs from informing and recommending to preparing, executing and delegating, and says who may initiate and authorize. The second separates workflow-based assistance, which follows a prescribed application flow, from agentic process control, where the model chooses actions and adapts its plan. The third says how the collaboration occurs at a given moment. Assistant, workflow and dialogue then mostly describe different layers instead of rival classes, and mixed initiative cuts across the first and third. An earlier formulation, which starts from task and domain, is kept beside it."
 weight: "20"
 linkTitle: "Three-Layer Model"
 ---

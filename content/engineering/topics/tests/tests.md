@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Earlier Test Strategy Notes"
-description: "Earlier test-strategy notes connecting risk, change cost, testability, system contracts, evidence, and the practical test pyramid, including preparation checklists."
+description: "Early notes on test strategy, from why tests exist to a plan for Kafka and Postgres microservices, later reworked into a foundations note and a playbook. Their rule is to check each risk at the smallest scope that can falsify it, because wider tests come closer to production but tend to cost more and make failures harder to locate. Before tests are defined, a test basis must exist: acceptance criteria, domain invariants, API and event contracts, transaction boundaries and a list of risks. The longest part keeps details that the later versions shorten or drop. It runs one service with its real Postgres and Kafka, stubs other services, and lists eight failure classes to cover, among them duplicate messages, messages out of order, schema evolution and restarts. The last part argues that the test pyramid is a leverage curve, not a ratio: it shows where added effort buys the most assurance, and better determinism, diagnosis and contracts can raise the total."
 linkTitle: "Earlier Notes"
 ---
 # meta-way

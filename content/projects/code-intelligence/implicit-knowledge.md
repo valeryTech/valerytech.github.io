@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Implicit Knowledge in Software Repositories"
-description: "The four kinds of context that static analysis misses, repository-mining signals, and cheap precomputed indices that bring them into retrieval."
+description: "A static analyzer sees code as written, but not how it runs, where it runs, how it evolved or what the team knows about it. This missing knowledge is classified by the function it serves, not by its source, into operational, environmental, evolutionary and social context. A complete real-time graph of it would fail on latency and fragility, so the author's design for an engineering assistant proposes small association indices, computed offline and applied right after code is retrieved for a question. If the question or a stack trace points at a file, they add the files that usually change with it. If the retrieved code reads a configuration key, they add the key's definition, and if the code is complex, they add the discussions behind it. The note Software Knowledge Graph describes a full graph of these links. Whether adding configuration values improves answers is untested."
 linkTitle: "Implicit Knowledge"
 ---
 

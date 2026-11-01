@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Review Tools and Skills Catalog"
-description: "Local wrappers, unfinished review experiments, and skill collections, with short descriptions and possible uses in the Engineering Review Framework."
+description: "An inventory of agent skills that could support engineering review, plus review experiments and the wrappers that start agents and give them context. Each entry has a description and a possible use in review. The inventory describes the author's local copies as inspected on 20 April 2026; none was run. The wrappers include an agent harness, part of an unfinished investigation, that runs design, implementation and verification as separate processes. Another wrapper is a skill that runs one analysis stage in a fresh context. A fresh context alone establishes neither filesystem isolation nor independent evidence. The skills come from local projects and two collections, Ponytail and Matt Pocock's, and range from change review and bug diagnosis to questioning unclear requirements. Select the one that addresses the actual review question, and check its workflow first, because several also edit files, commit changes or publish tracker items."
 linkTitle: "Tools and Skills Catalog"
 ---
 

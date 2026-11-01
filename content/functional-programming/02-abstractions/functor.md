@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functors in Haskell"
-description: "A functor as a computational context: the Functor class and fmap, kinds and type constructors, lifting, the functor laws, and instances including functions."
+description: "The Functor type class in Haskell: what fmap does, which types can have an instance, and what the two laws guarantee. Container and computational context are both treated as metaphors that break somewhere; the definition is only a type constructor with a lawful fmap. fmap can also be read as lifting a plain function to one on wrapped values, and functions are functors themselves, with composition as their fmap. The class is useful because one function and one set of laws cover every functor, so code can transform a value without knowing its wrapper. Combining two wrapped values, or letting a step decide the wrapper, needs applicatives and monads. The compiler does not check the laws, but a type has at most one lawful instance, which is why GHC can derive it."
 weight: "20"
 linkTitle: "Functor"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Language Servers and Code Indexes"
-description: "Where code structure comes from in practice, from tree-sitter and live language servers to precomputed indexes (LSIF, SCIP, stack graphs, Kythe, Glean) and analysis databases (CodeQL, Joern), with costs, limits and use as agent tools."
+description: "Code assistants can get symbols, references and data flow from parsers, language servers or precomputed indexes, which differ in precision and cost. The sources form five levels: text search, syntax (tree-sitter), resolved symbols and references (the Language Server Protocol, SCIP), data flow (CodeQL, Joern) and runtime traces. Each level up is more precise, more expensive and less likely to work out of the box on an arbitrary repository. Language servers are built for one person editing one workspace, so a back end has to handle readiness, positions and environment itself, and a misconfigured project returns partial results without failing. An index built once per commit trades freshness for reproducibility, which suits experiments that have to be repeated on the same commit. Offered to an agent as tools, these sources should return compact results and tell an empty answer apart from a server that is not ready."
 linkTitle: "Language Servers and Indexes"
 ---
 

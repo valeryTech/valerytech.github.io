@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Commitments, Hard Gates, and Claims"
-description: "Connect product discovery, production commitments, and the solution utility ladder to engineering architecture: enforce hard properties in code, write measured claims with required levels, design evaluable UX, and run the three feedback loops."
+description: "How to divide what an AI product must do into rules that code enforces and behavior that can only be measured. A hard property holds for every action accepted at a named point in the code and is established by reading and testing that code. A measured claim holds at a stated rate across defined situations and is tested by evaluation. Its required level is set before the results are read; without one, 47 of 48 cases passed is only a description. How much evaluation is enough depends on what the team commits to next, such as two weeks of tuning or a wider rollout. An error that would cost more or be harder to notice in time calls for stronger support or a smaller commitment. Findings lead to changes in the product, the cases and criteria, or infrastructure such as trace storage. The note belongs to Version 2 of the author's framework for evaluating AI products, an AI-generated rewrite whose landing page warns that many of its rules and numbers have nothing behind them."
 linkTitle: "Commitments and Claims"
 ---
 
@@ -11,7 +11,7 @@ Evaluation connects three things: **an explicit expectation or commitment**, **r
 ## Product intent and expected behavior
 
 
-An AI product is built to change a user or operating condition, not merely to generate plausible text. In the [product operating model]({{< ref "ai/product/operating-model/operating-model" >}}), expectations take three different statuses across [discovery and delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}):
+An AI product is built to change a user or operating condition, not merely to generate plausible text. In the [product operating model]({{< ref "ai/product/operating-model/operating-model" >}}), expectations take three different statuses across [discovery and delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}):
 
 - **Provisional claim (Discovery):** a candidate behavior being probed to learn whether an approach is feasible or useful; failing cases revise the claim or kill the option cheaply.
 - **Proposed production commitment (Commitment gate):** bounded behavior, scope, and operating conditions that the team is considering accepting responsibility for before opening or expanding real use.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Methodology Principles v1.1 for LLM and Agentic Systems"
-description: "AI improvement requires separating what was changed from shifts in inputs, dependencies, and evaluation. The principles join that distinction to uncertainty, controlled experiments, constrained optimization, and incident learning."
+description: "A discipline for evaluating and improving LLM and agentic systems, whose behavior is stochastic and whose measuring instruments are imperfect. It is the front door to the framework's other specifications: it fixes their vocabulary and states in brief the rules that each one develops. Every evaluation is split into five planes: configuration, input regime, environment, ruler (the measuring instrument), and observed behavior. A change in behavior can't be credited to the configuration unless the other conditions were held fixed or balanced. Running the system and judging it are separate stages, so kept traces can be scored again under a new ruler without another run. An LLM judge counts as a second stochastic system whose agreement with itself shows reliability, not validity. Claims of improvement need uncertainty, margins, and a decision rule set in advance. Checklists for design review, release gating, and incident response follow, with artifact templates."
 linkTitle: "Methodology Principles"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dialogue Systems and Mixed-Initiative Interaction"
-description: "Connects the classical dialogue pipeline and task-oriented dialogue research to mixed-initiative HCI, explaining when conversation is the research object and when a broader task model helps."
+description: "How academic research on task-oriented dialogue relates to today's AI assistants, and why mixed-initiative interaction is a broader foundation for them. Dialogue research has long included back-end operations and structured domain state, so an assistant whose interaction is organized as dialogue can legitimately be studied that way. The category becomes too narrow when the work moves into selection, structured editors, approval and notifications. Mixed-initiative HCI, in Horvitz's account, combines automation with direct user control. Academics are therefore judged correct to call many assistants dialogue systems, and practitioners correct to stop using dialogue as the main product category, because the two work at different levels of abstraction."
 weight: "40"
 linkTitle: "Mixed-Initiative Interaction"
 ---

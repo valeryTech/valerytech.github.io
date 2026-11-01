@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Instrumentation v1.2: Production Discipline for LLM Systems"
-description: "A compact record for every episode captures identity, routing, termination, budgets, and failures. Detailed traces are sampled by importance, with field and retention rules for diagnosis under logging limits."
+description: "What an LLM system should log in production so that a team can explain a regression, and how to keep that logging affordable and private. The proposed standard is that within 30 minutes a team can say what changed, where, what the likely cause is, and what to do. The main mechanism is a small envelope recorded for every episode, the unit of work being evaluated, such as one answered query or completed task. It holds IDs, routing, termination reason, and fingerprints. Fingerprints are stable identities of the configuration, inputs, environment and measurement instrument, such as an LLM judge, so that results can be compared. Detailed spans are always kept for failures, tail events, subsets of cases that gate a release, and runs with a degraded tool or empty retrieval, but sampled for routine successes. Seven production problems that make instrumentation look correct while it fails, such as dropped spans and provider drift that resembles a regression, come with symptoms and controls."
 linkTitle: "Instrumentation v1.2"
 ---
 

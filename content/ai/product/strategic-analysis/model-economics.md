@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Frontier-Model Economics and Architecture"
-description: "A working architecture-decision model moves from support-agent economics to workload-conditioned evaluation, comparing structures, components, and adaptive routing policies through constrained multi-objective search and Pareto trade-offs."
+description: "Choosing the architecture of a support agent with RAG by its cost per resolved request, instead of making one choice between frontier and local models. Quality is conditional on the model, the component and the difficulty of the request, and every failure has a price. A stronger model pays off when its added quality multiplied by the loss from failure exceeds its added cost, so a cheap model can suit an FAQ answer while a frontier model suits an account action where failure is expensive. The outcome is a set of Pareto-efficient architectures with a routing policy, from which people choose the one that fits the product. A second part sets out the foundations: start from the workload, keep evidence apart from design, and settle the system's structure before its components and their configuration. The figures are illustrative, and the proposed next step is a simulator that would enumerate possible architectures and find the Pareto-efficient ones."
 linkTitle: "Architecture Economics"
 ---
 ## Open question about frontier-model economics

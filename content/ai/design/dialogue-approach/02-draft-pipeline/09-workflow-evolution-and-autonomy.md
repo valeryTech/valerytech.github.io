@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Working Ideas: Workflow Evolution and Autonomy"
-description: "Open hypotheses about risk-based autonomy and evolving workflows, contrasting deterministic-first design with introducing structure after observing LLM behavior in practice."
+description: "Working hypotheses on how much autonomy an LLM workflow should have and how its structure should develop. Components that only read could have more autonomy where the risk is lower, a separation inspired by CQRS. Relying only on guardrails is called an antipattern, similar to implementing business logic through exception handling, which keeps that logic out of the main execution path where it belongs. The last question stays open: begin with deterministic flows and add LLMs where needed, or begin with an LLM-led flow and add structure where practice shows that it is required."
 weight: "90"
 linkTitle: "Workflow Evolution"
 ---

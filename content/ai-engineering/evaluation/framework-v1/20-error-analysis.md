@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Failure Understanding in AI Evaluation"
-description: "Recurring AI failures become useful engineering knowledge when incidents are compared, category boundaries tested, and selected failure modes translated into evidence-based criteria and measurements."
+description: "A method for learning from an AI product's failures by comparing concrete incidents until they form a failure model specific to that product. Incidents are coded, codes are grouped into categories, and each category's boundary is tested against successes and near misses. The resulting model records how failures differ and vary, the evidence for them and the questions still open. Two connected paths stay separate. One starts from a failure category, a requirement or a risk and defines an operational failure mode, a precise failure behavior that is then checked repeatedly. The other investigates causes. The first observable failure in a trace is not necessarily the root cause, and a team can act before the cause is established. There is no reliable fixed number of traces; the analysis stops when deliberately chosen new cases no longer change the important categories. Part of Version 1 of the author's framework for evaluating AI products, kept as it was written."
 linkTitle: "Failure Understanding"
 ---
 ## Purpose

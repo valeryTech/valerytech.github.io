@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Parse, Don't Validate"
-description: "Alexis King's principle: parse input at the boundary into types that keep what was checked, instead of validating and passing on weak types. Shotgun parsing, partial functions made total, and where parsing gets harder."
+description: "Alexis King's argument for parsing input into a stronger type once, instead of checking it and passing the weak type on. A check that leaves an email as a plain string discards what it learned, and checks scattered through processing code (shotgun parsing) can find an error after part of the bad input has been acted on. Underneath is a choice about partial functions: strengthen the argument, so that head takes a NonEmpty list, rather than weaken the result to a Maybe that every caller must handle. Parse as early as possible and before acting on the input, but leave a type that only one branch needs until that branch is chosen. The advice gets harder to follow when every error must be reported at once, when a fact can expire, when stored data is read back, and when someone else owns the format."
 linkTitle: "Parse, Don't Validate"
 ---
 

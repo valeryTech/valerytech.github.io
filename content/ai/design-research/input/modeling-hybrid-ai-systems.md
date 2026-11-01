@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Modeling Hybrid AI Systems: Research Conversation"
-description: "A short research request about representing systems that combine people, LLMs, data, and classical models, with a link to the completed report on reflection."
+description: "Is modeling a system of people, LLMs, data and classical models a kind of reflection, in the sense of representing the system explicitly to understand it? This short exchange holds only that research request and a reply listing the approaches to compare, among them knowledge graphs, ontologies, digital twins and causal models. The findings are in the linked report on reflection in hybrid AI systems, which calls a system reflective when it represents some aspect of its own operation, evaluates that representation and uses the result to change what it does next."
 linkTitle: "Modeling Hybrid AI Systems"
 ---
 

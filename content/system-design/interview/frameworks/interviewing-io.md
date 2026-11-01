@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interviewing.io System Design Framework"
-description: "Interviewing.io’s three-stage framework for deriving a design from requirements, objects, access patterns, data types, APIs, scale, storage, and services."
+description: "A three-step method from interviewing.io for answering system design questions, aimed at mid-level and senior engineers. Each step has stated inputs and outputs and can be practiced on its own: requirements; data types, API and scale; then design, which settles data storage first and the microservices that connect it to the API last. Requirements come from the main objects, their relations, whether they can change, and access patterns such as getting all tweets of an account. The guide calls access patterns probably the most influential part of design, because they determine how data is stored. It treats non-functional requirements as chances to relax one quality for a reason, warns against reciting numbers of nines, and deliberately sets no time per step. Twitter is the running example, and a site for scheduling anonymous interviews is taken through all three steps. The text is interviewing.io's own, kept at length as a source."
 linkTitle: "Interviewing.io"
 ---
 

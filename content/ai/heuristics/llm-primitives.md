@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Primitives, System Parts, and Guarantees"
-description: "The nine information operations (P1-P9) underneath LLM product capabilities, the seven non-model system parts (M1-M7) required to run them safely, and the eight trace guarantees (G1-G8) of an evidence-and-decision layer."
+description: "What an LLM product does to information underneath its user-facing jobs: nine operations, the seven non-model parts they need, and eight guarantees to test. The operations include extracting, judging, deciding whether evidence suffices, and grounding, which maps a mention to a known entity, such as a spoken name to a customer account. They become reliable only with parts a model can't supply, such as a register of private entities and permissions that run outside the model. Grounding, judging and deciding sufficiency form a reusable core in products from expense recording to document investigation, while input capture and the final action vary by domain. The shared structure, called the evidence-and-decision layer, gathers candidate entities or passages, sets out the evidence for each, can abstain when it is too weak, and links every result to its sources. The guarantees are invariants every execution trace must preserve; many can be checked mechanically or by a generalist reviewer."
 linkTitle: "LLM Primitives"
 ---
 

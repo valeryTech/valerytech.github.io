@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.1 Investigation Language and Algebra"
-description: "Proposes an investigation abstract machine combining evidence operations, dataflow, iteration, provenance, and epistemic contracts, with reusable programs shared by visual editors, engineers, and agents."
+description: "A proposed language for writing an investigation as a program, run by an abstract machine whose state holds claims, evidence, lineage and coverage. Here an investigation is an inquiry over a set of documents. The program says what to establish and under which constraints, and the runtime decides how, much as a database plans an SQL query. The proposal, from an edited LLM dialogue, borrows relational algebra for sets of evidence, dataflow for execution, fixed points for repeated retrieval, provenance algebra for lineage and types for evidence conditions. What is new would sit above the database, as operators with their own contracts, under the working name investigation algebra. Unlike Rubicon, Michael Stonebraker's system for LLM-assisted data access, it would keep trees and graphs as logical values and not force them into flat tables. A visual editor and the DSL become two forms of one program, and that program, not the answer, may be what people reuse."
 weight: "10"
 linkTitle: "4.1 Language and Algebra"
 ---

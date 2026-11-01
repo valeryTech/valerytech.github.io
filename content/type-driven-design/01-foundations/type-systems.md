@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type Systems"
-description: "What a type system is, starting from Pierce's definition: soundness, conservativity, the four parts of the definition, and what type systems buy, from early error detection to documentation and efficiency."
+description: "What a type system is, from Benjamin Pierce's definition: a tractable syntactic method for proving the absence of certain program behaviors. Each part of the definition is explained, and two consequences follow. The checker is conservative, so it must sometimes reject programs that would behave well. And proving has a precise meaning, soundness: if an expression has a type and evaluates to a value, the value has that type. Ten benefits of a strong, expressive static type system come next, from catching invalid programs early to efficiency. For large systems the main ones are safer refactoring, illegal states that are harder to express, and implicit assumptions turned into machine-checked interfaces. Type hints say little about errors in business logic, so they complement tests rather than replace them."
 linkTitle: "Type Systems"
 ---
 ## What a type system is

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Making Illegal States Unrepresentable"
-description: "Designing types so that a value breaking a business rule can't be built: verified emails, \\\"at least one of\\\", connascence of value, booleans, a flag plus an optional value, and behaviour as data."
+description: "Designing types so that a value breaking a business rule can't be constructed, instead of checking for it at run time. In Wlaschin's examples, an IsVerified flag becomes a choice between an unverified email and a verified one that only the verification service can create, and the rule that a customer needs an email or a postal address becomes a choice of three legal combinations. Booleans deserve suspicion. A flag plus a value that matters only for one setting of it becomes a choice whose cases hold just the fields that apply. In Płachta's book Grokking Functional Programming, an artist's isActive flag and end year become two cases: still active, or active between two years. An Option is enough when absence is the whole story; when absence means something in the domain, give it a name. The technique has a cost and a limit: a change to the model reaches every consumer, and a rule such as a start year no later than the end year still needs a smart constructor or a refinement type."
 linkTitle: "Illegal States"
 ---
 

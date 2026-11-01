@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Refinement Types by Language"
-description: "What Python, TypeScript, Haskell, Rust, Ada and Scala offer in place of, or as, refinement types, and Scala's terminology trap: its own \\\"refinement types\\\" mean something else."
-linkTitle: "By Language"
+description: "Python, TypeScript, Haskell, Rust, Ada and Scala differ in how close they come to true refinement types, which attach a logical predicate to a type. Haskell has the canonical system in Liquid Haskell, and Rust has an external checker, Flux. Ada's range subtypes carry a predicate that is checked at run time, not proved. Python and TypeScript offer narrowing and literal types, but neither proves arithmetic facts about a number. In TypeScript, Haskell and Rust the everyday substitute is a branded type or newtype with a smart constructor. Scala uses the phrase for two different things: its own refinement types specify or add members on a base type, while predicate refinements come from the libraries Iron and refined."
+linkTitle: "Refinement Types by Language"
 ---
 
 [Refinement Types]({{< ref "type-driven-design/05-stronger-type-systems/refinement-types" >}}) explains what they are. This note covers what each language offers: true refinement types through a library or tool, or the nearest native feature.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.11 Comments on Human-AI Collaboration Evaluation"
-description: "A critique distinguishing task completion, learning, decision quality, and complementarity in collaboration studies, with matched baselines, realistic error/control cases, behavioral interruption checks, and explicit recovery limits."
+description: "Commentary by Codex on a proposed checklist for testing human-AI collaboration: what a study must settle before the checklist is an experimental protocol. The checklist has a test for each of seven collaboration patterns and a wider audit, from shared goals to recovery. Completion, understanding, skill development and decision quality are different outcomes, so the outcome is chosen before the test. Where possible, comparisons should hold the model, tools, corpus and task constant while the interaction design changes. They also need cases without seeded errors, because detecting errors does not by itself measure appropriate reliance. Undo needs a stated scope, since restoring a draft differs from reversing an external action. A section by Claude sorts the failures the tests look for into two kinds that need different tests: falling short of a capability, what a participant can do, and following a propensity, what a participant tends to do although it could do otherwise."
 weight: "111"
 linkTitle: "6.11 Comments"
 ---
@@ -56,4 +56,11 @@ The [runtime evaluation plan]({{< ref "ai/design-research/06-research-reports/05
 
 A runtime test cannot establish that a reviewer understood a proposal. A user study cannot establish a universal enforcement guarantee, and confidence or satisfaction alone cannot establish result correctness.
 
-The [source synthesis]({{< ref "ai/design-research/02-human-ai-collaboration/07-collaboration-patterns-research-synthesis" >}}) retains the bibliography. Literature and product claims remain unverified, and no experiment is selected by the split. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) records preservation checks.
+The [source synthesis]({{< ref "ai/design-research/02-human-ai-collaboration/07-collaboration-patterns-research-synthesis" >}}) retains the bibliography. Literature and product claims remain unverified, and no experiment is selected by the split. The mapping log records preservation checks.
+
+## A reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. The full reading is in [the comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}#participant-profiles-as-ascriptions).
+
+The column "What failure looks like" in the pattern tests mixes two kinds of failure. Failing to recover and failing to integrate evidence read as shortfalls of a capability. Proceeding without context and rubber-stamping read as propensities, since the participant could have done otherwise and the situation moved it. Declaring completion incorrectly could be either, and [which one it is remains a hypothesis to test]({{< ref "ai/props/capabilities-as-dispositions" >}}#why-distinguish-capability-from-propensity). The tests differ accordingly. A capability test raises the demand until success stops. A propensity test keeps the task within reach and varies what pulls toward the unwanted behavior, such as time pressure, the framing of a request or the way a proposal is displayed. The report's test of reliance calibration, which varies AI quality and watches whether acceptance follows, has the second form. The property notes define propensity for AI systems, and applying it to a person is my extension.

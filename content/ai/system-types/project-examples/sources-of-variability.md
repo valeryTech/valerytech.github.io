@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Sources of Variability in AI Projects"
-description: "Systems differ in where their variability lives: in the request, in the flow of work, or in the data processed; locating it shows where the difficulty, failure modes, and test effort concentrate."
+description: "Where the difficulty of an AI system comes from: the request, the flow of steps or the data, three independent axes in place of one complexity label. Sources of variability is a proposed term for what differs between runs. A predefined audit report launched by a button is low on request and flow variability but high on data variability, because the records it receives differ greatly from one audit engagement to the next. Failure modes follow the high axis: misread intent for the request, lost state or wrong steps for the flow, unnoticed gaps and overstated conclusions for the data. Test data should sample that axis too, so rewording the request tests almost nothing in a fixed report. Design can move variability, for example by replacing a free-form request with a button, but cannot always remove it. A tentative table places eight AI product cases on the axes, among them a support assistant, clinical copilots and coding agents."
 linkTitle: "Sources of Variability"
 ---
 

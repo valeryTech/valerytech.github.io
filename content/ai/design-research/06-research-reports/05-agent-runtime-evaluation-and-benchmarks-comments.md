@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.5 Comments on the Three Evaluation Plans"
-description: "A critique separating investigation quality, runtime enforcement, and program correctness, with requirements for matched comparisons, reproducible histories, and independent expected outcomes."
+description: "Comments by Codex on what three proposed evaluation plans for LLM systems could and could not establish. One asks whether enforcing evidence requirements improves an investigation, an inquiry over a set of documents; another, whether an agent runtime enforces its rules and recovers from failures. The third concerns behavioral compilation, which takes an LLM's direct solutions to a task as provisional examples and derives from them a constrained program: does that program do more than reproduce them? A record that every part of a corpus was screened does not show that relevant passages were recognized. A run can obey every checked rule and still fail its task. A compiled program can match the LLM's example and repeat an error in it. Each plan still needs a fixed claim, baseline and budget, and independently checked outcomes. A section by Claude adds that one counterexample decides a claim about an enforced rule, while a claim about what a model or reviewer does needs repeated occasions."
 weight: "51"
 linkTitle: "6.5 Comments"
 ---
@@ -57,3 +57,10 @@ That source check does not validate the synthetic examples, demonstrate clinical
 Each plan still needs a fixed claim, evaluation unit, baseline, budget, stopping rule, and independently checked expected outcomes. Any reusable-program claim also needs a defined task family and a clear boundary between generation cases and evaluation cases.
 
 The benchmark descriptions, system comparisons, and literature claims were preserved rather than independently checked against their external sources. The [collection review]({{< ref "ai/design-research/00-index-comments" >}}) records the related open choices and terminology issues. The arrangement selects no implementation or research sequence.
+
+## A reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. The full reading is in [the comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}#two-kinds-of-evidence).
+
+The metric tables in the three plans hold two kinds of statement. A row about an enforced rule tests a mechanism, and one counterexample decides it. A row about what a model or a reviewer does estimates a disposition, which needs repeated occasions, the conditions that were varied and a level set before the results. The comments above separate enforcement from useful completion. The property notes add that the two call for different evidence. They also add that a rate over a set of cases says less than how the behavior changes along one demand, such as the size of the corpus or the number of conflicting sources.

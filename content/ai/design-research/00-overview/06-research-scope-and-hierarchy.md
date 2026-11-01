@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "0.6 Research Scope and Hierarchy"
-description: "Distinguishes a general theory of guarantee-preserving composition, a method for deriving semantic boundaries, and separate investigation, behavioral-compilation, and human-collaboration research tracks."
+description: "The scope of the design research, divided into a general theory, a method for builders, and applications. The theory asks which constraints and composition rules preserve chosen guarantees when independently developed components are combined. The method asks how a builder can derive boundaries, contracts and enforcement from desired properties. The applications are three tracks that need separate hypotheses: investigation, human collaboration, and behavioral compilation, which takes an LLM's direct solutions to a task as provisional examples and derives from them a constrained program. In the LLM dialogue behind the division, the central problem is to find the smallest set of constraints that preserves the guarantees under open-ended composition, because excess constraints destroy generativity, a system's capacity for unanticipated change. A shared runtime for people and models then becomes a worked example, not the definition of the problem. The hierarchy remains a proposal."
 weight: "60"
-linkTitle: "0.6 Research Scope and Hierarchy"
+linkTitle: "0.6 Scope and Hierarchy"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

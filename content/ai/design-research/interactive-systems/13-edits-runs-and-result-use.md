@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Relationships Between Edits, Runs, and Result Use"
-description: "New design commentary proposes revision-bound edits, exact run inputs, scoped interventions, and purpose-specific acceptance, using out-of-order retrieval and synthesis to separate historical display from current result use."
+description: "How an interactive application can tell which edit, inputs and purpose a result belongs to, so that a late result is not taken for the current one. The proposed rules: an edit identifies the revision it starts from, a run identifies the exact inputs it read, and an acceptance identifies one exact result and the purpose for which that result is accepted. Showing a result in the history, using it in the current task and accepting it remain separate decisions. In the worked example an earlier run finishes last without replacing the newer result, and the final answer is accepted for internal research but not for publication. Conflicts between concurrent edits, cancellation and undo are left open. This is new design commentary from April 2026, offered for discussion, not a saved dialogue."
 linkTitle: "Edits, Runs, Result Use"
 ---
 

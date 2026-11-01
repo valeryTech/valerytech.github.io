@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.6 Governance, Patents, and Specification Trust"
-description: "A saved governance discussion mapping nearby patent claims and proposing auditable approvals, privacy-aware traces, and policy-version controls, while questioning who validates specifications that verifiers enforce."
+description: "Legal, regulatory and ethical questions around verified agent runtimes: nearby patents, the EU AI Act, audit privacy and trust in specifications. Patent filings, several by Citibank and JPMorgan, already claim areas near workflow generation, orchestration and compliance checking. Durable traces could make compliance evidence easier to produce, but a complete event log can expose customer data and credentials. Human approval should be a scoped value that records who approved what, under which policy version and until when, instead of a yes-or-no flag. Verification has a limit too: a program can provably comply with a bad policy, because a verifier checks only the properties it was given. That leaves open who validates the specification, who authorizes a policy change, and what happens to running executions when a policy changes."
 weight: "60"
 linkTitle: "6.6 Governance and Patents"
 ---

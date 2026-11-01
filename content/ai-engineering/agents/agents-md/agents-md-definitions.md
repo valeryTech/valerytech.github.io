@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Defining AGENTS.md"
-description: "How vendors, researchers, and practitioners define AGENTS.md and its per-tool relatives, the dimensions on which their definitions differ, and candidate definitions built from each view, as input for rewriting the design note's definition."
+description: "How vendors, researchers and practitioners define AGENTS.md and related files such as CLAUDE.md, and where their definitions differ. The sources are grouped by the view each takes: documentation for agents, instructions and configuration, persistent context, onboarding, a map to other documents, or guidance for what the agent would get wrong. They disagree on what kind of thing the file is, what belongs in it, how much authority it has and how it is loaded. Eight candidate definitions follow, one for each of these views and two more, the file as part of the harness and as a contract. Each comes with what it captures and what it leaves out: the documentation view, for example, leaves out the cost in every session and invites files that grow too long. None is meant to be final; they are material to compare and combine."
 linkTitle: "Definitions"
 ---
 ## Definitions in the sources

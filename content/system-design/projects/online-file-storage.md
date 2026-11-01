@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Online File Storage: Queued Design Prompt"
-description: "A queued online file storage design exercise with links to the related Dropbox case and a reusable case template; no independent design has been recorded yet."
+description: "An online file storage service is queued as a system design exercise, and no independent design is recorded yet. For worked material, see the Dropbox case, which contains related preparation and a walkthrough. The case template is linked for recording a separate attempt."
 linkTitle: "Online File Storage"
 ---
 

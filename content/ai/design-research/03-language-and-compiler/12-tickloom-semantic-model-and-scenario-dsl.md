@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.12 Tickloom Semantic Model and Scenario DSL"
-description: "A captured Tickloom case study shows how compute, network, storage, and clock abstractions ground generated quorum-store code and a constrained Java DSL for reproducible failure scenarios."
+description: "Tickloom, a small framework for building and testing distributed algorithms, shows how fixed abstractions leave an LLM fewer decisions to get wrong. In these passages from the article DSLs Enable Reliable Use of LLMs, its author Unmesh Joshi explains how the framework's semantic model settles threading, timing and network delivery in advance, so a prompt for a quorum-based key-value store only has to describe the protocol. Joshi then builds an internal Java DSL for failure scenarios such as clock skew, partitions and delayed replication, and shows one test written with and without it. Malformed scenarios fail to compile, which lets the LLM correct them, and a reviewer can read a scenario as the description of an experiment. The article also argues that clean abstractions help even without a DSL."
 weight: "120"
 linkTitle: "3.12 Tickloom Model and DSL"
 ---

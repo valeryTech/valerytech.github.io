@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Clinical and Domain-Specific Copilots"
-description: "Clinical examples separate meaning preservation, professional acceptance, and authorized record changes; a statement accepted for documentation may still lack a basis for another clinical decision."
+description: "The main challenge for a clinical copilot is keeping meaning correct as information moves from a consultation into notes, rule checks and records. This project case compares three experimental scenarios, with synthetic information and a simulated EHR: documenting an encounter, checking a medication against allergy information and a policy, and publishing an approved document. A mother's allergy must not become the patient's, and a statement a clinician accepts for documentation is not automatically accepted as evidence for a different clinical decision. The case then proposes a broader candidate, the domain-specific work copilot, which might also cover contract review or financial document verification. Domain specialization determines neither its interaction model nor its architecture, and what separates it from analysis and investigation systems is left open."
 linkTitle: "Domain Copilots"
 ---
 ## Exploring the clinical work copilot

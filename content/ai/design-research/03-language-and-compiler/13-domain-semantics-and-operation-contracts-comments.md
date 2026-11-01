@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.13 Comments on Domain Semantics and Operation Contracts"
-description: "Questions ownership and versioning of business definitions and refund contracts, distinguishing advertised operation descriptions from enforced authorization, current preconditions, idempotency, and confirmed external outcomes."
+description: "What business definitions and operation contracts leave open: comments on an LLM's proposal, with a refund operation as the main example. A definition needs an owner and a version, because a local description does not show that every participant uses the same meaning. Naming a required permission in a contract does not establish who may invoke the operation, and a valid schema does not prove that the declared effects are true. The refund example also leaves open how the balance is checked under concurrent changes, what idempotency means for a retry, and how to recover from an uncertain external result. These rules are left for a later design."
 weight: "131"
 linkTitle: "3.13 Comments"
 ---
@@ -52,4 +52,4 @@ The claim that improved models make schemas more valuable remains the LLM's inte
 
 The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the historical precedent, complete layer list, application-boundary proposal, and closing bibliography.
 
-The source overview (archived source 012) links the full split, and the [stage 8 mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original lines. No research or protocol claim was verified merely by placing the passage in the design-research collection.
+The source overview (archived source 012) links the full split, and the stage 8 mapping records the original lines. No research or protocol claim was verified merely by placing the passage in the design-research collection.

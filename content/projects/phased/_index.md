@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Phased: building an AI product together with its evaluation subsystem"
-description: "An example project that shows how building the evaluation subsystem beside an AI product makes a team's experiments faster and more reliable, shown on a report helper for auditors."
+title: "Phased: Building an AI Product Together with Its Evaluation"
+description: "Why to build an AI product's evaluation subsystem beside it from the start, shown on Phased, a prototype in a public GitHub repository. The subsystem runs the product on test cases, judges the output and compares versions. The project argues that this makes experiments faster, because one part can be changed and the same cases run again, and more reliable, because repeated runs tell a real difference from chance. It is written for AI engineers and product managers who are stuck after a first demo and can't tell whether a change helped. The page lists the guarantees a comparison needs, such as versions that differ in one part only and judges that never know which version wrote an answer. Results are early: the main experiments use one simulated case from the example product, a report helper for auditors, and no auditor has reviewed the reference answers. A reading order leads through the repository from the problem to the finding of one experiment."
 linkTitle: "Phased"
 ---
 

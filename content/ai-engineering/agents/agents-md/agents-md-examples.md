@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Two Example AGENTS.md Files"
-description: "Two root AGENTS.md files from real projects with the same layout: keys, a small CLI run through a Taskfile, and sem-rag, a document question-answering service run through a Makefile, with notes on how each follows the design rules."
+description: "Root AGENTS.md files from two real projects, a small command-line tool and a document question-answering service, reproduced with comments. The comments say how each file follows the author's design rules for a root AGENTS.md, which are listed in the note Designing the Root AGENTS.md. Two of them are to name the sources of truth and to say what done means. Both files have the same layout: a short project description, the canonical sources, commands, validation, and a place for scratch scripts. The tool runs its workflows through Go Task and needs one line on commands. The service uses Make, which calls Poe tasks and Docker Compose, and needs seven, because the file has to say how to pass arguments and which targets stay in the foreground, open an interactive session or delete data. One of its lines is an approval rule that would hold better as a permission setting. Most of the difference between the files comes from the projects, and the command runner accounts for the rest."
 linkTitle: "Examples"
 ---
 

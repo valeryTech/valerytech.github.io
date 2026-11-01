@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.4 Architectural Framings"
-description: "Compares Unix composition, trusted kernels, organizations, generative search, feedback control, and compilers as complementary ways to frame systems combining people, models, and software."
+description: "Six ways to think about a system in which people, LLMs and software work together. They come from an LLM's answer to the question that opened the design research, the author's research notebook on how to design such systems: how to frame collaboration among people, models and software. Unix composition suggests small components that exchange typed artifacts. The operating-system view gives a trusted kernel the state, permissions and external effects that no participant may improvise. The organization view has participants with different roles and authority working through shared state. Generative search treats producing useful possibilities as part of the computation. The control-system view replaces a workflow fixed in advance with a loop of proposing, acting, observing and repairing. The language and compiler view lets people and models write programs freely while checks restrict what may run, and is said to make the other five manageable."
 weight: "40"
 linkTitle: "0.4 Architectural Framings"
 ---

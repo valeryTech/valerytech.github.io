@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Programming Languages and the Design Research Program"
-description: "An alignment review connecting programming-language research to the wider design program, identifying existing overlap, useful additions, limits, and possible studies of enforcement and understanding."
+description: "How research on programming languages for LLM systems fits the design research, the author's notebook on systems that combine people, software and LLMs. This editorial review by Codex asks what the language material adds and which claims still need their own evidence. It finds that the material supplies concrete mechanisms, such as capabilities and information-flow rules, for the idea that constraints can preserve selected properties. It separates three roles of a language: helping an LLM produce software, restricting a system that contains LLMs, and developing people's understanding. Evidence for one role does not establish another. A worked requirement, a research assistant whose report needs approval before it is sent, pairs each desired property with a mechanism and its open questions. The review also proposes two studies, one of enforcement and one of human understanding."
 linkTitle: "Research Program Alignment"
 ---
 

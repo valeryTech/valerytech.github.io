@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Property-Based Testing with QuickCheck and ScalaCheck"
-description: "Testing with properties instead of examples in QuickCheck and ScalaCheck: pure generators, shrinking, where good properties come from, testing type-class laws, and why purity makes it easy."
+description: "Testing code by stating what must hold for all inputs and letting a library such as QuickCheck, ScalaCheck or Hedgehog search for a counterexample. A passing property is evidence, not proof. Generators are composable values that describe random data, and generating only valid inputs works better than filtering out invalid ones; shrinking then reduces a failing input to a smaller one that still fails. Coming up with properties is the hardest part, and a few recurring sources cover most of them: round trips, invariants, changes of input that shouldn't matter, comparison with a simpler model, algebraic laws, and rejection of invalid input. Monoid, functor and monad laws can be checked the same way, by hand or with the checkers and cats-laws suites. Pure functions suit the method because each call is independent and repeatable. Examples are in Haskell and Scala."
 weight: "60"
 linkTitle: "Property-Based Testing"
 ---

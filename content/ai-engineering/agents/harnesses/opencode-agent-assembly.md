@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How OpenCode Assembles an Agent Session"
-description: "How OpenCode creates a session, runs its steps, builds the model context, uses instruction files and other sources, and exposes and executes tools. Based on reading the OpenCode V2 source."
+description: "What OpenCode V2 does to run an agent session: its server, step loop, context, tools, permissions and sub-agents, read from the source in November 2026. Sessions are stored in SQLite, and new input waits in an inbox until a safe point between steps. Instruction sources are tracked by hash, so later steps send only what changed and the cached start of the request survives. OpenCode has no memory across sessions, so lasting knowledge has to be in files such as AGENTS.md and skills. It has no operating-system sandbox either; its default permission rules allow everything except that reading .env files needs approval. Plugin and MCP tools are by default called from JavaScript in Code Mode. The account follows the sections of the Codex session note and ends with where the two differ most. It also covers goals, schedules and the provider that runs the user's own Claude Code."
 linkTitle: "OpenCode Session Assembly"
 ---
 

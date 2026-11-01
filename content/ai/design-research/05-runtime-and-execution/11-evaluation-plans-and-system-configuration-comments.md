@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.11 Comments on Evaluation Plans and System Configuration"
-description: "Reviews evaluation-plan boundaries, requiring exact system and suite references, recorded behavior-changing runtime conditions, and valid scoring evidence beyond merely capturing traces or versioning evaluators."
+description: "Why an evaluation plan for an AI system is a configuration and not a completed experiment: Codex's comments on an LLM's proposal. The proposed plan holds the settings for a test and references by version a test suite and the system under test, whose definition fixes the exact prompts, model, tools and other parts. A plan can stay the same across several runs, so a later record should connect each run to the exact resolved plan and system revisions. Concurrency, timeouts and retries can affect the result even when that definition leaves them out, so a rule is needed for how they enter comparisons. The proposal's example, a test of a support agent on refund cases, sets an illustrative minimum of 0.99 for policy compliance, with no scoring method, runs or evidence behind it. Referencing an evaluator version does not establish that its judgments measure the intended property."
 weight: "111"
 linkTitle: "5.11 Comments"
 ---
@@ -35,6 +35,6 @@ A comparison needs stated tasks, scoring rules, conditions, and treatment of fai
 ## Audit and limits
 
 
-The [configuration and instantiation note]({{< ref "ai/design-research/05-runtime-and-execution/09-declarative-system-configuration-and-instantiation" >}}) retains the proposed shared runtime interface. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records the final exchange's original range and checksum.
+The [configuration and instantiation note]({{< ref "ai/design-research/05-runtime-and-execution/09-declarative-system-configuration-and-instantiation" >}}) retains the proposed shared runtime interface. The audit records the final exchange's original range and checksum.
 
 The split adopts no evaluation schema, sample size, scoring method, reliability target, or runtime implementation. The new comments remain separate from the preserved proposal.

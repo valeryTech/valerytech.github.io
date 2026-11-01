@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Framing and Commercializing Product Ideas"
-description: "How to turn a capability or workflow observation into a product: choosing a delivery vehicle, separating invention from commercialization, studying how ordinary products were framed and bought, and storyboarding use."
+description: "How a workflow problem or a model capability becomes something people adopt and pay for, through choices of delivery form, vehicle, framing and use. Four delivery forms are compared by who must cooperate before the first user gets value: a new standalone product, an add-on to an existing one, software sold to the company that runs the product or service, and a cross-product layer. Invention is kept apart from commercialization: a startup is one vehicle among several, beside licensing, open source or a feature in an existing product. Six questions reconstruct how ordinary products were found, framed and bought, with Slack as the worked example: it had to teach buyers to see fragmented team communication as a problem. Storyboarding, as Airbnb used it, is recommended for AI products because it exposes handoffs, model errors and who bears the burden of review."
 linkTitle: "Framing and Commercializing"
 ---
 

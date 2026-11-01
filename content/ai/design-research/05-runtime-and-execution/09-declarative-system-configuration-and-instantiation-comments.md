@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.9 Comments on Declarative Configuration"
-description: "Distinguishes authored configuration, resolved system revisions, environment bindings, instances, and runs, explaining why configuration identity does not establish reproduced behavior or safe isolation."
+description: "Codex's comments on an LLM's proposal that production, evaluation and domain-expert tools should start an AI system from the same declarative configuration. The comments separate the source configuration, which is the authored definition, from the resolved revision made from it, which identifies the assembled components and the defaults filled in. Environment bindings then supply the dependencies of a particular running instance. The same resolved revision can run with different bindings, inputs and live dependencies, so a matching configuration is not proof that an incident was reproduced. The proposed shared interface for starting, observing and terminating instances does not define retries, cancellation, cleanup after failure or resource limits. Running the production configuration in an expert workspace must not silently grant production credentials or permission for production writes. The proposal is neither an implemented interface nor an adopted specification."
 weight: "91"
 linkTitle: "5.9 Comments"
 ---
@@ -44,4 +44,4 @@ Isolation also needs an enforceable effect boundary. Running the production conf
 
 The next [publishing note]({{< ref "ai/design-research/05-runtime-and-execution/10-configuration-publishing-and-version-identity" >}}) discusses selecting and retaining resolved revisions. The [evaluation-plan note]({{< ref "ai/design-research/05-runtime-and-execution/11-evaluation-plans-and-system-configuration" >}}) discusses how a consumer could name the system and test conditions.
 
-The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records unchanged source ranges. The split adopts no storage format, runtime implementation, or guarantee of reproducible outcomes.
+The audit records unchanged source ranges. The split adopts no storage format, runtime implementation, or guarantee of reproducible outcomes.

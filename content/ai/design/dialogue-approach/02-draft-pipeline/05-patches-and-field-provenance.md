@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Draft Patches and Field Provenance"
-description: "Builds transaction drafts through subsystem patches and field-level provenance, explaining how explicit, inferred, defaulted, and uncertain values should appear during review."
+description: "An assistant that turns a sentence into a saved expense can record where each value in the expense came from. It works on a draft, the structured record of a transaction that is not yet saved, refined until it passes readiness checks and the user confirms it. If every step, such as parsing the sentence or looking up the account, adds to the draft by sending a patch that names its source, each value can be traced to the subsystem that supplied it. That helps with debugging and with learning from corrections. Each field also carries its provenance: a confidence, a source, and the words in the user's text it came from. The review screen can then show explicit values normally, inferred ones as suggestions, low-confidence ones highlighted, and defaults subtly but still editable."
 weight: "50"
 linkTitle: "Patches and Provenance"
 ---

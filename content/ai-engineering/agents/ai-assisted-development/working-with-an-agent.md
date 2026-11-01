@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Working with a Coding Agent"
-description: "Coding-agent work needs a connected loop of defining, building, explaining, testing, and reviewing a change. Focused investigations and clear decision ownership keep the work understandable as evidence changes the plan."
+description: "How to organize work with a coding agent so that engineers understand what was done and can decide whether to accept it. There are three jobs, building the change, explaining what matters and reviewing the result, kept separate enough that review can find mistakes made during development. A simple loop runs from defining the change to deploying and observing it. An investigation gets one clear question and also reports what it could not establish. Important product choices, changes to the agreed design and permission to merge or release keep a clear owner. Instructions, tools and automation are added where they help with a recurring problem."
 lastmod: "2026-04-19"
 linkTitle: "Working with an Agent"
 ---

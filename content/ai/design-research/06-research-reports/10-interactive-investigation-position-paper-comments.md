@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.10 Comments on Interactive Investigation Position Paper"
-description: "A critique of the interactive-investigation paper proposal requiring source-to-principle support, scoped novelty claims, user studies of understanding and correction, and measurement of inspection costs alongside possible benefits."
+description: "Comments by Codex on a proposed position paper arguing that RAG should let people inspect and revise the search for an answer, not only read the result. In such an interactive investigation, the user and AI agents work on a shared state: questions, evidence, hypotheses and conclusions. The comments say what the paper would still have to show. Its literature table is a proposed synthesis, not a systematic review, so each source, principle and design consequence needs an explicit link. The five hypotheses come with no experiment, participants or measured improvement, and whether people understand, diagnose and correct the process has to be learned by observing users. Showing users more of the shared state may add work, so the time spent learning the interface and inspecting that state belongs in the cost. Visible state can help a person notice an error, but it does not establish that all needed evidence was retrieved or that a conclusion follows from its sources."
 weight: "101"
 linkTitle: "6.10 Comments"
 ---
@@ -52,4 +52,4 @@ Inspectable state can help a person identify an error, but does not establish th
 
 The [epistemic-contract note]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}) and [provenance note]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}) discuss related obligations. The interaction proposal should not be presented as satisfying those obligations merely because it exposes representations and derivations.
 
-The literature descriptions and product claims have not been independently checked during reassembly. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-3-interactive-investigation-position-paper) records source fidelity, not research verification. No publication, experiment, or implementation is selected by the split.
+The literature descriptions and product claims have not been independently checked during reassembly. The mapping log records source fidelity, not research verification. No publication, experiment, or implementation is selected by the split.

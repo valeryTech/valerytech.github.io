@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.1 Generalized Agent Runtime"
-description: "Proposes durable typed execution around probabilistic operations, combining recorded outcomes, localized failures, controlled adaptation, and guarded program reuse with fallback when applicability assumptions fail."
+description: "A typed, durable, inspectable runtime for long-running agent work of any kind, with retrieval-augmented generation as only one of its workloads. Research, coding, support and operations agents are said to share one loop: propose, execute, observe, verify, then continue or repair. The model proposes and interprets, while explicit rules and types outside the model control permissions, resources and provenance, and a compiler checks any change an agent makes to its own program. A comparison of Temporal, DBOS, LangGraph, Restate and DSPy concludes that durable execution can be reused and that the missing layer is semantic: a runtime can resume a refund without knowing what a refund requires. Replaying a recorded model output is kept apart from rerunning the model, which produces a new version. Another proposal borrows from tracing JIT compilers: compile stable or often repeated paths and fall back to the general LLM when their assumptions fail. The proposals come from saved LLM dialogue."
 weight: "10"
 linkTitle: "5.1 Generalized Agent Runtime"
 ---
@@ -698,7 +698,7 @@ rerun(neural inference)
 
 A durable runtime should normally replay the **recorded value and model provenance** from an already committed neural operation. A deliberate recomputation should be a different operation, producing a new version of that value and a new provenance edge. This becomes important whenever a provider silently updates a model, sampling is nondeterministic, external data changes or a prompt depends on current state.
 
-DBOS also supplies a systems precedent for treating computation state as database state. Its foundational DBOS work proposes building system facilities over transactional database state, and the current workflow system uses that idea for durable application execution. ([Skiadopoulos et al. 2021](#skiadopoulos-2021); [DBOS: AI quickstart](#dbos-ai-quickstart)) That matches the proposal for an inspectable runtime where completed computation, budgets, provenance, agent state and dependencies remain queryable rather than disappearing into an in-memory agent loop. ([Project note: db-approach](#note-db-approach))
+DBOS also supplies a systems precedent for treating computation state as database state. Its foundational DBOS work proposes building system facilities over transactional database state, and the current workflow system uses that idea for durable application execution. ([Skiadopoulos et al. 2021](#skiadopoulos-2021); [DBOS: AI quickstart](#dbos-ai-quickstart)) That matches the proposal for an inspectable runtime where completed computation, budgets, provenance, agent state and dependencies remain queryable rather than disappearing into an in-memory agent loop. ([Project note: database-centered runtime](#project-note-database-runtime))
 
 The main missing layer across these runtimes is semantic. Temporal can faithfully resume:
 
@@ -743,7 +743,7 @@ These entries are copied from the [shared bibliography]({{< ref "ai/design-resea
 - <span id="langchain-interrupts"></span>LangChain. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). LangGraph documentation.
 - <span id="langchain-langgraph"></span>LangChain. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph). GitHub repository; MIT License.
 - <span id="langchain-persistence"></span>LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation.
-- <span id="note-db-approach"></span>Project note (user-provided). *db-approach.md*.
+- <span id="project-note-database-runtime"></span>Project note (user-provided), reorganized into [5.2 Database-Centered Runtime]({{< ref "ai/design-research/05-runtime-and-execution/02-database-centered-runtime" >}}) and related notes.
 - <span id="restate-repository"></span>Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms.
 - <span id="skiadopoulos-2021"></span>Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454.
 - <span id="stanford-nlp-dspy"></span>Stanford NLP. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy). GitHub repository; MIT License.

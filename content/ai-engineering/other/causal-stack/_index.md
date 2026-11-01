@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Causal Stack Layer Notes (Restored Copy)"
-description: "Four layer notes from the earlier causal stack, restored from the 2026-09-28 snapshot because they are not in the vault or its git history, with links to their sections on observability."
+description: "An earlier, layered account of why AI systems fail: four restored notes on the system features that cause failures and the controls meant to contain them. In this account, Layer 1 holds the causes of failures, Layer 2 the recurring faults in behavior, and Layer 3 the controls around the model. Layer 1C, the only part of Layer 1 kept here, covers the features of whole AI systems that make failures possible. Three Layer 3 notes cover the application around the model: an overview of system controls and system faults, which is the one to read first, a catalog of control families grouped by architectural boundary, and a catalog of fault families. The page also links to the sections on observability in all four notes. Those sections start from the point that an AI system's final output does not show what caused it, so observability has to be designed in. The other layers are not included, and the current Causal Stack section is a rewrite with different notes."
 linkTitle: "Causal Stack Layers"
 ---
 These four notes come from the earlier version of the causal stack, which lived at `ai-engineering/causal-stack/` before the vault's git history starts on 2026-11-01. They were copied unchanged on 2026-11-16 from the 2026-09-28 snapshot of the notes. The 2026-08-30 snapshot holds identical copies. The current causal stack is in [Causal stack]({{< ref "ai-engineering/causal-stack" >}}) and is a rewrite with different notes.

@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Job Scheduler: Requirements Draft"
-description: "An early job-scheduler requirements draft covering jobs, schedules, manual execution, status questions, security, availability, and unresolved workload assumptions, with a first design sketch."
+title: "Job Scheduler: Requirements and Design Sketch"
+description: "Running users' uploaded jobs on demand or on a schedule: early requirements, open questions and a first design sketch for a job scheduler. The questions cover job format, mutability, status and alerts, and the recorded scale of 100 billion jobs per day stays provisional until its units are confirmed. In the sketch, jobs are stored with their next run time, a scheduler claims the due ones and queues them, and each worker renews a lease while it runs an execution. Exactly-once execution is not available, so duplicate runs are handled with idempotency keys and fencing tokens. Other decisions are one active scheduler or a partitioned job table, what to do with runs missed during an outage, long executions, and multi-step jobs."
 linkTitle: "Job Scheduler"
 ---
 

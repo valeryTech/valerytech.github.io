@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Principles and Decision Logic for AI Product Work"
-description: "Evidence matters when it can change a product decision. Eight principles connect the condition to improve, alternative solutions, assumptions, and production responsibilities to what the team commits to next."
+description: "Eight principles for reasoning about product work when it isn't yet known which solution will work or how well it will behave. Start with the current condition, not a feature. Keep the problem apart from its possible solutions. Turn uncertainty into concrete assumptions, and gather evidence for a named decision. Match each commitment to the evidence, the consequences and how easily it can be reversed. Treat discovery and delivery as concurrent, a production commitment as a set of defined obligations, and production as part of learning. Each principle comes with its reasoning, what to do in practice and a common mistake, and a decision record is given for decisions whose reasoning should stay visible. The principles are not a checklist, and they don't choose which problems deserve attention, define a universal evidence threshold or guarantee that a solution will produce the desired result."
 linkTitle: "Principles and Decision Logic"
 ---
 ## Purpose

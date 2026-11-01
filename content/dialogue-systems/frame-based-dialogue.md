@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Frame-Based and Closed-Set Task Dialogue"
-description: "The classical task-oriented dialogue system: frames, slots and a fixed task catalog; the NLU, dialogue-act, state-tracking, policy and generation components; task-success and PARADISE evaluation; POMDP dialogue management; and how closed task sets reappear as schemas, flows and skills."
+description: "The classical design of task-oriented dialogue systems: each task is a frame of slots to fill, and the set of tasks is fixed in advance. Because the domain is closed, the dialogue is structured and its success can be measured, which makes this the simplest kind of dialogue system to build and evaluate. Drawing mainly on Jurafsky and Martin, the note goes through language understanding, dialogue acts, state tracking, policy and sentence realization, and then evaluation by task success, slot error rate and PARADISE. In POMDP dialogue management, a clarifying question can be read as an action with a cost, worth taking when it improves the outcome enough. The closed task set outlived this pipeline. It returns as schemas, flows and skills, and in assistants where an LLM interprets the request while a state machine holds the state and the policy."
 weight: "10"
 linkTitle: "Frame-Based Dialogue"
 ---

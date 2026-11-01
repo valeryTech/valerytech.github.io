@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Coverage and Case Design for AI Evaluation"
-description: "Claims, critical boundaries, and meaningful variation determine evaluation coverage. Cases encode executable conditions; production samples define which live behavior the resulting findings can describe."
+description: "How to choose the situations an AI evaluation tests, given that any set of cases supports only a limited conclusion about a stated question. Coverage requirements come from the decision, the behavior claim, user jobs, likely failures and operating conditions. Designed cases and production samples support different conclusions: a case set may include rare or high-consequence situations on purpose, so its rates don't estimate production, while a production sample can miss rare but serious failures. A user input alone is not a case; fixtures, system configuration and an expectation can be part of it too. Exploratory, comparison, regression and challenge sets may share cases, but their results mean different things. There is no universal number of cases: a set is ready to run when it represents what the question requires and makes its important gaps clear. Part of Version 1 of the evaluation framework."
 linkTitle: "Coverage and Case Design"
 ---
 ## Purpose

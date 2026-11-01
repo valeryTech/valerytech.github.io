@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Shared Definitions for Requirements, Acceptance, Claims, Support and Assurance"
-description: "Five definitions that the frameworks share: the two forms of a requirement, acceptance, the form of a claim, support, and the assurance an acceptance needs."
+description: "Reference definitions for deciding what may be relied on in an AI system: two forms of requirement, acceptance, claims, support and assurance. A hard property holds for every item accepted at a named point, because code there enforces it. An item can be a value, a draft or a code change. A measured claim holds at a stated level over a stated population of situations, for one system version. A requirement about meaning, such as that a draft says what the user meant, can only be a measured claim, even when a person makes the judgment. An acceptance is a dated record that one version of an item may be relied on for one purpose, so a changed item needs a new one. A result supports a claim only as far as the procedure that produced it would have given a different result had the claim been false. The assurance needed grows with the loss from a wrong item and the chance that nobody notices in time. Assurance can come from more support or from relying on the item in fewer situations."
 linkTitle: "Shared Definitions"
 ---
 

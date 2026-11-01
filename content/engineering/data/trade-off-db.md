@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "SQL vs. NoSQL Trade-offs"
-description: "Interview-oriented notes for discussing SQL and NoSQL choices through consistency, data shape, scaling, and worked system-design examples."
+description: "How to choose between a relational and a non-relational database in a system design interview, and how to defend the choice. Two questions guide it: does the system need strong consistency, and does it hold large volumes of unstructured data? If neither applies, either choice is fine and the justification is what counts, including the drawbacks: a rigid schema and vertical scaling for relational, no ACID guarantees for non-relational. By this test Twitter could use either, with a preference for NoSQL; a banking system needs a relational database; a tool that suggests illnesses from symptoms suits a non-relational one; and Amazon might use both, relational for purchases and stock and non-relational for the product catalog. The text reads as an excerpt from a longer interview guide, and the rule of thumb it promises is missing."
 linkTitle: "SQL vs. NoSQL"
 ---
 # relational-vs-nosql

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Model Gateway: Overview and Financial Reference Designs"
-description: "Collected model-gateway designs progress from a general control-and-data-plane pattern to hybrid financial architectures, culminating in a single-organization proposal with data-class routing, action mediation, and audit controls."
+description: "A model gateway sits between applications or agents and model providers, and standardizes how model calls are secured, routed, observed and governed. The overview describes its components, common call patterns and a checklist that runs from a minimal to a mature gateway. Two proposed reference architectures for finance follow, one multi-tenant and a longer one for a single organization, both routing 10 to 200 queries per second across OpenAI, Gemini, private models on AWS and on-premises inference. Both separate the data plane, which handles each request, from the control plane, which holds versioned configuration and release gates. A request's data class decides which providers may receive it, even on fallback; a tool firewall mediates the actions a model asks for; and raw prompts are not logged by default. The single-tenant design drops most per-tenant controls but keeps data-class gating, tool governance and audit."
 linkTitle: "Model Gateway"
 ---
 

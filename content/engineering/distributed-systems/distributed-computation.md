@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Distributed Computation"
-description: "How work is split across machines: partitioning and data locality, Burns's sharding, scatter/gather and work-queue patterns, MapReduce and dataflow engines, distributed joins, stream processing, consistent checkpoints, and durable execution."
+description: "Splitting a computation across many machines and keeping the result correct when some of its tasks fail. The central question is what makes a task safe to run again, and the answer depends on the input. Batch jobs rerun tasks over immutable input, stream processors restore a checkpoint and make their output idempotent or transactional, and durable execution records each step of a workflow so that a crashed process can resume. Exactly-once describes an outcome, not a count of executions, and it holds only inside the framework unless external writes are idempotent or committed together with the input offsets. The mechanisms covered include scatter/gather and work queues after Burns, MapReduce, Spark and Flink, joins, event time and late events, and consistent snapshots. A table compares seven approaches by unit of work, failure handling and latency, and the advice is to choose by whether the input is bounded and how fresh the results must be."
 document_status: "draft"
 linkTitle: "Distributed Computation"
 ---

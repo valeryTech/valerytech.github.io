@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design Reading Paths"
-description: "Books, papers and courses on type-driven design grouped by goal: a map that lists each source once with what it is for, then reading paths for practical design, runtime evidence and type theory."
+description: "What to read on designing with types: books, papers, articles and courses, with the relevant chapters and an order to take them in. An annotated map marks which sources are free online. It starts with a core sequence that includes tracks for Scala, Haskell, TypeScript, Rust and Java, then branches into theory and into the use of types as evidence that a property holds. Three ordered paths follow. The practical one is built around Scott Wlaschin's Domain Modeling Made Functional. The one on runtime checks starts with Alexis King's two articles and goes on to Noonan's Ghosts of Departed Proofs. The theory path starts with Pierce's Types and Programming Languages and leads through refinement types to dependent types, with the first chapters of Niki Vazou's Liquid Haskell course as a quick start. General functional programming books have their own reading guide, so only their type-related chapters are listed."
 linkTitle: "Reading Paths"
 ---
 

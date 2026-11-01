@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Stating a Claim"
-description: "A claim about engineering practice names its outcome, population, intervention, comparison and time, and whether it is descriptive, associational, causal or speculative. Empirical claims carry evidence, not proof, and a stated uncertainty."
+description: "A claim about software engineering practice can be checked when it names the outcome, population, intervention, comparison and time. Statements in a report also differ in kind (descriptive, associational, causal or speculative), and each kind needs different evidence. Labelling them matters because a word such as \"impact\" can imply a cause where the evidence only describes or associates. Empirical claims accumulate evidence under assumptions and are not proven as mathematical statements are. A result should be reported as an effect estimate with its uncertainty, practical significance and assumptions, not reduced to a p-value threshold."
 linkTitle: "Stating a Claim"
 ---
 

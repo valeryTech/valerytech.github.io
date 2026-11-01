@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Structuring Effectful Functional Programs"
-description: "Why monads don't compose and the ways around it: monad transformers, mtl-style classes, service handles and ReaderT, free monads, tagless final and ZIO layers, with their trade-offs and when to pick which."
+description: "How to organize a functional program with several effects and replaceable dependencies: the main designs compared, and when to pick which. Combining effects is a problem because monads don't compose in general; monad transformers fill the gap, and mtl-style classes let code name only the operations it uses. Dependencies can be passed as service handles, kept in a ReaderT environment, interpreted from a free monad, abstracted with tagless final or wired by ZLayer. Free monads keep the program as data that can be inspected, at a cost in boilerplate and speed; tagless final is lighter, yet contested in Scala when an application uses only one effect type. The advice is handles for a small program, ReaderT over IO as the low-risk default in Haskell, tagless final on Cats Effect and for libraries meant to work with any effect type, and the Service Pattern on ZIO. The authors disagree: Granin recommends handles, Volpe tagless final, De Goes ZIO layers."
 weight: "30"
 linkTitle: "Structuring Effectful Programs"
 ---

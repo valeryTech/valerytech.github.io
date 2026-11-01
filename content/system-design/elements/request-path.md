@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "The Request Path"
-description: "Design question hub on how a request reaches a healthy service instance: DNS, CDN, load balancers, proxies, API gateways, backends for frontends, service discovery, sidecars, and service meshes."
+description: "A client's request crosses several hops before a healthy instance of the right service answers it, and each hop should have a reason to be there. DNS can route by region, shift traffic or fail over, but it balances per resolution and does not see an instance's health, so a load balancer still sits behind each address. Two choices are compared in detail: how clients reach the services (direct calls, one API gateway, or a gateway for each kind of client) and how a healthy instance is found (client-side or server-side discovery). Between services, a service mesh moves discovery, retries and circuit breaking out of application code into sidecar proxies and a control plane, as an alternative to a shared library. CDNs, proxies and load-balancing policies are only outlined."
 linkTitle: "Request Path"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Building a Production Readiness Model and Framework"
-description: "Working rationale for deriving a readiness model and framework, emphasizing joint design of software and operations and testing capabilities rather than checking that mechanisms exist."
+description: "Why common definitions of production-ready did not add up to a shared standard, and the reasoning behind the readiness model and framework that followed. The model determines what must be reasoned about; the framework turns that into work, ownership and a release decision, with three goals: build for readiness, assess it, and reassess it when conditions change. A system and its operation should be designed together, observability should lead to action, and requirements should follow from the use and the impact of failure. Architecture readiness is necessary but not sufficient, and the existence of tests, backups or rollback tooling does not show that the intended capability is there."
 linkTitle: "Building the Model"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dialogue Systems"
-description: "Research hub for dialogue systems: task-oriented, open-domain and question-answering dialogue, the classical pipeline and its LLM-era replacements, initiative, clarification, spoken dialogue and evaluation."
+description: "Research notes on systems that talk with a user over several turns, by text, speech or a mix of modalities. Dialogue system is the umbrella term here, and LLMs and agents are studied as components inside it. The literature separates task-oriented, open-domain and question-answering dialogue, and most of the notes are about the first. Start with frame-based dialogue, the classical design for a fixed catalog of tasks. The next two notes ask which of its stages an LLM can take over, and how specialist modules work together under one manager. Two longer practical reports cover intent detection in LLM products and the move from intents and slots to workflows and tool contracts. Besides the notes, this page lists open questions, such as when an explicit dialogue state is worth its cost, and an annotated set of books, surveys and papers."
 linkTitle: "Dialogue Systems"
 ---
 

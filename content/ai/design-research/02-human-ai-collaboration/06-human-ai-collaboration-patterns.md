@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.6 Human-AI Collaboration Patterns"
-description: "Derives and compares elicitation, delegation, proposal/review, coaching, shared reasoning, and joint construction, with practitioner examples, failure modes, and responsibility-based guidance for changing modes."
+description: "Ways to divide work and judgment between a person and an AI, from elicitation and delegation to shared reasoning, and how to choose among them. Built from saved LLM dialogue and a later report, the note keeps three main proposals side by side: eight patterns, six from Teresa Torres's examples and two from collaboration theory; seven derived from how information, capability, judgment and authority are distributed; and six modes, with handoff and escalation as transitions between them. The catalog takes elicitation, delegation, proposal and review, critique or coaching, shared reasoning, joint construction and handoff in turn, and gives each a definition, the terms practitioners use, product examples, mechanics, failure modes and ways to test it. The advice on choosing starts from who should hold responsibility, not from what the AI can do, and keeps asking whether something has changed so that responsibility should move."
 weight: "60"
 linkTitle: "2.6 Collaboration Patterns"
 ---

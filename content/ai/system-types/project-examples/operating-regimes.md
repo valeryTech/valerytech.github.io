@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Operating Regimes in AI Products"
-description: "Work can advance through user questions, permitted transitions, new evidence, artifact revisions, or delegated steps; comparing those rules helps distinguish operating regimes from deployment permissions."
+description: "How work progresses and is controlled in an AI product, and how open-ended interaction and bounded workflows can coexist in one. Operating regime is a proposed term for how the next step is determined, how progress is maintained and what constraints are enforced. In a bounded workflow the application enforces the permitted states and transitions, though the LLM can still reason within them; open-ended interaction requires no predefined sequence. Users can leave a workflow and resume it because its state is kept apart from the conversation, and switching modes does not by itself grant permissions. Investigation, collaborative work and delegated execution are three further candidates. The proposed criterion is that a separate regime needs a meaningfully different set of rules for conducting work; a different subject matter alone is probably not enough. Whether the candidates are really distinct remains to be tested."
 linkTitle: "Operating Regimes"
 ---
 ## Two Modes or Regimes

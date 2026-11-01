@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence in Software Engineering"
-description: "What evidence a claim about engineering practice needs: ten principles, from stating the claim and arguing for the measure to comparison, method, replication and scrutiny of the evidence itself, with the practices that apply them."
+description: "What evidence should a claim about software engineering practice have, how should existing evidence be read, and what can be done when there is none? The answer is ten principles, each linked to the note that works it out: say exactly what is claimed, argue that the measure fits the concept, compare before claiming a cause, choose the primary outcome before seeing the data, report the size and uncertainty of an effect, match the method to the question, look for costs that appear months later, treat one study as a finding, check decisions afterwards, and question the evidence too. The notes are then grouped into the problem, the principles, the practices, and two notes elsewhere that apply the principles to AI tools. Most examples are claims that coding agents make teams faster, but the principles do not depend on AI. Open questions follow, such as what would show that Scrum or code review works."
 linkTitle: "Evidence"
 ---
 
@@ -67,7 +67,7 @@ The question is older than AI tools and does not depend on them. Claims that cod
 - [Disciplined AI experimentation]({{< ref "ai-engineering/approach/experimentation" >}}) -- what a useful AI experiment names, from the decision to the judgment rule.
 - [A practical way to study coding-agent improvements]({{< ref "ai-engineering/agents/evaluation/coding-agent-experimentation-primer" >}}) -- EBSE, experiments, case studies, design science and grounded theory applied to `AGENTS.md`.
 - [Why it is hard to tell whether AGENTS.md works]({{< ref "ai-engineering/agents/evaluation/agents-md-verification" >}}) -- the same limit for agent instructions: neither reading `AGENTS.md` nor running static checks on it shows whether it works.
-- [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) -- where these ideas reappear across the AI notes.
+- [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) -- where these ideas reappear across the AI notes.
 - [Engineering experiments]({{< ref "engineering/eng-exp" >}}) -- exploratory design and experiments as a way to learn about a system.
 
 ## Library sources

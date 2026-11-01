@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Framework Factors v1.3: Failure Drivers and Controls"
-description: "Reliability depends on preserving acceptable behavior across runs and system changes. The operating model connects task-specific equivalence, component traces, recovery paths, and product experience to release controls."
+description: "What makes LLM and agentic systems unreliable, as 35 failure drivers, each with its warning signals, required controls, validation method, and owner. The test is whether a system preserves acceptable behavior, not whether it emits identical text, so differences between outputs are classed as acceptable, material, or critical variation under criteria set for each task. Three things that look alike are kept apart: true non-determinism, fragility to small changes in the task, and operational instability, where a hidden change in the model, index, tools, or policy is mistaken for randomness. End-to-end success metrics are called necessary but insufficient without traces that attribute a failure to a component. Release requirements, including recovery plans, grow with four risk tiers. This is the current version, described as a structural tightening of v1.2: it adds drivers for task-specific correctness, operational instability, and product experience."
 linkTitle: "Framework Factors v1.3"
 ---
 ## 1. Why AI systems need a different reliability framework

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Software Engineering Principles"
-description: "Apply shared engineering goals across programming paradigms, using design techniques appropriate to the language, code, and actual dependencies."
+description: "Shared goals for judging code, such as simplicity, cohesive responsibilities and information hiding, kept apart from techniques that depend on context. The goals apply to functional, object-oriented, procedural and mixed code, while dependency inversion, composition over inheritance and the Law of Demeter are chosen for the language and the actual problem. Following Ousterhout, an abstraction is assessed by the behavior it provides and by what callers must know to use it correctly. The principles guide judgment and are not a scoring system: some duplication may be acceptable while the shared concept is unclear, and simplicity includes required validation and recovery even when they add code."
 linkTitle: "Principles"
 ---
 ## Purpose

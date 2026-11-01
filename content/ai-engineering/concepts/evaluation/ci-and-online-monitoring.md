@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "CI and Online Monitoring"
-description: "How evaluations keep running after an AI application ships: continuous integration on a golden dataset, model upgrades, online monitoring of sampled traffic, guardrails, judge drift, and the continuous improvement loop."
+description: "Evaluation after an AI application ships: continuous integration guards against known failures, and online monitoring looks for ones no one anticipated. The account mostly follows Shankar and Husain's Evals for AI Engineers. CI runs a small golden dataset on every proposed change, so passing it shows that nothing known broke and says little about quality on production traffic. A provider can also change a model without notice: GPT-4's accuracy on identifying prime numbers went from 84% to 51% between March and June 2023. The book pins model versions, sends upgrades through CI, and revalidates LLM judges as their accuracy drifts. Guardrails run before an output reaches the user, so they have to be fast and rarely fire on valid outputs. Failures found in production become new test cases and evaluators."
 linkTitle: "CI and Online Monitoring"
 ---
 

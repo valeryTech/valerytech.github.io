@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.12 Comments on Multiagent Coordination"
-description: "A methodological review requiring coordination behavior to be attributed to explicit model/scaffold/environment configurations, limiting claims about proposed enforcement mechanisms, internal cognition, emerging agency, and institutional motives."
+description: "Commentary by Codex on two opposed LLM readings of an Anthropic article about coordination failures among AI agents, and on how well each is supported. The first takes the failures as support for having the shared environment enforce rules such as ownership and arbitration. The second objects that the article credits agents with goals, trust and dispositions when what it observed was whole engineered systems. Codex holds that a result from a whole configuration does not by itself identify a property of the model, and that the runtime mechanisms proposed for the failures are not shown to be necessary, sufficient or effective. A section by Claude answers the second reading's point that the word disposition already assumes a persistent, organized entity behind the behavior. In the author's notes on the capabilities and propensities of AI systems, the word says only that a stated system, such as a model with its context, follows a pattern of behavior under certain conditions."
 weight: "121"
 linkTitle: "6.12 Comments"
 ---
@@ -43,7 +43,7 @@ The source's competence, understanding, and agency distinctions provide a termin
 
 The Alice proposal remains a separate speculative research program. Coordination failures among existing participants do not validate a theory of how agency emerges. The [Alice comments]({{< ref "ai/design-research/00-overview/08-collaborative-computation-and-alice-research-scope-comments" >}}) explain the boundary.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-8-multiagent-coordination-analysis-and-alice-scope) records the original ranges and preservation checks. Plain-writing guided only the new prose, and no original reply was edited.
+The mapping log records the original ranges and preservation checks. Plain-writing guided only the new prose, and no original reply was edited.
 
 ## Research paradigms and institutional framing
 
@@ -56,7 +56,14 @@ The institutional-framing passage retains the explicit warning that public organ
 
 The dated public statements, literature summaries, and interpretations of Anthropic and Wei remain source claims. The reassembly did not verify the cited pages or the source's description of the research process. The earlier endorsement, methodological critique, and Alice correction are retained with editorial wording.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-10-research-terms-and-claim-validation) records the added passage and exact preservation of the earlier note and comments. Plain-writing guided only the new prose, and no research policy or theory was adopted.
+The mapping log records the added passage and exact preservation of the earlier note and comments. Plain-writing guided only the new prose, and no research policy or theory was adopted.
+
+## A reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. The full reading is in [the comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}#two-words-that-change-sense).
+
+The critique objects that the word *disposition* "already assumes a persistent organized entity of a certain kind". The [property notes]({{< ref "ai/props" >}}) use the word without that assumption. A disposition is ascribed to a named subject, which may be a model with its context, a scaffolded process or a whole system, and the ascription asserts a pattern of behavior under conditions. The critique's question "Where does X live?" is the requirement to state the subject, and its capability profile `C(model, conditions)` is what the property notes call [a profile]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}). The research question proposed in the first reply asks which properties the environment must enforce because participants cannot be relied on for them. That is the design half of [working position 6]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}#6-we-decide-what-to-guarantee-and-what-to-leave-as-a-disposition), and answering it needs the other half: evidence of what the participants do without the enforcement.
 
 ## Related notes
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Questions and Pattern Map"
-description: "A map of system design building blocks organized as design questions, with the hub and pattern note format, how the questions lead into each other, and where detailed notes live."
+description: "System design building blocks can be organized as a pattern language, in which each option you choose raises the next design question. Seven hub notes each state one question, the forces that bear on it and the competing options. They follow microservices.io and add a question it does not cover, data at scale. Four chains show how the hubs connect: splitting data, calling across the network, running many services, and growing one service's data. The map also sets the format for hub and pattern notes, and lists where the same patterns recur in engineering notes and in AI and RAG designs. Structure patterns (what to build) and process techniques (how to learn whether it is right) are recorded in the same shape, so the design flow can alternate between the two."
 document_status: "canonical"
 linkTitle: "Pattern Map"
 ---

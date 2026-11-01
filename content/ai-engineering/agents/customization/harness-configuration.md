@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "What a Team Can Set in a Harness It Doesn't Change"
-description: "What a team can set when it can't change its coding harness: instruction files, skills, subagents, tools, permission rules, the sandbox, hooks, and checks in Claude Code, Codex, and Droid, and what that means for AGENTS.md."
+description: "What is left for a team to set when it uses a coding harness it can't change, worked out for Claude Code, Codex and Factory's Droid. The harness fixes most of what the agent sees, including the system prompt and the built-in tools. The team can set instruction files, skills, subagents, commands, MCP servers, permission rules, the sandbox, hooks and checks. A table compares them by three properties: when each takes the agent's context, whether it holds when the agent doesn't follow it, and who it reaches. The root AGENTS.md is the only part that is guidance, takes context in every session and reaches all three harnesses, so it can stay short and hold the project's principles. The rest goes elsewhere: a procedure for one type of task to a skill, an action that must not happen to a permission rule or the sandbox."
 linkTitle: "Harness Configuration"
 ---
 

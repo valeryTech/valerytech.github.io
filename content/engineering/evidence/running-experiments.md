@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Running an Experiment"
-description: "Empirical software engineering already has a method for experiments: a five-stage process, method-specific standards for what a study must report, and preregistration to fix the outcome before the data is seen."
+description: "Controlled experiments in software engineering already have a method, which a team can borrow when no existing evidence answers its question. The process, from Wohlin et al., has five stages: scoping, planning, execution, analysis and result presentation. The ACM SIGSOFT Empirical Standards say what the study must contain, such as formal hypotheses, justified sample sizes and effect sizes with confidence intervals. Preregistration records the primary outcome, exclusion rules, analysis and stopping rule before the run. Without it, a comparison of two coding agents on many metrics can be decided by a metric chosen after seeing which agent it favors."
 linkTitle: "Running an Experiment"
 ---
 

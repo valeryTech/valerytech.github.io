@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Common Mistakes in AI-Assisted Development"
-description: "Passing tests can coexist with guessed requirements, missed callers, unnecessary machinery, or an unsafe API assumption. The failure catalog pairs these patterns with concrete ways to investigate and correct them."
+description: "Twelve mistakes to look for when code written with an AI agent looks reasonable and passes its tests. A table gives each one an example and a way to check for it, from guessing at an unclear requirement to testing only the happy path. The mistakes overlap, so the list guides a review and doesn't classify every problem. Three patterns are explained further: code and tests that share a wrong assumption, a fix that makes one test pass but rejects valid requests, and an assumption repeated in the design, code, tests and PR description until it looks settled. The useful question is whether a check can actually expose the mistake."
 lastmod: "2026-04-19"
 linkTitle: "Common Mistakes"
 ---

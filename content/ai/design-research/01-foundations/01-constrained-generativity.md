@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.1 Constrained Generativity"
-description: "Develops the proposed principle that restricting observable behavior creates trustworthy boundaries and local reasoning, enabling open-ended composition across networking, programming, databases, and collaborative systems."
+description: "The principle that restricting components at one level gives stronger guarantees and freer composition at the next, shown across computing. An LLM dialogue proposes the name constrained generativity and finds the same move in several fields: TCP hides packet loss behind an ordered stream, structured programming removes arbitrary jumps, SQL gives up control over execution, and Unix tools keep to one narrow interface, so a program nobody foresaw can join a pipeline. Local reasoning, which means understanding a component from its boundary contract without knowing the whole system, may be the key property. Generativity, a system's capacity for unanticipated change, is said to come from disciplined boundaries, not merely from openness. The advice is to enforce the rules that make components safe to combine and to leave open what is built from them. One consequence, that a system's architecture should not be fixed in advance, is the subject of another note (1.6)."
 weight: "10"
 linkTitle: "1.1 Constrained Generativity"
 ---

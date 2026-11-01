@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Conceptual Design Model for LLM Software Systems"
-description: "A research report on LLM software design, connecting work contracts, authoritative state, candidate generation, validation, authorization, and controlled execution."
+description: "Designing software around an LLM should start from the work and its intended result, this report argues, not from prompting techniques or agent frameworks. The model generates candidate representations, such as typed records, plans, DSL programs or code, and that generative freedom is kept separate from authority over external state. Validity, acceptance, authorization and execution are four different assurances: a valid API call may be unauthorized, and a successful one may not achieve the outcome. Software can guarantee only the properties that were encoded, not that they capture what people meant. The report compares mechanisms from schemas to LLM judges, rebuilds a booking system, an audit investigation, a recruiting coordinator and a coding agent, and advises the least expressive representation that keeps the useful freedom. It proposes an experiment comparing direct tool-calling agents, workflows and DSL programs behind one authorization gate."
 linkTitle: "Conceptual Design Model"
 ---
 

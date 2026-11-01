@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.2 Research Direction and Proposed Investigation Paper"
-description: "Proposes testing executable epistemic contracts in a narrow investigation paper, then generalizing toward shared heterogeneous computation with explicit authority, provenance, and commitment."
+description: "A proposal for a first research paper: does making evidence requirements part of a program's semantics make LLM investigations more reliable? The paper, Typed Epistemic Contracts for LLM-Based Investigation, would allow a final finding only when declared requirements on coverage, provenance, authority and contradictions are met. The plan has a very small language, a benchmark built to break ordinary RAG and agents, strong baselines that include the same runtime without contracts, and critical evidence omission rate as the primary metric. The contracts constrain the computation around an LLM's judgment and do not prove the judgment correct. A later reframing keeps this paper but moves the subject of the wider research agenda from agent architectures to shared heterogeneous computation, where people, models and programs contribute to a shared world and the runtime controls what becomes authoritative state. Both stages are an LLM's recommendations, with no results reported."
 weight: "20"
 linkTitle: "0.2 Research Direction"
 ---

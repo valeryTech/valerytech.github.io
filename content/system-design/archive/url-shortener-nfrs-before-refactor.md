@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Earlier URL Shortener NFR Reasoning"
-description: "Archived URL-shortener quality-target proposals, availability tables, error-budget reasoning, architecture assumptions, and interview scripts preserved for comparison."
+description: "How to justify an availability target for a URL shortener instead of quoting 99.99% without a reason. The draft proposes 99.9% for redirects, the operation that delivers the core value, and 99.99% only when paid campaigns, partner agreements or similar risks justify the cost of running active/active in several regions. A table pairs each level with monthly downtime and a typical architecture, and an error budget says what the remaining 0.1% may be spent on. The draft also proposes a p95 latency under 100 ms for cached redirects, and it opens with another set of targets, from the interview-preparation course Hello Interview. Short scripts show how to state a target in an interview. The later page URL Shortener: NFR Explorations keeps both sets of targets as practice assumptions and adds that a percentage alone does not establish an architecture."
 document_status: "archived"
 linkTitle: "URL Shortener NFRs"
 ---

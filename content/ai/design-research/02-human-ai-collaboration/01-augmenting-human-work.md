@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.1 Augmenting Human Work"
-description: "Proposes introducing AI into existing knowledge work through task-based allocation, substantive human decision points, independent verification, shared artifacts, and progressively expanded responsibility, including co-writing."
+description: "How to divide knowledge work between people and LLMs, and how to bring AI into existing workflows. The proposal, developed in an LLM dialogue, is to allocate work by the properties of the task, such as ambiguity, ease of checking and reversibility, and not by fixed human and AI roles. As models improve, AI can carry out more of the work, but the boundary of what people decide should move much more slowly, because some decisions rest on authority and values. People are therefore asked for real decisions, each with a decision packet of options, evidence and uncertainty, and production, verification and decision are kept separate. AI enters in stages: at first people work as usual and compare its results with theirs, and the last stage redesigns the workflow. A later dialogue names three shifts in product thinking: interaction to collaboration, tool to participant, automation to augmentation. A closing sketch extends a text rewriter into a shared writing workspace."
 weight: "10"
 linkTitle: "2.1 Augmenting Human Work"
 ---
@@ -487,14 +487,14 @@ So one tentative proposal is to organize the overall idea as:
 
 If you need one umbrella phrase for the whole shift, **"from conversational interfaces to collaborative systems"** is probably the clearest. "Conversational" describes the current UI paradigm; "collaborative system" describes the deeper product model you're moving toward.
 
-The [source redirect]({{< ref "ai/design-research/collab-and-joint-work/work-allocation-route" >}}) links the initial profiles, design practices, and later revision. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-5-participant-profiles-and-design-practices) records the complete split.
+The [source redirect]({{< ref "ai/design-research/collab-and-joint-work/work-allocation-route" >}}) links the initial profiles, design practices, and later revision. The mapping log records the complete split.
 
 ## From rewriting prompts to a shared writing workspace
 
 
 The following passage from the co-writer sketch (archived source 010) keeps the proposed meaning requirements, communication support, task context, Matrix idea, and closing reflection together. The earlier [workflow and complete examples]({{< ref "ai/design-research/interactive-systems/14-collaborative-writing-and-text-assembly" >}}) remain a separate application case.
 
-The saved sketch does not label speakers, so the arrangement does not assign every sentence to the author or an LLM. The [sibling comments]({{< ref "ai/design-research/02-human-ai-collaboration/01-augmenting-human-work-comments" >}}#co-writer-meaning-and-collaboration) distinguish faithful rewriting from developing an idea. The [split audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#co-writer-sketches) records the original order.
+The saved sketch does not label speakers, so the arrangement does not assign every sentence to the author or an LLM. The [sibling comments]({{< ref "ai/design-research/02-human-ai-collaboration/01-augmenting-human-work-comments" >}}#co-writer-meaning-and-collaboration) distinguish faithful rewriting from developing an idea. The split audit records the original order.
 
 <!-- Co-writer communication source begins below. -->
 

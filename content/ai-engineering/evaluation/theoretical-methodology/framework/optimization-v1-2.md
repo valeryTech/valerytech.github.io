@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Optimization v1.2: Production Discipline for LLM Systems"
-description: "Configuration search begins with explicit objectives and hard constraints, then moves from cheap offline screening to holdout and canary confirmation. Online exploration uses approved options and circuit breakers."
+description: "How to search for a better configuration of an LLM system without exploiting a flawed judge or causing an incident along the way. Optimization is framed as constrained, noisy, multi-objective search, and its production failures are attributed mainly to process, not to the choice of algorithm: a winner picked from a single run, tools that were healthier during one trial, or an input set unlike the target. If the traces, the scoring method, the estimators or the release gates are unstable, the improvements are likely to be illusory. Search starts offline with the simplest method that gives useful signal. Cheap screening comes first, then repeated runs of the best candidates, then a holdout never used to propose candidates, then a canary. Online optimization is limited to routing among approved configurations, with circuit breakers that disable one when it regresses. Decision factors say when to add structured prompt search or online bandits."
 linkTitle: "Optimization v1.2"
 ---
 

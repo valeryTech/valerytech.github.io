@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dialogue Approach: Reorganization Map"
-description: "An audit of the dialogue collection’s topic split, linking retained source snapshots to new notes and recording citation, table, heading, and export-format cleanup."
+description: "A maintenance record of how six files on dialogue systems, and on an assistant that turns a sentence into a saved expense, were split into topic notes. It links an exact text snapshot of each original and lists where every section went, so that a passage can be traced back to its source. The formatting changes are recorded too: numbered citations became descriptive links, and a wide product table became one section per product. The three-layer model for task assistance, whose layers are assistance purpose and authority, domain and task execution, and interaction and surfaces, is kept together with its earlier version. External claims and links were not checked again. To read the material itself, use the Reading Map."
 linkTitle: "Reorganization Map"
 ---
 

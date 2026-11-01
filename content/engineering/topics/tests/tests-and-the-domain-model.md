@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Tests and the Domain Model"
-description: "How the DDD and domain-modeling books describe the role of tests: checking business rules, documenting the model in the domain language, dividing the work with types, shaping a model that can be unit tested, and choosing what and where to test."
+description: "How to test a domain model, the code that holds the business rules, according to eight books on domain-driven design, domain modeling and unit testing. Tests check that the rules still hold after a change and record them in the domain language. Types and tests divide the work: types state what values can exist and make some tests unnecessary, while rules about operations, such as a transfer that must debit and credit the same amount, still need tests. A model kept free of side effects and infrastructure can be unit tested, and in Khononov's view the test pyramid is a consequence of having a domain model. The authors differ on the level to test at. Khorikov puts most tests in the domain model, while Percival and Gregory put most at the service layer, with fakes, because many tests tied to the model make it hard to refactor. They also differ on faking the database, on mocks, and on examples versus properties."
 linkTitle: "Tests and the Domain Model"
 ---
 

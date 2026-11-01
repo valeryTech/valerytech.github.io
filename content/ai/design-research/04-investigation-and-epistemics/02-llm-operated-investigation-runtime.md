@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.2 LLM-Operated Investigation Runtime"
-description: "Proposes LLM-authored investigations over a small typed algebra, separating logical evidence operations from physical retrieval and reusing existing durable runtimes while testing contract semantics."
+description: "Who does what when an LLM runs an investigation: the model writes, inspects and repairs the program, and a typed runtime executes it. An investigation is an inquiry over a set of documents that has to establish its evidence before it states a conclusion. The agent observes the state (evidence, claims, gaps, conflicts, coverage) and modifies the program, but is not itself the runtime. The proposal starts from a small algebra of typed operations, not from a grammar, and keeps logical operators separate from physical ones, so that retrieval can improve without breaking users' programs. Persistence is left to systems such as Temporal, DBOS and LangGraph; the possible contribution is to give evidence, claims, authority and coverage a meaning, which LangGraph deliberately does not do. The text joins an edited LLM dialogue with passages from another note, a research survey of typed, durable and inspectable runtimes for investigation (6.2)."
 weight: "20"
 linkTitle: "4.2 Investigation Runtime"
 ---

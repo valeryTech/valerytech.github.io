@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Walking Skeleton: Definition and Examples"
-description: "Define an architectural walking skeleton, its acceptance criteria and lifespan, with document-QA examples and alternative formulations of the first delivery slice."
+description: "An architectural walking skeleton is the smallest runnable version of a system that connects its main architectural parts from input to output. It is narrow in capability but real in architecture: simple components are acceptable, fake boundaries usually are not, and later work should extend it rather than throw it away. It suits systems where integration risk is higher than the risk of any single feature. Good and bad signs, acceptance criteria and short comparisons separate it from a spike, a prototype and a foundation layer. The second half is about naming. For a first version of a document question-answering system, it weighs thin vertical slice, tracer bullet, foundation slice and other names, and prefers architectural walking skeleton because that states both goals: running the flow end to end and validating the architecture."
 linkTitle: "Walking Skeleton Basics"
 ---
 ## Overview

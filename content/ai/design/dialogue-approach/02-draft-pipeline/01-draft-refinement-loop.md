@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Draft Refinement Loop"
-description: "A Quick Add architecture centered on a persistent transaction draft, repeatedly enriched, grounded, repaired, and validated before user-confirmed typed execution."
+description: "A proposed architecture for natural-language commands: the system keeps a structured action draft and refines it instead of parsing the message once. In Quick Add, the worked example of an assistant that turns a sentence into a saved expense, the message becomes a transaction draft that is enriched, grounded in user data and validated; the system then asks, warns, blocks or shows a confirmation, and repeats as needed. A Draft Manager at the center owns the draft's state, field provenance, warnings, patch history and next action. A typed action executes only after the readiness criteria are met and the user confirms. As the overview of the draft pipeline, it also relates the design to slot filling and dialogue state tracking and proposes a vocabulary for the specification."
 weight: "10"
 linkTitle: "Refinement Loop"
 ---

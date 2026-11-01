@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.6 Program Versions, Runs, and Results"
-description: "Proposes immutable program revisions, run traces, repair histories, and acceptance gates, separating task, procedure, and provenance graphs and tracking how goal changes affect dependent work."
+description: "What to record when a generated program is compiled, run, checked and repaired, so that an accepted result can be traced to its exact inputs and versions. Every artifact is immutable. A repair process loops, but its saved history stays acyclic, because each attempt is a new node with a recorded parent and reason, and every loop needs a limit. Task, procedure and provenance graphs are kept separate because their edges mean different things. Successful compilation is necessary but never sufficient for acceptance, and a later task should depend on an acceptance decision for a stated purpose, not on the mere existence of an output. When a later step receives several outputs, an explicit rule must say whether one of them is chosen or all are required. Goals get revisions too, so that a change can show which plans, completed work and approvals to reconsider. The record model is a proposal from LLM dialogue, and the note keeps both its earlier and its later version."
 weight: "60"
 linkTitle: "5.6 Versions, Runs, Results"
 ---

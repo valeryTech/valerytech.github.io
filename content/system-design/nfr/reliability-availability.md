@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reliability and Availability"
-description: "Reliability and availability questions covering single points of failure, redundancy configurations, replication, failover, degraded operation, recovery, and service targets."
+description: "Plan redundancy, failover and recovery around the operations that must remain usable when a component or dependency fails. Start by finding single points of failure, then ask how failure is detected, how traffic moves to a healthy instance, what state must be available after failover, and what the client observes during recovery. Redundant boxes in a diagram are not enough, since a failover plan also needs explanation. A short list of questions that defines active/passive and active/active redundancy and leaves the patterns to other notes."
 linkTitle: "Reliability and Availability"
 ---
 

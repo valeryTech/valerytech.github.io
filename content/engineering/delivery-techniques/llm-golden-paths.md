@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Golden Paths and Checkpoints for LLM Work"
-description: "Collected notes on golden paths for RAG, agents, and evaluation harnesses, connecting platform templates and engineering checkpoints to observable outcomes."
+description: "Three reusable starter templates for LLM applications that replace repeated setup work: observable RAG, a deterministic agent and an evaluation harness. Platform engineering calls such a template a golden path or paved road. It should be a production skeleton, which assumes failure and handles logging, configuration and security, not a tutorial that just works. Each template contrasts a version to avoid with one to build: the agent, for example, becomes a state machine with typed state and a step limit instead of an endless loop. The aim is to reach the first failure sooner and spend the time on tuning. The advice is to copy scaffolding rather than build a large internal library, and to support one stack. Two checklists, one collected from AI-generated notes, name work that counts as basic setup, such as connecting a vector database."
 linkTitle: "LLM Golden Paths"
 ---
 ## What reviewers assume by default in agentic LLM work (low-signal checkpoints)

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Operating Services"
-description: "Design question hub on what each service needs in production: deployment options, cross-cutting concerns, observability, security with access tokens and password storage, testing with contracts, and UI composition."
+description: "Every service has to be deployed, configured, observed, secured and tested, and some of these needs can be solved once for all services. Deployment options run from several instances on one host to serverless and a deployment platform. Shared concerns such as logging and health checks can come from a microservice chassis, a framework whose upgrades must reach every service, or from a service template, whose copies drift apart. Password storage gets the most detail: a unique salt and a slow, memory-hard hash such as Argon2id, or better, no stored passwords at all. Observability, contract testing and UI composition are short lists of patterns, and most of the underlying material is in the engineering notes."
 linkTitle: "Operating Services"
 ---
 

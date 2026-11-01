@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM-Specific Review Guide"
-description: "Review AI-assisted changes for invented APIs, unsupported assumptions, unnecessary complexity, weak tests, and unverified execution claims."
+description: "Additional concerns to check when a large language model has helped with the code, tests, documentation or review of a software change. Nine are listed, among them invented APIs, unsupported assumptions, tests derived only from the generated code, removed safeguards, claims of execution without results, and review findings that report invented defects. Generated code, tests and explanations can all agree and still be wrong if they share an unconfirmed assumption, so uncertain claims are checked against the repository, documentation and actual execution results. Prompt injection through reviewed content is covered as well. The guide concerns AI used in the engineering process, not products that use an LLM themselves."
 linkTitle: "LLM-Specific Review"
 ---
 ## Purpose

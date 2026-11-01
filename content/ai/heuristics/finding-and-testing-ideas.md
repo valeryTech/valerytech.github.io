@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Finding and Testing Product Ideas"
-description: "How to generate product ideas by crossing observed workflow problems with newly practical AI abilities, frame them as testable problem hypotheses, and test demand cheaply before building."
+description: "A discovery guide for engineers: find a problem worth solving, state it so that it can be proved wrong, and test it before writing commercial software. Ideas come from crossing two lists, friction you have seen in work you know and abilities that recently became practical. Each promising one becomes a problem hypothesis with eight fields, from customer and current alternative to why now and initial wedge. Steve Blank's Customer Development and Lean LaunchPad supply the outer process, because product discovery such as Marty Cagan's leaves open who the customer is and whether they will pay; Strategyzer, Torres, Cagan and Lean Startup cover steps inside it. The riskiest assumption is tested first and cheaply, for example through past-case interviews, a concierge service or a Wizard of Oz prototype with realistic model mistakes."
 linkTitle: "Finding and Testing Ideas"
 ---
 

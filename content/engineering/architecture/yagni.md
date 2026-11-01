@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "YAGNI: Reading List and Open Questions"
-description: "A reading list and open questions about applying YAGNI, balancing future needs with simplicity, and understanding its relationship to XP practices."
+description: "Links for and against YAGNI (You Aren't Gonna Need It), with questions left open about how it relates to minimalism and to Extreme Programming (XP). The reading includes Martin Fowler's article, several C2 wiki pages, and blog posts and Reddit threads on YAGNI abuse and on how to decide what falls under it. Two quotations from other people mark points to think through: that engineers confuse YAGNI with not needing something right now and fail to think long term, and that it is good practice only when XP's enabling practices are in place. An unfinished draft, with no definition yet."
 document_status: "draft"
 linkTitle: "YAGNI"
 ---

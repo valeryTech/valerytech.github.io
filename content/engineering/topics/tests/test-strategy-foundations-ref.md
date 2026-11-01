@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Test Strategy Playbook v3"
-description: "A detailed test-strategy playbook combining practical-pyramid mental models with evidence mapping, pipeline budgets, ownership, governance, and operational templates."
+description: "How to design, run and govern automated tests for modern systems, including microservices with Kafka, Kafka Streams and Postgres. Tests should produce fast, repeatable, diagnosable evidence that software is correct and safe to change. Each requirement or risk is mapped to a suite, a CI gate and an owner, and is tested at the smallest scope that can falsify it. When a broad test finds a defect that could have been caught lower, a lower-level test is added. Acceptance describes what is being proven, not how far up the stack a test runs, so it rarely needs end-to-end tests. As the latest and fullest version of the strategy, it adds to the earlier Foundations note an evidence map, five CI stages with time targets, ownership and failure triage, the evidence required for five kinds of change, a list of prohibited patterns, and templates. Two closing essays explain where the idea of acceptance came from and how it relates to behavior-driven development (BDD)."
 linkTitle: "Playbook v3"
 ---
 

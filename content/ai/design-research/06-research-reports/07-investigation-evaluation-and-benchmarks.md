@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.7 Investigation Evaluation and Benchmarks"
-description: "A proposed investigation benchmark with frozen corpora, critical evidence, source precedence, conflicts, and abstention, plus controlled comparisons testing whether typed evidence contracts reduce omissions beyond extra computation."
+description: "A proposed benchmark for LLM investigations, to test whether enforcing requirements on evidence reduces how often critical evidence is omitted. The requirements, such as coverage and provenance, are epistemic contracts that a program must satisfy before it states a conclusion. None of the eleven benchmarks reviewed has the ground truth to tell a system that ran a search from one that processed every required part of the corpus. The proposed one uses frozen corpora with known critical evidence, superseded documents, conflicts and unanswerable cases. With model and corpus fixed, it compares strong RAG, a runtime with the same retrieval and LLM steps that enforces the contracts, that runtime with individual contracts removed, and exhaustive screening. To be convincing, a gain must come from the contracts and not from more computation. A separate proposal compares AI agents that discuss their evidence freely with agents that must register it in a shared record. Neither has been run."
 weight: "70"
 linkTitle: "6.7 Investigation Evaluation"
 ---

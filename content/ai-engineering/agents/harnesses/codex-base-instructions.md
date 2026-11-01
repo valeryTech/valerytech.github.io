@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Codex Builds Its System Prompt"
-description: "Where the Codex CLI's system prompt comes from, how a session chooses it, what can change it during a session or through agent roles, and where it sits in the request. Based on the codex-rs source, with an August 2026 experiment on a local branch."
+description: "Where the Codex CLI's system prompt comes from, how a session chooses it, and what can change it; the code calls it base instructions. Codex takes the first source that exists: text from the config or a calling client, the text saved in a resumed or forked thread, or the model's own template. Each source replaces the others completely, and Codex never joins custom text to a template. During a session the saved text stays, and a model switch adds a message with the new instructions. The prompt is sent as a developer message in the input list, not in a separate instructions field, and an agent role can't replace it for a sub-agent. Read from the source in November 2026, with a table of what changed since August and an account of a local experiment that built the prompt from several files. The rest of the context is in the note on Codex session assembly."
 linkTitle: "Codex System Prompt"
 ---
 

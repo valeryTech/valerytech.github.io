@@ -2,11 +2,11 @@
 draft: false
 toc: true
 title: "Comments on the Design Research Collection"
-description: "An internal consistency review of the research collection, identifying unresolved operator trust, language design, correctness, coverage, acceptance, replay, and evaluation distinctions before selecting a falsifiable study."
+description: "An internal consistency review of the author's design research notes, added by Codex: open choices, terms with several meanings, claims that lack evidence. The notes, on designing systems that combine people, conventional software, data, models and LLMs, propose a small language in which an LLM writes programs that a compiler checks. One open choice is how the language can stay small while new operations are added. Another is how two proposals fit together: having an LLM generate a program to run, and having people and LLMs maintain and refine one shared program. Also open is what a compiler check establishes, since a program can pass it while a step done by a model makes an incorrect judgment. Five terms have several meanings to keep apart: coverage, for example, can mean processing all declared inputs or finding all relevant evidence. The review advises settling on one research question, its claim and the evidence that could refute it before more architecture or implementation."
 linkTitle: "Collection Comments"
 ---
 
-These comments were added by Codex on 2026-03-30 at the user's request. This is an internal consistency review of the reorganized notes, not new source dialogue, an agreed architecture, or an external literature review. The [index]({{< ref "ai/design-research/00-index" >}}) remains the reading guide, and the [Reassembly Map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records the text moves.
+These comments were added by Codex on 2026-03-30 at the user's request. This is an internal consistency review of the reorganized notes, not new source dialogue, an agreed architecture, or an external literature review. The [index]({{< ref "ai/design-research/00-index" >}}) remains the reading guide, and the reassembly map records the text moves.
 
 ## Keep proposals separate from decisions
 
@@ -77,3 +77,8 @@ The old [sensemaking redirect]({{< ref "ai/design-research/02-human-ai-collabora
 
 
 Choose one research question and write down the claim, the property being checked, the assumptions, and the evidence that could refute it. That choice should precede another architecture or implementation pass. No first experiment has been chosen by this review.
+
+## A later reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. [Comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}) read the collection with the vocabulary of capability, propensity, ascription and claim, which this review does not use. They agree with the suggested next decision above and add what each guarantee still relies on.

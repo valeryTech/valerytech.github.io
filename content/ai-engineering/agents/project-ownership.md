@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Project Understanding and Ownership"
-description: "Project ownership means knowing enough about a system to make and review changes safely. Coding agents can make gaps in that knowledge harder to spot: they produce working code and plausible explanations, even when key context is missing."
+description: "What a team still has to understand about its system when coding agents write the code, and how far automated checks can replace reading it. The position is that implementation can be delegated to an agent, but responsibility for understanding the project stays with the team. Nobody needs to know every line; how much is enough depends on the code and the risk, at the level of the system, the change or the implementation. Comprehension debt is the gap between what the team understands and what its work requires, and a common way into it is accepting a change because the agent says it works. Checks help only if the team knows what they verify, and they can't decide whether a change should exist. For core product code, someone must be able to explain why a change works before it is accepted. The evidence is mainly short studies and experience reports from 2026, with no long-term data yet."
 linkTitle: "Project Ownership"
 ---
 

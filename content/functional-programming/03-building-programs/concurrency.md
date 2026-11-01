@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Concurrency and Parallelism"
-description: "Parallelism versus concurrency in functional code: deterministic parallelism with strategies and the Par monad, Haskell threads, MVar, async and STM, fibers in Cats Effect and ZIO, and laws that keep parallel code equivalent to sequential."
+description: "What functional programming changes about parallelism (several processors, for a faster answer) and concurrency (several threads of control, for structure). The distinction is Marlow's. Purity makes parallel evaluation deterministic, cancellation safe and transactions retryable, but it brings no automatic speedup: you still have to say where parallelism is worth its overhead. For Haskell, evaluation strategies are compared with the Par monad, followed by threads, MVar, async and software transactional memory, whose transactions compose where locks don't. For Scala, the fibers of Cats Effect and ZIO are matched with their Haskell counterparts, and combinators such as parMapN are preferred to hand-managed fibers. Pilquist's Par library is retraced as a design exercise, and the closing section collects the laws that say a parallel program means the same as the sequential one, each with its exception."
 weight: "50"
 linkTitle: "Concurrency and Parallelism"
 ---

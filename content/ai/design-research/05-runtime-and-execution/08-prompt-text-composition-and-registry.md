@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.8 Prompt Text, Composition, and Registry"
-description: "A design dialogue narrows prompt management to named text versions, ordinary diffs, online editing, checked references, rendered output, and traceable history, initially excluding variables."
+description: "Design dialogue on prompt management that cuts a broad typed registry down to plain text files in Git, with named versions and no variables. The LLM first proposes structured definitions, lock files, typed inputs and semantic diffs. The author corrects it: a prompt is the text sent to the LLM, and domain experts work with that text. The author's minimum is prompts named by namespace, name and version, edited online with a view of the rendered text, with checked references to other prompts and traceable history. The LLM answers with one immutable file per published version and a single construct, an @prompt line that is resolved recursively. It keeps two ordinary text diffs: the source diff shows what was edited, the resolved diff what changed in the text the model receives. A survey along the way compares variables, includes, template languages, message lists, manifests and code as ways to assemble prompts."
 weight: "80"
 linkTitle: "5.8 Prompt Registry"
 ---
@@ -15,7 +15,7 @@ The final request starts with named prompt versions, online editing, rendered te
 
 The dialogue continues in [declarative system configuration and instantiation]({{< ref "ai/design-research/05-runtime-and-execution/09-declarative-system-configuration-and-instantiation" >}}). Related [inspectable workbenches]({{< ref "ai/design-research/interactive-systems/11-inspectable-pipeline-workbenches" >}}) and [program and run history]({{< ref "ai/design-research/05-runtime-and-execution/06-program-versions-runs-and-results" >}}) retain their separate models.
 
-The original source overview (archived source 015) links the complete split. The unchanged prompt-registry archive (archived source 014) contains the same opening discussion under a different title. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records both source identities and the shared text without a second import.
+The original source overview (archived source 015) links the complete split. The unchanged prompt-registry archive (archived source 014) contains the same opening discussion under a different title. The audit records both source identities and the shared text without a second import.
 
 <!-- Prompt text, composition, and registry source begins below. -->
 

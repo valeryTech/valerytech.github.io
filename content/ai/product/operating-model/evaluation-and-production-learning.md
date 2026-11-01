@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluating Product Behavior: Deferred Note"
-description: "Evaluate the behavior promised to users as models, prompts, and architecture change. A gap can call for an engineering fix or a new product decision about what good behavior should mean."
+description: "Evals for an AI product belong to the behavior a team has committed to provide, not to a feature. That behavior is covered by a production commitment, which states what people may rely on in real use and what the team accepts responsibility for. The implementation can change while the behavior stays the same. A gap between the expected and the observed behavior calls for fixing the system or for reconsidering the intent, which goes back to discovery. This is a short deferred note: evaluation isn't developed here yet and is kept separate from the AI product operating model, the author's principles for reasoning about product work when it is not yet known which solution will work or how well it will behave."
 linkTitle: "Evaluation (Deferred)"
 ---
 

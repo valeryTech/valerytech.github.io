@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Data at Scale"
-description: "Design question hub on storing and serving more data than one machine can: replication, partitioning, consistent hashing, hot keys, caching, storage choice, indexes and search, unique identifiers, rate limiting across nodes, and batch processing."
+description: "When data or traffic outgrows one machine, a design has to split, copy and index the data while keeping latency and correctness acceptable. Thirteen options, from replication, partitioning and caching to hot-key splitting, unique identifiers and batch processing, are compared by when each fits and what it costs. Further sections cover B-tree, LSM-tree and secondary indexes, search indexes, the tail latency of requests that fan out to many partitions, in-memory data grids, and rate limiting across several nodes. Every copy of the data, whether a replica, a cache or an index, can be stale, so decide what each operation may observe. Coordination is slow and fails when nodes cannot reach each other, so avoid it first, use a coordination service such as etcd or ZooKeeper second, and do not implement consensus yourself."
 linkTitle: "Data at Scale"
 ---
 

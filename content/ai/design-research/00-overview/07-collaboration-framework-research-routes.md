@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.7 Collaboration Framework Research Routes"
-description: "Proposes comparing collaboration APIs, proposal-and-commit kernels, declarative specifications, typed contracts, and shared artifacts on the same application to discover durable framework primitives."
+description: "How to find the right primitives for a framework built around human-AI collaboration before designing the framework itself. Five starting perspectives are compared by the question each asks: collaboration between participants, declarative specification, a runtime kernel, typed contracts, and an artifact that people and AI both change. Concepts that reappear in independent prototypes of one use case are taken as stronger candidates than those invented for a single architecture. Three build routes follow: an API that discovers the vocabulary, a runtime that gives it precise semantics by separating proposal from commitment, and a declarative model that describes valid collaboration without fixing the workflow. A narrow experiment beside them would test the value of epistemic contracts, requirements on evidence such as coverage and provenance that a program must satisfy before it states a conclusion. The text, a saved LLM dialogue, recommends more than one plan and reports no prototype."
 weight: "70"
 linkTitle: "0.7 Research Routes"
 ---

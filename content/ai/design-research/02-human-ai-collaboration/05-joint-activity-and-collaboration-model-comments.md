@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.5 Comments on Joint Activity and Collaboration Model"
-description: "Critiques a six-mechanic collaboration model, distinguishing common ground from stored context, contribution acceptance from effect authority, and recorded responsibility transfers from successful handoffs."
+description: "Limits of a proposed model that describes collaboration between people and AI as six recurring activities: comments by Codex. The model, developed in a saved LLM dialogue, calls these activities mechanics: align, build common ground, coordinate, observe and direct, review and commit, repair and adapt. Access to the same document can support common ground, but it does not establish that participants interpret it alike. The dialogue proposes checking other collaboration frameworks until none adds a new mechanic, but it shows no recorded search and no evidence that it reached that point, so whether six are enough remains open. The commented note also proposes a responsibility object, a record of who owns information, execution, judgment and authority. It assigns work but does not define accountability for consequences, and it leaves open whether several participants can share one of these four kinds of ownership, how the receiver accepts a handoff, and what happens to work in progress."
 weight: "51"
 linkTitle: "2.5 Comments"
 ---
@@ -57,7 +57,7 @@ The reply's literature descriptions and attributions remain unverified during re
 
 The model provides questions about collaboration that could inform later contracts and runtime requirements. It does not select a shared-state architecture, prove a system guarantee, or supply a theory of complex adaptive systems.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-2-joint-activity-and-collaboration-patterns) records the complete split. No experiment or implementation is selected by arranging the material.
+The mapping log records the complete split. No experiment or implementation is selected by arranging the material.
 
 ## Added report synthesis
 
@@ -77,7 +77,7 @@ The workflow should also distinguish accepting a shared contribution from author
 
 The [pattern comments]({{< ref "ai/design-research/02-human-ai-collaboration/06-human-ai-collaboration-patterns-comments" >}}#later-report-taxonomy) explain the revised six-mode classification. The [evaluation comments]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation-comments" >}}) describe what later tests would need to establish.
 
-The report's literature agreement and product claims remain unverified. The [new mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) records the imported ranges and the preservation of all earlier model text.
+The report's literature agreement and product claims remain unverified. The new mapping records the imported ranges and the preservation of all earlier model text.
 
 ## Framework responsibility allocation
 
@@ -92,4 +92,4 @@ The shared-reasoning example leaves commit authority as "perhaps Human." The phr
 
 The `transfer()` example records the participants, responsibility, and reason for a handoff. A later protocol would also need to define acceptance by the receiving participant and the status of work already in progress. The reply does not establish how simultaneous work, cancellation, or failed handoffs are handled.
 
-The [framework comments]({{< ref "ai/design-research/05-runtime-and-execution/07-collaboration-framework-comments" >}}) discuss enforcement and recovery limits. The [new mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-6-collaboration-framework) records the complete split and preservation of the earlier model and comments.
+The [framework comments]({{< ref "ai/design-research/05-runtime-and-execution/07-collaboration-framework-comments" >}}) discuss enforcement and recovery limits. The new mapping records the complete split and preservation of the earlier model and comments.

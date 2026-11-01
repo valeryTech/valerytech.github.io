@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Discovery Approaches: Relations and Proposed Edits"
-description: "A proposed interpretation of learning within an inquiry, designing workflows across cases, and learning across applications, with specific changes to clarify methods, LLM roles, and evidence for generalization."
+description: "How bottom-up learning, workflow discovery, grounded theory, prototyping and LLM assistance fit together, in an interpretation proposed in April 2026. What connects them is learning from concrete work and examining how far that learning can be carried. It happens at three scales, within one inquiry, across cases of a workflow and across applications, and each wider claim needs its own evidence. Bottom-up design is not the same as LLM-led execution, since a deterministic script can evolve from concrete cases and an agent architecture can be specified before any are examined. An LLM can be a collaborator, the component being investigated or an analysis assistant, so its explanation of a run is an interpretation to examine, distinct from the run's actual outputs. The second half proposes edits to several related notes, which had not been applied when it was written."
 linkTitle: "Relations and Proposed Edits"
 ---
 
@@ -111,7 +111,7 @@ This is why "discovery with LLMs" and "discovery about LLM systems" intersect so
 ## Keep open-ended inquiry and decisions in view
 
 
-The [operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}#what-counts-as-progress) allows progress through better questions and more visible possibilities, including increased awareness of uncertainty. The [operating-model note]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) emphasizes uncertainty that matters to a decision and evidence for the next commitment.
+The [operation model]({{< ref "ai/product/discovery/analysis-or-operation-model" >}}#what-counts-as-progress) allows progress through better questions and more visible possibilities, including increased awareness of uncertainty. The [operating-model note]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) emphasizes uncertainty that matters to a decision and evidence for the next commitment.
 
 Both purposes matter. Early inquiry can reveal what the decision should even concern. A targeted experiment can answer an already clear question. The [behavioral-evidence note]({{< ref "ai-engineering/approach/evals-not-just-tests" >}}) also describes a clear product target whose reliable implementation remains uncertain.
 

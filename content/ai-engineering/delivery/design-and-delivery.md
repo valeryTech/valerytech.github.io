@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Product Design and Delivery Framework"
-description: "A configurable AI project lifecycle linking problem framing, system design, build, release, and operation with continuous data, evidence, readiness, observability, and adoption workstreams."
+description: "A configurable framework for the whole work of building an AI product, from understanding the problem to operating, improving and retiring the system. The Problem and Response Cycle finds what needs to change and which response fits, without assuming that AI is the answer. The Project Loop then takes the chosen product through five reference phases: framing, design, baseline and prototyping, build and release, and operation. The phases are a default and not a one-way sequence, so a team may enter at different points, revisit decisions, and omit, combine or repeat phases according to uncertainty and risk. Evaluation, data, observability, production readiness, and change and adoption run across the phases as workstreams, and what they contribute changes from phase to phase. Parts are unfinished, including the observability section and the guidance on configuration."
 linkTitle: "Design and Delivery"
 ---
 
@@ -205,7 +205,7 @@ It is especially prominent during Baseline and Feasibility, but may also appear 
 - add link and justification to the [Experimentation]({{< ref "ai-engineering/approach/experimentation" >}}) and mention with roadmap management
 - walking skeletons; prototyping method
 - baseline
-- add links and short references about [Structured AI development approach]({{< ref "ai-engineering/approach/structured-development-outline" >}}), [Cross-domain mindset]({{< ref "ai-engineering/approach/swe-skills-in-ml" >}})
+- add links and short references about [Structured AI development approach]({{< ref "ai-engineering/approach/structured-development-outline" >}}), [Cross-domain mindset]({{< ref "ai-engineering/teams-and-practice/swe-skills-in-ml" >}})
 
 ### Baseline implementation and experimentation
 

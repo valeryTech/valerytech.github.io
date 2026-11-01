@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Focused Checks for AI Product Behavior"
-description: "Focused checks turn a product question into cases, a judgment rule, and an interpretable comparison. Recipes cover evidence use, variation, exact meaning, tool effects, fallback, and continued customer outcomes."
+description: "Nine proposed procedures for testing how an AI product behaves, each tied to the product decision that its result informs. A method name such as grounding evaluation is not enough: a check needs specified inputs, expected behavior, a judgment rule, and a recorded result. After a common setup, the procedures begin with getting reviewers to agree on a judgment rule and end with observing whether an improvement holds in continued product use. Those in between test, for example, whether the required information reached the model and was used, whether rewording a request or moving the evidence changes the outcome, and whether a tool action really took effect. Each says when to use it, what to do and record, and what to decide. An improvement on the original failing case counts as a repair check, not as the entire decision to adopt a change."
 linkTitle: "Focused Checks"
 ---
 

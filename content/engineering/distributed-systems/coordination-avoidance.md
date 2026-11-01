@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Coordination Avoidance"
-description: "When replicas can accept operations without agreeing first: the cost of coordination, strong eventual consistency, last-write-wins, siblings and merges, OT and CRDTs, the CALM theorem and invariant confluence, and local-first sync engines."
+description: "When replicas can accept operations without agreeing on an order first, and what they give up in exchange. It works if the replicas are guaranteed to converge and the application's invariants survive concurrent updates. Conflicting writes can be resolved by last write wins, which silently discards some of them, by keeping every version for the application to merge, or automatically with CRDTs or operational transformation, the two approaches to collaborative text editing. By the CALM theorem, only monotonic programs, which never retract earlier output, can be consistent without coordination; invariant confluence asks the same about integrity invariants. Where coordination is needed, Gotsman et al. synchronize only the operations that conflict and give a proof rule to check the choice. Offline-capable and local-first apps go furthest, with a replica on every device. The price is conflicts, growing metadata and anomalies users can see, such as deleted items reappearing."
 document_status: "draft"
 linkTitle: "Coordination Avoidance"
 ---

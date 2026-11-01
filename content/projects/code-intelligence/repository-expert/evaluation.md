@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Repository Expert: Evaluation"
-description: "How to test the repository expert, with a stratified golden dataset, retrieval and generation metrics, code-specific checks, release gates and a tiered pipeline."
+description: "How to test whether a read-only assistant that answers questions about one code repository is good enough to release. Retrieval and generation are measured separately, so that a failure can be traced to the layer that caused it. The golden dataset is tied to a pinned repository snapshot and has four strata: one-hop lookup, multi-hop trace, impact analysis and adversarial prompts. Each question carries gold evidence and answer points, so most metrics need no judge model. The proposed release gates allow no generated code and no invalid citation, and checks run in three tiers, from a smoke test on every change to production telemetry. A separate research plan asks whether adding code structure, such as symbol references and data flow, to text search helps at all in finding evidence and answering questions."
 linkTitle: "Evaluation"
 ---
 

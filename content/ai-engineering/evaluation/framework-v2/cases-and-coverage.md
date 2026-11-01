@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cases, Fixtures, and Coverage"
-description: "Design executable evaluation cases, state fixtures, pinned-prefix multi-turn tests, tuple-driven synthetic inputs, and purpose-built datasets tied to product commitments and failure risk."
+description: "How to design test cases for an AI product so that a set of them supports a particular conclusion. No dataset is good or representative in general, so the work starts from the decision, the claim being made about the product's behavior, and how often that claim must hold, such as every time or in at least a stated share of cases. A case pairs an input with a fixture that sets up the hidden state, and checking that setup is separate from judging the behavior. Designed cases expose boundaries and guard against regressions, but only a representative production sample can estimate how often failures happen in live use. Multi-turn agents are tested first on one turn after a frozen conversation, and with a simulated user only when later turns depend on what the product does. The note belongs to Version 2 of the author's framework for evaluating AI products, an AI-generated rewrite whose landing page warns that many of its rules and numbers have nothing behind them."
 linkTitle: "Cases and Coverage"
 ---
 

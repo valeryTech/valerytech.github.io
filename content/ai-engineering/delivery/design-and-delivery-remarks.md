@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design and Delivery Framework: Principles and Remarks"
-description: "Companion principles for the delivery framework: work backwards, retain feedback between phases, establish deterministic tool contracts, and place domain invariants deliberately."
+description: "Brief principles for the AI product design and delivery framework, which is meant to give a broader end-to-end view than approaches centered on evals. Phases are ordered, but evidence can send a project back. API and service behavior should be established before it is exposed to an AI system as tools, and the LLM should use domain operations instead of changing database records directly."
 linkTitle: "Principles and Remarks"
 ---
 

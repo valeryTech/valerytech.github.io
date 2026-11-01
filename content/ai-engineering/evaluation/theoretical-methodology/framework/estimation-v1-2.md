@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Estimation v1.2: Production Discipline for LLM Systems"
-description: "Episode outcomes become state estimates and deltas through paired or clustered inference, explicit uncertainty, and missingness rules. Window finalization accounts for late data before results support decisions."
+description: "Turning traces from an LLM system into metric estimates, and differences between versions, with enough stated uncertainty to support a decision. Repeated runs of one case and repeated judge answers on one trace vary for different reasons: the first is part of product behavior, the second is measurement error. Each case is summarized before cases are combined, so that every case counts equally. For small offline sets the specification proposes intervals for a single case and for paired differences across cases, and an unbiased estimate of the chance that several runs all pass, even when cases were repeated unequally. For live traffic it resamples by user or session. It also lists how production estimates go wrong, among them late data, shifting input mix and judge drift, with controls for each. It is part of an early, experimental methodology."
 linkTitle: "Estimation v1.2"
 ---
 

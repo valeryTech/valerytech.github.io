@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "3.8 Typed DSL Project Candidates"
-description: "Compares six candidate DSL experiments, favoring iterative RAG with explicit evidence state, bounded loops, coverage conditions, and budgets before broader query planning or software repair."
+description: "Six candidate projects could test whether an LLM can write programs in a small typed language and repair them from compiler feedback. In rough order of preference they are iterative RAG, multi-stage database query planning, data exploration, test-driven software repair, evidence-based literature research and federated retrieval. The saved LLM dialogue recommends starting with RAG, because it raises most of the language-design problems without dangerous side effects. A worked research program shows how the checks divide: before the run, the compiler verifies types, a maximum number of iterations and bounded retrieval; during the run, the runtime evaluates evidence coverage and citation support. The hypothesis to test is that such a program outperforms a prompt-driven RAG agent and gives a plan that can be inspected, optimized and reproduced."
 weight: "80"
-linkTitle: "3.8 Typed DSL Project Candidates"
+linkTitle: "3.8 DSL Project Candidates"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

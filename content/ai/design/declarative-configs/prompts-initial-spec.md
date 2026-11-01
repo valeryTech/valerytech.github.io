@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Text-Based Prompt Registry: Initial Specification"
-description: "Proposes a minimal text-based prompt registry with versioned references, dependency resolution, immutable publication, and locks, deferring richer syntax until user needs justify it."
+description: "A proposed minimal registry that keeps prompts as plain text domain experts can read and edit, and manages identity, versions and references around it. The text gains only one construct, a full line starting with @prompt that pulls in an exact version of another prompt. A prompt's file path is its identity, published versions never change, and Git supplies the history. Missing references and cycles fail validation, and rendering shows the exact final text together with its dependency tree. Variables, conditions, loops and macros are left out until modular prompts prove useful. A second part drafts ten requirements, among them diffs of both the source and the assembled text. It leaves for later a definition of what domain experts need, to be settled before choosing formats, APIs or storage."
 linkTitle: "Prompt Registry"
 ---
 

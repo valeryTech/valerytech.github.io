@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Mapping the Draft Model to Dialogue Frameworks"
-description: "Maps Quick Add’s draft manager, slots, repair, validation, confirmation, and fulfillment to frame-based dialogue, Rasa, and Lex, highlighting added provenance and execution boundaries."
+description: "A comparison of a draft-based expense assistant, Quick Add, with frame-based dialogue systems, dialogue state tracking, Rasa and Amazon Lex. Its closest relative is frame-based, task-oriented dialogue: the transaction draft is the frame, its fields are slots, and the draft manager is in effect a dialogue state tracker plus a policy layer. Each component is matched to its term in general dialogue state tracking, in Rasa forms and in Lex; a question to the user is slot elicitation, for example, and the backend write is fulfillment. The design is judged richer than the default Rasa and Lex terms in three places: field provenance, patch history, and keeping ready for confirmation apart from ready for execution. It recommends two vocabularies, dialogue-research terms for NLP readers and names such as draft-centric action pipeline for product and architecture documents."
 weight: "80"
 linkTitle: "Dialogue Framework Mapping"
 ---

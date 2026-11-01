@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Live Commenting: Queued Design Prompt"
-description: "A queued live-commenting design prompt, linking to push-versus-pull discussion and the template for developing a full case."
+description: "Live commenting is queued as a system design exercise, and no design is recorded yet. The one question already marked for it, taken from the mock-review notes, is push versus pull. The case template is linked for recording an attempt."
 linkTitle: "Live Commenting"
 ---
 

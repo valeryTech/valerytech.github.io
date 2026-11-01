@@ -4,7 +4,7 @@ toc: true
 title: "Sequences of Problems in Engineering Work with Agents"
 aliases:
   - "/ai-engineering/agents/problem-sequences/"
-description: "How the 94 problems in engineering work with coding agents lead to one another, in three layers: problems a team has without agents, what agents add, and telling whether a change helps, with 126 links and two loops."
+description: "How one problem in engineering work with coding agents leads to another, drawn as 126 links among 94 numbered problems in three layers. A link means that the first problem makes the second more frequent or worse. A link can also mean that the first problem is a reason why a team can't tell something, such as what caused a bad result. The links form two loops. A team has the first one before any agent is involved: large diffs are hard to check, changes are approved without understanding, nobody can explain the code, and growing complexity makes the next diff harder to review. Agents push into that loop and bring a second one: the same mistake comes back, someone adds a line to AGENTS.md, the file grows, and nobody can tell which lines still help. A problem inside a loop gets worse on each pass without any new cause, and fixing one may not hold while the others feed it. Every link is reasoning from how the problems are worded; none was observed in a real case."
 linkTitle: "Problem Sequences"
 ---
 

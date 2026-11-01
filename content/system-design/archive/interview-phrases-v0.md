@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interview Phrase Collection Before the Refactor"
-description: "Archived interview phrases, synonym lists, and transcript fragments for stating assumptions, discussing trade-offs, handling uncertainty, and navigating disagreement."
+description: "What to say in a system design interview when pushing back, skipping detail, admitting uncertainty, stating assumptions or weighing trade-offs. The advice, taken from interviewing.io, is to affirm the interviewer before disagreeing and speak as a colleague, to say openly which detail you are skipping for now, and to name a hard part before you reach it. Saying \"I don't know\" is fine, as long as the words around it leave the interviewer somewhere to take the conversation. Long lists of alternative wordings follow: for asking the interviewer whether you have described an idea or the system correctly, for introducing an assumption or asking whether it holds, and for trade-offs such as consistency versus availability or read versus write optimization. A later page, Communicating During a System Design Interview, replaces this original collection with a shorter set of prompts."
 document_status: "archived"
 linkTitle: "Interview Phrases"
 ---

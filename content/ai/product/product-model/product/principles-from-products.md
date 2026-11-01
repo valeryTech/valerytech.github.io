@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Principles from Torres and Cagan"
-description: "A working synthesis generalizes Cagan’s risk profiles and Torres’s testable assumptions into principles for proportional learning and commitment, with discovery, delivery, and observation as recurring work modes."
+description: "What Teresa Torres and Marty Cagan offer a general framework of working principles: a way to decide how much to learn before committing resources. From Cagan this working note takes the idea that different work has a different risk profile, more than his exact four risks (value, usability, feasibility and viability), and proposes matching discovery to the risks that dominate a piece of work. From Torres it takes the step that makes a risk testable: stating the assumptions beneath it. Discovery (reducing uncertainty that matters to a decision) and delivery (turning a sufficiently supported decision into an operational result) become concurrent modes of any work, with an evaluation framework, an engineering standard and an AI capability as examples. Discovery may therefore be better treated as a mode of work than as a principle of its own."
 linkTitle: "Torres and Cagan Principles"
 ---
 

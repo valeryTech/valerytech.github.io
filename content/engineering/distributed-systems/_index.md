@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Distributed Systems"
-description: "The theory beneath system design: system models and failures, time and order, consistency and CAP, broadcast and consensus, coordination avoidance, distributed computation, verification, replication, partitioning, transactions, and hashing."
+description: "Theory of distributed systems behind common design patterns: what a pattern assumes, what it can promise, and how to check that it keeps the promise. Read system models first, because every later guarantee holds only under stated assumptions about faults and timing. Time and order and the consistency guarantees come next, then consensus and coordination avoidance together, as the two answers to whether replicas must agree before acting. Distributed computation applies these to work spread over many machines, and verification comes last. Four mechanism notes stand outside that order: replication, partitioning, transactions, and hashing keys to a changing set of nodes. The hubs under System Design decide which pattern to use; these notes, mostly drafts that combine several books and papers, explain why the options behave as they do. A reading list gathers courses, books and papers."
 linkTitle: "Distributed Systems"
 ---
 

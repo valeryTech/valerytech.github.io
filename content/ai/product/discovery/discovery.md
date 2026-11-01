@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Exploratory Discovery and Prototyping: Research Notes"
-description: "Searching personal notes provides a concrete setting for exploratory design inquiry, where cheap prototypes, research, and reframing develop understanding and change the questions worth pursuing."
+description: "Research notes that reason from quick interface prototypes to inquiry in general, through one example: searching your own notes for the term DSL. They begin with prototypes built to answer a design question, using Wizard of Oz, think-aloud and parallel prototyping, and derive six principles for learning cheaply without closing the design space too early. Because the problem itself may be unclear, the notes turn to approaches that start earlier. In Data-Frame theory, new data can change the frame through which a person sees a situation. Frame Creation generates alternative frames. C-K theory treats design as expanding concepts and knowledge together. Schön, Creative Problem Solving and the co-evolution of problem and solution are proposed as the main foundations. The conclusion is that the central object is the person's model of the situation, not the prototype, and a search is one probe in a changing inquiry. Another page, Research Synthesis, is the organized version of these notes."
 linkTitle: "Prototyping Research Notes"
 ---
 ## Exploratory interaction prototyping

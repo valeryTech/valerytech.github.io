@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.2 Sensemaking and Epistemic Action"
-description: "Connects investigation to epistemic action and sensemaking: people and AI revise representations, hypotheses, and beliefs, with stable interface projections making the underlying computation inspectable."
+description: "Collaboration whose product is understanding: people and AI build and revise a representation of a situation, and no external action need follow. The starting point is Kirsh and Maglio's distinction between pragmatic action, which moves toward an external goal, and epistemic action, which exposes information, reduces uncertainty or makes reasoning easier. Of the research traditions compared, sensemaking as Russell and colleagues define it is judged the closest fit, and its loop of evidence, hypothesis, contradiction and revision is set against the usual agent sequence from intent to result. A separate last section, on another subject, proposes choosing an interface view from the structure of the program that processes the data: a matrix when the program extracts terms from each document, a graph when it finds conflicts between claims, a timeline when it sorts events by date."
 weight: "20"
 linkTitle: "2.2 Sensemaking"
 ---

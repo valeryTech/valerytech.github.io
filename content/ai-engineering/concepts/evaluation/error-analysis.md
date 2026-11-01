@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Error Analysis"
-description: "Reading traces to find how an AI application fails: the starting set of traces, open and axial coding, labeling and counting failure modes, saturation, and the grounded theory terms behind the method."
+description: "Reading an AI application's traces to find out how it fails, and cataloguing the failures in a taxonomy that later evaluators are built from. The method comes from Shankar and Husain's Evals for AI Engineers: start with about 100 traces, write free-form notes on what went wrong (open coding), group the notes into failure modes (axial coding), label and count them, and repeat until new traces show no new kinds of failure. An LLM can propose groupings for people to review, but open coding stays with the team. Automated tools tested on a leasing assistant's traces all missed failures that need product context, such as giving up at a prospect's first objection. The book adapts open and axial coding from grounded theory, a qualitative research method. What the book calls axial coding is closer to focused coding in Charmaz's version of that method, where tentative categories are built from the most frequent or significant initial codes."
 linkTitle: "Error Analysis"
 ---
 

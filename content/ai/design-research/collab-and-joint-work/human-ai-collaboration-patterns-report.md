@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Human-AI Collaboration Patterns Report: Reading Route"
-description: "A guide to the collaboration research synthesis, pattern selection, general mechanics, and evaluation rubrics; the linked studies and catalogs sit outside the published website."
+description: "A research synthesis of human-AI collaboration patterns, reached through links to the four notes that now hold its parts. One has the executive summary and bibliography, one the pattern catalog with guidance on choosing a pattern, one the general mechanics of collaboration and the concluding model, and one the evaluation framework with its test table, audit and rubric. Each has a comments note beside it. This is a reading route and not the report itself, whose claims about literature and products remain unverified."
 linkTitle: "Patterns Report"
 ---
 
@@ -13,4 +13,4 @@ This note indexes a [design-research]({{< ref "ai/design-research/00-index" >}})
 - The [general mechanics and concluding model]({{< ref "ai/design-research/02-human-ai-collaboration/05-joint-activity-and-collaboration-model" >}}#research-synthesis-of-collaboration-mechanics) develop the collaboration model, with [comments]({{< ref "ai/design-research/02-human-ai-collaboration/05-joint-activity-and-collaboration-model-comments" >}}#added-report-synthesis).
 - The [collaboration evaluation framework]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) provides a test table, audit, and rubric, with sibling [comments]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation-comments" >}}).
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) records the source ranges and checksums for the reorganization. The report's literature and product claims remain unverified.
+The mapping log records the source ranges and checksums for the reorganization. The report's literature and product claims remain unverified.

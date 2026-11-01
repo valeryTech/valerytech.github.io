@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Review Framework Overview"
-description: "Review software changes across business context, requirements, engineering principles, technical quality, testing, AI risks, and tools."
+description: "The main checklist for reviewing a software change, human-written or AI-assisted: seven areas, each with a short summary and a link to its guide. It starts with the reason for the change and its requirements, including whether the relevant requirements have been defined at all, and ends with LLM-specific risks and the agents, skills and tools that can support any area. Its purpose is to reduce omissions. The checklist stays short, and the supporting topics are selected according to the change's scope and risk. No separate form, score or written response is required for each topic, and the framework should not encourage unnecessary changes or abstractions."
 linkTitle: "Overview"
 ---
 ## Purpose

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Communicating During a System Design Interview"
-description: "Practical interview phrasing for clarifying scope, stating assumptions, explaining flows, comparing choices, handling disagreement and uncertainty, and managing time."
+description: "Fill-in sentences for reasoning aloud in a system design interview, from agreeing on the scope to summarizing the finished design. They help you state an assumption and what would change if it were different, walk through a request end to end, choose between options against a requirement, respond to an objection, and postpone detail until the core flow is complete. Keep facts the interviewer supplied apart from numbers you propose, and treat disagreement as collaborative design. If you don't know a product's exact guarantee, say what behavior the design needs and that you would verify it. These are prompts to adapt, not a script to memorize."
 document_status: "canonical"
 linkTitle: "Communication Phrases"
 ---

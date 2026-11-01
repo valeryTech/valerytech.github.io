@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.5 Agent-Runtime Evaluation and Benchmarks"
-description: "An agent-runtime evaluation proposal comparing durability, policy, temporal, and compiled-plan baselines through repeated traces, injected faults, and specification mutations, measuring useful completion separately from safety and overhead."
+description: "A plan for testing whether an agent runtime enforces its rules and recovers from failures, judged on whole execution traces and not only on final answers. A ladder of baselines runs from a free-form tool agent through durable workflows, policy enforcement and compiled plans to the integrated runtime and its ablations, to show which of these mechanisms produces a gain. Each task is repeated, with injected crashes, hostile tool output and mutated policies. Valid agent programs written for the runtime are deliberately broken, for example by removing an approval step, to see whether verification notices, and the worker is killed around each external side effect to test recovery. Twelve metric dimensions range from task success to human oversight and cost. The plan also proposes a new benchmark, Verified Agent Runtime Bench, because current ones such as AgentDojo and WebArena are fragmented by the property they measure. It is an LLM proposal with no results."
 weight: "50"
 linkTitle: "6.5 Agent-Runtime Evaluation"
 ---
@@ -31,7 +31,7 @@ Current benchmarks are fragmented by the property they measure. That is useful f
 
 **WebArena** supplies realistic long-horizon web tasks with executable functional evaluation; its original ICLR 2024 paper showed a very large gap between its GPT-4-based baseline and human performance. ([Zhou et al. 2024](#zhou-2024)) **OSWorld** gives a real computer-use setting, while **SWE-bench** provides repository-level software-engineering tasks whose outcomes can be checked by executable tests. ([Xie et al. 2024](#xie-2024); [Jimenez et al. 2023](#jimenez-2023)) These are good settings for studying long-running state, retries, irreversible effects and recovery.
 
-For research/investigation workloads, **ScienceAgentBench** and the proposed bounded-corpus benchmark can add the epistemic dimension: source completeness, provenance, contradiction preservation and correct abstention. ([Chen et al. 2024](#chen-2024)) The author's startup notes already propose a benchmark with required evidence, distractors, contradictions, superseded sources and unanswerable questions. ([Project note: startup](#note-startup)) The proposal is to keep that: general agent benchmarks rarely measure whether all critical evidence was considered.
+For research/investigation workloads, **ScienceAgentBench** and the proposed bounded-corpus benchmark can add the epistemic dimension: source completeness, provenance, contradiction preservation and correct abstention. ([Chen et al. 2024](#chen-2024)) The author's startup notes already propose a benchmark with required evidence, distractors, contradictions, superseded sources and unanswerable questions. ([Project note](#project-note)) The proposal is to keep that: general agent benchmarks rarely measure whether all critical evidence was considered.
 
 A serious first evaluation could use the following baseline ladder:
 
@@ -106,7 +106,7 @@ These entries are copied from the [shared bibliography]({{< ref "ai/design-resea
 - <span id="fang-2026"></span>Fang, Eric (2026). [AgentVerify: Compositional Formal Verification of AI Agent Safety Properties via LTL Model Checking](https://www.preprints.org/manuscript/202604.1029). Preprints.org 202604.1029.
 - <span id="harikumar-2026"></span>Harikumar, Pranav (2026). [PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines](https://arxiv.org/abs/2604.13092). arXiv:2604.13092.
 - <span id="jimenez-2023"></span>Jimenez, Carlos E., et al. (2023). [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770). arXiv:2310.06770.
-- <span id="note-startup"></span>Project note (user-provided). *startup.md*.
+- <span id="project-note"></span>Project note (user-provided, not published).
 - <span id="temporal-ai-reference-architecture"></span>Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub.
 - <span id="wang-2026"></span>Wang, Jincheng, Min Zheng, and Tao Wei (2026). [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](https://arxiv.org/abs/2607.25400). arXiv:2607.25400.
 - <span id="xie-2024"></span>Xie, Tianbao, et al. (2024). [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://proceedings.nips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html). NeurIPS 2024 Datasets and Benchmarks Track.

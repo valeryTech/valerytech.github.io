@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Preventing Overreliance on Persuasive AI-Generated Text"
-description: "A research report examining overreliance on persuasive AI text, evidence on cognitive and behavioral harms, intervention strategies, and proposed interface safeguards."
+description: "Fluent AI explanations can lead people to accept wrong answers, and this research report reviews the evidence for that and for ways to reduce it. Overreliance is defined as behavior: accepting or acting on AI advice that is false, unsupported or inappropriate. In one experiment with 308 people, explanations raised reliance on correct and incorrect answers alike. The best-supported practices are forming your own judgment before seeing the answer and checking it outside the model; more AI prose does not count as verification. Evidence on delusions and dependence is weaker and does not show that chatbots cause psychosis. The report proposes six states, Think, Generate, Check, Decide, Stop and Human Support, which have not been tested as a whole. It adds a decision tree for single claims, measures of whether a guardrail works, and signs that call for professional help. The aim is to tell good advice from bad, not simply to trust AI less."
 linkTitle: "Preventing Overreliance"
 ---
 

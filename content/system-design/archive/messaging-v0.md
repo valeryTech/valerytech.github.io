@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original Messaging and Event Notes"
-description: "Archived notes and sources on messaging models, event-driven architecture, delivery semantics, ordering, retention, retries, and event sourcing."
+description: "A list of links and an outline on messaging and event-driven architecture, with short definitions of data streams and the two main messaging models. In the point-to-point model each message is consumed by one consumer only; in publish/subscribe the publisher classifies messages and subscribers receive the classes they subscribe to. Delivery semantics, ordering, replay, retention and idempotency appear only as keywords. The links are mostly about event-driven patterns and their good and hard parts. This outline is archived. Its first line links to the note that replaced it, which turns the keywords into design questions and adds consumer-group rebalancing and task queues."
 document_status: "archived"
 linkTitle: "Messaging and Events"
 ---

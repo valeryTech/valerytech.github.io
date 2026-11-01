@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Draft State and Lifecycle"
-description: "A proposed transaction-draft record and state machine for carrying missing fields, confidence, warnings, and next steps across user turns and tool results."
+description: "An assistant that turns a sentence into a saved expense can keep the unfinished transaction as a draft record with explicit states. The draft holds the field values so far, with a confidence and source for the inferred ones, the fields still missing, any warnings, and the next step. A reply such as \"4.50\" then updates the same draft instead of being parsed on its own. The proposed states run from initialized through validated and ready for confirmation to confirmed and executed, with others for a draft that needs clarification, is blocked, or is not a request to create a transaction."
 weight: "20"
 linkTitle: "State and Lifecycle"
 ---

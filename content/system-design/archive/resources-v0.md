@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original System Design Resource Catalog"
-description: "The original catalog of system design courses, guides, communities, technical talks, engineering blogs, and papers, including unreviewed source comments."
+description: "The first collection of links for learning system design, meant to avoid tutorial hell by keeping to core tutorials, videos and courses. Personal remarks are left in, including doubts about some courses and items marked for later. It lists courses such as Hello Interview and System Design for Interviews and Beyond, interview guides, the System Design Fight Club roadmap, neighbouring subjects such as backend protocols and databases, talks on Facebook and Instagram infrastructure, video channels, and papers such as Dynamo, MapReduce, GFS and TAO. The order is rough and some headings are empty. The working catalog, System Design Resources, regroups these links and drops most of the remarks."
 document_status: "archived"
 linkTitle: "Resource Catalog"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "General-Purpose AI Assistant"
-description: "Users can refine goals through open-ended assistance and move into a supported workflow when they want to act; context can carry across the transition while operation permissions stay under application control."
+description: "An assistant for open-ended requests, such as ChatGPT or Claude, can also support controlled operations by moving the user into a bounded workflow. This short project case sketches that architecture. In the open-ended mode users explore, reason and change their goals; when they decide to act, a workflow such as booking defines the available operations and the application enforces its boundaries. Users can return to open-ended interaction with relevant context preserved, but without the workflow's permissions."
 linkTitle: "General-Purpose Assistant"
 ---
 

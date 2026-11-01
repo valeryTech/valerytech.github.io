@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reviewing Mock System Design Interviews"
-description: "A method for reviewing mock interviews, with observations and questions about framing, design completeness, concurrency, trade-offs, quantification, and collaboration."
+description: "A method for reviewing a mock system design interview so that it tells you what to practice next. Attempt the problem before watching the reference solution, find where the design was completed, changed direction or got stuck, review the technical reasoning and the collaboration separately, then choose one or two issues and repeat that part. Observations from two earlier exercises, a global counter and promotional codes, warn that identifying a race condition is only a start, and that introducing a Bloom filter before its purpose is established can distract from the core problem. What a single interview shows is an observation, not proof of a level."
 document_status: "canonical"
 linkTitle: "Mock Interview Review"
 ---

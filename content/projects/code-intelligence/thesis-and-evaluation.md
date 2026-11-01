@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Code Intelligence Thesis and Evaluation Plan"
-description: "The claim this project has to prove, the hypotheses that would confirm or refute it, and an experiment plan with baselines, ground truth, metrics and decision rules."
+description: "Does adding code structure to text search find better evidence for cross-file engineering questions, and does better evidence give better answers? This research plan tests the two links separately, because the second can fail even when the first holds. It states eight hypotheses, each with a result that would refute it, and compares conditions that add one level at a time: syntax, symbols, call and data flow, history, configuration. The realistic competitor is an agent that keeps searching with grep, against which structure may lower the cost of an answer without raising the success rate, so both are measured. The pilot rewrites the same issues without identifiers to see how much each condition loses when a question shares no words with the code. Decision rules set in advance what each outcome means, including when to stop or pivot."
 linkTitle: "Thesis and Evaluation"
 ---
 

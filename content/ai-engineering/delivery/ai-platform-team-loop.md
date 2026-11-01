@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Platform from the Team's Delivery Loop"
-description: "Derives AI platform capabilities from what a product team does as it discovers, prototypes, validates, ships, operates, and improves an AI feature, instead of starting from a list of components."
+description: "An AI platform derived from what a feature team does with an AI feature, instead of from a list of components such as a gateway or a vector database. A table follows the team from discovery to operation and learning, with its questions at each step and the capabilities that follow. The platform boundary then becomes empirical: if several teams struggle to build a representative evaluation set, that is evidence for a shared capability, and a fine-tuning platform that no team needs stays off the map. Spotify, Shopify and Doctolib come closest to building a platform this way. The note is a draft. A reference description of an AI team's journey through discovery and delivery is still open work; it would go beyond the table and cover pain points and ownership boundaries."
 document_status: "draft"
 linkTitle: "Team Delivery Loop"
 ---

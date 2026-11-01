@@ -4,7 +4,7 @@ toc: true
 title: "Reasoning Log: Evaluating Engineering Work with Agents"
 aliases:
   - "/ai-engineering/agents/logs-evaluation/"
-description: "Working notes on how a team can tell whether its work with coding agents is any good: the problem in a developer's words, first candidate questions, what a good result looks like for one kind of task, and why it's hard."
+description: "Why a team that has set up a coding agent on its repository can't say whether the setup is any good, worked through in a developer's words. The log evaluates the whole system, with the agent as one part of it, and lists six questions a developer wants answered, such as whether last week's change to AGENTS.md helped. A good result has to be defined for one kind of task, as a list whose lines two reviewers of the same pull request would agree on. This is harder than evaluating a chatbot: tasks are few and varied, many fixes are correct, the person affects the result, and some problems show up only weeks later."
 linkTitle: "Evaluation Log"
 ---
 

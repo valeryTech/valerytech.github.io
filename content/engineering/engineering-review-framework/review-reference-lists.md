@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Review Reference Lists"
-description: "Reference lists for business context, requirements, engineering principles, technical review, testing, AI-specific risks, and review tools."
+description: "Short lists of topics to remember when reviewing a software change, grouped under the seven areas of the Engineering Review Framework. They run from the business problem and whether requirements have been defined at all, through the technical, testing and AI-related risks of the change, to checking what review agents and tools report. Most entries are bare reminders; only the engineering principles, such as KISS, YAGNI, information hiding and DRY, have a one-line definition each. A reviewer picks the topics relevant to the change. The lists set no universal numerical thresholds, and each area links to a guide that explains it."
 linkTitle: "Reference Lists"
 ---
 ## Purpose

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Layer 3: System Fault Families"
-description: "Restored draft of the causal stack's Layer 3 fault families: failures in the application around the model that let model-derived fault modes reach users, with typical faults and examples."
+description: "Ten families of faults in the application around a language model, sorted by the part that failed, from context assembly to change management. They form a proposed taxonomy from the former causal stack, an earlier account that explained AI system failures in layers and has since been rewritten as a short guide. \"The model hallucinated\" is not a system fault here; letting unsupported claims reach the user without grounding, abstention or verification is. Each family has a definition, typical faults, and an example that sets what the model did beside what the system failed to do. Instruction-following drift and hidden regression are treated as informal labels to be classified under existing faults, not as new ones. Hard-to-reproduce bugs, slow QA and unstable demos are placed in a separate layer, as consequences of system faults. Four examples trace a failure through five layers: model mechanism, behavioral fault, system fault, engineering problem and what the user says went wrong."
 linkTitle: "Layer 3: Fault Families"
 ---
 ## Definition

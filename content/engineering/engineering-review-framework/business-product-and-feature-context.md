@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Business, Product, and Feature Context"
-description: "Frame a software change through its business problem, intended users, expected outcome, scope, constraints, and success measures."
+description: "Why a software change is being considered, who it is for and what it includes, kept available while the change is designed and reviewed. Business context gives the problem and the outcome that would justify the work, product context says who is affected and how the change fits their use, and feature framing sets the scope, the non-goals and the smallest useful version. The intended outcome is kept distinct from the requirements the solution must meet. Assumptions and missing context stay visible so that implementation choices do not silently become product decisions."
 linkTitle: "Business and Product Context"
 ---
 ## Purpose

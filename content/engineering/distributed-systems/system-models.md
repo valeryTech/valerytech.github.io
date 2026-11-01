@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Models and Failures"
-description: "What can go wrong in a distributed system and what an algorithm assumes about it: partial failure, node, link and timing models, safety and liveness, failure detectors, gray failure, and how to state fault assumptions in a design."
+description: "A distributed algorithm is correct only under stated assumptions about how nodes fail, what links do to messages and how long things take: its system model. Node models run from crash-stop to Byzantine and link models from fair-loss to perfect, with the number of replicas needed to tolerate crash and Byzantine faults. Of the timing models, partial synchrony is the practical one, and it leads to a design rule: keep safety in every execution, and promise liveness only while the system behaves synchronously. A timeout cannot tell a slow node from a dead one, so the note sets out what failure detectors can promise and how gray failure, in which a node answers health checks but is too slow for real work, can escape them. The closing advice is what a design should write down, drawing on Kleppmann's proposed terminology: which faults it tolerates and how many, what timing it assumes, and what happens beyond that limit."
 document_status: "draft"
 linkTitle: "System Models"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Types at the Boundary"
-description: "Where the trust boundaries are, how domain types map to the shapes that cross them (DTOs, rows and messages), and what happens when those shapes change while old data stays where it was written."
+description: "What happens to domain types where data enters and leaves a system, and when the format of that data changes over time. The main sources are Wlaschin, Kleppmann and Helland. A bounded context has two gates: input is always validated, and output drops what other contexts shouldn't see. Domain types stay separate from the DTOs on the wire, so converting to a DTO always succeeds and converting from one can fail. Rows read back from your own database are external data again, to be validated or deliberately trusted. Because data outlives code, stored and sent types should gain or lose only fields that have a default, and need a plan for cases and fields the reader doesn't recognize. A tolerant reader still parses strictly what its own logic depends on; the question to ask of each check is whose invariant it protects."
 linkTitle: "Types at the Boundary"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Building a Starting Set of User Inputs for AI Evaluation"
-description: "Build evaluation inputs by mapping real requests to meaningful variation and generating missing situations from reviewed tuples, then add fixtures and balance cases against product guarantees and risk."
+description: "A step-by-step guide to the first set of user inputs for testing an AI application, derived from what the product must do and not only from common requests. The product's guarantees, main jobs, critical failures and operating constraints set what the inputs have to cover. Dimensions such as feature, persona and scenario type mark where the application is likely to fail, and people approve combinations of their values before any message is written. Real inputs are the preferred source; an LLM can fill the gaps from approved combinations, writing realistic requests and not ideal answers. Each input is paired with fixtures and run through the complete product to collect traces. About 100 executed cases is a practical heuristic, but the required coverage decides the number. Part of Version 1 of the evaluation framework."
 linkTitle: "Starting Inputs"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Measures and Constructs"
-description: "A metric stands for the concept a claim is about only with an argument that it does. Productivity has several dimensions, and a measure that becomes a target stops measuring."
+description: "A count such as merged pull requests can stand for a concept such as engineering productivity only with an argument for why it does. The concept is a construct, the metric is its operationalization, and the ACM SIGSOFT Empirical Standards warn against using a simple observable metric as a proxy for a more complex construct. In the SPACE framework, productivity cannot be represented by one activity metric or one dimension, so pull request count, size and lead time can contribute but none can stand alone. A fair proxy may also stop being one when it becomes a target, because the work changes to move the count."
 linkTitle: "Measures and Constructs"
 ---
 

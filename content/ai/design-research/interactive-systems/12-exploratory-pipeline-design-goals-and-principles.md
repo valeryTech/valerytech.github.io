@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Exploratory Pipeline Design Goals and Principles"
-description: "A third formulation, marked for analysis, organizes trace-driven pipeline engineering around inspectable decisions, structured judgments, variant comparisons, and progressive automation, proposing principles and operating loops for evaluation."
+description: "Goals, non-goals and ten principles for Trace-Driven AI Pipeline Engineering, a proposed discipline for AI systems whose decisions are not yet understood. The five goals run from discovering the right pipeline before automating it, through explicit artifacts, structured human judgment and early evaluation, to automating only stable, understood behavior. The approach is set apart from human-in-the-loop correction, explainability, prototyping and permanent manual operation. One of its principles asks for typed interventions: a person acts on an intermediate artifact with a named action, such as promote, exclude or mark unsupported, in preference to free-form feedback. Others ask for preserved traces, comparison of variants instead of isolated outputs, and versioned prompts, policies and evaluators. The approach applies to agents, document extraction and code generation as well as RAG. This is the third formulation from a saved LLM dialogue, kept for analysis and not adopted."
 linkTitle: "Pipeline Design Goals"
 ---
 
@@ -14,7 +14,7 @@ The [method note]({{< ref "ai/design-research/interactive-systems/10-exploratory
 
 The existing [investigation evaluation note]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}) provides a separate experiment proposal. The existing [verification and acceptance note]({{< ref "ai/design-research/01-foundations/09-verification-and-acceptance" >}}) and [trusted-boundary note]({{< ref "ai/design-research/05-runtime-and-execution/05-trusted-effect-boundaries" >}}) distinguish checks and permission from observations of useful behavior.
 
-The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the full split, and the [stage 9 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-9-exploratory-pipeline-design) records the original order. The reassembly does not verify the proposal or select the proposed discipline as a research conclusion.
+The [source overview]({{< ref "engineering/eng-exp/exploratory-design" >}}) links the full split, and the stage 9 audit records the original order. The reassembly does not verify the proposal or select the proposed discipline as a research conclusion.
 
 ## Retained third formulation
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interviewing.io Worked Example: Source Pointer"
-description: "A source pointer to an end-to-end interviewing.io example demonstrating the three-stage system design framework."
+description: "A link to part four of the interviewing.io guide to system design interviews, which contains an end-to-end example of the guide's three-stage framework. Only the pointer is recorded here, with no independent design."
 linkTitle: "Interviewing.io Example"
 ---
 

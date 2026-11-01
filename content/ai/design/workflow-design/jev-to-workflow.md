@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Jev, Ontologies, and Confidence Routing: Clipped Post"
-description: "A clipped LinkedIn post: a support-ticket example uses Jev confidence scores and an ontology to route work among execution, model reasoning, and human review, noting that ontology definitions also need evals and versioning."
+description: "A clipped LinkedIn post proposes routing an AI agent's decisions by confidence score, with customer support tickets as the example. The possible outcomes are defined in code, an ontology says what they mean, and Jev, a tool by TypeSafe AI, selects one and returns its confidence. High confidence leads to an action, medium to an LLM and low to human review. The advice is to spend more time defining what agents reason about, and not all of it on how they reason. Poorly defined options can still lead to a confident wrong choice, so the definitions need evals and versioning."
 linkTitle: "Jev and Ontologies"
 ---
 ## Feed post

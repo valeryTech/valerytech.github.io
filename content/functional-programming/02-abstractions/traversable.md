@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Traversable and traverse in Haskell and Scala"
-description: "traverse, sequenceA and traverse_, how the chosen applicative decides between short-circuiting, IO effects, parallelism and state, writing instances, the laws, and the essence of the iterator pattern."
+description: "Turning a structure of effects into one effect with traverse, for example a Maybe of a list instead of a list of Maybes, in Haskell and Scala. traverse only walks the structure and keeps its shape; the applicative it runs in decides what happens. Option and Either stop at the first failure, Validated collects every error, IO runs the actions in order, parTraverse runs them in parallel, and State threads a value through the elements. With Identity it becomes a plain map and with Const a fold, so Traversable is stronger than both Functor and Foldable. The note also covers writing instances, what the three laws exclude, and pitfalls. It sets out Gibbons and Oliveira's argument that traverse is the essence of the Iterator pattern, because one operation both maps and accumulates and separate traversals can be fused into a single pass."
 weight: "40"
 linkTitle: "Traversable"
 ---

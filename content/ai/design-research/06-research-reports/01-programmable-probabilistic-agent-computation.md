@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.1 Programmable Probabilistic Agent Computation"
-description: "A saved research survey comparing formal agent contracts, deterministic kernels, query planning, and durable workflows, proposing compositional semantics for neural effects, authority, provenance, recovery, and live program adaptation."
+description: "A research survey on programming long-running agent computations whose neural steps are probabilistic while control, state and authority stay symbolic. It compares eleven academic systems, among them ToolGate, SEVerA and RUBICON, by formalism, verification, durability and human involvement. Most solve one or a few problems, and the survey found none with a single semantics covering contracts, authority, provenance, recovery and changes to a running program. Formal work on agents says little about crashes and retries, durable workflow engines give no application-specific proofs for neural computations, and much of the formal verification does not reason about probabilities. The survey names seven gaps and proposes a sequence of five papers. As a first difficult test workload it suggests an investigation, an inquiry over a set of documents that has to establish its evidence before it states a conclusion. These are recommendations from a saved LLM discussion, not verified findings."
 weight: "10"
 linkTitle: "6.1 Probabilistic Computation"
 ---
@@ -16,7 +16,7 @@ The broad research programme in the research notes can be stated as:
 
 > **How should we program, execute, inspect and verify long-running computations in which some operators are neural and probabilistic, while control, authority, state, provenance and correctness obligations are governed by symbolic semantics?**
 
-That is a defensible research framing. It is also timely. The research notes already separate neural proposal/judgement from symbolic control and ask whether probabilistic agent behaviour can live inside a deterministic, typed, durable computation model. ([Project note: startup-operating-environment](#note-startup-operating-environment)) The compiler notes sharpen that further: move structural, authority, coverage, provenance and policy failures into compilation or explicit runtime obligations. ([Project note: compiler-approach](#note-compiler-approach))
+That is a defensible research framing. It is also timely. The research notes already separate neural proposal/judgement from symbolic control and ask whether probabilistic agent behaviour can live inside a deterministic, typed, durable computation model. ([Project note b](#project-note-b)) The compiler notes sharpen that further: move structural, authority, coverage, provenance and policy failures into compilation or explicit runtime obligations. ([Project note a](#project-note-a))
 
 The saved survey concludes that **the field is converging rapidly on the pieces of this architecture, but the survey did not identify a mature system that combines the whole stack**. The strongest recent precedents divide roughly as follows:
 
@@ -92,7 +92,7 @@ First, **the LLM-as-programmer, symbolic-system-as-judge split is becoming commo
 
 Second, formalisation is moving from isolated tool calls toward **persistent state and traces**. ToolGate addresses the state transition locally, Agent-C handles temporal relationships among actions, and the STEAD work explicitly studies agents operating over changing relational operational data. The STEAD result is sobering: unrestricted verification is not simply a routine type-checking problem; the authors establish undecidability in the general setting and identify restricted conditions under which verification becomes decidable, with PSPACE-complete cases. ([Liu et al. 2026](#liu-2026); [Kamath et al. 2025](#kamath-2025); [Mercado and Lomuscio 2026](#mercado-2026))
 
-Third, database researchers are independently attacking the same architectural weakness from a different side. RUBICON replaces open-ended data orchestration with explicit algebra, wrappers, visible intermediate results and query-planning machinery. That is closely aligned with the proposal to separate logical investigation semantics from physical retrieval/LLM implementations. ([Wenz et al. 2026](#wenz-2026)) The database notes independently arrive at essentially this boundary: build the high-level semantics/compiler and reuse databases, search engines and workflow systems as physical execution backends. ([Project note: db-approach](#note-db-approach))
+Third, database researchers are independently attacking the same architectural weakness from a different side. RUBICON replaces open-ended data orchestration with explicit algebra, wrappers, visible intermediate results and query-planning machinery. That is closely aligned with the proposal to separate logical investigation semantics from physical retrieval/LLM implementations. ([Wenz et al. 2026](#wenz-2026)) The database notes independently arrive at essentially this boundary: build the high-level semantics/compiler and reuse databases, search engines and workflow systems as physical execution backends. ([Project note: database-centered runtime](#project-note-database-runtime))
 
 A useful way of seeing the research convergence is:
 
@@ -214,7 +214,7 @@ Can every claim be traced to exact source material?
 ```
 
 
-Standard provenance gives the lineage vocabulary, but does not itself supply notions such as evidential sufficiency, authority or contradiction. ([W3C 2013](#w3c-2013-prov-primer); [Cheney et al. 2013](#cheney-2013)) This can become a domain extension of the general machine, making the investigation project a good first workload rather than a separate research direction. ([Project note: investigation-lang-alg-llm-layer](#note-investigation-lang-alg-llm-layer))
+Standard provenance gives the lineage vocabulary, but does not itself supply notions such as evidential sufficiency, authority or contradiction. ([W3C 2013](#w3c-2013-prov-primer); [Cheney et al. 2013](#cheney-2013)) This can become a domain extension of the general machine, making the investigation project a good first workload rather than a separate research direction. ([Project note: investigation runtime](#project-note-investigation-runtime))
 
 **The optimiser gap.** Database systems separate logical requirements from physical execution. RUBICON is the clearest current agentic example of bringing that architecture to heterogeneous data access. ([Wenz et al. 2026](#wenz-2026)) The broader open problem is:
 
@@ -242,7 +242,7 @@ subject to:
 
 while minimising expected resource cost. That is much richer than prompt optimisation and could eventually become a substantial research line of its own.
 
-**The human-computation gap.** LangGraph and durable workflow systems support pauses and external intervention, but "human approval" is generally a runtime mechanism rather than a first-class formal object with identity, authority, scope, expiry and provenance. ([LangChain: Interrupts](#langchain-interrupts); [Temporal Technologies: AI agent reference architecture](#temporal-ai-reference-architecture)) The visual-programming notes add a useful research angle: humans and agents could inspect and modify the same typed program/state through different projections while all changes remain part of the audited execution history. ([Project note: visual-programming-env](#note-visual-programming-env))
+**The human-computation gap.** LangGraph and durable workflow systems support pauses and external intervention, but "human approval" is generally a runtime mechanism rather than a first-class formal object with identity, authority, scope, expiry and provenance. ([LangChain: Interrupts](#langchain-interrupts); [Temporal Technologies: AI agent reference architecture](#temporal-ai-reference-architecture)) The visual-programming notes add a useful research angle: humans and agents could inspect and modify the same typed program/state through different projections while all changes remain part of the audited execution history. ([Project note: interactive systems](#project-note-interactive-systems))
 
 The proposal is to turn those gaps into a sequence of papers rather than one enormous implementation:
 
@@ -367,12 +367,12 @@ The sections below continue in the linked notes with their original arguments re
 - <span id="lucassen-1988"></span>Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564.
 - <span id="mercado-2026"></span>Mercado, Alejandro J., and Alessio Lomuscio (2026). [Formal Verification of Agentic Systems over Operational Data](https://arxiv.org/abs/2608.03609). arXiv:2608.03609.
 - <span id="pnueli-1977"></span>Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32.
-- <span id="note-compiler-approach"></span>Project note (user-provided). *compiler-approach.md*.
-- <span id="note-db-approach"></span>Project note (user-provided). *db-approach.md*.
-- <span id="note-investigation-lang-alg-llm-layer"></span>Project note (user-provided). *investigation-lang-alg-llm-layer.md*.
-- <span id="note-startup-operating-environment"></span>Project note (user-provided). *startup-operating-environment.md*.
-- <span id="note-startup"></span>Project note (user-provided). *startup.md*.
-- <span id="note-visual-programming-env"></span>Project note (user-provided). *visual-programming-env.md*.
+- <span id="project-note-a"></span>Project note a (user-provided, not published).
+- <span id="project-note-database-runtime"></span>Project note (user-provided), reorganized into [5.2 Database-Centered Runtime]({{< ref "ai/design-research/05-runtime-and-execution/02-database-centered-runtime" >}}) and related notes.
+- <span id="project-note-investigation-runtime"></span>Project note (user-provided), reorganized into [4.2 LLM-Operated Investigation Runtime]({{< ref "ai/design-research/04-investigation-and-epistemics/02-llm-operated-investigation-runtime" >}}) and related notes.
+- <span id="project-note-b"></span>Project note b (user-provided, not published).
+- <span id="project-note-c"></span>Project note c (user-provided, not published).
+- <span id="project-note-interactive-systems"></span>Project note (user-provided), reorganized into the notes listed in [Interactive Systems and Interfaces]({{< ref "ai/design-research/interactive-systems/00-index" >}}).
 - <span id="restate-repository"></span>Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms.
 - <span id="shi-2025"></span>Shi, Tianneng, et al. (2025). [Progent: Programmable Privilege Control for LLM Agents](https://arxiv.org/abs/2504.11703). arXiv:2504.11703.
 - <span id="skiadopoulos-2021"></span>Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454.

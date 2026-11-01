@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Engineering Working Assumptions"
-description: "Plausible proposals are becoming abundant; good experiments and discriminating evidence remain scarce. Scoped task performance, explicit evaluators, and whole-job feedback connect alternatives to useful outcomes."
+description: "Hypotheses behind these AI engineering notes, as of February 2026: plausible proposals are becoming abundant; evidence to choose between them stays scarce. They are offered as hypotheses, not doctrine, and change as evidence does. Intelligence means the capacity of a specified system to solve tasks under specified conditions, with no claim about mechanism, understanding or consciousness. Current AI products are competing hypotheses in a search for implementations that can do valuable jobs. In that search, LLMs generate proposals, tools and the environment generate evidence, and people and objective tests evaluate. Making one task much cheaper may only shift the bottleneck, so the thing to measure is the whole job: safely delivering a useful software change, not writing the code."
 date: "2026-02-03T00:00:00-03:00"
 lastmod: "2026-02-03T00:00:00-03:00"
 linkTitle: "Working Assumptions"
@@ -23,7 +23,7 @@ An intelligence claim is incomplete unless it identifies the system, task or tas
 
 Intelligence does not by itself imply understanding, grounding, reasoning by a particular mechanism, agency, autonomy, learning, reflection, meaning, selfhood, sentience, or consciousness.
 
-The [capability notes]({{< ref "ai/capabilities" >}}) go one step further than this operational definition and treat a capability as a disposition inferred from scoped performance. [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) sets the two positions side by side.
+The [capability notes]({{< ref "ai/props" >}}) go one step further than this operational definition and treat a capability as a disposition inferred from scoped performance. [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) sets the two positions side by side.
 
 ### The current AI cycle is a search problem
 

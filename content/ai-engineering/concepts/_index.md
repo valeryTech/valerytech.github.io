@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Engineering Concepts"
-description: "Terms, concepts, and processes of AI engineering, in the words of the sources that define them, grouped by area."
+description: "Reference notes on the terms, concepts and processes that AI engineering work relies on, each following the terminology of the sources it cites. They cover two areas. AI Systems describes the components a system is built from, how an architecture grows, and patterns from RAG to agents. Evaluation describes traces, test data, error analysis, deterministic evaluators and LLM judges, and how an evaluator's agreement with domain experts is measured. The author's own evaluation framework and view of the discipline are kept separately, under Evaluation and Approach in the AI Engineering collection."
 linkTitle: "Concepts"
 ---
 

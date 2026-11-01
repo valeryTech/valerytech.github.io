@@ -4,8 +4,8 @@ toc: true
 title: "Why It Is Hard to Tell Whether AGENTS.md Works"
 aliases:
   - "/ai-engineering/agents/agents-md/agents-md-verification/"
-description: "Reading AGENTS.md and running static checks can't show whether the file makes the work better. Only the results of real tasks show it, and they also depend on the ticket, the person, the model and the setup, so the evidence is weak."
-linkTitle: "Does It Work"
+description: "Review and static checks can show that AGENTS.md is correct as a document, but not whether it makes the work with coding agents better. Its effect shows only on real tasks: in what the agent did, whether the change was correct and accepted, how much effort people spent, and whether the code stayed easy to change. Even there one result says little about the file, because the ticket, the person steering, the model and the harness shape it too, and tasks are few and don't repeat. As a result nobody knows which lines still do something, and the file grows, because keeping a line feels safer than removing it. What helps is to treat each instruction as a hypothesis, turn requirements into enforced checks where possible, record the setup with each task, and compare results within one task type. With a few tasks a week, only large effects will show."
+linkTitle: "Does AGENTS.md Work"
 ---
 
 Review can tell whether `AGENTS.md` is clear and matches the project. Static checks can tell whether its links, commands, and paths exist and whether it stays within its length budget. Neither can tell whether the file makes the work better.

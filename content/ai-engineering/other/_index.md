@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Drafts and Restored Copies of AI Engineering Notes"
-description: "Draft notes and earlier copies of AI engineering notes, kept for reference. The current versions are in the other AI engineering sections."
+description: "Earlier notes on why AI systems fail and how to evaluate them, kept for reference and no longer maintained. They may be incomplete, out of date or contradicted by the current notes. Four belong to an earlier causal stack that explained failures in layers: one on the features of AI systems that make failures possible, and three on the controls that should contain those failures and the system faults that let them through. Two are early evaluation notes: a taxonomy of traces, and a guide to evaluation harnesses as a way to change an AI system safely. Each group has a landing page that links to the current notes on its subject."
 linkTitle: "Drafts"
 sidebar:
   weight: 1000

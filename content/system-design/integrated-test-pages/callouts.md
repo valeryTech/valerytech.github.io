@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Callout Migration Test Catalog"
-description: "A migration regression catalog showing each supported vault callout kind next to its source, with the shortcode context, theme type and color it imports as."
+description: "Regression catalog for importing Obsidian callouts into the site, showing rendered callouts beside the vault source that produced them. Note, tip, caution, danger and important are the main kinds. Info, warning, advice and rule import as one of these five, and so do question, thumbup and thumbdown, which keep their own icons. A mapping table lists what each kind imports as and its theme type, color and icon, with any other kind treated as a blue note. Edge cases such as missing titles and nested callouts are left to the companion callout resolution note."
 linkTitle: "Callouts"
 ---
 

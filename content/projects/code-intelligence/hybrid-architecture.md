@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Hybrid Architecture for Code Intelligence"
-description: "A deterministic analysis core wrapped by LLM orchestration, built from primitive operations that compose into debugging, refactoring and impact-analysis workflows."
+description: "The proposed code assistant pairs deterministic analysis, which selects the relevant code, with a language model that plans, explains and proposes changes. Program analysis, graph and trace retrieval, and hybrids of analysis with LLMs all exist, and some systems combine two of them. The proposal puts all three behind one small set of primitive operations, such as locating a symbol, slicing the code around it, and proposing and validating a patch. The code property graph is the ground truth, and the default context is a slice: the statements that affect, or are affected by, a given point. Workflows for explaining code, debugging an error or checking a change are composed from the primitives and follow one loop of analysis, model reasoning and validation. Whether one loop fits them all is an assumption to check, and the design as a whole is still to be tested."
 linkTitle: "Hybrid Architecture"
 ---
 

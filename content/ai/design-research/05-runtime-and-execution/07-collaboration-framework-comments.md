@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.7 Comments on Collaboration Framework"
-description: "Challenges proposed collaboration interceptors to define enforceable authority, evidence, review, handoff, and recovery rules, noting that snapshots cannot reverse every external consequence."
+description: "Codex's review of a proposed application framework for human-AI collaboration asks what must be defined before its declared guarantees could be enforced. The framework's basic abstractions, such as proposal, decision, authority and handoff, come from human-AI collaboration and not from agents, prompts or tools. One of its runtime checks, the authority interceptor, would prevent the AI from committing actions outside its authority, but naming it does not show that no other path bypasses it. A rule that a person, not the AI, commits a change would need an authenticated decision by an authorized person about an exact proposal revision. Attaching a source records support offered for a claim; it does not establish that the claim is correct. A snapshot of recorded state, taken before a consequential change, can help restore that state, but the proposal does not explain how to reverse an action outside the recorded system. The review selects no language, annotation API or implementation."
 weight: "71"
 linkTitle: "5.7 Comments"
 ---
@@ -48,4 +48,4 @@ The Java annotations and operation names are illustrative. Reassembly does not c
 
 The claim that an LLM becomes an implementation detail describes a proposed separation of responsibilities. Model behavior and failure modes would still affect the checks required around its contributions.
 
-The [responsibility comments]({{< ref "ai/design-research/02-human-ai-collaboration/05-joint-activity-and-collaboration-model-comments" >}}#framework-responsibility-allocation) distinguish work assignment from accountability. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-6-collaboration-framework) records the moved ranges and preservation checks. No implementation or experiment is selected by the arrangement.
+The [responsibility comments]({{< ref "ai/design-research/02-human-ai-collaboration/05-joint-activity-and-collaboration-model-comments" >}}#framework-responsibility-allocation) distinguish work assignment from accountability. The mapping log records the moved ranges and preservation checks. No implementation or experiment is selected by the arrangement.

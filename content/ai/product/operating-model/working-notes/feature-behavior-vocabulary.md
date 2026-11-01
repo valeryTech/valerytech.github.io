@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Features and Behaviors: Vocabulary"
-description: "One transaction-capture feature contains many promises: preserve input, expose ambiguity, validate rules, require confirmation, and save once. Distinguishing feature, scope, behavior, and commitment makes those promises visible."
+description: "Four terms for what an AI product team delivers, kept apart because knowing that a feature exists says little about whether it works well enough. A feature is the product surface, functional scope is the situations the product supports, behavior is what it should do in them, and a production commitment is the obligation to make that behavior dependable. The example is transaction capture: one feature, with many behaviors underneath it. A short working note."
 linkTitle: "Feature Vocabulary"
 ---
 ## 3. Feature is still useful, but it is not the delivery unit

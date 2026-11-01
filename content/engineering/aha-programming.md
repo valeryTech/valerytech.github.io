@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AHA Programming, by Kent C. Dodds"
-description: "Compare DRY, WET, and AHA to decide when duplication is acceptable and when repeated code justifies an abstraction."
+description: "Kent C. Dodds's argument for avoiding hasty abstractions (AHA): duplicate code until its use cases are clear, instead of following DRY or WET as a rule. In one codebase Dodds inherited, copied code meant fixing the same bug in eight places, yet a bad abstraction there did more harm than the duplication. Following Sandi Metz, Dodds prefers duplication to the wrong abstraction and adds a principle of optimizing for change first, because nobody knows what will be required of the code later. After a few real uses the common parts show what to extract; abstract too early and every new case adds another condition. There is deliberately no fixed rule for when to do it. This is the full text of the blog post, kept as a source."
 linkTitle: "AHA Programming"
 ---
 ## DRY

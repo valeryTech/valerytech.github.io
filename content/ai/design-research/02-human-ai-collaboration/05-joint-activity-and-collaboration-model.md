@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.5 Joint Activity and Collaboration Model"
-description: "Proposes six recurring collaboration mechanics and dynamic allocation of information, execution, judgment, and authority, with explicit responsibility ownership and handoff examples for human-AI work."
+description: "What any collaboration between people and AI needs, whatever the task: six mechanics derived from research on joint activity, coordination and teamwork. Participants align on goals and authority, ground their shared understanding, coordinate the work, observe and direct each other, review and commit contributions, and repair and adapt. Inspectability, justification and verifiability are lower-level parts of these mechanics, and trust is a condition that supports them. Completeness cannot be proved, so the proposed test is to add further frameworks until none brings a new category. A later research synthesis sets the mechanics beneath six collaboration modes, with handoff and escalation as the way to change mode. The last section proposes a responsibility object with an owner for information, execution, judgment and authority, which makes a handoff an explicit transfer. The model comes from LLM dialogue and draws on Clark and Brennan, Klein et al. and Salas et al."
 weight: "50"
 linkTitle: "2.5 Joint Activity Model"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Classification of AI Systems and Components"
-description: "Classify both an AI deployment and its components, record what each may observe or change, and attach named properties to their boundaries, distinguishing runtime enforcement, testing, formal proof, and certification."
+description: "A research report on classifying an AI system, and each component inside it, by many recorded dimensions instead of one type or level. It finds no generally accepted single-axis taxonomy: OECD, NIST, the EU AI Act, ISO standards and human-automation research answer different questions, and general taxonomies rarely record runtime timing or deployment location. Capability is kept apart from autonomy, and testing, formal verification and certification are treated as different kinds of evidence. The report describes ten component types, the invariants each class of system needs, and eight representative system types with examples from AlphaFold to the Waymo Driver. It then proposes a record of nine fields. One is action authority, from A0 for information only to A4 for autonomous execution inside a declared domain. The record and these classes are its own synthesis, not a standard. It concludes that the most dependable guarantees are often enforced outside the generative model."
 linkTitle: "Systems and Components"
 ---
 ## Executive summary and scope

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Assessing Workflow Steps for AI"
-description: "Janna Lipenkova's method for bringing AI into an existing workflow: map the user journey, score each step on value, feasibility and desirability, start with one step that scores well on all three, then measure and widen."
+description: "How to choose the step of an existing workflow where AI should come in first, by Janna Lipenkova's method of scoring each step. A whole workflow is usually too large to automate, so map the user journey, score its steps on value, feasibility and desirability, and start with one that does well on all three. Then divide the work in that step between people and AI, count the finding and fixing of mistakes in the cost, and test the design with plausible errors before building it. The account draws on Lipenkova's 2025 book and newsletter, and also covers readiness for agents and why automation, augmentation and innovation need different measures. The method leaves open how information, handoffs, decisions and exceptions move through each task."
 linkTitle: "Workflow Assessment"
 ---
 

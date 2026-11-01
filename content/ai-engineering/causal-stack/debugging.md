@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Debugging a Failed Customer Task"
-description: "Follow a failed task through intent, evidence, meaning, state, and tool effects. The first visible mismatch guides competing explanations and focused checks before choosing a fix or changing supported scope."
+description: "Diagnosing why an AI product did not get a customer's task done, from the earliest visible mismatch to a decision about what to do. Seven questions follow the workflow, from whether the right task was attempted to whether the result was still useful to the customer. The earliest visible mismatch is a place to look and may have an upstream cause of its own, so the leading explanation is compared with a plausible alternative. A label such as hallucination is replaced with a statement that can be inspected, for example that the reply asserts a refund condition absent from the supplied policy. The work ends in a decision to fix, narrow the supported scope, keep investigating, accept a documented limitation, or stop the approach."
 linkTitle: "Debugging a Failed Task"
 ---
 

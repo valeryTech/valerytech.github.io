@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design"
-description: "System design as a pattern flow for designing and prototyping systems: context, forces, design questions and their options, techniques that test a choice, decisions with triggers, and cases. Interview preparation is one route through it."
+description: "A flow for system design: a sequence of steps, each asking a question and offering options, to follow while prototyping, reviewing or explaining a system. The first steps set the context and goal and name the forces, the qualities and constraints that decide the design. Structure patterns then say what to build, and process techniques say how to learn whether it is right. A decision is recorded with a trigger, which says when to revisit it. The last steps look at how each component works and at cases where the patterns have been applied. Start from the route that matches your goal: prototyping a system quickly, reviewing or improving a design, designing an AI or RAG system, preparing for an interview, practicing on a case, or finding courses and talks. The section holds the building blocks by design question, the non-functional requirements, the practice cases and the interview notes, while process techniques and explanations of how components work are kept in the engineering notes."
 linkTitle: "System Design"
 ---
 

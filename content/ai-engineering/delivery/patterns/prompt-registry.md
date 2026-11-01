@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Is a Separate Prompt Registry Needed?"
-description: "A sourced decision note on when shared production prompts need a registry, contrasting runtime releases, collaboration, and rollback requirements with simpler repository-based versioning."
+description: "When prompts need a registry of their own, separate from application code, and when Git and code review are enough. A registry is worth it only once prompts are a shared, fast-changing production surface: several applications use them, people other than engineers edit them, and versions have to be rolled out and rolled back safely. A few prompts that rarely change can stay in the repository, and a middle step is versioned templates with an internal catalog. When a registry is needed, the advice is to adopt an existing one, not build it. A short decision note that relies mostly on vendor documentation and blog posts."
 linkTitle: "Prompt Registry"
 ---
 

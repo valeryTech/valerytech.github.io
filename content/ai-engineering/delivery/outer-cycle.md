@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Problem and Response Cycle"
-description: "Frames the problem and desired outcome before selecting a response, defining the project's contribution and evidence that may require revising or stopping it."
+description: "Deciding what needs to change, and whether a product or engineering project is the right response, before anyone assumes an AI solution. This cycle comes before and around the Project Loop, which designs and delivers the project. Its four steps are to understand the problem, define the desired outcome, choose a response, and define the project and review the results; each has conditions for being ready to move on. The outcome must describe a change in the real situation, not the delivery of a product, and the response may be a change to a workflow, policy or data source, one or several projects, or no project at all. The main output is a small project brief. Because a project can be delivered successfully and still fail to improve the original situation, both the product and the wider outcome are reviewed."
 linkTitle: "Problem and Response Cycle"
 ---
 

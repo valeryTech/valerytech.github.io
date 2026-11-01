@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dropbox: Hello Interview Walkthrough"
-description: "A Hello Interview Dropbox walkthrough covering file upload, download, sharing, synchronization, large-file handling, performance, security, and interview-level expectations."
+description: "How to design a file storage service like Dropbox in an interview, as worked through by Hello Interview. Availability comes before consistency, because it is acceptable for a file to appear a few seconds late in another region. Files travel directly between the client and blob storage through presigned URLs, the backend handles only metadata and URLs, and a CDN speeds up downloads for distant users. Synchronization combines a WebSocket connection for recently edited files with polling for the rest. Most attention goes to files as large as 50 GB: the client splits them into chunks and fingerprints each one, so an interrupted upload can resume, and the backend verifies the chunks with the storage service because the client's report can't be trusted alone. Compression is worth it only when it saves more time than it costs, and it comes before encryption. The walkthrough ends with encryption, short-lived signed URLs, and what is expected of mid-level, senior and staff candidates."
 linkTitle: "Hello Interview Walkthrough"
 ---
 

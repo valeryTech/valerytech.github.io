@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Programming Exercises and Projects"
-description: "Exercise collections for Haskell and Scala, specific problems on lists, trees, functors and applicatives, learning tasks, and project ideas from games to reference applications."
+description: "Practice material for functional programming in Haskell and Scala: exercise collections, problems with hints, learning tasks and project ideas. The problems ask you to write lists and trees as algebraic data types, reimplement the standard list functions by recursion and as folds, write Functor instances, prove the functor laws for the function instance, and combine Maybe values in applicative style. The hints point at what each one teaches, such as which version of elem stops early on an infinite list, or why reverse written with ++ is quadratic. The learning tasks are to write and test sum, product and length, to implement the State and Reader monads, and to build a toy effect system from console programs described as data. Projects range from games and puzzle solvers to reading a complete Scala application and refactoring a plain first version in small steps."
 weight: "30"
 linkTitle: "Exercises and Projects"
 ---

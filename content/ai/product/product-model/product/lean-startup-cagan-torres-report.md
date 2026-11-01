@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Lean Startup, Cagan, and Torres: A Comparative Synthesis"
-description: "A research synthesis connecting Lean Startup's business-learning loop, Cagan's risk-based commitment and Torres's assumption testing, separating shared principles from evidence gaps, limits and proposed extensions."
+description: "How Eric Ries's Lean Startup, Marty Cagan's product discovery and Teresa Torres's continuous discovery fit together as ways of learning under uncertainty. This research report concludes that they work at different levels of one learning system. Lean Startup asks whether a sustainable business can exist and supplies the outer loop of learning and redirection. Cagan supplies the product risks and the judgment of how much evidence should precede a commitment. Torres supplies the search through opportunities, the breakdown of solutions into assumptions, and the recurring habits. None of the three fixes a universal evidence threshold. Lean Startup has a substantial peer-reviewed literature, while the other two remain primarily practitioner frameworks. The combined decision model is the report's own synthesis. Gaps that remain include hypothesis generation, experiment validity and risk governance, and adjacent methods such as Discovery-Driven Growth address some of them."
 linkTitle: "Lean Startup Synthesis"
 ---
 ## Executive summary

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Haskell Language Notes and Resources"
-description: "Haskell learning path, toolchain and ecosystem, standard library alternatives and a custom Prelude, useful libraries, language notes from GHCi to constructors, practical advice, and books, courses and other resources."
+description: "Reference material on the Haskell language: what to study, which tools and libraries to choose, and how to read and write the code precisely. The learning path combines books, one cumulative project, exercises and a real project, and suggests keeping the standard Prelude until its limits get in the way. For tools and libraries it names today's usual choices, such as GHCup for installation, relude or rio to replace the Prelude, and megaparsec for parsing, and lists functions in base that beginners tend to reimplement. Short language notes cover basics such as GHCi, let and where, and constructors. Advice collected from experienced users, such as reading types first, comes with explanations and corrections: types constrain shape, not meaning, so tests are still needed. The last part is a long list of links to books, courses, videos, roadmaps, blogs and projects. Monads, folds and laziness have their own concept notes."
 weight: "10"
 linkTitle: "Haskell"
 ---

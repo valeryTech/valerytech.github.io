@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Product Improvement System"
-description: "Feedback loops are defined by what they change: the delivered product, quality understanding, or evidence capability. Offline and online evidence connects all three through reusable evaluation assets."
+description: "A model of how an organization keeps improving an AI product through three feedback loops, each defined by the object it changes. The Product Improvement Loop changes the delivered product. The Quality Understanding Loop changes the team's recorded account of which behavior matters and how to judge it. The Evidence Capability Loop changes the means of capturing and using evidence. A failed evaluation is routed to whatever has to change and is not assumed to be a product defect. Offline and online are execution planes, the places where evidence is produced or applied, and all three loops use both. A Data and Evidence Flywheel turns product usage into reusable cases, labels, criteria and evaluators; it is not a fourth loop, because it owns no object of its own. Product owners keep the decisions. This long, separate model is kept with Version 1 of the evaluation framework."
 linkTitle: "Improvement System"
 ---
 ## A Model for Continuous AI Design, Evaluation, and Delivery

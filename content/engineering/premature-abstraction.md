@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Premature Abstraction in Software Design"
-description: "Names for premature abstraction (speculative generality, premature generalization, YAGNI violation, wrong abstraction), their counterparts in Design Science and scientific reasoning, and a closing sketch of inquiry as an evolving information need."
+description: "What to call the mistake of extracting a shared model before enough real cases are understood, in software design, Design Science and scientific reasoning. Speculative generality is the established code smell. Premature generalization names the error in the analysis, premature abstraction the error in the design, and wrong abstraction the result; overengineering is broader, and YAGNI and AHA are principles against it. The closest counterpart in Design Science is generalizing an artifact built for one context before knowing how widely it applies, and in scientific reasoning it is overgeneralizing from evidence too thin to choose between rival models. The running example is a universal workflow model derived from a handful of workflows. The advice is to model the concrete domain first and extract shared concepts only after several real workflows force it. A closing section on inquiry and changing information needs is a separate subject."
 linkTitle: "Premature Abstraction"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Programming"
-description: "Notes on programming with pure functions and composition in Haskell and Scala, from evaluation and the functor-to-monad abstractions to errors, effects, streams, concurrency and testing in real programs."
+description: "Programming with pure functions and composition, and building real programs from them, in Haskell and in Scala with Cats, Cats Effect and ZIO. The notes sit in five parts, in reading order. Foundations covers purity, evaluation and laziness, the lambda calculus, composition, and recursion and folds. Abstractions goes from map and flatMap to functors, applicatives, traversables and monads, then to monoids, type classes and category theory. Building Programs turns to errors as values, effect systems, program structure, streams, concurrency and property-based testing. The last two parts hold a reference note on each language and the study material. Start with the reading paths to pick a route through the books. Modeling with types, such as algebraic data types and newtypes, is in the Type-Driven Design section."
 linkTitle: "Functional Programming"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Theoretical Methodology for AI Evaluation"
-description: "Formal comparability, attribution, estimation, and experimental design for stochastic LLM systems, revised against the Phased offline evaluation prototype."
+description: "An early, experimental specification for evaluating stochastic LLM systems formally, together with notes on appraising claims about AI tools. The framework part specifies system state, slices, instrumentation, estimation from small and large samples, offline and online experiments, change detection and constrained optimization. The appraisal part covers how to judge evidence about AI tools critically. The material was drafted for large-scale production monitoring and online experiments, then revised in December 2026 against Phased, the author's public prototype that builds an AI product together with its evaluation subsystem. Repeated runs and repeated LLM judging were built and tested there. For a practitioner's account, the page points to Version 1 of the author's framework for evaluating AI products, which is separate from this methodology and kept as it was written."
 linkTitle: "Theoretical Methodology"
 ---
 {{< callout context="note" title="Status" icon="outline/info-circle" >}}
@@ -16,4 +16,4 @@ Originally drafted for large-scale production monitoring and online experiments,
 ## See also
 
 
-- [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) -- how planes, estimands, validity threats, and appraisal methods correspond to measuring LLM capabilities.
+- [Capability claims and empirical method]({{< ref "ai/props/empirical-method-map" >}}) -- how planes, estimands, validity threats, and appraisal methods correspond to measuring LLM capabilities.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Framework Factors v1.2: Failure Drivers and Controls"
-description: "From input shift to unsafe tool access, failure drivers become reviewable requirements through observable signals, required artifacts, validation methods, owners, and release controls scaled to risk."
+description: "Why LLM and agentic systems need different engineering controls than deterministic software, laid out as 32 failure drivers for a tech lead to act on. Each driver, such as input drift, a changing judge, or unsafe tool access, gets a failure pattern, observable signals, required controls, a validation method, and a primary owner. Controls are meant to be adopted in proportion: six maturity levels order the work, and four release-risk tiers decide what a change needs before it ships. A team with room for only a first pass starts with five risks: offline metrics that don't equal user value, drift in the ruler that measures quality, retrieval and tool failures, tail latency and cost, and global wins that hide regressions in critical slices. A release flow then ends in PASS, FAIL, or INCONCLUSIVE. This is the earlier version of the specification; v1.3 keeps all 32 drivers, adds three, and defines when differing outputs still count as acceptable behavior."
 linkTitle: "Framework Factors v1.2"
 ---
 

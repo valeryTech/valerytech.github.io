@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Declarative AI System Configuration: Working Requirements"
-description: "Working requirements for versioned runnable AI configurations, separating system identity from environment bindings while supporting equivalent production and evaluation runs with reconstructible provenance."
+description: "Requirements for a declarative configuration from which a whole AI system, not only its prompts, can be rebuilt, started and compared. A readable source definition is resolved into an immutable system revision with a fingerprint. Production, evaluation, replay and expert experiments start that same revision through a common runtime contract, and environment bindings stay outside it. The manifest alone cannot reproduce a production issue, which also needs the original input and the recorded behavior of dependencies. A proposed Production Workbench would let domain experts replay an episode and change prompts without writing code; it promises reconstructed conditions, not identical output. For storage, the proposal is a GitOps-like model with one configuration repository, where production is deployed from the resolved artifact. Whether to build a prompt registry first, and what to borrow from Helm or Terraform, are left open."
 linkTitle: "Working Requirements"
 ---
 

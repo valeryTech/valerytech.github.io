@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.2 Semantic Substrate Design: A Research Synthesis"
-description: "A research synthesis framing substrate design as maximal permissiveness subject to guarantees, identifying open problems in constraint synthesis, semantic interoperability, and composing authority, replication, and provenance."
+description: "The smallest set of shared rules under which chosen guarantees hold across independently developed components: an LLM-written report's summary and open problems. Constraints alone do not produce generativity, the capacity for unanticipated change through contributions from varied participants. So the aim is maximal permissiveness subject to guarantees: exclude behaviors that would break a guarantee and leave the rest unspecified. The report finds precedents across computer science but no single framework covering behavior, effects, authority, replication, provenance and evolution together. Among the open problems, finding the right contract is harder than checking one, and a formal property such as CRDT convergence may fall short of what users need. Where people or generative models propose changes, the report suggests measuring how often proposals are useful and enforcing fixed rules on every change that takes effect. The survey, formal models and method are in 1.6, 1.7 and 1.8."
 weight: "20"
 linkTitle: "1.2 Semantic Substrate Design"
 ---

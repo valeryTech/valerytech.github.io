@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "What a ReAct Agent Is"
-description: "Separates what the ReAct paper proposed from the generic model-tool loop and the frameworks sold under its name, traces each element to earlier agent research, and proposes splitting the transcript into explicit state."
+description: "The name ReAct agent now covers four things, and only two come from the paper by Yao et al.: its method and its Thought, Action, Observation protocol. The other two, a generic model-tool loop and a production framework with memory and orchestration, were derived from it or added later. What the paper proposed is one pretrained model writing free-form thoughts and external actions into a single transcript. That makes it simple and also brittle, because the transcript has to serve as state, plan, memory and log at once. Each element is traced to earlier research, from STRIPS and the Procedural Reasoning System to blackboard architectures and metareasoning. A look at six framework families finds that in LangChain's current usage the name increasingly means tool calling in a loop, even with no written thought. ReAct is judged an accessible interface pattern, not a new foundation for agency, and a table pairs each weak part with the older idea that could strengthen it."
 linkTitle: "Definition and Lineage"
 ---
 

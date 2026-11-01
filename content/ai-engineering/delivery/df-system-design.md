@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design in the Delivery Framework"
-description: "A system-design activity and artifact checklist connecting objectives, requirements, domain models, contracts, architecture, risk, migration, validation, and operational ownership."
+description: "Eight steps for the design phase of an AI delivery project, in a table that pairs each step's main activities with the artifacts it should produce. The steps run from verifying objectives and scope, through requirements, the domain and data model, interfaces and workload estimates, to the architecture, its critical components, and a check of the whole design against requirements and realistic failure scenarios. A second list names what a typical design and delivery package should contain. It is a checklist with little explanation, and the steps are those of general system design: none deals with AI models, prompts or evaluation harnesses."
 linkTitle: "System Design"
 ---
 

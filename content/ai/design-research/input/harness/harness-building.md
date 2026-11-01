@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Harness-Building for Coding Agents"
-description: "A harness converts model competence into software work through access, context, action, state, evaluation, and oversight; classical agent architectures guide its decomposition and component-level comparisons."
+description: "What the harness of a coding agent is, defined by the functions it performs and not as everything except the model. The report calls it the layer of control that turns model competence into dependable software work. The central distinction is between perception, which changes what the agent can know about its environment, and context management, which changes what the model keeps active for reasoning. The harness's eight functions, from access to human oversight, are matched to classical AI (PEAS, BDI, blackboard systems, MAPE-K), and ten tools, among them Codex, Claude Code and Aider, are compared by what each puts first. To judge a harness, the report recommends ablation with the model held fixed and a six-number scorecard, because a single benchmark score is not enough. It also gives a reference architecture and design patterns, and concludes that better coding agents come from better operating environments and not only from better models."
 linkTitle: "Coding-Agent Harnesses"
 ---
 ## Executive summary

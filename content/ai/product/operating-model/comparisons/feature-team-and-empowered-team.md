@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Feature Teams and Empowered Teams"
-description: "Feature teams and empowered teams allocate solution choices and outcome responsibility differently. Their inputs, feedback loops, and response to a failed first release reveal the consequences."
+description: "Marty Cagan's two models of a product team differ in who chooses the solution: the stakeholders who ask for it, or the team that builds it. A feature team receives a chosen feature and a date and decides only how to build it, so the solution becomes a commitment before most of its uncertainty is tested, learning is expensive, and nobody clearly owns iteration when a release misses its outcome. An empowered team receives a problem and a desired outcome from leadership, which still decides which problems matter, and does both discovery and delivery. A table pairs each problem of the first model with the structural change that should help. Empowerment here means that solution decisions and accountability for the outcome move together. Whether the team is accountable in this way is not settled in the AI product operating model, the author's principles for reasoning about product work when it is not yet known which solution will work or how well it will behave."
 linkTitle: "Feature vs. Empowered Teams"
 ---
 

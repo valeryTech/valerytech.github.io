@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Language Intent and Hybrid Interaction"
-description: "A research dialogue reframes language interfaces around combinatorial requests, proposing language, examples, and direct controls that turn underspecified intent into visible, editable structure instead of repeated prompting."
+description: "When is natural language a good interface to software? A saved LLM reply answers: when the possible requests are too many and too compositional to enumerate. The operations may be few; what users ask for is combinations the product team never designed. Natural-language database interfaces existed in the 1970s, and what changed is that each narrow domain no longer needs a hand-built parser. People still struggle with such interfaces, because similar wordings can produce different behavior and users don't know what level of abstraction the model expects. The reply forecasts hybrid interfaces of language, examples and direct controls, with language as the standard way to communicate partially specified intent, not as the universal interface. A later passage adds that a more capable model cannot remove ambiguity, so the system should show its interpretation as structure the user can correct."
 linkTitle: "Intent and Hybrid Interaction"
 ---
 
@@ -14,7 +14,7 @@ The original request, reading map, and reply arguments are retained with editori
 
 The [candidate-plan passage]({{< ref "ai/design-research/03-language-and-compiler/10-program-authoring-and-typed-planning" >}}#natural-language-requests-and-candidate-plans), [generated-workspace consequences]({{< ref "ai/design-research/interactive-systems/08-generated-workspaces-and-application-composition" >}}), and [instruction-boundary passage]({{< ref "ai/design-research/05-runtime-and-execution/05-trusted-effect-boundaries" >}}#instructions-and-untrusted-data-in-language-interfaces) are retained separately. All passages belong to the same response.
 
-The source overview (archived source 019) links the complete split. The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-7-natural-language-interface-dialogue) preserves the original order. Cited research was not independently checked during the split.
+The source overview (archived source 019) links the complete split. The audit map preserves the original order. Cited research was not independently checked during the split.
 
 <a id="retained-dialogue"></a>
 
@@ -468,7 +468,7 @@ And it suggests a further question that may be more consequential: **if natural 
 
 The following passage from the language-interface architecture reply (archived source 020) extends the ambiguity discussion with a customer-selection example. The original request, proposed thresholds, complete controls, and statement about editable structure remain unchanged. The displayed interpretation is a candidate rather than evidence that the organization supplied the definitions.
 
-The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the surrounding stack proposal. The [domain-semantics passage]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) concerns the meanings used to resolve a request. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original range.
+The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the surrounding stack proposal. The [domain-semantics passage]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) concerns the meanings used to resolve a request. The stage 8 audit records the original range.
 
 ### But there is a hard limit: ambiguity
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Towards Dependent Types"
-description: "The progression from ordinary types through refinement types to dependent types, the two senses of \\\"dependent\\\", and how Haskell, Scala and Pierce's Dependent ML approach it."
+description: "A dependent type mentions a value, such as a list type that includes the list's length, so taking the head of an empty list becomes a type error. The word has two senses: a refinement that mentions another value but stays in a restricted, decidable logic, and full dependent types indexed by arbitrary terms, as in Agda, Idris, Lean and Rocq. Both sit near the end of one progression from ordinary types to proofs. With the full kind, type checking may have to run code, so functions used in types must be total. Pierce thinks the cost may be worth it for critical code but is almost certainly too high for everyday programming. Haskell approximates dependent types with GADTs, type families and singletons, Scala 3 with match types and dependently typed methods."
 linkTitle: "Dependent Types"
 ---
 

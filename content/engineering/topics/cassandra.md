@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cassandra Consistency and Availability"
-description: "Reading notes on Cassandra consistency and availability trade-offs, tunable consistency, and resources for analytics with Apache Spark."
+description: "Cassandra is better described as tuneably consistent than as eventually consistent, since you choose the consistency level and weigh it against availability. That is the point of the single passage kept here from Carpenter and Hewitt's Cassandra: The Definitive Guide. It stops just before the book turns to the consistency models themselves. The rest is a short list of links on analytics with Cassandra and Apache Spark."
 linkTitle: "Cassandra"
 ---
 

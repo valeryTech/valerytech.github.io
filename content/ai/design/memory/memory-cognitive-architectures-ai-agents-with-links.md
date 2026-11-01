@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cognitive Architectures and Agent Memory: Linked Citations"
-description: "The linked version of a research synthesis on evidence-preserving agent memory, connecting cognitive architectures and consolidation to temporal belief revision, reflection safeguards, benchmarks, and a graduate curriculum."
+description: "Memory in AI agents is most usefully understood as the meeting point of cognitive architectures and the psychology and neuroscience of memory. From Newell, ACT-R, Soar, Tulving and Complementary Learning Systems, this long research synthesis argues that a long-lived personalized agent should probably not have a single thing called memory. It proposes four separate facilities: episodic evidence, revisable beliefs, a small working state, and offline consolidation that may revise beliefs but not rewrite history. The failure it calls most dangerous is a derived belief gaining confidence only because other derived beliefs repeat it. It also compares nine systems, from Generative Agents to AgeMem, reviews four benchmarks, and adds adversarial tests, a twelve-week curriculum and an annotated reading list. Its conclusion is that agent memory is becoming a problem of architectural control, not of storage. In this version every citation links to its source."
 linkTitle: "Linked-Citation Synthesis"
 ---
 ## Executive summary

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Terminology and Taxonomy for Task Assistants"
-description: "Maps assistant, copilot, agent, workflow, dialogue, and mixed initiative onto different descriptive axes, using practitioner examples to explain why they are overlapping terms."
+description: "What assistant, copilot, agent, workflow, dialogue system and related terms each name, and why they overlap without being synonyms. A table compares eleven terms and recommends a reading for each: assistant is a product role, workflow-based says how execution is controlled, mixed-initiative says how initiative is shared, and conversational interface is an interaction pattern. Because the terms describe different axes, choosing one as the universal class creates confusion. The usage comes mainly from vendors such as Google, Microsoft, IBM and Rasa. Still open are how broadly \"agent\" is used, how little \"copilot\" says about automation, and whether conversation should remain the organizing surface, on which Microsoft and Nielsen Norman Group take different positions."
 weight: "30"
 linkTitle: "Terminology and Taxonomy"
 ---

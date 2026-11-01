@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.11 Behavioral Compilation and Specification"
-description: "Proposes treating LLM solutions as provisional witnesses for contract-governed program synthesis, distinguishing instance solutions, reusable procedures, guarded reuse, independent verification, and explicit acceptance."
+description: "Behavioral compilation takes an LLM's direct solutions to a task as provisional examples and derives from them a constrained program that is run and verified. The solutions are witnesses, not ground truth: the domain contract stays the authority, and the program should satisfy it independently instead of reproducing an earlier answer. Three successive LLM analyses develop the author's proposal and add a stage it lacked: before any program is written, a behavior contract is distilled from the domain's requirements, the rules for backing claims with sources, and valid parts of the examples. They separate a program for one problem instance from a reusable procedure for a family of problems, which needs held-out cases and generalization tests. They also keep states apart: a program that compiles is not thereby correct, a successful run is not accepted, and an accepted result is not necessarily published. The last analysis starts from required domain properties instead of sample outputs."
 weight: "110"
 linkTitle: "3.11 Behavioral Compilation"
 ---
@@ -316,7 +316,7 @@ The following material comes from the later captured dialogue. The original anal
 # abstraction analysis
 
 
-The later LLM analysis proposes that the right level is a learning and compilation architecture. The related note already points in that direction: it treats the DSL as a mediation layer for inspecting proposed compositions before execution, while the larger architecture governs what participants may contribute and when those contributions become accepted state. 01-separation
+The later LLM analysis proposes that the right level is a learning and compilation architecture. The related note already points in that direction: it treats the DSL as a mediation layer for inspecting proposed compositions before execution, while the larger architecture governs what participants may contribute and when those contributions become accepted state.
 
 ## Fundamental abstraction
 
@@ -567,7 +567,7 @@ The central current comparison is ReaComp. The principal extension in the propos
 # reanalysed
 
 
-The saved LLM reanalysis reported reading all uploaded files. It identified two files with substantive material: `01-separation.md` and `uc-1-domain-model.md`. Several others are one-line redirects to moved notes, so the uploaded copies do not include their target content -- for example, `problem-framing.md` and `declarative-layer.md`. problem-framing declarative-layer
+The saved LLM reanalysis reported reading all uploaded files. It identified two files with substantive material: `01-separation.md` and `uc-1-domain-model.md`. Several others are one-line redirects to moved notes, so the uploaded copies do not include their target content -- for example, `problem-framing.md` and `declarative-layer.md`.
 
 ## Main conclusion
 
@@ -600,7 +600,7 @@ problem revision + domain state + required properties
 
 The direct LLM result is a proposal, example, or witness. It is not the specification and not the authority.
 
-This follows the central method in `01-separation.md`: first state the required system property and its boundary, identify possible violations, identify the domain distinctions that must be represented, define contracts and enforcement boundaries, and only then select a combination of components. No individual model, compiler, validator, or runtime "contains" the system property. 01-separation
+This follows the central method in `01-separation.md`: first state the required system property and its boundary, identify possible violations, identify the domain distinctions that must be represented, define contracts and enforcement boundaries, and only then select a combination of components. No individual model, compiler, validator, or runtime "contains" the system property.
 
 ## What the proposed architecture is actually doing
 
@@ -620,14 +620,14 @@ The objective is not necessarily to replace an LLM with deterministic code. The 
 - repair history;
 - downstream acceptance gates.
 
-That also matches the document's treatment of a DSL: the DSL is optional and becomes useful when proposed compositions of operations need to be inspected before execution. It is one enforcement mechanism within the system, not the starting point or the complete architecture. 01-separation
+That also matches the document's treatment of a DSL: the DSL is optional and becomes useful when proposed compositions of operations need to be inspected before execution. It is one enforcement mechanism within the system, not the starting point or the complete architecture.
 
 ## The important correction: start from properties, not reference outputs
 
 
 The initial sequence begins by asking an LLM to produce one or several desired outputs. That is useful, but it must happen after the system has defined at least a preliminary domain contract.
 
-The files repeatedly place domain modeling before allocating behavior to a model, ontology, workflow, or deterministic component. They also distinguish domain meaning from its implementation: types, validators, graphs, tables, prompts, and policies preserve domain distinctions, but they do not create those distinctions. 01-separation
+The files repeatedly place domain modeling before allocating behavior to a model, ontology, workflow, or deterministic component. They also distinguish domain meaning from its implementation: types, validators, graphs, tables, prompts, and policies preserve domain distinctions, but they do not create those distinctions.
 
 For a generic problem, the first canonical artifact should therefore be something like:
 
@@ -676,7 +676,7 @@ The UC-1 model makes analogous boundaries explicit:
 
 1. source and interpretation are separate;
 2. interpretation and documentation are separate;
-3. an accepted draft and an external published record are separate. uc-1-domain-model
+3. an accepted draft and an external published record are separate.
 
 The proposed architecture needs equivalent boundaries.
 
@@ -715,7 +715,7 @@ Evaluated:
 ```
 
 
-The documents explicitly distinguish obligations enforceable at artifact boundaries from obligations that require semantic review or empirical evaluation. A schema can prove that a provenance reference exists; it cannot prove that the referenced passage actually supports the interpretation. 01-separation
+The documents explicitly distinguish obligations enforceable at artifact boundaries from obligations that require semantic review or empirical evaluation. A schema can prove that a provenance reference exists; it cannot prove that the referenced passage actually supports the interpretation.
 
 ### 2. Generate candidate interpretations and results
 
@@ -764,7 +764,7 @@ Disagreement among candidates is useful. It may indicate:
 
 In such cases, the system should create an `UnresolvedMatter` or an adjudication branch. It should not resolve disagreement through majority voting alone.
 
-The UC-1 model uses exactly this distinction: an `InterpretationProposal` can be corrected or left unresolved, and its existence does not make it accepted or true. A `SourceAssertion` captures what the source is understood to report, including subject, polarity, time, provenance, and interpretation status. uc-1-domain-model
+The UC-1 model uses exactly this distinction: an `InterpretationProposal` can be corrected or left unresolved, and its existence does not make it accepted or true. A `SourceAssertion` captures what the source is understood to report, including subject, polarity, time, provenance, and interpretation status.
 
 ### 3. Distill an executable behavior contract
 
@@ -837,7 +837,7 @@ acceptance checks
 
 The DSL's role is to mediate between generative planning and controlled execution. It should describe a composition whose inputs, outputs, effects, and dependencies can be inspected before execution.
 
-The DSL should not try to contain the whole domain model. The files explicitly treat an ontology as one view of the domain model and note that assertions, accepted facts, decisions, approvals, revisions, and publication states may belong elsewhere. They recommend several connected domain views rather than one giant ontology. 01-separation 01-separation
+The DSL should not try to contain the whole domain model. The files explicitly treat an ontology as one view of the domain model and note that assertions, accepted facts, decisions, approvals, revisions, and publication states may belong elsewhere. They recommend several connected domain views rather than one giant ontology.
 
 A suitable separation is:
 

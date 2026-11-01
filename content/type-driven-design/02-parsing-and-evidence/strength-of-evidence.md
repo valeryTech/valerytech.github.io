@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "How Strong the Evidence Is"
-description: "How much a parsed type guarantees: smart constructors and newtypes, constructive versus encapsulated types, names that are not type safety, constructors that bypass the check, and evidence without runtime cost."
+title: "How Strong a Parsed Type's Evidence Is"
+description: "How much a parsed type guarantees depends on how it is built: its shape can rule out bad values, or a smart constructor can check for them. A constructive type, such as a non-empty list made of a head and a tail, has no invalid value to build. An encapsulated type, such as an email address with a hidden constructor, is only as good as the module that checks it, and a new type name on its own says nothing about validity, as Alexis King argues. Prefer constructive types when they are cheap. Encapsulation also leaks through constructors the language supplies unasked: derived instances, copy on Scala case classes, deserialization. Noonan's Ghosts of Departed Proofs carries evidence in phantom types that are erased at compile time, so a merge can demand lists sorted by the same comparator at no runtime cost."
 linkTitle: "Strength of Evidence"
 ---
 

@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "3.6 Language and Formalism Choices"
-description: "Compares Haskell and Scala for discovering DSL algebras, then proposes a shared semantic core with complementary Lean proofs, TLA+ behavior models, Datalog rules, and Cedar authorization."
+description: "Which languages and formalisms suit a DSL whose valid programs inherit guarantees: Haskell against Scala 3, then a family of small languages. Haskell is proposed for discovering the semantics, because purity is the default and the finally tagless style gives one program several interpreters. Scala 3 is proposed once the semantics are understood and production engineers need to embed the language in existing applications. The second part argues against forcing every problem through one maximally expressive language. It assigns core definitions and proofs to Lean, concurrent behavior to TLA+, rules and provenance to Datalog, authorization to Cedar or a similar language, the runtime to Rust and component interfaces to WIT, all joined by a shared semantic IR. The principle is to use the weakest language that can express each class of decision. These are recommendations from an edited LLM dialogue, not decisions by the author."
 weight: "60"
-linkTitle: "3.6 Language and Formalism Choices"
+linkTitle: "3.6 Languages and Formalisms"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

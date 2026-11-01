@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Traces and Executions"
-description: "What evaluation reads: queries, traces, spans, and sessions, what a trace records, the levels of a multi-turn conversation, and why one query is run several times."
+description: "The records that AI evaluation reads: what a query, a trace, a span and a session are, and what to log for each request. In Shankar and Husain's Evals for AI Engineers, a trace is the ordered record of everything the system did in response to one query, and it is read whole because a step can look reasonable alone and still lead to a wrong output. A multi-turn conversation can be judged as a whole session, turn by turn, or for coherence across turns. Since outputs vary, one trace shows only one possible execution, so the same query is run several times and summarized as pass@k (at least one run succeeds) or pass^k (every run succeeds), and results need error bars."
 linkTitle: "Traces and Executions"
 ---
 

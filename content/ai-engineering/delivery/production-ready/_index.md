@@ -2,6 +2,7 @@
 draft: false
 toc: true
 title: "AI Production Readiness"
+description: "What it means for a software or AI system to be ready for production, and how to turn that meaning into requirements, evidence and a decision. Start with Building the Model, which explains why common definitions were not enough. The Definitions note reviews them, and the Model note gives the short answer: a system, its production environment and the organization responsible for it are together sufficient for a specified production use. Framework Draft applies the model through readiness profiles, lifecycle checkpoints, decisions and exceptions, and AI-Specific Definition, also a draft, asks what AI changes. The first four are about production systems in general; only the last deals with AI in detail. The page also links to related notes on delivery, evaluation, observability and operating services."
 linkTitle: "Production Readiness"
 ---
 ## Notes in this folder
@@ -65,22 +66,3 @@ Read [Building a Production Readiness Model and Framework]({{< ref "ai-engineeri
 - [Engineering Delivery Techniques Guide]({{< ref "engineering/delivery-techniques/engineering-delivery-techniques-guide" >}}) -- delivery techniques by uncertainty and lifecycle stage, including dark launch.
 - [Earlier Test Strategy Notes]({{< ref "engineering/topics/tests/tests" >}}) -- test strategy, with a section on operational readiness prerequisites.
 - Production AI Engineering: Questions and Perspectives -- archived drafts, including the question of what production readiness means to a company.
-
-## Related notes in notes-acc
-
-
-- Shipping to Production -- a guidebook chapter on shipping processes, verification layers, monitoring and incident management, and choosing how much risk to take.
-- Engineering Standards Setup -- a chat on setting up engineering standards and governance, with production readiness as one part.
-- Live-Data Prototypes vs. Production -- the difference between a live-data prototype and a production product.
-- Partnership Evals -- consulting notes that list production readiness among the questions AI teams struggle to standardize.
-- Observability, Metrics, and Performance -- a paper list on distributed tracing, time-series monitoring, and latency.
-
-### Hamel Husain on observability and production evals
-
-
-- Observability in LLM Applications -- office-hours notes on observability in complex LLM systems.
-- Case Study: Putting Evals Into Production
-- How are evaluations used differently in CI/CD vs. monitoring production?
-- How often should I re-run error analysis on my production system?
-- What is a trace?
-- How can I efficiently sample production traces for review?

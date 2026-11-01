@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Judgment and Findings in AI Evaluation"
-description: "Judging AI behavior requires applicable criteria and sufficient evidence; validated evaluators, traceable labels, and explicit denominators turn those judgments into scoped findings for product decisions."
+description: "How recorded AI behavior becomes a conclusion that a product decision can use, through criteria, evaluators, labels, measurements and a scoped finding. Calling behavior acceptable or unacceptable needs a stated basis, such as a product rule or a production commitment. Before asking whether a criterion was met, ask whether it applies and whether the evidence is sufficient; a case that can't be judged must not count as a pass. Use the simplest judgment method that is reliable enough, from code checks to human review; how reliable depends on the consequence of a wrong judgment. A pass rate is incomplete without its cases, versions and denominator. A finding states what the evidence supports and its limits. It doesn't establish a cause, and the decision stays with the people responsible for the product. Part of Version 1 of the evaluation framework."
 linkTitle: "Judgment and Findings"
 ---
 ## Purpose

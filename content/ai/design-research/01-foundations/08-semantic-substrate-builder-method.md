@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.8 Semantic Substrate Builder Method"
-description: "Proposes starting from desired guarantees, deriving the narrowest enforceable semantic constraints, and testing unknown components and replacements while discovering domain abstractions through implementation."
+description: "A proposed procedure for designing the shared rules of a system, starting from the guarantees it must keep instead of from its components. The builder, the person designing the system, finds the behaviors that could violate a guarantee, adds the weakest rule that excludes them, chooses how to enforce it, and tests whether an unknown component that conforms still preserves the guarantee. A dimension such as protocol, authority or provenance is added only when a chosen guarantee depends on it, and a table says what each enforcement mechanism does not establish by itself. Three example systems (Unix-like analysis, financial operations, collaborative research) call for different constraints. Two passages have another origin: a mapping from kinds of work complexity to system requirements, and excerpts from Unmesh Joshi's article on domain-specific languages, which treats a specification as a first hypothesis and the LLM as a brainstorming partner while the design is still being found."
 weight: "80"
 linkTitle: "1.8 Substrate Builder Method"
 ---

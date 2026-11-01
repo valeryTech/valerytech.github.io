@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "A Zalando Case Critique"
-description: "Zalando's report on agentic engineering is a useful experience report and weak evidence that coding agents improve outcomes. The critique separates operational observations from causal evidence and sketches how the central thesis could be tested."
+description: "Zalando's report on agentic engineering, read claim by claim to see what its evidence supports. The verdict: a useful experience report, but weak evidence that coding agents improve productivity, software quality or economic outcomes. Its platform facts are credible, though adoption is not effectiveness. The shift in PR sizes is real, but the report does not show that agents caused it. The report's curves of total cyclomatic complexity against commit number for four repositories are heavily confounded. The 20-40% lower lead time compares all PRs with low-risk PRs that a separate, rule-based bot approves, so it is an observed difference and not a demonstrated effect of the bot. The critique also credits the report for its inconvenient observations and raises the ethics of inspecting agent sessions. It ends with a study design for testing what appears to be the report's thesis, that agents amplify existing engineering practices."
 linkTitle: "Zalando Case Critique"
 ---
 

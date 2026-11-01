@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Platform Capability Map"
-description: "A reference model and capability map for an enterprise AI platform, with build-or-buy positions, identity and evaluation as platform concerns, a KPI scorecard, a five-level maturity model, a build sequence, and landscapes for surveying the ecosystem."
+description: "Which capabilities an internal AI platform should provide, which to build rather than buy, and in what order. This draft starts from components: a reference model with a cross-cutting control plane, then thirteen capabilities, each with a build-or-buy position. It favors buying models and inference and building domain evaluations. The build sequence starts with a foundation of gateway, identity, tracing and cost attribution and leaves agents until after evaluation and secure retrieval, with a warning not to start with a large internal AI framework. A scorecard takes cost per successful business outcome as its primary metric, and there is a five-level maturity model and a table of public maps of the AI tool ecosystem. The vendor descriptions and survey figures were collected with an AI assistant and have not been checked."
 document_status: "draft"
 linkTitle: "Platform Capability Map"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Features"
-description: "The properties of language, the model, and the deployed system that make LLM behavior possible, sorted into five classes, with how long findings about each class have lasted across model releases and what a product does with each."
+description: "Why LLMs behave as they do inside a product: stable properties of natural language, the model and the deployed system, sorted into five classes. A feature is not a fault: the pressure to answer is a feature, an answer without support is the fault. The classes are language conditions, Transformer mechanisms, learned behaviors, the axes along which those behaviors vary, and features of the deployed system. Features are also compared by how long findings about them hold as new models are released. Queen and Zou (2026) revisited 50 published findings on 20 models: by February 2026, 22 had expired, and in their reading, failures on tasks with one right answer fade while preferences and judgment stay. The advice for product ideas is to build on what lasts, guard against persistent dispositions such as answering without support or agreeing with the user, and avoid ideas that only compensate for a fading failure. The labels are a design vocabulary, not diagnoses."
 linkTitle: "LLM Features"
 ---
 
@@ -163,4 +163,4 @@ The labels are a vocabulary for designing ideas and for forming hypotheses. They
 ## References
 
 
-- <span id="queen-2026"></span>Queen and Zou (2026). [The shelf life of LLM findings](https://zou-group.github.io/llm-claims-shelf-life/). Saved copy: [The shelf life of LLM findings]({{< ref "ai/capabilities/input/shelf-life" >}}).
+- <span id="queen-2026"></span>Queen and Zou (2026). [The shelf life of LLM findings](https://zou-group.github.io/llm-claims-shelf-life/). Saved copy: [The shelf life of LLM findings]({{< ref "ai/props/input/shelf-life" >}}).

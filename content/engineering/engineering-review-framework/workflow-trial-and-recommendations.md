@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Review Framework: Assessment and Trial"
-description: "An assessment of the Engineering Review Framework: what it already justifies, a trial on a payment-retry change, and five proposed revisions to strengthen property, failure, design, and test reasoning."
+description: "A critique of the Engineering Review Framework: it names the concerns that matter but gives little help with showing a sound reason for a conclusion. The trial is a payment retry that can debit twice if execution stops after the provider commits but before completion is recorded. A plausible fix, recording completion first, can lose the payment instead; in a small executed model, only a provider that deduplicates a stable operation key gave one debit in every scenario. Five changes are proposed: state the properties that must hold, justify design criticism by its cause and costs, ask whether a test would fail on a plausible defect, try to disprove important findings, and compare alternatives against the same requirements. The example was built with known failures, so it shows a way to reason and does not measure whether the framework helps find more defects."
 document_status: "proposal"
 linkTitle: "Assessment and Trial"
 ---

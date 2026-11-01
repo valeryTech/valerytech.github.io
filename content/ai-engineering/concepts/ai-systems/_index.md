@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI System Concepts"
-description: "Terms for the parts of an AI system and the ways they are combined: components, architectural patterns, and how an architecture grows."
+description: "Terms for what an AI system is built from and how its parts are combined, for use across evaluation, retrieval and agents. The section has one note, which covers the kinds of components, how an architecture grows, and architectural patterns from RAG to agents. Terms for evaluating such a system are in the neighbouring Evaluation section."
 linkTitle: "AI Systems"
 ---
 

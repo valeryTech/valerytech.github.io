@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Scala Language Notes and Resources"
-description: "Scala language notes from expressions, classes, traits and variance to comprehensions, collections and implicits with their Scala 3 equivalents, plus the functional ecosystem, dependency injection, and books, talks and other resources."
+description: "A reference on Scala for functional programming: the library ecosystems, the core language feature by feature, and where to learn and practise it. A codebase usually picks either Typelevel (Cats, Cats Effect, fs2) or ZIO; Cats itself is a library of type classes with no runtime, so ZIO's counterpart is Cats Effect. The language part explains what lies behind the syntax: operators are methods, for comprehensions are rewritten to map, flatMap and withFilter, linearization decides what super means in a trait, and a type parameter used only in outputs can be covariant, one used only in inputs contravariant. Passages quoted from Programming in Scala and other books are explained and sometimes corrected. Examples are Scala 3, with Scala 2 forms where they differ, including how implicits map to using, given and extension. It also lists the options for dependency injection, from constructor parameters to ZLayer, and ends with books, exercises, talks and communities."
 weight: "20"
 linkTitle: "Scala"
 ---

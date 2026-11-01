@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Messaging and Events"
-description: "Messaging models, reasons to put a queue between services, and the behavior to specify: delivery, ordering, idempotency, retention, replay, schemas, consumer-group rebalancing, task queues and job scheduling, and implementation references."
+description: "A queue or topic between services buffers bursts, prioritizes work, delivers to several systems and decouples the sender from the receiver. Products differ in what they guarantee, so delivery, ordering, idempotency, retention, replay and event schemas are treated as design questions. A task is a command to one worker and an event is a fact for any number of subscribers, and that difference decides the mechanism. Tasks are delivered at least once, so each must be idempotent. The most detailed parts explain how consumer-group rebalancing in a log-based broker such as Kafka causes pauses and reprocessing, and how to run task queues and scheduled jobs with leases, retries and a dead-letter queue. Kinds of event, such as domain events and event sourcing, are covered in the note on data across services."
 linkTitle: "Messaging"
 ---
 

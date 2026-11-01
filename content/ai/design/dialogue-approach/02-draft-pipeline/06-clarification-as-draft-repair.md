@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Clarification as Draft Repair"
-description: "A slot-filling example showing clarification as a repair to an incomplete draft, followed by another readiness check."
+description: "When an assistant that records expenses asks for a missing required field, it is repairing its draft of the expense, not using a separate fallback. A draft is the structured record of a transaction that is not yet saved, refined until it passes readiness checks and the user confirms it. In the example, \"Lunch yesterday\" has no amount, so the assistant asks for it, the answer becomes a patch to the draft, and the draft is checked again to see whether it is ready for the user to confirm. This is the slot-filling pattern: fill known slots, ask for missing ones, update the frame."
 weight: "60"
 linkTitle: "Clarification as Repair"
 ---

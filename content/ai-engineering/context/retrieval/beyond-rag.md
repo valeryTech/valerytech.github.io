@@ -1,9 +1,9 @@
 ---
 draft: false
 toc: true
-title: "Beyond RAG: Context-to-Task Alignment (Draft)"
-description: "RAG is one pattern in a task-centered architecture: determine what the user needs, align retrieval with source representations, and build context for decisions, actions, and verified outcomes."
-linkTitle: "Beyond RAG (Draft)"
+title: "Beyond RAG: Context-to-Task Alignment"
+description: "An essay arguing that retrieval-augmented generation, useful as a research framing, is increasingly the wrong framing for AI products. The G in RAG draws attention to the final text when the outcome may be a decision, an action or a verified change of state; retrieval has been flattened into vector search; and many apparent RAG failures come from selecting the wrong context. The essay proposes context-to-task alignment instead: interpret the task, work out what knowledge and state it requires, and construct working context that meets those requirements. RAG becomes one pattern within context-augmented task systems. The essay also sets out a taxonomy of terms, the stages context passes through, contracts for separate modules, and a view of retrieval engineering as matching the user's intent to the right representation of the source data."
+linkTitle: "Beyond RAG"
 ---
 
 Goal: treat RAG as one pattern within context-augmented task systems, rather than as the whole architecture.

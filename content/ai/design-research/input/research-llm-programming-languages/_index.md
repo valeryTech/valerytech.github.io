@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLM Programming Languages Research"
-description: "The source conversation and three complete sub-agent reports on programming languages, formal verification, capabilities, and enforceable properties in LLM systems."
+description: "Research on whether building systems with LLMs favors expressive programming languages that can state and enforce properties of those systems. The folder holds one exported ChatGPT conversation, the three sub-agent reports behind its answer, and a later editorial review. Start with Research Conversation, which has the question, the combined answer and its limits. Each report is an annotated list of sources: Language Thesis on types and proofs for software that AI writes, Agent Guarantees on constraining an agent while it runs, and Language Design on new languages for agent systems. Research Program Alignment compares this material with the rest of the design research and proposes two studies. Claims and publication details were not checked again when the files were exported."
 linkTitle: "LLM Programming Languages"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Traces as the Evidence Model for Evaluation"
-description: "Early draft of a trace taxonomy for AI evaluation: traces, spans, events, artifacts, outcomes and evaluations, trace boundaries in conversations, and how observability relates to evaluation."
+description: "What a trace of an AI system should record so that its behavior can be evaluated, with definitions of span, event, artifact, outcome and evaluation. An early draft, restored and kept for reference. The trace format is derived from the evidence an evaluation needs, because instrumentation determines what the team can know later. A trace covers one bounded execution, and its boundary should match the behavior being evaluated: perhaps one user turn for a simple assistant, or a whole task with several model and tool calls for an agent. An outcome is what happened as a result, such as a booked tour. An evaluation is a judgment, modeled separately from the trace so that several evaluators can judge the same execution. A worked example shows a tour-scheduling trace with its linked outcome and evaluations."
 linkTitle: "Trace Taxonomy"
 ---
 

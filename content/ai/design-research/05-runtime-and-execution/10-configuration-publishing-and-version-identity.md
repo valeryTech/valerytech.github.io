@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.10 Configuration Publishing and Version Identity"
-description: "Proposes Git-managed desired configuration with independent component versions and immutable resolved artifacts, recording both friendly selectors and exact runtime identity across production and evaluation."
+description: "Where to keep AI system configurations and how to publish and select their versions: an LLM's proposals, centered on Git, in a saved dialogue with the author. Git holds the authored desired state, and a build resolves it into an immutable artifact that production, evaluation and sandbox environments all start. The LLM recommends one configuration repository to begin with, because a single commit can change a prompt and the system that uses it together, and separate repositories only for strong ownership or access-control reasons. The published version, the source commit and the resolved artifact are different identities. An alias such as production can move, so an evaluation records what it resolved to at that moment. Each component keeps its own logical version, and a published version is never edited."
 weight: "100"
 linkTitle: "5.10 Publishing and Versions"
 ---
@@ -15,7 +15,7 @@ Read the [sibling comments]({{< ref "ai/design-research/05-runtime-and-execution
 
 The preceding [configuration and instantiation discussion]({{< ref "ai/design-research/05-runtime-and-execution/09-declarative-system-configuration-and-instantiation" >}}) defines the proposed resolved revision. The dialogue continues in [evaluation plans and system configuration]({{< ref "ai/design-research/05-runtime-and-execution/11-evaluation-plans-and-system-configuration" >}}). The earlier [prompt discussion]({{< ref "ai/design-research/05-runtime-and-execution/08-prompt-text-composition-and-registry" >}}) retains its own publication examples.
 
-The original source overview (archived source 015) links the complete split. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records the original range and checksum.
+The original source overview (archived source 015) links the complete split. The audit records the original range and checksum.
 
 <!-- Configuration publishing and version identity source begins below. -->
 

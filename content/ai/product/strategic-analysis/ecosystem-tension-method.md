@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Assessing the Ecosystem-Tension Method"
-description: "A critique strengthens ecosystem-tension opportunity analysis with stricter classifications, outcome-centered maps, causal and economic evidence, unilateral buyers, paid tests, and explicit kill criteria before infrastructure ambitions."
+description: "A critique of a way to find startup ideas: map the market's actors and look for places where their incentives, constraints or desired outcomes diverge. It is judged useful as an opportunity generator, but not yet able to select a startup reliably. Its notion of tension has also stretched to cover capability gaps inside one organization, which shouldn't be scored together with conflicts over ownership, pricing or regulation. Comparison with established methods, among them Adner's ecosystem strategy, Soft Systems Methodology, TRIZ and Jobs to Be Done, leads to eight proposed changes, including stating a causal mechanism, keeping evidence level apart from attractiveness, applying hard gates before scoring, and choosing a first product that one buyer can adopt alone. In the worked example, on AI companions, the first product is behavioral regression testing for model releases, while an identity that a companion could carry from one platform to another stays a long-term possibility."
 linkTitle: "Ecosystem-Tension Method"
 ---
 ## Assessment

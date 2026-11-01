@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Shared Investigation State and Views"
-description: "An initial proposal makes matrices, graphs, and reports projections of common investigation objects, with people and agents coordinating through a shared blackboard and an inspectable contribution history."
+description: "One shared model of an investigation, holding its questions, tasks, evidence and claims, with a matrix, graph, timeline or report as views onto it. In a saved dialogue, an LLM proposes this as an extension of Hebbia's Matrix, a product interface in which rows are things such as documents, columns are operations such as questions, and cells hold results. All views read the same typed objects with the same provenance, so no mode keeps its own state and the view can change with the question asked. Agents and people collaborate through that state too, as on a shared blackboard: one adds evidence, another raises objections, an expert changes a constraint or approves. Free-form conversation between agents is advised against because it is hard to inspect and reproduce. Underneath the views, the proposal prefers a fixed graph model, in which typed objects are connected by typed edges. A later dialogue, in the note Composable Investigation Workspaces, revises that preference."
 linkTitle: "Shared State and Views"
 ---
 
@@ -12,7 +12,7 @@ The passage continues the opening reply in the Matrix case note. It proposes sha
 
 The reply continues in [stable interface components]({{< ref "ai/design-research/interactive-systems/02-stable-interface-components" >}}). The later [composition dialogue]({{< ref "ai/design-research/interactive-systems/03-composable-investigation-workspaces" >}}) revises the initial preference for a fixed graph model and should be read with the proposal below.
 
-The [reassembly map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records the passage's original range.
+The reassembly map records the passage's original range.
 
 <a id="original-reply-continued"></a>
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Consistency Requirements in System Design"
-description: "The requirement side of consistency: design questions about visibility after writes, staleness, invariants, and partitions, a per-operation checklist, and pointers to the models, CAP, and PACELC in the distributed-systems notes."
+description: "Before choosing a consistency model or a product, describe the behavior each operation in a design requires. Ask what a client should see right after a write, how long clients may see different values, and which invariants must hold under concurrent requests. Then record the model each important operation needs, by name, since strong consistency is not a model, along with what a client sees when it cannot reach the replicas. CAP applies per operation and only during a partition, while PACELC applies to every request. When a requirement is relaxed, state the consequence users will see. The models and theorems themselves are explained in the consistency guarantees note."
 linkTitle: "Consistency"
 ---
 

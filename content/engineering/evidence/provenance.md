@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence in Software Engineering: Provenance"
-description: "Where the notes in this section came from: two notes moved from the AI evaluation folder, one restored from git history, and one long note split by topic around ten principles."
+description: "A record of where the notes on evidence in software engineering came from: which were moved, restored, split from a longer note or newly written. Two notes were moved from a folder on evaluating AI, one deleted note was restored with a new introduction and sources, and the general half of a long note on methodological foundations was divided by topic, mostly among seven notes of the section. The principles, the open questions and several passages were written for the section. It documents the history of the text and adds nothing on evidence itself."
 linkTitle: "Provenance"
 ---
 # Provenance

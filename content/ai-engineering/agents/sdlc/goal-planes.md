@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Two Planes of Goals for Engineering Work with Assistants"
-description: "The goals of engineering work with software assistants on two planes: product and engineering goals that hold with or without assistants, two conditions from working with agents, and goals for the agent setup and environment."
+description: "What engineering work with software assistants is for, with the goals of the project kept apart from the goals of the agent setup that serves them. Plane 1 belongs to people and holds with or without assistants: solve the right problem, offer behavior people can rely on, produce results that hold, and keep understanding and ownership of the system. Working with agents adds two conditions: deliberate work has to be cheap, or people fall back on accepting generated code, and each task has to make the next one easier, because agents don't learn between sessions. Plane 2 says what the agent setup and environment have to provide, such as work that someone else can check and task state kept outside any participant's memory. More autonomy isn't a goal in itself; it is set for each type of action and rises or falls with evidence."
 linkTitle: "Goal Planes"
 ---
 
@@ -86,7 +86,7 @@ The third, fifth, and sixth goals are new. They come from the people and the sub
 
 - [Goals of AI Product Delivery]({{< ref "ai-engineering/approach/goals" >}}): a goal hierarchy for AI product delivery, from solving the right problem to learning from production.
 - [Production Commitment]({{< ref "ai/product/operating-model/production-commitment" >}}): what users can rely on, the limits, and the basis for the commitment.
-- [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}): classifying work by its purpose and using evidence to choose the next commitment.
+- [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}): classifying work by its purpose and using evidence to choose the next commitment.
 - [Project Ownership]({{< ref "ai-engineering/agents/project-ownership" >}}): understanding and ownership of a project built with agents, and the three debts.
 - [Processes Derived from the Goals and the Participants]({{< ref "ai-engineering/agents/sdlc/processes" >}}): the processes that serve these goals.
 - [Participants, Substrates, and Processes]({{< ref "ai-engineering/agents/sdlc/participants-and-substrates" >}}): the participants and the substrates that Plane 2 describes.

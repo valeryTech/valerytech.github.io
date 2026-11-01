@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Code Intelligence Backlog"
-description: "Planned work for the code-intelligence project that is not scheduled yet, each item written as a plan with its question, prerequisites, steps and a done condition."
+description: "One study is planned but not scheduled: whether linking code to the configuration values it reads helps an assistant answer configuration questions. It is the only backlog item so far and is blocked on choosing repositories. The hypothesis is that links help mainly where a key's name changes between layers, such as a Helm value that becomes an environment variable and then a settings field. Where the name stays the same, grep may already find it. The plan covers choosing repositories, taking the reference answers from rendered configuration, writing about 50 questions, and comparing text search and a grep agent with and without the links. It says in advance which result would refute the hypothesis and what each outcome would mean for the design, and it lists risks such as secrets in configuration files."
 linkTitle: "Backlog"
 ---
 

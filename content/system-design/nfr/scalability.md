@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Scalability in System Design"
-description: "How to state a scalability claim, link workload and bottlenecks to scaling moves (vertical scaling, duplication, partitioning, decomposition, caching, queues, autoscaling), and weigh the costs in performance, money, operability and functionality."
+description: "Calling a system scalable says nothing until the claim names what grows, what is measured and the bounds on each. Weinstock and Goodenough separate two senses of the word: handling more work without adding resources, and repeatedly applying a cost-effective strategy for adding capacity. Duboc et al. separate scaling dimensions, which grow, from dependent variables, which are measured, and speak of scalability with respect to throughput or latency, never in general. In a design, describe the workload, find the constraint, then choose vertical scaling, horizontal duplication, data partitioning, functional decomposition or a combination, according to what limits the system. Added units rarely add their full capacity. Scalability also has costs: some performance at low load, more money up front, less fine-grained human control, and sometimes functionality withdrawn under load."
 document_status: "canonical"
 linkTitle: "Scalability"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Requirements and Quality Targets in Review"
-description: "Define functional behavior, quality targets, constraints, workload assumptions, and verification criteria before assessing implementation."
+description: "How to check that a software change has defined requirements at all, as a question separate from whether the implementation is good. An applicable requirement that nobody has defined stays an open issue: the current implementation, a test result or an agent's suggestion must not become the accepted target without an explicit decision. Topics are listed for functional and non-functional requirements. Numerical targets are tied to the conditions under which they apply, such as the expected workload, and required thresholds are distinguished from desired improvements and observed measurements. Targets come from project needs and existing commitments; no universal thresholds are supplied."
 linkTitle: "Requirements and Targets"
 ---
 ## Purpose

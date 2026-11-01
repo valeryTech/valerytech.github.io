@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Trace Data Analysis"
-description: "Finding patterns across many traces: exploratory analysis and clustering to form hypotheses, confirming a pattern by reading traces, semantic search for similar traces, and treating causal claims as hypotheses."
+description: "Looking across many traces of an AI application at once, with plots, clusters and search, to decide which ones to read closely. The output is a hypothesis: a cluster or a pattern in a chart becomes a failure mode only after someone reads the traces behind it and a testable criterion holds for most of those read. Explanations of why traces fail are hypotheses too, tested by changing one thing and comparing results before and after. A short companion to error analysis, which reads traces one at a time, based on one chapter of Shankar and Husain's Evals for AI Engineers."
 linkTitle: "Trace Data Analysis"
 ---
 

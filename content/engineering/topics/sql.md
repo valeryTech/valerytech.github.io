@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "SQL Study Notes"
-description: "An empty placeholder for future SQL study notes in the engineering collection; query examples, explanations, and practical guidance have not yet been written."
+description: "Placeholder for study notes on SQL. Nothing has been written yet: the page holds one library reference, to LearnSQL's SQL Cheat Sheets from 2020."
 document_status: "draft"
 linkTitle: "SQL"
 ---

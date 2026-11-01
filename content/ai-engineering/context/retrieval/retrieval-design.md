@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Retrieval Design: Baselines, Experiments, and Shared Work"
-description: "Separate improvements to the current inquiry from policies for future runs. Use small retrieval baselines, inspectable interventions, and whole-task comparisons to decide which operations to automate."
+description: "An engineering method for fitting retrieval to a user's current task: start with a small, inspectable baseline, then test one uncertain decision at a time. Design begins with what the next consuming operation needs, whether that is a person reading sources, a calculation or generation. The flow is split into elementary decisions with inspectable outputs, so that a failed answer can be traced to an absent source, a missed candidate or misused evidence. Whether a person, software or a model should perform a step is a hypothesis to evaluate. A person's interventions, such as revising a question or disputing a model's judgment, can feed two learning loops: one improves the current inquiry, the other proposes policies for future runs. Repeated interventions only suggest a policy; it is adopted after further cases support it, and whole-task comparison continues because improving a local metric can worsen the overall task. The method is a design proposal and reports no measured results."
 linkTitle: "Retrieval Design"
 ---
 

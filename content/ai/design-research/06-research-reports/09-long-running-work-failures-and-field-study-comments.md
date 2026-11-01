@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.9 Comments on Long-Running Work Failures and Field Study"
-description: "A critique of the long-running-work study proposal highlighting overlapping failure categories, uncertain causal attribution, undefined sampling/classification rules, and differences between field observation and controlled runtime tests."
+description: "Open questions about a proposed list of failures in long-running work, and about the field study meant to develop it from practice, raised by Codex. The eight categories can overlap, since one missed goal change can also leave stale state and an obsolete plan, and the proposal gives neither classification rules nor evidence that the list is complete. An observed failure should be kept apart from its cause: duplicated work alone does not show whether a plan was wrong, a handoff was missed or recovery failed. The proposal suggests examining 30 to 50 tasks, which is a study size and not a justified sample; task selection and the unit of analysis are still to be defined. A separate evaluation plan proposes controlled tests of an agent runtime, involving faults and repeated runs. The field study instead looks for recurring structures of work, and what it finds could inform those tests."
 weight: "91"
 linkTitle: "6.9 Comments"
 ---
@@ -44,4 +44,4 @@ The closing collaborative-work definition is a proposed object of study. It does
 
 Claims attributed to LangChain, Anthropic, HORIZON, and the oversight study were retained with their original links. They were not independently checked during the reassembly. Preserving attribution does not verify the claims or adopt a research or implementation choice.
 
-The source comments (archived source 016) preserve the broader review and updated placement. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-9-long-running-work-model-and-field-study) records all original ranges and preservation checks. Plain-writing guided only the new prose, and no original reply was edited.
+The source comments (archived source 016) preserve the broader review and updated placement. The mapping log records all original ranges and preservation checks. Plain-writing guided only the new prose, and no original reply was edited.

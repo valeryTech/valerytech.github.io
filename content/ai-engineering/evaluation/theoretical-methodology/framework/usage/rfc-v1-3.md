@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "RFC: AI Systems Framework v1.3 for a Single Product Team"
-description: "A product team can implement the framework as runtime, measurement, state, monitoring, and optimization layers. The RFC defines their interfaces, rollout milestones, owners, and resolutions of conflicting conventions."
+description: "A draft RFC proposes how one product team could build the AI Systems Framework, an early, experimental set of specifications for evaluating LLM systems. The team would build libraries, schemas, command-line tools and governance rules in five layers: runtime, ruler (the measurement instruments, such as an LLM judge), state (the observed behavior), monitoring with change detection, and optimization. No configuration change ships without passing gates and a report of how the old and new versions differ, with uncertainty. A separate Foundations specification says what must hold before a measured difference can be interpreted, and a comparison that violates it defaults to INCONCLUSIVE until the problem is mitigated. The RFC specifies data contracts, a repository layout, four owners with change protocols, and four milestones from instrumentation to an optimization loop. Five questions stay open, including which subsets of cases should gate releases and whether to use one judge or several."
 linkTitle: "Single-Team RFC v1.3"
 ---
 

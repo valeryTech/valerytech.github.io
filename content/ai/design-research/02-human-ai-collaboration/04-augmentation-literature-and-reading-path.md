@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.4 Augmentation Literature and Reading Path"
-description: "Maps augmentation research from Bush, Licklider, and Engelbart through mixed initiative and Co-STORM, tracing the boundaries exposed by collaboration, workflow, provenance, and runtime traditions."
+description: "Research on augmenting human work, from Bush, Licklider and Engelbart to field studies of generative AI, with a suggested reading order. The review, compiled in an LLM dialogue, stresses that augmentation does not automatically improve work: in the studies cited, gains are larger for less experienced workers and depend on whether the task fits what the AI can do. It continues with sensemaking and with epistemic agency, where people keep responsibility for what counts as evidence, and presents Stanford's Co-STORM, in which a person steers a discussion among LLM experts over a shared mind map. The second half is a historical survey from a separate LLM-generated report on workspaces shared by people, models and programs. It compares ten traditions, from cybernetics to neuro-symbolic AI, by what each made explicit and what it left open: Unix, for example, gave processes a common input and output interface and left open how each one works inside. A timeline runs from 1948 to 2026."
 weight: "40"
 linkTitle: "2.4 Augmentation Literature"
 ---

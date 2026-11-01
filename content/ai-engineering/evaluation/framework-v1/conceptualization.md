@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Conceptual Model for AI Evaluation"
-description: "Product intent, configured AI systems, execution evidence, and decision needs meet in an evaluation model with distinct feedback routes for product improvement, evaluation knowledge, and infrastructure."
+description: "A model of how product context, the AI system, captured evidence, a decision need and evaluation connect. It is the source model for Version 1 of the author's framework for evaluating AI products, kept as it was written. Evaluation starts from a question that matters to a person or team and interprets what was recorded when the product ran. It is needed because an AI product's behavior can't be inferred from its specification or implementation alone. One tree sets out the goals of product work, and another breaks evaluation into six goals, from making the relevant behavior explicit to keeping the evaluation work reliable. A finding can lead to a change in the product, in evaluation knowledge such as cases and criteria, or in the evaluation infrastructure. Evaluation doesn't by itself establish why behavior occurred, and it doesn't own product intent, accepted risk or release decisions. An appendix lists AI system components and common architectural patterns."
 linkTitle: "Conceptual Model"
 ---
 ## Purpose and scope

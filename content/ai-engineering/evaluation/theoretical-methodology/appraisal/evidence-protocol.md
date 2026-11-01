@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Engineering Evidence Protocol"
-description: "A productivity claim must account for supervision, review, correction, and later rework. The protocol sets evidence requirements for AI evaluations, including baselines, failure cases, and uncertainty."
+description: "What a serious claim about coding agents, such as a 35% productivity gain, has to report before it counts as more than an anecdote. Ten requirements adapted from experimental science ask, among other things, for a precise claim, a stated population and intervention, metrics fixed before the results are seen, a baseline, downstream effects such as defects and rework, failures, and uncertainty. A count of merged PRs is not enough, because splitting work can raise it without adding useful output. The protocol also proposes measuring human correction burden, the work an engineer still has to do after the agent has produced something. The same standard can test a claim to expertise."
 linkTitle: "Evidence Protocol"
 ---
 

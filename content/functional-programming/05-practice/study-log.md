@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Programming Study Log"
-description: "A dated study log from November and December 2023 covering folds and fusion, unfolds and origami programming, laziness and trees, traverse, continuation-passing style, monoids and monads."
+description: "Dated notes from learning Haskell between 22 November and 1 December 2023, mostly on folds, unfolds and the laws that connect them. Each entry records a task or question from that day and the explanation worked out for it. A fold consumes a structure and an unfold builds one from a seed, so counting Collatz steps is an unfold followed by a fold. The fusion law proves that a map followed by a fold equals a single fold, and a later entry compares the two families of shortcut fusion that remove intermediate lists. Other entries work through the foldl package, which combines several left folds into one pass, generic folds over base functors, continuation-passing style, and traverse, where the applicative and not traverse itself decides whether to stop at the first failure. The last day covers monoids and why an applicative's effects cannot depend on earlier results. Some tasks are still open."
 weight: "40"
 linkTitle: "Study Log"
 ---

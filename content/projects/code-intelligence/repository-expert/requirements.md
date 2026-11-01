@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Repository Expert: Requirements"
-description: "Product definition, users, functional and non-functional requirements, guardrails and failure modes for a read-only, citation-first repository expert."
+description: "Requirements for a read-only assistant that answers questions about a software repository, each written so that it can become a measurable test. Every non-trivial claim must cite a file and lines. The assistant may explain, summarize and quote existing code, but it writes no new code, changes nothing and runs nothing. The assistant has to find the evidence itself and can't rely on the user to pick the files, so the requirements govern the quality of the search as well as the answer: retrieval by concept, definitions and usages followed across files, and detection of a stale index. Negative requirements and failure modes say what to do instead of guessing, such as saying that the code connecting two files can't be found, showing the candidates for an ambiguous symbol, and reporting where the docs and the code disagree."
 linkTitle: "Requirements"
 ---
 

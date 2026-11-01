@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cases from Product Use"
-description: "A case links an attempted customer job to its outcome, hidden human assistance, and supporting artifacts. Competing explanations and a next check keep observations useful without prematurely naming a cause."
+description: "How to record one customer's attempt at a task with an AI product, whether it failed, succeeded, was abandoned, or worked only because someone stepped in. A short record gives the job and the acceptable result, what happened, the evidence, possible explanations, the next check, and the decision. It is useful even when the cause stays unknown. Human help is written down too, because a manually rescued workflow can look like successful automation. A useful set of cases keeps ordinary successes and abandoned attempts, so that failures are neither exaggerated nor hidden, and separates the cases used to develop a fix from the fresh ones used to assess it."
 linkTitle: "Cases from Product Use"
 ---
 

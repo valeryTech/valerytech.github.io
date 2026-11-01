@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Products Need Evals, Not Just Tests"
-description: "A clear product target can still leave reliability uncertain. The delivery loop combines enforceable safeguards, realistic cases, trace inspection, expert judgment, regression checks, and scoped release decisions."
+description: "A practical guide to finding out whether an AI product meets its quality bar when the target is clear but its reliability is not. Its design rule is to use code for hard guarantees, evals for behavioral quality, and product controls, such as human review or gradual rollout, for the risk that remains. Work starts from actual outputs and failures instead of generic metrics, and domain experts take part in judging quality. The delivery loop goes from a quality bar and a baseline through targeted changes and regression checks to a release decision, and is described for each stage from product definition to production. The rule for release is to ship the scope the results support. Product teams own the quality of what they build, while a platform team reduces repeated work. The guide refers throughout to Hamel Husain's advice, with points from Anthropic and OpenAI."
 linkTitle: "Evals, Not Just Tests"
 ---
 

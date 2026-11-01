@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.6 Comments on Program Versions, Runs, and Results"
-description: "Clarifies distinct program, goal, run, artifact, and acceptance records, questioning history-link rules, stale dependencies, retry semantics, and downstream reuse under changed inputs or policies."
+description: "Plain-language commentary by Codex on how to record a generated program, its runs, its results and the decisions to accept them. A program has saved versions, each run of a version produces results, and an acceptance decision says whether a later task may use an exact result for a stated purpose. Running an unchanged program again does not make a new version, and a goal revision is a different event from a program revision. A table explains the record names. Open questions include which records may refer to which without creating cycles, which changed sources, contracts or policies call for a new check or acceptance decision, and when a failure calls for another run instead of a repaired program."
 weight: "61"
 linkTitle: "5.6 Comments"
 ---
@@ -105,4 +105,4 @@ The source's mutable specification can be represented by a current accepted revi
 
 The complete feature example and `GoalRevision` record remain together. The listed fields do not provide an algorithm for identifying invalid plans, reusable completed work, or approvals that need reconsideration. Those decisions require explicit dependency and acceptance rules.
 
-The opening [work description]({{< ref "ai/design-research/01-foundations/10-complexity-and-work-structure" >}}#work-types-and-task-dimensions), complete [role list]({{< ref "ai/design-research/01-foundations/04-participant-neutral-system-model" >}}#roles-in-long-running-work), and [runtime support]({{< ref "ai/design-research/05-runtime-and-execution/01-generalized-agent-runtime" >}}#runtime-support-for-long-running-work) retain the surrounding argument. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-9-long-running-work-model-and-field-study) records the original range and exact preservation of the earlier history note and comments.
+The opening [work description]({{< ref "ai/design-research/01-foundations/10-complexity-and-work-structure" >}}#work-types-and-task-dimensions), complete [role list]({{< ref "ai/design-research/01-foundations/04-participant-neutral-system-model" >}}#roles-in-long-running-work), and [runtime support]({{< ref "ai/design-research/05-runtime-and-execution/01-generalized-agent-runtime" >}}#runtime-support-for-long-running-work) retain the surrounding argument. The mapping log records the original range and exact preservation of the earlier history note and comments.

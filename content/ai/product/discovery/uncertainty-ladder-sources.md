@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Uncertainty Ladder: Sources and Earlier Draft"
-description: "Research support for the uncertainty ladder, from a dialogue-derived draft. An AI project may lack evidence of possibility, a working recipe, feasibility, reliability or user value; the ladder links each to probes, diagnosis, progress and planning."
+description: "An earlier draft of the uncertainty ladder, five different things that \"we do not know whether this will work\" can mean, from a dialogue with the chatbot Grok. Its rungs ask whether an AI goal is attainable at all, whether there is a method, whether the method meets real constraints, whether it can be run in production, and whether it creates value; each calls for different work. The draft, kept as research support, starts from Hamel Husain's criticism of feature roadmaps and argues that in frontier AI work the first question is often still open. The current note, Uncertainty Ladder, says less about that question. The draft gives six ways to investigate it, from formal limits to expert elicitation, and ten signs of deep uncertainty, such as failures that stay the same across methods. It also compares the ladder with Technology Readiness Levels, Stage-Gate and Knightian uncertainty. Unlike the current note, it places a whole initiative on one rung instead of asking about each claim."
 linkTitle: "Ladder Sources"
 ---
 

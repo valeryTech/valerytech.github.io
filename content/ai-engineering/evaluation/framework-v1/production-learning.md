@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Production Learning"
-description: "Deliberate sampling of live AI behavior tests production commitments and reveals new situations; its findings revise product scope, improve evaluation assets, and reopen questions about user outcomes."
+title: "Production Learning in AI Evaluation"
+description: "What live use of an AI product shows that designed cases and pre-release tests cannot, and what to change as a result. Review starts from the production commitment, which states what people may rely on in real use and what the team accepts responsibility for. Five questions are kept apart: whether the product behaves as claimed, whether intended users can complete the work, whether they choose it and keep using it, whether its use changes the user or operating condition it was meant to affect, and whether that change produces the expected broader result. Good behavior does not prove the other four, so they are not combined into one score. A sample of risky runs is not reported as the general failure rate, and a changed metric does not by itself show model drift. Findings are routed by what must change, including the commitment, which can be expanded, narrowed or withdrawn. The note is part of Version 1 of the author's framework for evaluating AI products, kept as it was written."
 linkTitle: "Production Learning"
 ---
 ## Purpose

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Systems Framework for Software Developers (v1)"
-description: "A prompt or retrieval change needs evidence beyond a few convincing answers. Developer workflows connect episode provenance, safe slice comparisons, delta reports, and incident triage, building toward controlled rollout."
+description: "A draft guide introduces software engineers to the AI Systems Framework, an early, experimental set of specifications for evaluating LLM systems. Ordinary observability shows whether a chat, RAG or agent product is up, slow or failing, but not whether an answer was correct, supported by evidence, or worse for one cohort after a change. Teams adopt the framework in steps, from traces, metrics and logs to controlled rollout and replay. In between come the prompt, model and retrieval versions behind each answer, slices (versioned rules that select subsets of cases) and change detection. A comparison is suspect when the fingerprints of its two sides differ. A fingerprint is a stable identity of the configuration, the inputs, the environment or the measurement instrument, such as an LLM judge. A slice such as tool_used must not gate a release, because the tested change can alter which cases fall into it. Workflows cover changing a prompt or retrieval and responding to worse answers."
 linkTitle: "Developer Guide"
 ---
 

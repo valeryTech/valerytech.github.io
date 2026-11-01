@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Walking Skeleton: Workflow Validation"
-description: "Choose one narrow end-to-end workflow to validate architectural boundaries, data contracts, observability, and failure handling before expanding functionality."
+description: "How to build an architectural walking skeleton: choose one narrow workflow and use it to check that a system's main components can work together. The workflow should run from a real input to a real output through the intended interfaces, and not be easy only because it bypasses the architecture. The central distinction is between minimal, which keeps the intended structure with less behavior, and fake, which bypasses it and gives false confidence. The test is whether the next increment can build on the work or has to replace it. Algorithms, user interface and scale can stay simple, but even the first version should be inspectable and handle a representative failure explicitly. It ends with what should remain, what may change later, and ten completion criteria."
 linkTitle: "Skeleton Workflow Validation"
 ---
 ## Definition

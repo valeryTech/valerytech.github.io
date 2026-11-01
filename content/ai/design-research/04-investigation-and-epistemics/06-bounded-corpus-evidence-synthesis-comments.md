@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.6 Comments on Evidence Synthesis over a Bounded Corpus"
-description: "Separates original corpus-synthesis requirements from proposed guarantees, emphasizing that screening is not completeness and source precedence needs an inspectable task-specific policy rather than a universal score."
+description: "Editorial comments on a proposal for answering complex questions over a closed set of documents, where the system shows its evidence or abstains. They separate the author's requirements from an LLM's proposals. The author asked for links back to original sources, abstention and consideration of all the documents. The LLM's reply proposed a contract setting out the steps from a question to an answer or an abstention, a ranking of sources by authority, and a list of possible outcomes such as supported, conflicting authorities or incomplete coverage. A count of screened documents shows that an operation ran across the corpus, not that it found every relevant fact. Claim support, source conflicts and coverage are different conditions, so the list of outcomes should be examined before it becomes a single status field. Authority needs an inspectable policy with an explanation of how it applies to a conflict; the proposed ranking is one candidate, not a universal ordering."
 weight: "61"
 linkTitle: "4.6 Comments"
 ---
@@ -68,6 +68,6 @@ The domain sentence has no final newline, and the existing product-hypothesis no
 ## Audit
 
 
-The [stage 4 mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-4-semantic-engineering-dialogue) records all 439 original lines. Existing content in the Matrix and retrieval destinations was preserved before new sections were appended. The source path now provides navigation to the split rather than a second copy of the original passages.
+The stage 4 mapping records all 439 original lines. Existing content in the Matrix and retrieval destinations was preserved before new sections were appended. The source path now provides navigation to the split rather than a second copy of the original passages.
 
-The [stage 5 mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-5-task-specific-context-assembly) records all eight lines of the short context-assembly sketch. Its general passages follow the existing evidence and retrieval notes, and its domain hypothesis remains in a separate case note. The earlier arguments remain present with editorial wording; the mapping records their historical source ranges.
+The stage 5 mapping records all eight lines of the short context-assembly sketch. Its general passages follow the existing evidence and retrieval notes, and its domain hypothesis remains in a separate case note. The earlier arguments remain present with editorial wording; the mapping records their historical source ranges.

@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Deriving an Optimal Architecture"
-description: "A research note assembles established architecture assessment, experimental design, design-space exploration, and optimization methods into a candidate process for choosing agentic RAG architectures under uncertainty."
+title: "Deriving an Optimal Architecture for LLM Systems"
+description: "Which established methods help find a good architecture for an LLM system, such as an agent with retrieval, from its requirements and parameters? No standard methodology covers the whole problem, so the proposal combines several. Architecture analysis (QAW, ATAM and CBAM) frames quality goals and trade-offs, design of experiments shows which choices and interactions matter, and design space exploration searches the rest. Because a design's quality can only be measured by running it, Bayesian optimization suits costly evaluations, and cheap tests can remove weak designs first. Evolutionary methods suit changing topologies, while DSPy and learned routers optimize parts inside an architecture. The proposed pipeline produces a Pareto frontier and checks it for robustness and sensitivity before a decision. How to represent the design space formally is left open."
 linkTitle: "Optimal Architecture"
 ---
 

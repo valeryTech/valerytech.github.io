@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Experimental Design v1.1 for LLM and Agentic Systems"
-description: "Paired offline runs, randomized A/B tests, and switchbacks answer different comparison problems. Precommitted endpoints, clustering, contamination controls, and decision margins determine what their results can support."
+description: "How to design an experiment that can show whether a change to an LLM or agentic system improved it, and whether the release is ready. Three designs suit different situations: offline paired runs with scheduled repeats for discovery and checks before merging, randomized A/B tests when real traffic matters, and switchbacks over blocks of time when variants share rate limits, caches or queues. Endpoints, guardrails, margins and the stopping rule are declared before the run. The result is one of four conclusions: supported, contradicted, inconclusive when the evidence is complete but an interval straddles its margin, or undetermined when a trace is missing or the judge is unhealthy. The specification includes YAML for the experiment plan and report, checklists and three worked examples, and is part of an early, experimental methodology."
 linkTitle: "Experimental Design v1.1"
 ---
 

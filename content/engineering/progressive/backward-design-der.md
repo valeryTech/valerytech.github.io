@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Backward Design Derivation"
-description: "Trace user needs through outcomes, workflows, capabilities, and system responsibilities; compare JTBD, requirements engineering, Wardley Mapping, and related methods."
+description: "A way to reason from a user need to the system responsibilities and design choices required to meet it. Architecture description says what exists and how it is connected; architecture reasoning says why those elements must exist, and that is the concern here. Nine approaches are compared, beginning with Capital One's published path from jobs to be done (JTBD) to a target architecture. Most cover only part of the chain: Impact Mapping and Wardley Mapping, for example, stay above architecture. The note proposes a causal architecture model in which each step down means \"therefore this is required\" and each step up means \"this exists because\", so you can ask which user outcome would become impossible if a service were removed. It ends with a light sequence of methods leading to arc42 and C4, and names User Requirements Notation (URN) as the more formal option."
 linkTitle: "Backward Design Derivation"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Exploratory Design Inquiry: Research Synthesis"
-description: "Inquiry can begin before a problem is defined. Reflection, sensemaking, concept expansion, and co-evolution explain how research, prototypes, and comparisons reshape understanding and support selective commitment."
+description: "The design theory behind exploratory design inquiry, which is work that starts from an unclear situation, before there is a stable problem to solve. This working synthesis takes the traditions one at a time and says what each contributes and, for several, when it fits poorly. Schön and Creative Problem Solving describe work that begins before a problem is defined; Dorst and Cross describe problem and solution developing together. Data-Frame theory and Frame Creation explain how observations and frames change each other. C-K theory treats design as expanding both concepts and knowledge, and set-based design keeps alternatives alive while evidence accumulates. Prototyping is one way of generating knowledge among several. The synthesis ends with a working definition and leaves open how to run an iteration, when to diverge or converge, and what justifies a commitment. Its claims and references come from earlier research notes and were not re-verified."
 linkTitle: "Research Synthesis"
 ---
 

@@ -2,11 +2,11 @@
 draft: false
 toc: true
 title: "Context-to-Task Alignment and Evidence Workflows"
-description: "An evidence workflow separates source identity, acquisition routes, collection, and support judgments, retaining gaps and exact operation inputs so an inquiry can evolve or finish with discovery."
+description: "A proposed workflow for finding, inspecting, collecting, comparing and using source material when the question itself can change along the way. It applies a domain model to knowledge-intensive work. The model defines the parts of a context-augmented task system, an AI system that completes a user's task by acquiring, structuring and using external context. The workflow keeps four layers apart: the sources, the searchable views derived from them, the state of the investigation, and the working context given to one operation. Collecting a passage is not accepting it as evidence, and a high retrieval score does not show support for a claim. Stopping needs a stated reason, since running out of candidates or budget does not mean the evidence is adequate. Discovery can complete the job without a generated answer, and an exact lookup may need only a query, a source check and a displayed result. The proposal offers distinctions to test and does not claim to have shown their cost or benefit."
 linkTitle: "Evidence Workflows"
 ---
 
-This proposal develops an evidence workflow for knowledge-intensive tasks: finding, inspecting, collecting, comparing, and using source material. It specializes the [domain model]({{< ref "ai-engineering/context/retrieval/model" >}}), while the [main framing]({{< ref "ai-engineering/context/retrieval/beyond-rag" >}}) remains a separate draft. The [editorial review]({{< ref "ai-engineering/context/retrieval/reframing-session-review" >}}) records the reasons for these distinctions.
+This proposal develops an evidence workflow for knowledge-intensive tasks: finding, inspecting, collecting, comparing, and using source material. It specializes the [domain model]({{< ref "ai-engineering/context/retrieval/model" >}}), while the [main framing]({{< ref "ai-engineering/context/retrieval/beyond-rag" >}}) is a separate essay. The [editorial review]({{< ref "ai-engineering/context/retrieval/reframing-session-review" >}}) records the reasons for these distinctions.
 
 **Context-to-task alignment** is the fit between working context and the requirements of the current task and consuming operation, under the applicable constraints. Acquisition and assembly help achieve that fit. Assessment makes the basis for proceeding, continuing investigation, or returning an unresolved result inspectable.
 

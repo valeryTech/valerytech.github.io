@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Laws of Software Architecture"
-description: "Richards and Ford's three laws of software architecture (everything is a trade-off, why matters more than how, decisions sit on a spectrum), with their corollaries, worked examples, and a trade-off procedure built from them."
-linkTitle: "Laws of Architecture"
+description: "Richards and Ford's three laws of software architecture, what each one asks of an architect, and a trade-off procedure based on them. The first law says everything is a trade-off, so look for the cost of every option, even one that seems free, and repeat the analysis when the situation changes. The second says why is more important than how, so record the reasons and known compromises in architecture decision records. The third says most decisions sit on a spectrum between extremes, so an answer of \"it depends\" must go on to say what it depends on. Two worked examples, shared library or shared service and queue or topic, show that the factors have to be weighted for the current context, not counted. Failing to do so is the Out of Context antipattern. The seven-step procedure combines Software Architecture: The Hard Parts with Fundamentals of Software Architecture."
+linkTitle: "Laws"
 ---
 
 **TL;DR:** three statements that Richards and Ford found to hold for every architecture decision. Every option has a cost, so the job is trade-off analysis (first law). The reasoning behind a decision is worth more than its visible structure, so it must be recorded (second law). Options are rarely two opposite choices; the question is where on a spectrum this case falls (third law). [Coupling and Modularity]({{< ref "engineering/architecture/coupling" >}}) applies the same laws to module and service boundaries.

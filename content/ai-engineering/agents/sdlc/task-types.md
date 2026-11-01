@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Task Types in Engineering Work"
-description: "The recurring kinds of tasks in engineering work, grouped by what each starts from and produces, sorted from the product, behavior, architecture and output points of view, with a delegation profile for each and how to measure work by type."
+description: "A catalog of 54 recurring kinds of tasks in engineering work, from answering a question about the code to deciding whether to build or buy. Each type has its own starting point, output and definition of done, which don't depend on who does the task, so work by people and by agents can be compared. Four views sort the same types by what users and the business get, what happens to the software's behavior, which part of the system changes, and what the task produces and how that is checked. Work that takes weeks is split into tasks one reviewer can check in one go. A delegation profile gives each type a default level of freedom for a participant without a track record, and states the evidence any participant has to give. The level depends on how checkable the result is and whether it can be undone, and the risk of a single task can change it. The note also covers labeling and measuring work by type. All types are candidates that real cases will merge, split or drop."
 linkTitle: "Task Types"
 ---
 

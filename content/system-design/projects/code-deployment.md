@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Code Deployment System: Requirements Sketch"
-description: "A partial code-deployment design sketch covering release artifacts, deployment operations, status APIs, completion targets, and example workload assumptions."
+description: "Requirements for a system that packages a tagged release and deploys it to servers, a partial example from the interviewing.io framework. Each artifact is identified by product, version and commit hash. The API sketch has two calls: one triggers a release, the other returns the status of the deployment, which is either pending or deployed. The scale figures, such as artifacts of 1 to 10 GB and hundreds of target machines, are example interviewer answers to confirm, not measurements. Failure and recovery behavior remain to be designed."
 linkTitle: "Code Deployment"
 ---
 

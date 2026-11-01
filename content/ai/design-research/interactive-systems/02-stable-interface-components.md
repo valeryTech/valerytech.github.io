@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Stable Interface Components"
-description: "A proposal limits dynamic workspaces to familiar composable controls, then considers task-specific projections and domain-supplied components, preserving a stable interaction grammar while alternating language with direct manipulation."
+description: "Why an interface assembled on the fly should use a small set of familiar components: one invented for each question would have to be relearned every time. In a saved dialogue, an LLM takes as its example Hebbia's Matrix, a product interface in which rows are things such as documents, columns are operations such as questions, and cells hold results. Matrix is said to benefit from a stable interaction grammar: users soon understand what its rows, columns and cells stand for. The LLM therefore proposes that an agent compose workspaces from a short list of primitives, such as a matrix, graph, timeline, evidence card and source viewer. A passage added from another dialogue describes work that alternates between language, good for specifying a task, and direct manipulation, better for exploring the result. It also separates interfaces a model generates freely, for low-risk exploration, from trusted components a domain supplies, for high-risk actions such as confirming a transfer."
 linkTitle: "Stable Interface Components"
 ---
 
@@ -12,7 +12,7 @@ The passage continues the [shared-state reply]({{< ref "ai/design-research/inter
 
 The proposal limits dynamic interface construction to familiar components. The next [composition dialogue]({{< ref "ai/design-research/interactive-systems/03-composable-investigation-workspaces" >}}) challenges the risk that a fixed representation could restrict investigation.
 
-The [reassembly map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records the passage's original range.
+The reassembly map records the passage's original range.
 
 <a id="original-reply-continued"></a>
 
@@ -104,7 +104,7 @@ That direction feels materially broader than "better Hebbia Matrix" while still 
 
 The following passage from the language-interface architecture reply (archived source 020) retains the revenue-and-churn example, the language and direct-manipulation sequence, and the distinction between generated interfaces and supplied controls. The original transfer-confirmation example remains complete. The proposal does not establish that a sandbox or vetted component authorizes its resulting operation.
 
-The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) supplies the surrounding domain-boundary proposal. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original range. Product and research descriptions remain unverified claims from the saved reply.
+The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) supplies the surrounding domain-boundary proposal. The stage 8 audit records the original range. Product and research descriptions remain unverified claims from the saved reply.
 
 ## The UI becomes a projection of the task
 

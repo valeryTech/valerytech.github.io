@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reflection in Hybrid AI Systems"
-description: "A research report on reflection in systems combining people, LLMs, data, and classical models, covering system representations, monitoring, and architectural approaches."
+description: "What makes a system of LLMs, data, classical models and symbolic components reflective, and how to represent, control and evaluate that reflection. This research report calls a system reflective when it represents some aspect of its own operation, evaluates that representation, and uses the result to change what it does next. Logging alone is therefore not reflection, and asking an LLM to think again counts only when the critique feeds a control loop. The main conclusion is that reflection should be modeled as a system property, not as a prompting technique. Because LLM self-critique without reliable external feedback is inconsistent, evaluation should move toward evidence, tests, solvers, simulators or human approval as the consequences grow. The report compares nine approaches to representation, including ontologies, probabilistic programs and causal models, recommends a typed state graph and execution trace as the backbone, and adds metrics, risks and a staged roadmap."
 linkTitle: "Reflection in Hybrid Systems"
 ---
 

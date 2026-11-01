@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Retrieval and Context Assembly for Code"
-description: "Query understanding, task-aware retrieval for code, the hybrid graph-vector-lexical triad, context expansion, packing and index freshness."
+description: "Retrieval for a code assistant runs from interpreting the question to packing the context window, and the best setup depends on the task. Published benchmarks, mainly Practical Code RAG at Scale and CodeRAG-Bench, favor lexical search (BM25) for code completion and dense encoders for questions in natural language. For such questions the design proposes a hybrid triad of vector, lexical and graph indices over one ID space. Seed retrieval finds a few anchor nodes, graph traversal builds a subgraph around them, and expansion adds what the top chunks leave out, such as imported definitions and enclosing class signatures. Snippets are packed to a token budget with paths and line numbers so that answers can cite them. Keeping the index fresh is part of the problem, because one a few hours old can mislead during active development."
 linkTitle: "Retrieval and Context Assembly"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Visual Explanations from LLMs: Approaches and Principles"
-description: "Asking LLMs for diagrams, interactive pages, and animated explainers instead of text: related approaches from explorable explanations, multimedia learning, generative UI, and video agents, the evidence, and shared principles."
+description: "Asking an LLM for a diagram, interactive page or explainer video instead of prose: which approaches do this, whether it helps, and what principles they share. Andrej Karpathy suggested asking for such forms, and this research note compares explorable explanations (Bret Victor, Nicky Case), Mayer's multimedia learning, Google's Generative UI, the video agents TheoremExplainAgent and Code2Video, and studies with readers. The evidence is narrow. Interactive views helped people check a model's reasoning, argument graphs helped on some verbal puzzles and hurt on visual ones, the case for video over a good diagram is weak, and the search found no study comparing generated interactive explanations with well-written text on what people learn. Fourteen principles follow. The first is to choose the form by what the reader has to do; the last is to judge whether the result explains, not whether it runs or pleases. Two prompts apply them, one for an HTML page and one for a video."
 linkTitle: "Visual Explanations"
 ---
 

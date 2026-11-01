@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design Pressure Toward Modularity in LLM Systems"
-description: "Use contract-driven evaluation and testing to encourage modularity, replayability, explicit interfaces, and diagnosable failures in RAG and function-calling systems."
+description: "Tests and release gates can push RAG and function-calling systems toward modular design by requiring artifacts that only clear boundaries can supply. The need is greater than in classical software because many parts of an LLM system, such as prompts, retrieval settings and tool schemas, are not typed, compiled, deterministic or stable, so the test system has to force the explicitness that compilers and type systems provide elsewhere. This reference sets out a quality contract, seven modules from routing to post-processing, and the pressure each test level applies, from static checks (L0) to production monitoring (L6). It specifies a run manifest, which records the prompt, model and index versions behind a run, and a replay packet, which holds what is needed to reproduce that run. It also names anti-patterns such as using an LLM judge to gate pull requests. Its heuristic: whatever is painful to test stably is almost always poorly modularized or wrongly coupled to volatile dependencies."
 linkTitle: "Design Pressure"
 ---
 ## How a Contract-Driven Test System Shapes Architecture (RAG + Function Calling)

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.7 Collaboration Patterns: A Research Synthesis"
-description: "A research synthesis distinguishing six collaboration modes from handoff transitions and underlying mechanics, arguing that joint performance and calibrated review matter more than AI accuracy alone."
+description: "There is no single, settled practitioner taxonomy of human-AI collaboration; an LLM-written report proposes six modes, with handoff as a transition. The modes are to elicit, delegate, propose and review, critique or coach, reason together and construct together, and all of them need the same mechanics underneath, from alignment and grounding to repair. The report finds transparency too vague a goal for design: a contribution should be observable, open to challenge, explicitly committed and reversible, with its evidence available. It also argues for testing the human-AI system and not AI accuracy alone. Only the executive summary and the full bibliography are here; the pattern catalog is in 2.6, the mechanics in 2.5 and the evaluation framework in 6.11."
 weight: "70"
 linkTitle: "2.7 Patterns Synthesis"
 ---
@@ -56,7 +56,7 @@ The original report summary and complete bibliography remain here. The report is
 - The [joint-activity model]({{< ref "ai/design-research/02-human-ai-collaboration/05-joint-activity-and-collaboration-model" >}}#research-synthesis-of-collaboration-mechanics) retains the general mechanics, consolidated model, complete workflow, and closing argument.
 - The [collaboration evaluation note]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) retains the pattern tests, collaboration audit, and review rubric.
 
-The [original source redirect]({{< ref "ai/design-research/collab-and-joint-work/human-ai-collaboration-patterns-report" >}}) links all destinations. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) records the original ranges and checksums.
+The [original source redirect]({{< ref "ai/design-research/collab-and-joint-work/human-ai-collaboration-patterns-report" >}}) links all destinations. The mapping log records the original ranges and checksums.
 
 ## Citation index added during reassembly
 

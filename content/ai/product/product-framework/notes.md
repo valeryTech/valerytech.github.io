@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Lipenkova's AI Product Method: Framework Notes"
-description: "Working synthesis of workflow decomposition and AI design choices, distinguishing task-level opportunity assessment, human-AI responsibility allocation, and coherent candidate workflows before selecting models or automation levels."
+description: "Rough working notes that extend Janna Lipenkova's method for deciding where in a user journey AI should be introduced. From The Art of AI Product Development (2025) they take the assessment of each task by value, feasibility and desirability. They then treat the degree of automation as a design decision that determines the kind of intelligence, interface, data and evaluation needed, so the model is chosen after the workflow is broken down and the work divided between people and AI. The proposed additions are a seven-stage sequence, an AI design option map listing the choices on each design dimension, and a candidate solution space made of complete, coherent configurations. Several questions stay open, among them how to model a system with several actors and goals."
 linkTitle: "Lipenkova Notes"
 ---
 

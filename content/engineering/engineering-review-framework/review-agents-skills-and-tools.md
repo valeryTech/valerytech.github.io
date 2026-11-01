@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Review Agents, Skills, and Tools"
-description: "Support review with agents, reusable skills, agentic workflows, and tools, choosing their roles according to the review question."
+description: "How to choose and use agents, reusable skills, agentic workflows and automated checks in software review, while human reviewers make the decisions. The advice is to start from the review question, existing project checks and a general review, and to add a role, skill or stage only when it addresses a concrete gap. Review agents need the purpose, requirements and surrounding code, and by default they inspect without permission to modify the change. Findings are validated against the code, the requirements or reproducible behavior, because even a separate review session may share the implementer's assumptions, and agreement between agents does not replace evidence. Specific tools are listed in the Review Tools and Skills Catalog."
 linkTitle: "Agents, Skills, and Tools"
 ---
 ## Purpose

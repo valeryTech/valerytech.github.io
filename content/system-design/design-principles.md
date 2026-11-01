@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Principles"
-description: "Principles for making architectural choices through context, boundaries, feedback, state ownership, interactions, and explicit trade-offs."
+description: "Four principles for architectural choices: start with context, use feedback, make interactions and ownership explicit, and compare choices in their setting. The starting point is that design is contextual, so the users, boundaries, workload, organization and expected changes determine which trade-offs matter. In practice this means choosing what to build according to what you need to learn, showing for each important flow who calls whom and which component owns the state, and stating what evidence or change in requirements would make you revisit a choice. Microservices bring questions of their own, to be asked before a service boundary is added to a design. A reading list follows, with architecture views such as the C4 model, writers such as Ruth Malan and Vlad Khononov, and engineering case studies from Netflix."
 document_status: "canonical"
 linkTitle: "Design Principles"
 ---

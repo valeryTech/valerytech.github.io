@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Agentic Operations and Coordination Systems"
-description: "Selecting the next action and coordinating dependencies are separate capabilities; recruiting shows why work may need persistent goals, waits, exception handling, and verification beyond a successful tool call."
+description: "What does an AI system need when a person delegates an objective, such as organizing a hiring process, without specifying every step? This project case separates two ideas that can coexist but don't require each other: agentic behavior, which is discretion over selecting actions, and coordination, which is organizing work and managing dependencies. Comparing basic scheduling, agent-assisted scheduling and a recruiting coordinator shows what delegated, ongoing work can add: waiting for replies, preserving progress, recovering from failures and returning decisions to people. Completing several operations does not necessarily mean that the objective was achieved, so relevant outcomes should be verified. Whether the two ideas warrant separate product categories is left open."
 linkTitle: "Agentic Operations"
 ---
 

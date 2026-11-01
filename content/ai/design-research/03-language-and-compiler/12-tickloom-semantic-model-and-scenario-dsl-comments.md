@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.12 Comments on the Tickloom Case Study"
-description: "Critiques Tickloom reliability claims by separating valid declarations, faithful test scenarios, deterministic executions, protocol correctness, and coverage of possible distributed-system interleavings."
+description: "Comments by Codex on Unmesh Joshi's case study of LLM code generation with Tickloom, a small framework for building and testing distributed algorithms. In it, an LLM writes protocol code with the framework and writes tests in a DSL, a small language embedded in Java. The comments say what these examples do not establish. A generated test scenario can compile and still describe the wrong experiment, so compilation, test results and intended behavior need separate checks. Rejecting an invalid declaration is a narrower result than showing that a distributed algorithm is correct, a passing test may be one that reproduces a protocol failure, and one deterministic run does not cover every possible execution. The examples also do not measure how much the DSL improves reliability; the comments propose comparing DSL and ordinary Java generation on matched requests. A similar DSL used as a security boundary would need to specify which Java constructs it accepts and how execution is isolated."
 weight: "121"
 linkTitle: "3.12 Comments"
 ---

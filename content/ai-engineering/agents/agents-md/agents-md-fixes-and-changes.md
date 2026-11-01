@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Where Fixes Go and How AGENTS.md Changes"
-description: "Rules 7 to 13 for the root AGENTS.md: put each fix where it works best, prefer enforcement over prose, add lines only for observed failures or project decisions, record each change, and recheck the file when the setup changes."
+description: "A fix for a coding agent's mistake usually belongs outside the root AGENTS.md, in the place that addresses what the agent lacked. That may be a canonical doc, a script, a test, a structural check, a feature contract or a permission setting. A line is added to the file only for an observed failure that recurs or is costly, or for a project decision agents can't infer. Each change is recorded with its reason, and every line is checked again when the model, the tools or the repository change significantly. The examples cover six repeated failures, only one of them fixed by a line in AGENTS.md, and approval rules such as asking before a deploy, which belong in the agent's access, its permission settings or a review gate. These are rules 7 to 13 of thirteen; the first six, on what goes in the file, are in the note on designing it."
 linkTitle: "Fixes and Changes"
 ---
 

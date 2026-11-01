@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Agent Customization"
-description: "The layer between the harness and the project: the text the model reads, the settings the harness applies, the code it runs, and the bundles that combine them, shared across projects and managed like an application's configuration."
+description: "The layer that turns a coding harness into a team's own agents: instructions, skills, settings, hooks, plugins, agent roles and packages. It is treated as separate from the harness, the Agent Development Environment and the execution environment, because its parts are about the agents, can be reused across projects, and are written for a harness. What a session loads is assembled from several levels, from the organization down to the person and the task. The parts are of four kinds, by what the harness does with them: text the model reads, settings the harness applies, code the harness runs, and bundles that combine the other three. Text is only guidance, while settings and code act as rules, so the kind decides whether a part holds when the agent doesn't follow it. The layer can be managed like an application's configuration, with overrides, templates, versions, tests and a watch for drift. How to write a role once for several harnesses, and who approves a release, are left open."
 linkTitle: "Agent Customization"
 ---
 

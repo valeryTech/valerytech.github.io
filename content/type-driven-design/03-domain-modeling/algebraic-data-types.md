@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Algebraic Data Types"
-description: "Combining types with AND (product types) and OR (sum types), counting a type's values as a design check, and sum types versus tagged classes and class hierarchies, with Wlaschin, Kurt, Milewski, Parsons, Płachta, Bloch and Ghosh."
+description: "Building domain types from two operations: AND for fields that all exist together (product types) and OR for a closed set of alternatives (sum types). Each case of a sum should wrap a record of its own, so that a function can take just that case. Counting a type's values serves as a design check: products multiply where sums add, so every value beyond the domain's legal states is an illegal state to reject or mishandle. A tagged class, one class with a kind field and the fields of every variant, is a product imitating a sum. Compared with an open class hierarchy, a closed sum makes new operations cheap and new cases expensive, which is usually the right trade when a domain's cases are known and its operations keep growing."
 linkTitle: "Algebraic Data Types"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Action Policy, Readiness, and Execution Gates"
-description: "Separates parser, validator, action policy, and executor, distinguishing a draft ready for review from a confirmed action authorized to change backend state."
+description: "Who decides what an expense assistant does next with a transaction draft, and what must be true before anything is saved. The proposed design separates four roles: the parser says what the user seems to mean, the validator checks the draft, the action policy chooses the next step (ask, warn, show a confirmation or route elsewhere), and the executor performs the action. Readiness has five levels, from structurally complete to executable. A draft that is ready for confirmation is not yet ready for execution, which also needs the user's approval. In the first version only the backend executor writes, and only after explicit confirmation; the LLM never executes anything."
 weight: "30"
 linkTitle: "Execution Gates"
 ---

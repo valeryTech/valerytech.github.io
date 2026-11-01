@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Tagless Final"
-description: "Tagless final as a typed encoding of algebras and interpreters: its origin in typed EDSLs, the expression problem, Volpe's and Parsons' rules for production code, and two critiques."
+description: "The tagless final pattern: programs written against an interface abstract in its effect type, so the same program can run with real or test interpreters. Carette, Kiselyov and Shan introduced it to embed typed languages without runtime type tags, and it became an application style in Scala and Haskell only later. What it buys is a signature that lists the capabilities a function uses, so the function can't log or read the clock unless it is given a way to. What it costs is constraints spread through the codebase, worse compiler errors, and domain algebras whose laws the compiler doesn't check. Also covers the expression problem, rules for production code from Volpe and Parsons, such as passing business algebras explicitly, and two critiques: De Goes argues that plain interfaces give the same testability more directly, and Granin finds free monads better for white-box testing."
 linkTitle: "Tagless Final"
 ---
 

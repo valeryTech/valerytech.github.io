@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "1.5 Constrained Common Substrate"
-description: "Proposes typed contributions carrying provenance, authority, guarantees, and obligations, with proposal distinct from commitment and separate records for verification, acceptance, revision, and external effects."
+description: "What to enforce at the boundary where people, LLMs and programs contribute to shared work, while their inner behavior stays free. The central distinction is that a proposal is not a commitment: a person, a model or a rule can propose a refund, but the environment decides from identity, authority, policy, evidence and approvals whether it happens. A split into neural and symbolic parts is only one way to implement this boundary. The interface at this boundary joins steps such as revise, approve and execute as a Unix pipe joins programs, but it also carries provenance, authority and obligations along with the value, so an approval is an act with a scope and not text saying the plan looks good. A second part lists eight system properties: for example, unknown and conflicting are distinct states, acceptance of an old revision does not authorize a new one, and accepting a report does not automatically send it. The ideas are proposals from edited LLM dialogue."
 weight: "50"
-linkTitle: "1.5 Constrained Common Substrate"
+linkTitle: "1.5 Common Substrate"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

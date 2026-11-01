@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation and Laziness in Functional Programming"
-description: "How functional programs are evaluated, from reduction, the substitution model and Church-Rosser to strict and non-strict semantics, thunks and sharing, space leaks, and call-by-name in Scala."
+description: "Running a functional program means reducing one large expression step by step, and laziness decides when, and whether, each part is evaluated. Purity, not laziness, is what makes it valid to substitute equals for equals. By the Church-Rosser theorem every reduction path that terminates gives the same result, but paths differ in time, in memory and in whether they terminate. Haskell is non-strict, which is a matter of semantics; lazy evaluation is one way to implement that, with thunks that are evaluated on first use and then shared. The price is space leaks, where unevaluated thunks pile up or keep large structures in memory; strict accumulators and strict fields are common fixes, and heap profiling is the main way to find them. Scala's by-name parameters are evaluated again at every use, so a lazy val is needed to cache the result. Ends with a Haskell function evaluated by hand."
 weight: "20"
 linkTitle: "Evaluation and Laziness"
 ---

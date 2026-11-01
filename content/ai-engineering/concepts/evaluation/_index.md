@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Concepts"
-description: "Terms and processes of AI evaluation: failure modes, error analysis, deterministic evaluators, LLM judges, and alignment with domain experts."
+description: "The terms and processes of AI evaluation as practitioners and the cited sources use them, with a table that matches each topic to its note. Most of the notes draw on Shankar and Husain's Evals for AI Engineers. The table begins with what each evaluation action, such as measuring, judging or diagnosing, establishes about behavior. It then goes from traces and test data to error analysis and agreement between annotators, to building evaluators and checking them against expert labels, and to CI and online monitoring after release. The last note collects failures that response-level checks miss. How the author applies these terms is in a separate section, Evaluating AI Products."
 linkTitle: "Evaluation"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Effect Systems: Haskell IO, Cats Effect and ZIO"
-description: "Effects as values kept apart from their execution, built up from a toy IO to Haskell IO, Cats Effect 3 and ZIO, with a comparison of the three and a study order for the Scala effect libraries."
+description: "Haskell IO, Cats Effect 3 and ZIO share one idea: a program is a value that describes its effects, and a runtime executes it at the edge. Building the value does nothing, so the code stays referentially transparent and a program can be repeated or retried, which a Scala Future can't be because it is already running. A toy IO, built step by step after Pilquist, explains choices visible in the real libraries, such as stack safety. The three are then compared on errors, dependencies, lightweight threads, cancellation and resources. Typed errors are ZIO's clearest difference, Cats Effect lets libraries be written once for any effect type, and Haskell IO is the simplest but says the least in its type. Effect system in this library sense is kept apart from the type-system extension of the same name. Ends with a study order and links for learning Cats, Cats Effect and ZIO."
 weight: "20"
 linkTitle: "Effect Systems"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Apache Kafka Study Notes"
-description: "Study Kafka topics, partitions, producers, consumer groups, offsets, rebalancing, delivery semantics, and failure handling when designing event pipelines."
+description: "Apache Kafka stores events in topics that are split into partitions, and it guarantees their order only within a partition. These study notes follow events from producers (ways of sending, acknowledgments, batching) to consumers (consumer groups, eager and cooperative rebalancing, static membership, offset commits). Committing offsets only after messages are processed gives at-least-once delivery; committing earlier risks skipping messages. A partition is also the unit of parallelism, so the number needed follows from the target throughput, and it should allow for future load, because adding partitions later changes which partition a key goes to. Dead letter queues let failed events be processed later without holding up the rest. The text draws on Kafka: The Definitive Guide and on Confluent and Conduktor pages, with open questions and a list of interview questions. Exactly-once semantics, compaction and Kafka Streams have headings but almost no text."
 linkTitle: "Kafka"
 ---
 Kafka is a distributed system consisting of **servers** and **clients** that communicate via a high-performance [TCP network protocol](https://kafka.apache.org/protocol.html).

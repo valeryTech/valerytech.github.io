@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Distributed Systems Reading List"
-description: "Courses, books, papers, articles, and verification resources for studying distributed systems, with the books and papers in the library."
+description: "Books, papers, courses and articles for studying distributed systems, listed with almost no commentary. The books include Vitillo, Tornow, and van Steen and Tanenbaum; the papers include Lamport on time and clocks, Abadi on PACELC and Kleppmann's critique of the CAP theorem. Among the courses are Martin Kleppmann's lectures and MIT 6.824, and among the articles several from the AWS Builders' Library. A last group is about specification and verification, mostly with TLA+."
 linkTitle: "Reading List"
 ---
 

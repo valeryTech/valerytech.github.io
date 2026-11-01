@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Test Strategy Foundations (Precursor to Playbook v3)"
-description: "Build a test portfolio from product intent, invariants, contracts, quality scenarios, and risks, using the practical test pyramid to balance feedback speed and diagnostic value."
+description: "Building a set of tests from risks and invariants instead of debating test types, following Vocke's The Practical Test Pyramid. Broader tests are closer to production but cost more and make failures harder to locate, so most confidence should come from small tests. The vague term subsystem test is replaced by two: component tests, which run one service as a black box, and narrow integration tests, which use one real external dependency. A test basis has to exist first: testable acceptance criteria, domain invariants, contracts, measurable quality scenarios, a risk register, and deployment and observability plans. Each claim is then checked at the smallest scope that can falsify it, with placement advice for services using Kafka and Postgres. This is the shorter precursor to Playbook v3, which says more about running the strategy day to day."
 linkTitle: "Test Strategy Foundations"
 ---
 

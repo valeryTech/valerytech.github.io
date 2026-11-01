@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.7 Comments on Collaboration Framework Research Routes"
-description: "Critiques competing prototype sequences and specifies what comparable tasks, authority-change failures, and human inspection studies would need to show before selecting collaboration primitives."
+description: "Codex's comments on a saved LLM dialogue that proposes building several prototypes of a human-AI collaboration framework to find its basic concepts. The framework's basic abstractions, such as proposal, authority and handoff, would come from collaboration, not from agents, prompts or tools. The dialogue recommends independent prototypes in one place and a sequence of builds in another, so a plan should say whether prototypes are parallel alternatives or stages of one implementation. A name that recurs across prototypes doesn't establish a shared concept, because it may refer to different states or operations. A useful comparison would use the same task requirements and failure cases, such as a change of authority or a missing review. The dialogue also proposes an experiment with epistemic contracts, requirements on evidence such as coverage and provenance that a program must satisfy before it states a conclusion. The experiment would have to define its corpus and coverage."
 weight: "71"
 linkTitle: "0.7 Comments"
 ---
@@ -52,4 +52,4 @@ The [investigation evaluation proposal]({{< ref "ai/design-research/06-research-
 
 The layered architecture, code examples, and comparative judgments remain proposals. The reply does not establish that the named layers compose correctly or that a planner can find a permitted execution. The [declarative comments]({{< ref "ai/design-research/03-language-and-compiler/03-declarative-programming-model-comments" >}}) describe the related distinction between permitted behavior and successful completion.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-7-collaboration-framework-research-routes) records the moved ranges and preservation checks. No language, runtime, public API, or first application is selected by the arrangement.
+The mapping log records the moved ranges and preservation checks. No language, runtime, public API, or first application is selected by the arrangement.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design: Architecture"
-description: "Organising a typed domain into a program: functional domain modeling with algebras and interpreters, ways to wire them (Reader, tagless final, free monads, ZIO, algebraic effects), and declarative design."
+description: "How a domain modeled in types becomes a program: behaviour described as algebras, interpreters supplied for them, and effects kept at the edges. Start with functional domain modeling, which follows Ghosh in treating a module as an algebra with laws. Two notes are about supplying the interpreters: one compares Reader, free monads, ZIO and algebraic effects, and the other covers tagless final alone, with its rules for production code and two critiques. The remaining note, on declarative specifications, is broader than types: it asks what makes a specification declarative and what that leaves the engine free to decide."
 weight: "40"
 linkTitle: "Architecture"
 ---

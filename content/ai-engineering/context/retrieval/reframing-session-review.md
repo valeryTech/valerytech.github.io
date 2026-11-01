@@ -2,13 +2,13 @@
 draft: false
 toc: true
 title: "RAG Reframing: Editorial Review of the Companion Notes"
-description: "An editorial map of the retrieval companions explains why assembly is bounded to operation inputs, discovery can be an outcome, and evidence judgments require a stated basis, while main-framing choices remain open."
+description: "An April 2026 review of the notes accompanying Beyond RAG, the author's essay arguing that RAG is increasingly the wrong framing for AI products. The review explains why the notes were revised and what it left undecided about the essay. In the revised notes, context assembly means only selecting and structuring material for the one operation that will use it; a judgment that context fits a task has to state its basis; and generation is one kind of operation among several. The review states the role of each document and lists the choices it leaves to a later rewrite of the essay, such as how much of the critique of RAG to retain. Another choice is whether the essay should keep Task-first Context Assembly as its umbrella throughout. This is the principle of designing a system from the user's task and the context that task requires, with retrieval as one way to acquire that context. The review gives reasons for editorial decisions, not measurements of retrieval quality."
 linkTitle: "Reframing Review"
 ---
 
 Review date: 2026-04-19.
 
-This note records the rationale for revising the retrieval companion documents. It is an editorial assessment of their concepts and contracts, rather than a new architectural specification or a report of measured retrieval quality. The [main framing]({{< ref "ai-engineering/context/retrieval/beyond-rag" >}}) remains a separate draft whose rewrite and final structure are undecided.
+This note records the rationale for revising the retrieval companion documents. It is an editorial assessment of their concepts and contracts, rather than a new architectural specification or a report of measured retrieval quality. The [main framing]({{< ref "ai-engineering/context/retrieval/beyond-rag" >}}) is a separate essay, and this review does not decide its rewrite or final structure.
 
 Use the [domain model]({{< ref "ai-engineering/context/retrieval/model" >}}) for shared definitions, the [contract note]({{< ref "ai-engineering/context/retrieval/conceptual-alignment" >}}) for interface responsibilities, [representation design]({{< ref "ai-engineering/context/retrieval/model-representation-design" >}}) for access-view choices, the [evidence-workflow proposal]({{< ref "ai-engineering/context/retrieval/evidence-workflows" >}}) for knowledge-intensive work, and [Retrieval Design]({{< ref "ai-engineering/context/retrieval/retrieval-design" >}}) for experiments and work allocation.
 

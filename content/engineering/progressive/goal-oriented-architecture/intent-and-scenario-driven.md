@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Intent-Driven and Scenario-Driven Architecture"
-description: "Compare goal-driven and scenario-driven architecture methods, from Impact Mapping and KAOS to Domain Storytelling, EventStorming, quality scenarios, and BDD."
+description: "A proposed architecture process built from existing methods, each covering a different stretch of the way from product outcome to code. Of eight approaches, Impact Mapping is probably the closest match at product level and SEI's Quality Attribute Workshop with Attribute-Driven Design the closest actual architecture methodology, while behavior-driven development (BDD) covers the last stretch, from desired behavior to code. None appears to cover the whole chain, so the note combines Impact Mapping, Domain Storytelling or EventStorming, and the SEI methods, with arc42 and C4 to document the result. The second half derives the architecture step by step from the product outcome, adding structure only when a need requires it. In its invoice example, retrying a delivery is justified only by the constraint that an invoice must not be lost when a provider is down. The proposed name is architecture by successive justification, and its rule is no architectural element without a parent reason."
 linkTitle: "Intent and Scenarios"
 ---
 

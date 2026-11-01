@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Comparing Names for SVPG's Four Product Risk Areas"
-description: "Choosing a taxonomy means choosing what receives attention and what the team records. Practitioner comparisons examine separate buyer value and usability, optional Ethics/Safety, and corporate Strategic Fit."
-linkTitle: "Risk Area Comparisons"
+description: "Alternative names for SVPG's four product risk areas (value, usability, feasibility and viability), and when each one fits. Product Risk Dimensions is the recommended default, Product Uncertainties suits discovery workshops, and Assumption Categories suits an experiment backlog; Ethics/Safety is an optional fifth category. A survey of practitioners follows, then alternative taxonomies such as IDEO's three lenses, which place usability under desirability, and BCG X's four, which add strategic fit. Most of the text comes from another page, the longer Naming Research Report. This page adds callouts that say why each part was kept and what a later synthesis decided. That synthesis is a separate page, which combines SVPG's risks with Teresa Torres's method of continuous discovery and uses the narrower name Solution Risk Dimensions. A timeline shows how SVPG's and Torres's terms changed from 2017 to 2026. This is a supporting comparison, not the selected guidance."
+linkTitle: "Names Compared"
 ---
 
 > **Status:** Supporting comparison, not canonical guidance. See [Risk Areas Model]({{< ref "ai/product/risk-areas/risk-areas-model" >}}) for the selected model. This document preserves alternative names, the four-dimensions-with-optional-Ethics position, the practitioner survey, and the history behind the overlapping terms.

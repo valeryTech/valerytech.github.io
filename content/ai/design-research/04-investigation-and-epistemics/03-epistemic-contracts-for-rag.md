@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "4.3 Epistemic Contracts for RAG"
-description: "Proposes typestate and runtime certificates for evidence coverage, authority, conflicts, and provenance, allowing qualified findings or abstention while limiting soundness claims to explicit operator assumptions."
+description: "How requirements on evidence, such as coverage, authority and provenance, can become contracts that a program must satisfy before it states a conclusion. The program describes an investigation, an inquiry over a set of documents, in a domain-specific language. Before any model runs, the language's compiler can reject a program that requires complete coverage but never checks it. Some facts are known only after execution, so the later passages propose typestate: the type of an evidence set changes as checks complete, and a certificate recorded at run time is the evidence that a check was done. Neither the compiler nor a certificate can prove that a paragraph supports a claim. They can show that the paragraph exists, that the claim has source lineage and that no required check was skipped. The result is a defensible finding, a qualified finding or an abstention with its reason. The text joins an edited LLM dialogue with passages on formal verification from a research report."
 weight: "30"
-linkTitle: "4.3 Epistemic Contracts for RAG"
+linkTitle: "4.3 Epistemic Contracts"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

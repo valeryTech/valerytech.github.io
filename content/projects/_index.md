@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Projects"
-description: "Worked engineering concepts that make the problem, proposed system, evaluation approach, and practical limitations explicit."
+description: "Engineering projects here range from early design explorations to a working prototype, with problem, proposed system, evaluation and limitations made explicit. None is presented as a finished product. Phased is an example project with a public prototype: it builds an AI product together with the evaluation subsystem that tests it and compares its versions. Code Intelligence is a design for an assistant that reasons about a codebase through structural code indexes, hybrid retrieval and human verification, with a research plan to test whether code structure helps. AI Project Foundation is a short working draft that asks which tools and practices AI projects could share. Start with Phased for something that already runs, or with Code Intelligence for a design and the plan to test it."
 linkTitle: "Projects"
 ---
 

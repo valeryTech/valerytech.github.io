@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Building and Reviewing Software with AI"
-description: "AI-assisted development connects a user’s problem to a design, implementation, and evidence that the result works. These notes carry that thread through product framing, coding-agent work, testing, and merge review."
+description: "Practical notes on software changes made with a coding agent, from understanding the problem to deciding whether the change is ready to merge. The goal is a useful change that fits the existing system and stays understandable to the people who will maintain it. Four notes cover reviewing a change: what to look at beyond the diff, a review process, testing during review, and common mistakes. Three cover preparing and building one: defining the product, making system design decisions, and working with the agent. Two ideas apply throughout: the amount of work should fit the change, and when implementation or testing reveals a problem with the plan, the plan changes too."
 lastmod: "2026-04-19"
 linkTitle: "Building with AI"
 ---

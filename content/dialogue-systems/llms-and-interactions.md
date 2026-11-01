@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How LLMs Change User-System Interactions and Workflows"
-description: "Examines how LLMs move interaction structure into downstream workflows, tool contracts, permissions, memory, and evaluation, comparing four architectures and their operational risks."
+description: "LLMs move the structure of user-system interaction from intents and slots at the front door to the workflows, tools and approvals that control execution. The model interprets a request in context, while flows, tool contracts, permissions, memory and traces constrain and record what it does. This report, based mostly on vendor documentation, compares practice before and after LLMs and holds that hybrid designs, not fully autonomous ones, dominate in production. It describes four architecture patterns and when to use each: retrieval with verification, a manager agent with specialists as tools, a deterministic state graph with human approval, and a long-running agent with a sandbox and memory. Explicit intent remains useful where workflows are stable, high-volume or consequential. Safety becomes a matter of controlling execution, and evaluation covers the whole trajectory as well as the final answer. A risk table pairs failures such as prompt injection with mitigations."
 linkTitle: "LLMs and Workflows"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.4 Provenance and Argumentation Foundations"
-description: "Connects provenance semirings, argumentation, and W3C PROV to compositional evidence dependencies, source invalidation, disagreement, and trust-sensitive rules that govern accepted claims and effects."
+description: "Existing theory for a graph of claims and evidence: provenance semirings for lineage, argumentation frameworks for disagreement, W3C PROV for vocabulary. A provenance expression keeps the structure of support, so one can ask whether a conclusion survives the loss of a source. Argumentation theory has formal semantics for which arguments can be accepted together, but the advice is not to adopt it wholesale, because an abstract argument need not carry lineage, authority or versions. PROV does not say which source outranks another, so authority is modelled as a separate policy. A later passage makes provenance a rule of a proposed domain-specific language in which an LLM would write programs, so that unverified model output cannot silently become a supported claim. Another makes it a condition for permitting an effect such as approving a payment. The passages come from edited LLM dialogues and two research reports."
 weight: "40"
 linkTitle: "4.4 Provenance and Argumentation"
 ---

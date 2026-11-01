@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Ambiguity in AI Systems"
-description: "Defines ambiguity as the gap between specified and plausible system behavior, distinguishing its sources and matching clarification, constraints, and controls to task risk."
+description: "Ambiguity as an engineering concept: the gap between the behavior specified for an AI system and the wider range it can plausibly exhibit. It differs from randomness, uncertainty and hallucination; a system can be ambiguous even with deterministic decoding. Seven sources are described, among them natural-language requests, model behavior, retrieval, tool use, evaluation criteria and the interaction of components. The goal is not to remove ambiguity, which is often what makes natural-language systems useful, but to make the behavioral envelope explicit, observable and narrow enough for the risk. A decision table matches confidence, risk and reversibility to a response: proceed on a stated assumption when stakes are low and confidence is fair, ask when confidence is low, and require explicit confirmation and a typed plan before a high-risk action that cannot be undone."
 linkTitle: "Ambiguity"
 ---
 ## Purpose

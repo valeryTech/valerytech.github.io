@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "WhatsApp: Queued Design Prompt"
-description: "A queued WhatsApp design prompt linking to the case template and practice catalog; no independent design has been recorded."
+description: "WhatsApp is named as a system to design in a later practice attempt. Nothing is recorded yet: no requirements, design or source material, only links to the case template and back to the list of practice cases."
 linkTitle: "WhatsApp"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Coupling and Modularity"
-description: "Coupling as a design tool rather than a defect: Khononov's balanced coupling model (integration strength, distance, volatility), the connascence vocabulary behind it, and how it turns the laws of architecture into a rule for boundaries."
+description: "Coupling is how components cooperate, so the design aim is to put it in the right places, not to remove it. This account of Khononov's balanced coupling model judges a dependency by integration strength (how much knowledge is shared), distance (how far that knowledge travels) and volatility (how often the shared part changes). A dependency is balanced when strength and distance are opposite, strong and close or weak and far, or when the upstream component rarely changes. Module coupling and connascence appear as the two earlier vocabularies that integration strength combines. There is a numeric version of the rule, which Khononov calls judgment and not an exact science. Because new features, reorganizations and business shifts move one dimension, a balanced design does not stay balanced, and another dimension has to be adjusted. Five questions apply the model to any dependency in a design review or a decision record."
 linkTitle: "Coupling and Modularity"
 ---
 

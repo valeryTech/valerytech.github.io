@@ -4,7 +4,7 @@ toc: true
 title: "Features Behind the Problems in Work with Agents"
 aliases:
   - "/ai-engineering/agents/problem-features/"
-description: "Sixteen features of the work, of people, and of agents that the 94 problems in engineering work with coding agents trace back to, where they meet, and how they compare with the working model."
+description: "Sixteen facts about the work, people and agents that a team doesn't control, and that lie underneath the problems of working with coding agents. The note calls such a fact a feature. A problem is what happens when the team's way of working doesn't allow for a feature, so a team can reduce a problem but has to work with a feature. Of the 94 problems listed in a companion note, 91 trace back to at least one. The problems a team has even without agents trace back only to the work and to people. Agents can make those problems bigger, as when their fast, almost free writing meets people's limited attention. Eight of the 94 listed problems turn out to be features themselves, such as tasks that don't repeat, so nothing a team does removes them. Which feature lies behind which problem is the author's reading, with no case behind it."
 linkTitle: "Features Behind Problems"
 ---
 

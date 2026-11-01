@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Category Theory for Functional Programmers"
-description: "Why category theory is worth knowing for a programmer, how its standard constructions map onto types, functors and currying, purity and denotational semantics, natural transformations, and resources for learning it."
+description: "What category theory gives a functional programmer is mostly vocabulary and laws, and most of its standard constructions have a direct counterpart in code. A type constructor with a lawful map is a functor, currying is an adjunction, and a polymorphic function between two functors, such as headOption, is a natural transformation. The laws of map and of monoids pay off daily; limits, adjoints and representables matter mainly for library design papers and advanced Haskell libraries. Milewski's case for modeling pure languages with category theory gets two caveats: Haskell types also contain nontermination, and combining several effects has a cost. Ends with learning resources, with Milewski's book as the usual starting point."
 weight: "80"
 linkTitle: "Category Theory"
 ---

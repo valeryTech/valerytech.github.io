@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Rate Limiter: Reading and Design Outline"
-description: "A partial rate-limiter article and design outline covering throttling use cases, requirements, high-level design, estimation, and distributed algorithms."
+description: "Limiting each client's requests to a web service, so that one heavy client does not degrade the others and the service needs fewer servers. The article outline is unfinished: the problem, desired qualities and requirements to settle are listed, but the high-level design is only a video link and the estimate is empty. Two parts are worked out. A limit enforced by several nodes is kept by default in a central Redis store and updated by an atomic script; if Redis is unreachable, each node falls back to a local limit so that the API stays up. Limits by tier come from configuration and can combine a burst limit with a daily quota. The outline disagrees that a limiter exists only to protect a system from load, because it also enforces paid and free plans."
 linkTitle: "Rate Limiter"
 ---
 

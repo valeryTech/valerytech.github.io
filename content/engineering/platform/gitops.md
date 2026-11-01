@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "GitOps and Declarative Configuration"
-description: "Declarative desired state, reconciliation, and GitOps: the four OpenGitOps principles, push versus pull delivery, drift, environment promotion, secrets, limits, and the same model applied to AI system configuration."
+description: "GitOps describes a system's desired state declaratively, keeps it in version control and lets an agent make the running system match it. Pull delivery, where an agent such as Argo CD or Flux applies the declaration and keeps reconciling, is what the term usually means; push pipelines that read from Git share the review and history but not the continuous reconciliation. Promotion becomes a pull request against the next environment's declaration, and rollback a revert. Drift can be reverted or reported, but reverting a hotfix made during an incident can reopen the incident. The model fits badly with steps that run once, such as database migrations, and with values that change every few seconds. A last section applies it to AI system configuration, as a proposal."
 linkTitle: "GitOps"
 ---
 

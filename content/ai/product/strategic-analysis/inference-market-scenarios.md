@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Inference Market Scenarios: Workloads and Prices"
-description: "Exploratory economic scenarios model workload migration among frontier APIs, cheaper providers, hosted open weights, and local inference, separating task quality and failure cost from provider-financing and price forecasts."
+description: "How AI workloads may move among frontier APIs, cheaper APIs, hosted open-weight models and local models as their quality and cost change. The proposed economic model gives each class of task to the model with the lowest expected cost that is still good enough, counting failure, latency, privacy and operations as well as tokens. A later revision, prompted by Qwen3.8-27B, lets local models take token-heavy agent work as well as simple tasks. In the first of five scenarios, new frontier models create enough economic value to support premium prices; in the last, OpenAI's problems damage confidence in AI investment as a whole. OpenAI's possible failure is an outcome to simulate, not the premise. A separate forecast made in 2026 expects open-weight models to handle most volume by 2027, with frontier APIs kept for the difficult tail and cost per successful task replacing token price as the useful measure. The simulator that would test the assumptions is still a proposal."
 linkTitle: "Inference Market Scenarios"
 ---
 

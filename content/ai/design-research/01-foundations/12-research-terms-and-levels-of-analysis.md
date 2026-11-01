@@ -2,12 +2,10 @@
 draft: false
 toc: true
 title: "1.12 Research Terms and Levels of Analysis"
-description: "Proposes a working dictionary separating task capability from understanding, grounding, agency, autonomy, and meaning, with analysis levels that distinguish model behavior from whole-system claims."
+description: "A working dictionary for research on AI systems, in which intelligence means only the capacity to solve tasks and implies no understanding or agency. The proposal comes from saved LLM dialogue. Each entry would have six fields, among them what the term does not imply and the evidence required to use it. Every claim would name its level, from model weights through a persistent process to a system of people, AI and institutions, so that behavior observed in a whole system is not attributed to the model. A first dictionary defines 17 terms. A later reply narrows it to six disputed ones (intelligence, understanding, grounding, agency, autonomy and meaning), makes understanding and autonomy matters of degree, and suggests leaving general intelligence undefined at first. The dialogue holds that LLMs clearly have intelligence in this sense, and that what else understanding and agency require is an open question."
 weight: "120"
 linkTitle: "1.12 Terms and Levels"
 ---
-
-
 
 The retained reply proposes how to describe systems without treating task performance as evidence of every other cognitive property. The opening motivation, complete dictionary-entry template, learning example, and levels of analysis remain together.
 
@@ -393,7 +391,7 @@ The key convention proposed for the top of the shared dictionary is:
 
 That one sentence would eliminate a large fraction of the ambiguity in discussions like the Wei talk.
 
-The capability column of this dictionary, what it means to say a system has a capability and what evidence would support it, is developed in [Capabilities]({{< ref "ai/capabilities" >}}). [What a capability claim says]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) returns to the understanding entry above.
+The capability column of this dictionary, what it means to say a system has a capability and what evidence would support it, is developed in [Capabilities]({{< ref "ai/props" >}}). [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) returns to the understanding entry above.
 
 ## Library sources
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Transactions in Distributed Systems"
-description: "What transactions guarantee and how they are built: ACID defined precisely, isolation anomalies and the mechanisms that prevent them, serializability, two-phase commit and its failure modes, Spanner and Calvin, exactly-once processing, and sagas."
+description: "ACID transactions on one node and across nodes: what each guarantee means, which mechanism provides it and what it costs. A claim of ACID compliance says little by itself, because implementations differ, especially in isolation, which is worked through anomaly by anomaly from dirty writes to write skew. Serializability has three implementations: serial execution, two-phase locking and serializable snapshot isolation. Across nodes the added problem is atomic commitment: two-phase commit can block with locks held when its coordinator fails, so Spanner runs it over consensus groups, while Calvin agrees on the transaction order before executing. The advice is to keep a transaction's data in one shard where possible, use distributed transactions inside one database, and between different systems use the outbox, idempotent consumers and sagas, whose intermediate states other requests can see."
 document_status: "draft"
 linkTitle: "Transactions"
 ---

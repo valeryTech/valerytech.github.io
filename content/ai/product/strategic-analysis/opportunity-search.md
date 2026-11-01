@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Finding LLM Startup Opportunities: An Approach"
-description: "A proposed opportunity-search method targets expensive, verifiable semantic workflows, combining LLM capability limits, deterministic controls, recovery, historical cases, buyer access, and a narrow automation boundary."
+description: "A proposed way to find startup ideas for LLMs: expensive, high-volume work where interpreting language is the bottleneck and results can be checked. The model interprets and proposes; the system around it supplies evidence, permissions, validation and human approval. A product shouldn't depend on understanding, learning, reflection or autonomy unless the deployed system demonstrates the behavior in the target workflow. Six patterns show where to look, from turning unstructured intake into structured cases to making existing AI products reliable. Each candidate gets an opportunity card and a weighted score, and is rejected early if it lacks a named buyer, real artifacts, a measurable baseline, a credible evaluation or a way to contain costly errors. The suggested first business sells paid reliability assessments and turns what repeats into a vertical workflow product."
 linkTitle: "Opportunity Search"
 ---
 

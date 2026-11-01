@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.11 Comments on Participant Profiles and Work Allocation"
-description: "Reviews task-dependent participant profiles, distinguishing capability from authority, memory from learning, and grounding from common ground before using profiles to justify allocation or verification."
+description: "Codex's review of a proposal to divide work among people, LLMs and software using tables that profile the typical properties of each. The profiles summarize proposed tendencies, not properties that hold in every case. Allocating work still needs the actual task, the configured participant and evidence of its competence. Being able to generate an action is not permission to execute it, stored state is not proof of learning, and handing verification to another participant does not prove that the verifier is correct or that errors are independent. A section by Claude adds that the table rows do not name the system or conditions they describe, and that they differ in kind: some state a capability (what a system can do), some a propensity (what it tends to do), and some, such as authority, are assigned by the configuration or organization. A later version should state each row's kind, because an allocation that makes up for a missing capability differs from one that counters a propensity."
 weight: "111"
 linkTitle: "1.11 Comments"
 ---
@@ -65,4 +65,13 @@ The derivations are proposed reasons for allocating work. They do not prove that
 
 The [collaboration evaluation framework]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) supplies related testing questions. No implementation or study is selected by the split, and empirical claims in the dialogue remain unverified.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-5-participant-profiles-and-design-practices) records the original ranges and reconstruction checks. The source placeholders and heading marked for rewriting are preserved in the split rather than treated as instructions to rewrite the dialogue.
+The mapping log records the original ranges and reconstruction checks. The source placeholders and heading marked for rewriting are preserved in the split rather than treated as instructions to rewrite the dialogue.
+
+## A reading from the property notes
+
+
+This section was added by Claude on 2026-12-22 at the user's request. The full reading is in [the comments from the property notes]({{< ref "ai/design-research/00-comments-from-the-property-notes" >}}#participant-profiles-as-ascriptions).
+
+The comments above say that the profiles depend on tasks and conditions. The [property notes]({{< ref "ai/props" >}}) give that dependence a form. Each row of a profile table is an [ascription]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}}#the-parts-of-an-ascription) that needs a subject at a stated level, a behavior, conditions and a force. The rows are also of different kinds. Some state a capability and some a propensity, one treats reliability as a trait, and several (authority, accountability, persistence) are assigned by the configuration or the organization. An allocation that answers a capability shortfall differs from one that answers a propensity, so a later version of the profiles should say which kind each row is. The verification rule about a participant's weakest property concerns two participants together, and no single profile supports it.
+
+[Allocating work among people, models and software]({{< ref "ai/props/allocating-work-among-people-models-and-software" >}}) restates the profiles in these terms, and [working position 6]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}#6-we-decide-what-to-guarantee-and-what-to-leave-as-a-disposition) links to it for the step from an uncertain behavior to an allocation of work.

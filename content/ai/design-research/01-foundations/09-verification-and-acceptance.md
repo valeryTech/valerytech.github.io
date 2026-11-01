@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.9 Verification and Acceptance"
-description: "Separates compiler admissibility, execution verification, acceptance of an exact artifact for a purpose, and authorization of external effects, with distinct diagnostics and counterexamples for repair."
+description: "Judging a generated program and its result raises four separate questions: compilation, verification, acceptance, and authorization of external effects. Compiling shows that a program is well formed, not that it solves the task. What verification establishes depends on the checks, evidence and assumptions used. Acceptance covers one exact revision for one declared purpose, and an accepted result is not automatically authorized for publication. A saved LLM dialogue and its later reanalysis propose layers of checks: on structure, on sources, on the properties the task requires of a result, and on robustness. Comparing a result with the earlier LLM answer that the program was derived from is only one check, and changing the question, the sources or a domain value exposes a program that merely copied that answer. The original dialogue labels a passed verification Accepted, which is not the same as acceptance for a purpose. The checks are design proposals, not demonstrated guarantees."
 weight: "90"
 linkTitle: "1.9 Verification and Acceptance"
 ---

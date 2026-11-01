@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.11 Evaluation Plans and System Configuration"
-description: "Proposes an EvaluationPlan referencing a versioned system, prompt set, test suite, evaluators, runtime profile, execution settings, and captured artifacts for repeatable candidate-baseline comparisons."
+description: "How an evaluation plan could reference a system under test and a test suite by version instead of copying the system's internal configuration. It is an LLM's proposal, made when the author asked for a meta-configuration over the two. The system definition says what is tested, including prompts, model, routing, tools, retrieval, policies, and application code if it affects behavior. The suite holds cases, evaluators and pass criteria. The plan says how it is tested, through a runtime profile, execution settings and data to capture, and can compare a candidate with a baseline. Settings such as concurrency and timeout stay outside the system's identity unless they can change model behavior. No executed evaluation is reported."
 weight: "110"
 linkTitle: "5.11 Evaluation Plans"
 ---
@@ -15,7 +15,7 @@ Read the [sibling comments]({{< ref "ai/design-research/05-runtime-and-execution
 
 The preceding [publishing and version discussion]({{< ref "ai/design-research/05-runtime-and-execution/10-configuration-publishing-and-version-identity" >}}) explains how the referenced artifacts could be selected. Related [runtime evaluation]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}) and [investigation evaluation]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}) address separate research questions.
 
-The original source overview (archived source 015) links the complete split. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records the original range and checksum.
+The original source overview (archived source 015) links the complete split. The audit records the original range and checksum.
 
 <!-- Evaluation plans and system configuration source begins below. -->
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Case Template"
-description: "A template for recording a design exercise’s context, requirements, entities, interfaces, flows, decisions, failure behavior, and practice reflections."
+description: "A template for recording the outcome of a system design exercise, whichever framework was used to conduct it. Its sections run from context and scope through quality requirements, entities and interfaces, flows, decisions, and failure and recovery to a review that sets one or two practice questions for the next attempt. Each core operation gets a concrete end-to-end trace. Each difficult choice gets the design question it answers, the alternatives, the trade-off and the reason to revisit it, with only the estimates that inform it. Copy the sections that are useful for the exercise."
 linkTitle: "Case Template"
 ---
 

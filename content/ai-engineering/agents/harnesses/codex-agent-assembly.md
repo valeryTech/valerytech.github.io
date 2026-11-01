@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Codex Assembles an Agent Session"
-description: "How the OpenAI Codex CLI creates a session, runs a turn, builds the model context, uses memory and instruction files, and exposes and executes tools. Based on reading the codex-rs source."
+description: "The path of an OpenAI Codex CLI session from startup through the turn loop, model context, memory and tools, read from its source code in November 2026. A turn keeps calling the model while the model asks for tools. The context is split into named sections that are sent in full once and afterwards only when they change, so the start of the request stays the same. In one measured first request, tool definitions and the system prompt made up 77% of the text. The note separates what reaches the model automatically, such as AGENTS.md files and the skills list, from what is read on demand, such as full skill texts and most of the optional memory. It also covers compaction, resuming a session, sub-agents, and the hooks, approvals and sandbox a tool call passes through. Two other notes follow the same structure: one on OpenCode, a coding agent, and one on Roomote, a self-hosted server that takes work from chat, tickets and pull requests and gives it to a coding agent."
 linkTitle: "Codex Session Assembly"
 ---
 

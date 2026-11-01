@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Delivery Capabilities"
-description: "Delivery defined as an operating model above platform tooling: the production change as its central object, the change lifecycle and its two feedback loops, seven delivery capabilities, ownership and architecture, and how AI systems extend them."
+description: "What a delivery system must be able to do so that a team can change production safely and learn from the result, whatever tools it uses. The central object is the production change, followed from intent through verification, exposure and observation to recovery and learning; no state is called done, and verified means enough evidence for the next exposure, not proved correct. Seven capabilities follow: change management, build and integration, verification, release and exposure control, observability, recovery, and production learning. The note infers the seven from six delivery principles, such as small changes and quick feedback. The principles draw on Marty Cagan's writing, but Cagan does not list the capabilities. Ownership and architecture shape all seven: a highly coupled system can have CI/CD and rollback and still make every change difficult. AI systems extend the same base instead of getting a separate stack; there, verification becomes probabilistic. Draft."
 document_status: "draft"
 linkTitle: "Delivery Capabilities"
 ---

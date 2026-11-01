@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Programming Links to Sort"
-description: "Unfiled functional programming links, open questions and todos, grouped by the note they should move to, from domain modelling and optics to Scala articles and the study plan."
+description: "Unfiled links, open questions and todos on functional programming in Scala and Haskell, grouped by the topic or note they belong to. This is working material: the linked pages were not checked, and their labels come from the URL or the original jot. A few questions have short answers. A state machine can be written as one pure function from a state and an event to the next state or an error, run as a fold over the events. A lens is a composable getter and setter for one field, so a nested update becomes one operation; no other note in the section covers optics yet. The word wrapper means either a newtype or a context type such as Option, and for the second, context or computation fits better. The rest is a list of Scala articles, a comparison of how much the types of Idris, F-star and Haskell can express, a study plan, and a record of fragments already moved to other notes."
 weight: "50"
 linkTitle: "Links to Sort"
 ---

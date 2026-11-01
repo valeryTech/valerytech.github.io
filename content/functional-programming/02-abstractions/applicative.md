@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Applicative Functors in Haskell"
-description: "Applying functions that sit inside a functor with pure and <*>, applicative style for independent computations, how it differs from a monad, the laws, and the Maybe, list and ZipList instances."
+description: "How Haskell's Applicative class combines several values in contexts when none of them depends on another's result. Functor has no way to combine two wrapped values. Applicative adds an operator for this, usually read as ap, which feeds a function its arguments one at a time. Independent does not mean parallel or unordered. It means that which computations run is known before any of them runs, whereas a monad can choose the next one from the previous result. That fixed structure lets validation collect every error, a command-line parser generate its own help text, and data fetches be batched. The four laws together say that pure adds no effects. Lists have two lawful instances: the standard one gives every combination, and ZipList pairs elements by position."
 weight: "30"
 linkTitle: "Applicative"
 ---

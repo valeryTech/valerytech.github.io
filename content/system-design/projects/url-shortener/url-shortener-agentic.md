@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener: Coding-Agent Experiments"
-description: "Notes and prompts from URL-shortener implementation experiments with Roo-Code and Kiro, including planning workflows and questions about evaluating generated code."
+description: "Brief notes on building a minimal URL shortener with coding agents, separate from the system design case itself. The recorded experiment is a prompt that asks Roo-Code's Architect mode for an implementation plan: one service with a database, only the redirect and write paths, and a later move to microservices. Its input was an OpenAPI specification written by Gemini and a full but loosely structured set of notes on the design, and its output was an initial project structure. The rest is unfinished: an idea to find and apply the system prompts of Kiro, another coding agent, and the open question of how to judge the quality of the source code and the project."
 linkTitle: "Coding-Agent Experiments"
 ---
 

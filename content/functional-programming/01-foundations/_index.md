@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Foundations of Functional Programming"
-description: "The ideas the rest of the functional programming notes build on: purity and effects, evaluation and laziness, the lambda calculus, functions and composition, and recursion and folds."
+description: "Purity, evaluation, the lambda calculus, functions and recursion: the ideas that the rest of the functional programming notes build on. Five notes, in reading order, ask what makes a function pure and what breaks that, how expressions are reduced and what laziness changes, what the formal model behind it all looks like, how functions are passed, returned and composed in everyday code, and how to write recursion or replace it with map and folds."
 weight: "10"
 linkTitle: "Foundations"
 ---

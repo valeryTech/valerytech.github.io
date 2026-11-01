@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.7 Semantic Kernel for Audit-Analysis Programs"
-description: "Proposes an audit-oriented semantic kernel that models domain artifacts and compiles validated programs, separating relational truth, behavioral rules, authority, execution, and professional judgment."
+description: "In a system for audit analytics, a semantic kernel defines what a valid program is, type-checks it, applies policies and compiles it into an executable plan. A saved LLM dialogue proposes keeping this kernel pure and apart from the runtime, which handles model calls, retries and storage. Its vocabulary starts from typed things such as artifacts, evidence and claim sets, not from workflow steps. Types can keep an unreviewed claim set out of a final report, but they cannot generally prove that evidence is relevant or a conclusion appropriate; that is left to validators, evaluators and professional review. The problems such a program expresses fall into three classes: relational (what is true), behavioral (what may happen over time) and computational (how to produce a value), each suited to a different kind of language. The proposal is to define typed operations and how they combine, build validators and a compiler, and design a textual language only once that model is stable."
 weight: "70"
 linkTitle: "3.7 Semantic Kernel"
 ---

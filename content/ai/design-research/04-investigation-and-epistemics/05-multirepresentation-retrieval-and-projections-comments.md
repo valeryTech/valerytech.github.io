@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.5 Comments on Multi-Representation Retrieval"
-description: "Critiques editable query interpretations and retrieval projections, distinguishing generated representations from evidence judgments, confirmed intent from permission, and screening records from completeness guarantees."
+description: "Comments by Codex on a proposal to find documents by matching several representations of a question with several representations of each document. They mainly concern two of its examples, an inspectable retrieval plan for RAG and an editable interpretation of the user's query. The plan gives names such as support and answerability to the relation between a passage and a claim or question. Such a name does not show that the passage supports the claim or answers the question; that needs a defined check. A question or claim generated from a passage can help find it and still misrepresent it, so a design needs links back to the original text. An interpretation the system proposes should stay distinct from one the person has confirmed, and confirming it does not authorize unrelated external actions. That correcting an exposed interpretation may be faster than further conversation is a suggestion without measurements."
 weight: "51"
 linkTitle: "4.5 Comments"
 ---
@@ -50,4 +50,4 @@ The reply suggests that correcting an exposed interpretation may be faster than 
 
 The [evaluation agenda]({{< ref "ai/design-research/06-research-reports/10-interactive-investigation-position-paper" >}}#evaluation-agenda-and-closing-argument) proposes checking retrieval success, error diagnosis, recovery cost, and understanding. Increased visibility alone does not establish improvement in any of those outcomes.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-3-interactive-investigation-position-paper) distinguishes the new import from the initial dialogue. Original text and literature attributions remain unchanged, and no implementation is selected by the arrangement.
+The mapping log distinguishes the new import from the initial dialogue. Original text and literature attributions remain unchanged, and no implementation is selected by the arrangement.

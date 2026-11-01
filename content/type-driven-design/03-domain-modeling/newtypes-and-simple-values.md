@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Newtypes and Simple Values"
-description: "Primitive obsession and the newtype pattern, Scala value classes and opaque types, and simple values whose constructors enforce a rule."
+description: "Primitive obsession and its usual cure: wrapping bare strings and numbers in types of their own, with constructors that enforce a rule. Płachta's Artist example shows five problems with bare primitives, among them arguments that can be swapped silently and fields that depend on each other without the type saying how. On its own, a newtype fixes only the swapped arguments; ruling out a misspelled genre takes a smart constructor or, better, a sum type. Wrapping can also be overdone, and King is sceptical of wrappers that are unwrapped at every use and protect no invariant. Also covers Scala's value classes and opaque types and where they fall short, Wlaschin's recipe for a constrained value that is checked only once, and units of measure."
 linkTitle: "Newtypes"
 ---
 

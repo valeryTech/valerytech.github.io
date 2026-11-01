@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design: Domain Modeling"
-description: "Modeling a domain so that its types state which values and states can exist: type-first design, newtypes, algebraic data types, illegal states made unrepresentable, values and entities, errors, workflows and state machines."
+description: "Modeling a domain so that its types say which values can exist and which transitions are legal, following Wlaschin's Domain Modeling Made Functional. Start with Domain Modeling with Types, the overview, which also covers type-first design, values, entities and aggregates, and errors as values. The other four notes go from the leaves of a model up to whole workflows: primitives wrapped in types of their own, types combined with AND and OR, business rules written so that a value breaking them can't be built, and workflows whose values move from one state to the next."
 weight: "30"
 linkTitle: "Domain Modeling"
 ---

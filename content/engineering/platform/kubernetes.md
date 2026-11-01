@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Kubernetes"
-description: "Study Kubernetes architecture, pods, deployments, replica sets, resource management, service discovery, configuration, and extensions, with learning exercises."
+description: "Rough study notes on Kubernetes as a desired-state system, whose controllers continually adjust the cluster to match what was declared. They mix book excerpts with prompts still to be worked out. A resource request is a guaranteed minimum, not a cap, and overcommitting a node's limits is a gamble. Containers belong in one Pod only if they would not work correctly on different machines. A Service gives a set of Pods one virtual IP inside the cluster, Ingress routes external traffic in, and a service mesh handles more complex network operations such as rate limiting, encryption and retries. Several clusters should be kept consistent, because knowledge gained in one does not transfer to one that differs. ConfigMaps, autoscaling and operators get shorter passages; StatefulSets, DaemonSets and jobs are only named."
 linkTitle: "Kubernetes"
 ---
 

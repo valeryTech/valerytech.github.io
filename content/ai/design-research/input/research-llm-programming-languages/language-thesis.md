@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Sources on Typed Languages and Verification with AI"
-description: "Papers and essays on why AI may increase the value of typed languages and formal verification, distinguishing research results from predictions about adoption."
+description: "Essays and papers on why AI-generated code may make types and formal verification more valuable, with a note on what each source does not show. Yaron Minsky, Martin Kleppmann and Cassidy Williams make the argument; three papers give research results, on type rules that constrain generation, typed holes that supply a model with context, and a benchmark for generating formally verified code. The research sub-agent that wrote this annotated list concludes that LLMs increase the value of explicit, machine-checkable contracts, while which languages gain adoption remains a separate empirical question. The sources are about software that AI writes, not about limiting the permissions of a running agent."
 linkTitle: "Language Thesis"
 ---
 

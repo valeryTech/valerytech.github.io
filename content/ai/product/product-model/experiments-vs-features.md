@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Experiments vs. Features: Practitioner Excerpts"
-description: "Collected practitioner arguments for AI roadmaps organized around capability funnels and timeboxed experiments, emphasizing evaluation infrastructure, stakeholder decision points, failure sharing, and reliability evidence."
+description: "Why AI roadmaps should count experiments instead of features: a lightly reworded excerpt from Hamel Husain's field guide to improving AI products. A feature roadmap assumes the team knows what is feasible, which with AI it often doesn't, so the team commits to a cadence of experiments with clear decision points. The excerpt presents Bryan Bischof's capability funnel, which shows progress through levels of usefulness before the final goal is reached, and Eugene Yan's time-boxed feasibility work. Both need evaluation infrastructure, without which experiment results are guesses, and a habit of sharing failures. A short closing passage, from another source, is about how rarely data and AI leaders can quantify the reliability of their applications."
 linkTitle: "Experiments vs. Features"
 ---
 # Resources

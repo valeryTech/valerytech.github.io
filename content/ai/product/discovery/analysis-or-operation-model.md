@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Exploratory Design Inquiry: Operation Model"
-description: "The object of inquiry is an evolving situation model: frames, observations, questions, possibilities, and commitments. Research, reframing, prototypes, or comparison are selected for what they can reveal next."
+description: "When someone inquires into an unclear design situation, what develops is their model of that situation, and prototypes are only one way to change it. The model holds frames, observations, questions, possibilities, constraints and commitments, and an inquiry move is any action that inspects, expands or tests it: research, reframing, a sketch, a comparison, a technical spike. Progress doesn't always mean less uncertainty. For example, a person who wants better search may find that the phrase could mean several different things, which imply different systems; more is uncertain than before, but the model of the situation is better. Commitment should grow in proportion to understanding and evidence, with important alternatives kept visible, because an early artifact can make one direction feel inevitable. Six principles and five lenses for reflection complete this provisional model, which deliberately gives no procedure, stage gates or templates."
 linkTitle: "Operation Model"
 ---
 

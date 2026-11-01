@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "What a Team Can Change Around an Agent Session"
-description: "Everything a team can change that affects an agent session, from the task, the model and the harness to the agent customization, the environments, the authority layer and the participants, and where each kind of change belongs."
+description: "Eight things that affect the result of an agent session and that a team can change, with rules for where a change belongs. They are the task, the model, the harness that runs the agent, the agent customization, the Agent Development Environment, the execution environment, the authority layer and the participants. The execution environment is the machine or container where a session runs. The authority layer is branch protection, required review, CI gates, deploy rights and the scope of credentials. The Agent Development Environment is a proposed term for a project and what it gives the people and agents working in it. A capability goes into that environment if it can work there, and into the harness only if it depends on the agent loop. A change stays only if results improved for the task type it was meant to help."
 linkTitle: "What Can Change"
 ---
 

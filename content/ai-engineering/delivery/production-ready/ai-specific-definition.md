@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Production Readiness: Revised Definition (Draft)"
-description: "Adapts production readiness to AI systems, grounding contextual sufficiency in behavioral evidence, operational capability, lifecycle support, explicit uncertainty, and accepted residual risk."
+description: "A draft definition of production readiness for AI-enabled systems, with the reasons for revising an earlier one. The earlier definition (measurable behavior, understood failure modes, explicit limits, safe recovery) is kept only as an operational heuristic, because it treated requirements that depend on the use as universal, did not explicitly include evidence, and underrepresented uncertainty and residual risk. The revision asks whether the system, its production environment and the responsible organization are together sufficient for a specified use. For AI, it asks whether the system performs the required task well enough and whether its operating limits are known and controlled. It also asks whether the organization and the system can together detect and recover from production problems, and whether readiness can be maintained when the model, prompts, retrieval content or tools change."
 linkTitle: "AI-Specific Definition"
 ---
 

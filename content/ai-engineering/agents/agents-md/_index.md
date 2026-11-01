@@ -4,7 +4,7 @@ toc: true
 title: "AGENTS.md"
 aliases:
   - "/ai-engineering/coding-agents/agents-md/"
-description: "A repository's AGENTS.md tells coding agents how the project works. These notes cover what belongs in it given what agents do on their own and how to build it from agent behavior. Notes on testing whether it helps are in the evaluation section."
+description: "What to put in a repository's root AGENTS.md, the file a coding agent loads at the start of every session, and what to keep out of it. Start with Designing the Root AGENTS.md, which lists thirteen design rules and explains the six on what goes in the file. Where Fixes Go and How AGENTS.md Changes explains the other seven: where a fix belongs when it isn't the root file, and when the file should change. Of the other two notes, one compares how vendors, researchers and practitioners define the file, and one annotates the root files of two real projects. Whether the file works shows only in agent behavior, so that question is handled with the notes on evaluating engineering work with agents."
 linkTitle: "AGENTS.md"
 ---
 ## Designing the file

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Search for Domains by Work Structure (Dialogue 1)"
-description: "Saved dialogue on selecting candidate domains by the underlying structure of the work—requirements, distributed evidence, uncertainty, temporal scope, and separate authority—rather than by industry."
+description: "Choosing candidate domains for AI research and products by the structure of the work, not by industry, in the first of two saved LLM answers on the search. It looks for workflows where people must make and maintain a justified assessment from explicit requirements, incomplete evidence and expert interpretation, with controlled authority to act. Eight properties make up the profile, among them evidence spread across sources and answers that depend on dates and versions. Eight candidate workflows, from security control assessment to contract analysis and software supply-chain assurance, are judged on research fit, not commercial demand. The recommended order is to investigate shared failure modes first, such as a wrong version or a citation that doesn't support its claim, then build two contrasting workflows, and only then extract a common framework."
 linkTitle: "Search for Domains (1)"
 ---
 # Search for domains by work structure

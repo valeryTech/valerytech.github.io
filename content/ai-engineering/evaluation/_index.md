@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluating AI Products"
-description: "Practical AI evaluation for engineers and product managers: framing commitments and hard gates, designing cases, analyzing trace failures, calibrating evaluators, running repeated comparisons, and learning from production."
+description: "How to find out what a complete AI product does across realistic situations, so that engineers and product managers can decide what to change, promise and ship. Code tests do a different job: they verify that mechanisms and safeguards are wired correctly. The section holds two versions of an evaluation framework and a separate methodology. Version 1 is kept as it was written. Version 2 is an AI-generated rewrite, kept as an example of where AI is still unreliable, and many of its rules and numbers have nothing behind them. The theoretical methodology is an early, experimental specification. It covers how to judge claims about AI tools, how to record a stable identity for a configuration and its inputs so that results can be compared, and how to set statistical conditions that a release must pass. A table matches common situations, such as setting up a first evaluation, reading traces or comparing two configurations, to notes in Version 2."
 linkTitle: "Evaluation"
 sidebar:
   weight: 10
@@ -39,4 +39,4 @@ Code tests verify that mechanisms and safeguards are wired correctly; evaluation
 - [Product operating model]({{< ref "ai/product/operating-model" >}}) -- concurrent discovery and delivery, the [solution utility ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}), and [production commitments]({{< ref "ai/product/operating-model/production-commitment" >}}).
 - [Phased]({{< ref "projects/phased" >}}) -- the working prototype (built on general-ledger audit planning) where immutable `name@version` registries, decoupled execution/judging/analysis, repeated-run spread, and narrow LLM judges were tested in code.
 - Modeling experiment executions -- working notes on trials, repeated SUT and evaluator runs, variant comparisons, and analysis graphs.
-- [Capabilities]({{< ref "ai/capabilities" >}}) -- why a benchmark average is not a capability claim, and how to evaluate dispositions along declared task demands.
+- [Capabilities]({{< ref "ai/props" >}}) -- why a benchmark average is not a capability claim, and how to evaluate dispositions along declared task demands.

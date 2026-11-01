@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Personal Requirements-First Framework Draft"
-description: "A personal framework experiment prioritizing core user value, enabling features, quality requirements, interview phrasing, and follow-up design constraints."
+title: "Personal Requirements-First System Design Framework Draft"
+description: "A personal draft of a system design interview framework that ranks functional requirements by value and designs in that order. Each requirement is tagged Core Value, Enabler or Enhancement. For a URL shortener, redirecting a short code is the Core Value, creating the mapping is the Enabler, and aliases and expiration are Enhancements. Strict targets attach only to the value path. The proposed default is to state priorities without numbers, give a figure when the interviewer asks, and say what architecture a higher availability target would require. Short scripts show how to say this in a minute or less. The rest looks from the interviewer's side at ways to test a design: raising the scale midway, leaving out key numbers, limiting cost or latency, probing one component, or asking about failures and deployment. The general section on functional requirements has not been written."
 linkTitle: "Requirements-First Draft"
 ---
 

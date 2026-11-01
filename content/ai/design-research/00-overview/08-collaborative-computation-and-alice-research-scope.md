@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.8 Collaborative Computation and Alice Research Scope"
-description: "Separates coordination among existing humans, models, and programs from Alice: an artificial-universe research proposal that studies whether agency, cognition, and communication emerge from minimal conditions."
+description: "Why research on coordinating existing people, LLMs and programs should stay separate from Alice, a proposal to study how artificial minds could arise. A saved LLM reply corrects an earlier merging of the two. Collaborative computation can treat a model as an opaque component and asks how participants share state, authority and commitments safely. Alice asks what minimal artificial universe would let agency, cognition and perhaps language emerge. Giving the first creature in that universe a world model, fixed goals or language at the start would build in what the experiment should explain, so assumptions go into the universe where possible. The separation is a proposal about scope, not an adopted theory."
 weight: "80"
 linkTitle: "0.8 Alice Research Scope"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System One, Decision Models, and Jev: First Principles"
-description: "A first-principles comparison of probabilistic decision models and dual-process cognition, examining Jev, bounded inference, uncertainty, and testable engineering claims."
+description: "Whether Jev, TypeSafe AI's model for typed probabilistic decisions inside software, deserves the name System One, inspired by Kahneman's intuitive System 1. Using decision theory, dual-process psychology and Marr's levels of analysis, the report concludes that Jev is strongly justified as a software decision primitive and much more weakly as an implementation of System 1. The strong case rests on probabilities combined with an explicit loss function, the option to abstain, and saving compute where no text needs to be generated. The weak one relies on speed, which isn't enough: Kahneman also puts causal intuition, surprise and a representation of the world in System 1, and it isn't established that Jev has them. The report proposes falsifiable tests of causal, counterfactual and state-tracking ability and gives engineering advice: keep exact computation in code, validate probabilities on your own data, and measure whether the whole task improves, not only how well the model predicts."
 linkTitle: "First-Principles Analysis"
 ---
 ## Executive summary

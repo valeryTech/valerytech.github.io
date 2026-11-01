@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Learning Terraform: Collected Advice"
-description: "Practical learning advice for Terraform: choose a small infrastructure goal, implement it as code, and expand through hands-on AWS exercises."
+description: "Terraform is best learned by building something specific and useful to you, according to this collection of first-person advice with no recorded source. One route is to pick a narrow goal, such as deploying a VM, do it first in the web console or CLI until every step and component is known, and only then write it as code. Another, for people new to AWS, is to code each AWS topic in Terraform while learning it. One account describes setting up a whole homelab as code, from Proxmox VMs to router settings. The references recommended are HashiCorp's tutorials, the examples in provider repositories, and the official documentation. How Terraform itself works is not explained."
 linkTitle: "Terraform"
 ---
 Part of [platform and delivery]({{< ref "engineering/platform" >}}). Tool note for [Infrastructure As Code]({{< ref "engineering/platform/infrastructure-as-code" >}}).

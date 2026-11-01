@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Streaming Resources and Exercises"
-description: "Collected streaming resources, learning exercises, batch-versus-stream examples, and Redpanda walkthrough notes for analytics and session-recording use cases."
+description: "Links on data streaming, a learning exercise, and a saved Redpanda course on building web analytics, which takes up most of the page. The links cover batch versus streaming, Kappa versus Lambda architecture, books, and uses in healthcare and dynamic pricing. The exercise, called vision before reference, asks you to define a stream from memory before comparing with standard definitions. The author's first attempt describes it as endless and continuous, and the lesson drawn is that comparing approaches stayed vague until a specific, concrete example was used. The course collects page visits with Hono at the edge, buffers them in Redpanda, stores them in ClickHouse and charts them in Grafana, then adds session recording with rrweb. Some of its code is missing, so it reads as an outline of the architecture and steps, not a complete tutorial."
 linkTitle: "Streaming Resources"
 ---
 # Sources and Links

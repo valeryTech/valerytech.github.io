@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.9 Declarative System Configuration and Instantiation"
-description: "Proposes resolving versioned AI components into immutable runnable system revisions, with one lifecycle interface and separate environment bindings for production, evaluation, replay, and expert experimentation."
+description: "Proposed requirements for describing a whole AI system declaratively, so that production, evaluation and expert tools can start the same system. A first, small list covers explicit component versions, checked prompt references, deterministic resolution, inspection, history and a fingerprint. The author then adds that evaluation should be able to start the system, run requests and collect data, and that domain experts should use the production configuration. To meet this request, a second list introduces a runnable system revision: an immutable result of resolving the source configuration, from which production, evaluation and expert tools can each start an instance of the system. Environment bindings supply providers, indexes, endpoints and secrets, and a common runtime contract sets out how an instance is started and observed. The environment stays out of the configuration, because separate production, evaluation and sandbox configurations would drift."
 weight: "90"
 linkTitle: "5.9 Declarative Configuration"
 ---
@@ -15,7 +15,7 @@ Read the [sibling comments]({{< ref "ai/design-research/05-runtime-and-execution
 
 The preceding [prompt discussion]({{< ref "ai/design-research/05-runtime-and-execution/08-prompt-text-composition-and-registry" >}}) explains the text and reference model. The dialogue continues in [configuration publishing and version identity]({{< ref "ai/design-research/05-runtime-and-execution/10-configuration-publishing-and-version-identity" >}}). Related [program and run history]({{< ref "ai/design-research/05-runtime-and-execution/06-program-versions-runs-and-results" >}}) remains separate.
 
-The original source overview (archived source 015) links the complete split. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records the original range and checksum.
+The original source overview (archived source 015) links the complete split. The audit records the original range and checksum.
 
 <!-- Declarative system configuration and instantiation source begins below. -->
 

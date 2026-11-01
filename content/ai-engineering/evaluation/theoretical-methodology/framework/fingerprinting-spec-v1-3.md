@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Fingerprinting Spec v1.3: Canonicalization and Hashing"
-description: "Configuration, inputs, dependencies, and evaluators need identities that survive harmless representation changes. Canonical JSON, expanded defaults, and versioned hashes define how those identities are computed and compared."
+description: "How to compute hashes that identify an AI system's configuration, inputs, fixed dependencies and measurement instrument, so that results can be compared. The instrument, called the ruler, consists of the deterministic checks or LLM judge applied to traces. Each fingerprint is a SHA-256 hash of canonical JSON, with defaults expanded to their resolved values and the settings of inactive features left out. The fingerprints of the configuration, inputs and fixed dependencies together form the execution key, which identifies what was run. The ruler's fingerprint is kept separate from that key, so that editing a judge does not invalidate runs already recorded. Two results are strictly comparable only when all four fingerprints match; a deliberate difference, such as the configuration in an online experiment, must be recorded as an exception. The specification is part of an early, experimental methodology."
 linkTitle: "Fingerprinting v1.3"
 ---
 

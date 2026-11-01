@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Building-Block Collection Before the Refactor"
-description: "The building-block topics collected before the March 2026 refactor, rewritten as a map: how courses divide what to learn, Educative's building blocks and interviewing.io's concepts by hub, and where each original section now lives."
+description: "A map from two published lists of system design building blocks, and from the author's own earlier collection, to the notes where each topic now lives. It first compares how six sources divide what to learn, among them Hello Interview, interviewing.io, Educative and microservices.io: each teaches a different unit, such as a concept, a component or a pattern. A component list says what exists, but not when to use a component or what it costs, so the topics are now arranged in hubs: notes that each state one design question, the forces that bear on it and the competing options. Tables then show which hub or other note now holds interviewing.io's twelve fundamental concepts, Educative's sixteen building blocks, and every topic of the earlier collection, including its study list and its template for describing a pattern. That collection was this page's earlier version. The page was rewritten in April 2026 and, unlike the other archived notes, no longer has its original wording."
 document_status: "archived"
 linkTitle: "Building Blocks"
 ---

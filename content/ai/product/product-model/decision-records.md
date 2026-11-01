@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Decision Records for Uncertainty"
-description: "A proposed record system for AI uncertainty preserves approach decisions, problem reformulations, and possibility judgments, linking experiment logs to durable reasons for continuing, changing, or abandoning work."
+description: "A proposal for short records of why an AI team adopted, changed or dropped an approach, in the style of architecture decision records (ADRs). Experiment trackers and model cards rarely keep that reasoning, so teams rediscover the same dead ends. There are three types, each with required fields: an Approach Record for taking up or stopping a method, a Reformulation Record for rewriting the problem itself, and a Possibility Judgment for whether a capability still looks attainable. A minimal experiment log feeds them, and no approach is killed without its record. ADRs capture choices under relatively stable requirements; these capture choices made while what is possible is still shifting."
 linkTitle: "Decision Records"
 ---
 

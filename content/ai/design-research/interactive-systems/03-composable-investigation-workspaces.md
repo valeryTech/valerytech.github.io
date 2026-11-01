@@ -4,7 +4,7 @@ toc: true
 title: "Composable Investigation Workspaces"
 aliases:
   - "/contributions/investigation-composition/"
-description: "A dialogue on typed investigation operations, provenance-preserving composition, inspectable nested blocks, and evidence constraints, with visual graphs derived from dependencies."
+description: "An investigation built from small typed operations that people and agents combine as in Unix pipelines, with no fixed shape such as a matrix or graph. A saved LLM dialogue starts from the author's concern that an interface with such a shape, for example a matrix of documents against questions, makes the mental model too rigid. The LLM's reply proposes operations that exchange typed objects such as evidence and claims, each carrying provenance, so that a sentence in the final synthesis can be traced back to the original document. A graph then emerges from composition, and a matrix becomes one operation among others. Users work with these operations as blocks, which can be opened to show the pipeline inside. The reply questions wholly unrestricted combination: users compose freely, but every operation needs a strong contract. Some blocks transform nothing and set conditions for an acceptable result, such as requiring primary sources or abstaining when a claim is unsupported."
 linkTitle: "Composable Workspaces"
 ---
 
@@ -16,7 +16,7 @@ The question and complete reply remain together. The reply proposes typed operat
 
 Related notes develop the [investigation algebra]({{< ref "ai/design-research/04-investigation-and-epistemics/01-investigation-language-and-algebra" >}}) and [epistemic contracts]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}). The next [retrieval dialogue]({{< ref "ai/design-research/04-investigation-and-epistemics/05-multirepresentation-retrieval-and-projections" >}}) asks about multidimensional representations and views.
 
-The [reassembly map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records the original range.
+The reassembly map records the original range.
 
 <a id="original-dialogue"></a>
 

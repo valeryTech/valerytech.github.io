@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Code Intelligence"
-description: "A worked concept for an engineering assistant that combines structural code analysis, hybrid retrieval, and human verification."
+description: "The proposed engineering assistant would reason about a codebase as a connected software system, not only as text to search. It is a design exploration, not a built product. Current assistants find text well, but by default they don't show how a system is put together: type hierarchies, service boundaries, configuration, history. The design combines a structural index from syntax trees and language servers, several complementary search signals, and a step where the engineer confirms the likely subsystem before the search expands. None of the building blocks is new, and what prior work leaves open is narrower: whether linking configuration, history and runtime evidence to code helps, and how much each level of structure adds over tuned text search and a grep agent. The linked notes are grouped as thesis, design, research and the read-only Repository Expert, the first product. The thesis and evaluation plan says what would refute the idea."
 linkTitle: "Code Intelligence"
 ---
 

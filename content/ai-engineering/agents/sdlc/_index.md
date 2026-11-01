@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Work with Software Assistants"
-description: "A working model of engineering work with software assistants: goals, activities and task types, reasoning and cycles, participants and processes, concrete workflows, and how to build and revise them from real tasks."
+description: "A working model of how engineering work is organized when people, coding agents, and automated checks do it together. It keeps five ideas apart. Activities are the six general kinds of work, from framing a problem to release, operation, and learning. A task type, such as fixing a bug, combines the activities it needs. A workflow gives the concrete steps, participants, decision points, and checks for one task type. Phases are periods in a project's life, and cycles repeat at several scales, from a single step to learning across projects. Each note answers one question: why the work is done, what it consists of, how to reason in any step, how to coordinate, how a workflow brings this together, and how to build one from real tasks. Goal Planes states the goals of the project and of the agent setup, and Workflows gives the format that two worked examples follow. The concepts are meant to be revised when real cases show a gap."
 linkTitle: "SDLC"
 ---
 

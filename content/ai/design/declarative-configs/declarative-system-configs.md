@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Versioning and Composing Declarative Configurations"
-description: "Develops configuration identity and composition through logical versions, Git revisions, immutable resolved artifacts, dependency locks, deployment pointers, and separate evaluation plans."
+description: "How to identify versions of a declaratively configured AI system, and how its components and evaluations should refer to one another. Three identities are kept apart: the human version, such as support-agent@42, the Git commit it came from, and the resolved artifact that is actually started. A Git tag can publish a version but should not be the runtime identity, and an evaluation run against an alias such as production records what the alias meant at that moment. Within one repository each prompt or system has its own immutable version, as packages do, while a commit identifies the snapshot of everything. An evaluation plan refers to the system under test and the test suite without copying their contents, so that what is tested stays separate from how it is tested. This is a proposed design."
 linkTitle: "Versions and Composition"
 ---
 ## Tags and runtime identity

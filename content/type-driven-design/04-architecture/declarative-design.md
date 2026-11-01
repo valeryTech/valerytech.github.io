@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Declarative Specifications and Engines"
-description: "Declarative specifications and execution engines, four senses of \\\"declarative\\\", the connection to functional programming, DSLs, model-driven engineering and ontologies, and key contributors."
+description: "What makes a system declarative: a specification whose meaning doesn't depend on how it is run, and an engine left free to choose how to satisfy it. The quick test is whether the engine could reorder, parallelize, cache or skip a step without changing what the specification means. A SQL query or a Kubernetes manifest passes, while a YAML file that lists an agent's steps in sequence is an imperative program moved into a file. The literature uses the word in four senses, and only one, a goal plus an engine that plans, passes the test; the others are a program held as a value and run later, code that names the operations and leaves a library to decide the mechanics, and declarative steps inside an imperative program. Three 2026 papers on agent systems serve as cases. The rest relates declarative systems to functional programming, domain-specific languages, model-driven engineering and ontologies, and lists influential contributors from McCarthy and Codd to Gruber."
 linkTitle: "Declarative Specifications"
 ---
 

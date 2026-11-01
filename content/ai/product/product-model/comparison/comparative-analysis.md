@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Torres and Cagan: A Comparative Analysis"
-description: "A broader comparative research report places Cagan’s organizational model alongside Torres’s team discovery habits, evaluates supporting evidence and critiques, and proposes a hybrid adoption path beyond the earlier AI-focused survey."
+description: "A research report that finds Marty Cagan's (SVPG) and Teresa Torres's approaches to product work largely compatible, as they operate at different levels. SVPG supplies the strategy, the durable empowered team and accountability for results; Torres supplies the team's discovery routine of weekly customer contact, opportunity solution trees and assumption tests. The main difference is where each puts structure and decision authority: Cagan makes each role answer for particular risks, while Torres makes the product trio jointly responsible for all of them. Company cases such as Spotify show that the practices are workable, and peer-reviewed research supports mechanisms such as rapid feedback and cross-functional learning, but the evidence doesn't establish that adopting either framework as a package causes better results. The report recommends a hybrid, tried by pilot teams before it is scaled, with adjustments for regulated, hardware and AI products."
 linkTitle: "Comparative Analysis"
 ---
 ## Executive summary

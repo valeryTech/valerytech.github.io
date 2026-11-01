@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Preparation Notes Before the Refactor"
-description: "The original preparation plan connecting technical foundations, toolbox development, repeated practice, mock interviews, communities, and broader engineering disciplines."
+description: "An early plan for preparing for system design interviews: what to learn, how the field connects to others, and how to practice. Plan v0.1 starts with a small toolbox of patterns and frameworks, because choosing tools takes time, then applies it to varied problems, refines it from the gaps that appear, and keeps a log of lessons. A tree links system design to software engineering, distributed systems, data, product and UX, and organizational context. The notes also ask how an interview differs from real delivery: it lasts about 45 minutes and leaves out the organization, the team and project management. Practice advice from Hello Interview and interviewing.io follows, such as trying a question before reading its answer and mastering the basic principles first, with links to mock interviews. The working note, System Design: Study and Practice, turns this into a practice loop."
 document_status: "archived"
 linkTitle: "Preparation Notes"
 ---

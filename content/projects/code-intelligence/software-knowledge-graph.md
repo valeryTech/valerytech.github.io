@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Software Knowledge Graph"
-description: "Extending the code property graph with history, intent, runtime and ecosystem layers into one queryable graph of the software lifecycle."
+description: "Joining a code graph to Git history, tickets, design docs and production errors would let an assistant answer why code is as it is, not only what it does. The proposed graph has two layers that share node IDs: a deterministic code graph built from compilers and language servers, and a graph of the development lifecycle. A schema of nodes and edges supports traversals for root-cause, impact and incident questions. In Microsoft's GraphRAG an LLM extracts relationships from text, while many edges here come from tools that already know them. The difference is one of degree, though, because links such as commit to ticket are parsed from conventions. Every edge therefore records its provenance, from verified by analysis to extracted by an LLM, so that traversals can keep to the reliable ones."
 linkTitle: "Software Knowledge Graph"
 ---
 

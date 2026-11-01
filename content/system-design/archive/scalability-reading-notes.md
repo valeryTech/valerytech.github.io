@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Scalability Reading Notes"
-description: "Archived scalability definitions and reading excerpts covering scaling strategies, partitioning, queues, caching, CQRS, stateless services, autoscaling, and performance trade-offs."
+description: "Excerpts on what scalability means and how systems are scaled, collected from books, articles and pattern guides with a few personal remarks. They include Weinstock and Goodenough's two definitions: handling more work without adding resources, and repeatedly applying a cost-effective strategy to extend capacity. Four types of scaling follow (vertical scaling, horizontal duplication, data partitioning and functional decomposition), to be combined according to the constraint you face. Later excerpts cover Azure's queue patterns, CQRS as one of the harder ways to scale, stateless servers with sessions in a shared store, and the danger of building for massive scale from the beginning. With a performance problem the system is slow for a single user; with a scalability problem it is slow only under heavy load. The working note, Scalability in System Design, replaces the excerpts with a sourced argument and shows how to state a scalability claim precisely."
 document_status: "archived"
 linkTitle: "Scalability Reading Notes"
 ---

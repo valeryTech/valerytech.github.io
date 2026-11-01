@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Jev: TypeSafe AI's Decision Model"
-description: "An introduction to Jev as a probabilistic decision model for bounded software tasks, covering typed answers, uncertainty, related approaches, and integration patterns."
-linkTitle: "Jev Overview"
+description: "Jev, a hosted model from TypeSafe AI, makes bounded decisions inside software: given context, a question and allowed answers, it returns probabilities. This introduction explains its main question types: Choice selects from options you define, Noul estimates the probability that a statement is true, and Score gives a position on an ordered scale. It also compares Jev with similar models and shows a basic integration. Structured output alone is not new, so Jev's case rests on speed, cost, decision quality and usable probabilities. A valid answer can still be wrong, and the threshold for acting on one should follow from the cost of an error. The evidence is judged enough to evaluate Jev for fast, bounded semantic judgments, but not to show universal superiority or guaranteed calibration. The central principle is useful without Jev: ask narrow questions, preserve the uncertainty, and keep application policy in code."
+linkTitle: "Overview"
 ---
 **Jev is TypeSafe AI's model for making bounded decisions inside software.** You give it context, a question, and a defined answer space. It returns values and probability estimates that your code can use directly. A useful mental model is a **general-purpose, promptable classifier**: you describe the classification task at request time, without training a separate model for each task. [TypeSafe](https://docs.typesafe.ai/introduction)
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "3.2 Typed DSL and Compiler"
-description: "Proposes typed intermediate programs with explicit effects, extensible operator contracts, compositional guarantees, and structured compiler feedback, separating static admissibility from empirical task correctness."
+description: "A proposed language for agent plans: the LLM writes a restricted typed program, and a compiler rejects invalid ones before anything executes. Types carry domain facts such as an approved payment, control flow is bounded, and each operator has a contract that declares its effects, failures and state changes, so that properties of a whole program can be derived from its parts. Effect, capability, handler and policy stay four separate ideas: what a computation may request, who is authorized, what can perform it, and when it is allowed. Checks run from cheap to expensive, and structured diagnostics let the model repair one node instead of the whole plan. The operational language comes first; declarative goals, cost, latency and answer quality are left for later. Static validation can show that a program is well formed and permitted, but not that a claim is supported by its source or a conclusion is correct. The proposals come from an edited LLM dialogue."
 weight: "20"
 linkTitle: "3.2 Typed DSL and Compiler"
 ---

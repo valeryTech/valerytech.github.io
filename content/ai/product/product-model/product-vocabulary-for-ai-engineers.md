@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Product Vocabulary for an AI Engineer"
-description: "A working glossary adapts three Product Talk articles into product definitions, conversational phrases, and engineering-to-product translations, distinguishing outcomes, opportunities, roadmap uncertainty, discovery evidence, and AI behavior quality."
+description: "A glossary that helps an engineer discuss user problems, uncertainty, discovery and quality with product managers and designers. It is adapted from three Product Talk articles by Teresa Torres. Each term has a meaning, sentences to say in a conversation and the article it comes from, grouped into product reasoning, roadmaps, customer research, early product stages and AI product language. Several entries depend on a distinction: an opportunity is a user need and not a feature, an outcome is what changes because of the output a team ships, uncertainty about timing is not uncertainty about the solution, and a working prompt is not yet a product. It ends with phrases sorted by situation, twenty terms to learn first, and a table that adds a product question to statements such as \"This can be built\"."
 linkTitle: "Product Vocabulary"
 ---
 

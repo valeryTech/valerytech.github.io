@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Hello Interview Delivery Framework"
-description: "Hello Interview’s timed delivery framework, moving from requirements, entities, and interfaces to a complete high-level design and focused deep dives."
+description: "The sequence of steps and timings that Hello Interview recommends for a system design interview, illustrated mainly with Twitter. It runs through requirements (about 5 minutes), core entities (2), the API or system interface (5), an optional data flow for data-processing systems (5), high-level design (10 to 15) and deep dives (10). The advice is to keep only the top few features, quantify the quality requirements where possible, and skip capacity estimates unless a number would change the design. Its main warning is against adding complexity too early: first finish a simple design that satisfies each API endpoint, only noting where a cache or queue might go, and improve it in the deep dives. Senior candidates are expected to lead that last stage while leaving the interviewer room to ask questions. The text is Hello Interview's own, kept as a source."
 linkTitle: "Hello Interview"
 ---
 

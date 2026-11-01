@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Representations, Composition, and Understanding in AI"
-description: "A conceptual research note on how representations guide construction, constraints support composition, and explicit models can help people develop understanding, with candidate principles and open questions."
+description: "Five working principles on how representations and constraints shape what people and generative models can build together, and what people understand of it. A representation can help an idea take shape, not only express it. Constraints can make new combinations dependable. Properties of the parts do not automatically become properties of the whole. An explicit model gives people something to question and revise. An unfinished representation is useful in itself, since a gap can be investigated and a failed check may mean that the requirement should change. Each principle has limits: a restriction may buy no relevant guarantee, and a visible or machine-checkable model is not thereby understood. Research on typed holes, type-constrained generation and information flow gives precedents for some of this, but the combined account is conceptual work and is not claimed as established or novel. The note was drafted with Codex and lists six questions still open."
 linkTitle: "Representation and Composition"
 ---
 

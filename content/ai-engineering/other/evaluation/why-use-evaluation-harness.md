@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How to Manage Behavioral Change in Production AI Systems"
-description: "Early draft guide on evaluation harnesses: why production AI systems need one, the behavioral contract, evaluation methods, and how the harness supports change validation and release gates."
+description: "Why teams need an evaluation harness to change the prompts, models, retrieval or tools of an AI system without losing control of its behavior. An early guide for engineering, product and platform teams, restored and kept for reference. It argues that the harness's core value is controlled change management: it doesn't define product success, but turns the team's definition into repeatable evidence for approving, reviewing or blocking a change. The work starts from a behavioral contract, which says what good behavior and unacceptable failure look like, and evaluates the delivered system, not only the model. The guide describes a minimum first harness, a measurement loop, methods from deterministic checks to production monitoring, evaluation data drawn from both the product definition and observed failures, and release gates. A harness reduces risk but cannot prove a system correct, so it should be paired with observability, incident review and human feedback."
 linkTitle: "Managing Behavioral Change"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Intent-Driven Architecture: DDD, Use Cases, and ADRs"
-description: "Frame architecture through user needs and jobs to be done, using domain language, DSLs, DDD practices, use cases, and decision records to preserve intent."
+description: "Practices that keep the reason for a system visible in its design: domain language, Event Storming, use cases and decision records. Structural diagrams show how a system is organized, but do not by themselves explain why a component exists. Domain-Driven Design (DDD) starts from the language of the business, and Event Storming works backward from domain events to the user actions and data behind them. Clean Architecture puts entities and use cases at the center, so top-level directories can be named after capabilities such as SubmitLoanApplication instead of Controllers or Views. Architecture Decision Records (ADRs) keep each choice with its reason, context and consequences. A short concept note."
 linkTitle: "Intent-Driven"
 ---
 

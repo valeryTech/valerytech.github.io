@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "A Practical Way to Study Coding-Agent Improvements"
-description: "Start from the decision a study could change, choose a method for the question, and decide what counts as improvement for each task type. Then work within the limits of few tasks and hidden parameters, and interpret the results without overclaiming."
+description: "How a team can study whether a change to its work with coding agents helps, for which tasks, and at what cost. A study starts from the decision its answer could change, turns it into a question that can be answered, and picks a fitting method, such as a controlled experiment, a case study or design science. One main outcome is chosen before anyone looks at the results, and the others, such as human effort, cost and later effects on the code, become limits the change must not break. With a few tasks a week, only large effects show, and a small one stays unproven. It ends with a seven-line study note to write before starting. This is guidance on method, with no study results."
 linkTitle: "Studying Improvements"
 ---
 ## Purpose

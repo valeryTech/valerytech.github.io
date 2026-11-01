@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Testing a Change During Review"
-description: "A retry test can miss duplicate writes if its timeout mock never saves anything. The worked example checks a lost response after commit, then inspects request identities, saved state, and side effects."
+description: "How a reviewer can test the important statements in a pull request, such as a claim that retries cannot create duplicates. What the system must do comes from a requirement, API contract or agreed design, because the PR description tells only what the author believes. The test needs checking too: whether it reaches the failure path, whether a mock assumes the behavior in question, and whether it would fail if the fix were removed. The worked example is a response lost after the server has saved the operation, a case missed by a mock that times out before saving. Other parts cover comparing old and new versions, changes to prompts, models and retrieval, and checking that automated review is useful."
 lastmod: "2026-04-19"
 linkTitle: "Testing During Review"
 ---

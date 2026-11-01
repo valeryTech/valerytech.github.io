@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Harness Reading Map"
-description: "A reading guide to papers and articles about agent harnesses, context engineering, runtime controls, and evaluation infrastructure."
+description: "An annotated reading list on agent harnesses: five papers, five articles and notes, and an order for reading them. It accompanies the formatted copy of the Object-Oriented Harness paper in this section, and each entry has one line on its relevance. The papers cover externalized memory and skills, evolving context, runtime controls, agent-environment failures and a systems theory of agents. The suggested order has five steps: a review of externalization for the broad view, a breakdown of coding-agent harnesses by function, an account of how Codex is built, the object-oriented paper, and the typed functional alternative to it."
 linkTitle: "Reading Map"
 ---
 

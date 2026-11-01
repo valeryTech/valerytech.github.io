@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "0.5 Environment Research Question and Its Critique"
-description: "Critiques shared state, runtime enforcement, and open workflows as premature foundational assumptions, while preserving an earlier participant-neutral environment question as one application."
+description: "An earlier research question about programmable environments shared by people, models and programs, and the objection that it assumes one architecture. In that architecture, participants change a shared state without a fixed workflow, and a runtime enforces rules on every change. The critique, made later but placed first, treats these features as design choices that a broader theory should explain, not as its foundations. That theory, described in Research Scope and Hierarchy (0.6), asks which constraints and composition rules preserve chosen guarantees when independently developed components are combined. The earlier LLM dialogue follows and rewords the question. It separates participants, which can initiate interaction, from passive resources such as a database, and replaces the question's phrase \"collaborate freely\" with a statement that no fixed workflow is required. The question remains one application of the theory."
 weight: "50"
 linkTitle: "0.5 Environment Question"
 ---

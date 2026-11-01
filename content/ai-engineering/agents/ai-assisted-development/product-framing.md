@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Defining the Product Before Building"
-description: "A buildable brief identifies who needs what outcome and how they complete the job. Separating agreed requirements from existing behavior, assumptions, and open choices gives engineers and agents a basis for design."
+description: "A short product brief, written before system design, says who the product is for, what they need to do and what it should help them accomplish. It keeps agreed requirements apart from current behavior, assumptions and open questions, so that engineers and coding agents don't guess at important product choices. A question is worth resolving now only if different answers would change a decision needed now. An agent can draft the brief and make routine choices, but brings open product choices to the responsible person. The brief is ready when the next person can proceed without inventing product intent. A table lists its seven parts, and short instructions for a coding agent close the note."
 lastmod: "2026-04-19"
 linkTitle: "Product Framing"
 ---

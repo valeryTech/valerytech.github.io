@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "URL Shortener: Working Design"
-description: "A working URL-shortener design covering requirements, redirect and creation APIs, data ownership, read/write flows, uniqueness, caching, consistency, and deep-dive choices."
+description: "A URL shortener designed from a simple baseline: one service and its mapping store, which create short links and resolve them to the original URL. This is the main design in a practice exercise; other notes hold proposed quality targets and earlier designs. This design fixes the core requirements, the API contract, and the read and write paths step by step. Opening a short link returns a 302 redirect, an initial choice that may change once caching is decided. Custom aliases and expiration are optional; accounts and click analytics are out of scope. Uniqueness has to be enforced when the mapping is stored, because checking availability beforehand is not safe under concurrency. Caches, replicas, partitioning or a separate code generator are added only when a chosen requirement justifies them. Workload and service targets are left open, and deep dives are posed as choices to compare, from code allocation to resolving a link right after it is created."
 document_status: "canonical"
 linkTitle: "Working Design"
 ---
@@ -154,7 +154,7 @@ A simple initial store remains an option. The question "when would a separate co
 
 - [Requirements and product framing]({{< ref "system-design/projects/url-shortener/url-shortener-useful" >}}).
 - [Interview checklist and design skeleton]({{< ref "system-design/projects/url-shortener/url-shortener-additional" >}}).
-- [Key-generation review]({{< ref "system-design/to-sort/case-study-excerpts" >}}#tiny-url).
+- Key-generation review.
 - [Design video](https://www.youtube.com/watch?v=Cg3XIqs_-4c).
 - [Code-generation discussion](https://www.youtube.com/watch?v=HHUi8F_qAXM).
 - [Additional design video](https://www.youtube.com/watch?v=iUU4O1sWtJA).

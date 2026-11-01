@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design: Stronger Type Systems"
-description: "Type systems that say more than ordinary ones: refinement types and how they are checked, what each language offers, the step to dependent types, and the Scala type system's features for correctness."
+description: "Type systems that can state more than ordinary static types: predicates checked by a solver, types that depend on values, and Scala's richer type features. Start with refinement types: one note explains the concept, how the checking works and its limits, and the next goes through Python, TypeScript, Haskell, Rust, Ada and Scala, where the term also has a second meaning. Dependent types are the step beyond them, with two senses of \"dependent\" told apart. The last note is a reference on the Scala features, from abstract types to multiversal equality."
 weight: "50"
 linkTitle: "Stronger Type Systems"
 ---

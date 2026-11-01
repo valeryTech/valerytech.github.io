@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Python Data Model, Annotations, and Pydantic"
-description: "Explain Python's runtime class creation, annotations, and dataclasses, and trace how Pydantic builds schemas and calls its Rust validation engine."
+description: "How Python creates classes at runtime, and how Pydantic turns their annotations into a schema that a compiled Rust validator runs in the same process. The central distinction is between describing a type and executing code that interprets or enforces that description: annotations supply metadata, and a dataclass generates methods without validating values. A small Pydantic V2 application is traced from interpreter startup through imports and class creation to the first validation call. A model defined at module level normally has its validator built before main() runs, although Pydantic can defer some schemas. The note also explains how the Rust extension is loaded and exposed to Python through PyO3."
 linkTitle: "Data Model and Pydantic"
 ---
 

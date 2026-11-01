@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Driven Design"
-description: "Using the type system as a design tool: modeling states, workflows, errors, invariants and boundaries so that types record what has been established and which operations are legal."
+description: "Using the type system as a software-design tool, so that types record what has already happened and which operations are legal now. A value moves from a weaker type to a stronger one once something about it has been established: a string becomes an Email, a draft order becomes a submitted order and then a paid one. The approach has costs, including conversion code at every boundary, types that lie because something constructs them without checking, facts that expire, and precise models made before the domain is understood. The notes are in five parts, in reading order: foundations, parsing and evidence, domain modeling, architecture, and stronger type systems, which covers refinement types, dependent types and Scala. An index of books, papers and slides shows which notes use each source. Start with the reading paths to pick a route through the sources, or with the foundations to read the notes in order."
 linkTitle: "Type-Driven Design"
 ---
 
@@ -113,7 +113,7 @@ The notes sit in five subfolders, in reading order; each folder has an index. St
 
 
 - [Reading Paths]({{< ref "type-driven-design/reading-paths" >}}): a map of every source with where it's held, and curricula for practical type-driven design, runtime checks and type evidence, and type theory.
-- provenance: raw input, related private material, and the history of the notes.
+- provenance: sources and history of these notes.
 
 ## Sources in the library
 

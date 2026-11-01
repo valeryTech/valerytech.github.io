@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluators"
-description: "What an evaluator is, the kinds of evaluators (deterministic evaluators, LLM judges, and human review), reference-free and reference-based evaluation, and how LLM judge prompts are written."
+description: "An evaluator reads a trace of an AI application, or part of one, and returns Pass or Fail for a single failure mode. Following Shankar and Husain's Evals for AI Engineers, the note first says which failure modes deserve one: a specification failure comes from an unclear prompt and is fixed there, while a generalization failure, where the model fails despite clear instructions, gets an evaluator. Deterministic evaluators are fast and cheap but check only the letter of a rule. LLM judges suit narrow questions that need interpretation, but have known biases and vary between runs. Human review is what every automated evaluator stands in for. The note also gives the four parts of a judge prompt, and says when to compare an output with a labeled answer (reference-based) or check it against criteria alone (reference-free)."
 linkTitle: "Evaluators"
 ---
 

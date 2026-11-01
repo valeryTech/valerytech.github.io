@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Programming Reading Paths"
-description: "Goal-ordered routes through the library for Scala, Haskell, functional application design and theory, followed by articles, books, courses, talks and blogs."
+description: "Which functional programming books to read, and in what order, for four goals: Scala, Haskell, designing applications, and theory. The entries say what each book covers, which concept notes it supports and, for the longer books, what to skim or skip. The Scala path runs from Grokking Functional Programming to Volpe's Practical FP in Scala and Functional Event-Driven Architecture, with Zionomicon as a ZIO branch in place of or after Essential Effects. The Haskell path starts with Allen and Moronuki for the full drill, or with Skinner if functional programming is already familiar, and ends with type-level programming. The design path starts with Wlaschin, then takes Ghosh for Scala or Granin for Haskell. The theory path (lambda calculus, folds, category theory) isn't needed to write functional programs and is best read alongside the practical ones. Articles, courses, talks, blogs and slide decks outside the paths are listed at the end."
 weight: "10"
 linkTitle: "Reading Paths"
 ---

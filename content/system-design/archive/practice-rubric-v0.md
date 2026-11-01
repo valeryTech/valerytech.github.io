@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original System Design Practice Rubric"
-description: "The original practice assessment proposal, including weighted criteria, behavioral rating scales, timing suggestions, scoring thresholds, and capacity-estimation shorthand."
+description: "A proposed scoring rubric for a 60-minute senior system design interview, with eight weighted constructs each rated from 1 to 5. The constructs run from problem framing and API contracts to operability and evolution, and every rating is anchored to observable behavior so that vague signals become explicit scores. High-level architecture carries the largest weight, 20 percent. Framing, architecture and storage must each reach at least 3, a weighted composite sets the decision band, and a bonus for product awareness cannot make up for a failed gate. Timeboxes, red flags, hints for a stuck candidate, an interviewer checklist, a scoring sheet and capacity-estimation shorthand complete it. This is the original version; the working rubric changes the timings, restates the capacity formulas and says the weights have not been calibrated."
 document_status: "archived"
 linkTitle: "Practice Rubric"
 ---
@@ -253,5 +253,3 @@ Decision:  Strong Hire / Hire / Lean No / No Hire
 - Cache sizing: `hotset keys × avg value size`; check hit-rate needed to meet p95 latency.
 - Queue depth: `arrival rate - service rate` over burst window -> required backlog and latency budget.
 - Shard count: `(peak writes per shard) ≤ write limit per node` with headroom (e.g., 50-60%).
-
-_If useful, I can also generate a one-page candidate handout with a blank worksheet for SLOs, capacity, and a consistency checklist, aligned to this rubric._

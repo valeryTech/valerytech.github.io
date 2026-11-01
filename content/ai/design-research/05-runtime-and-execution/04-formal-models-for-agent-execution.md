@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.4 Formal Models for Agent Execution"
-description: "Compares complementary execution formalisms: Petri nets for concurrency and resources, types and effects for local constraints, temporal logic for history obligations, and behavior trees for recovery."
+description: "Which formalism gives which guarantee when an LLM agent runs: types and effects, contracts, temporal logic, Petri nets and provenance models. Types and effects suit local properties, Hoare-style contracts suit operations that change state, temporal logic suits whole histories, such as no payment before approval, and Colored Petri Nets suit concurrency and resources. The proposal is to compose them instead of declaring one of them the theory. The model may decide that an operation is useful; a runtime outside the model applies explicit rules to decide whether it is legal. A candidate soundness theorem covers the safety and provenance invariants of runs in which the runtime commits a state change only after verifying it. It deliberately does not claim that a model's judgments are true. The suggested next step is to express five to ten difficult agent workflows as Colored Petri Nets and see where the formalism breaks. The argument is a proposal from edited LLM dialogue."
 weight: "40"
 linkTitle: "5.4 Formal Execution Models"
 ---
@@ -390,7 +390,7 @@ Finding<
 ```
 
 
-That generalises the epistemic type/effect idea in the compiler notes from investigations to arbitrary agentic computation. ([Project note: compiler-approach](#note-compiler-approach))
+That generalises the epistemic type/effect idea in the compiler notes from investigations to arbitrary agentic computation. ([Project note](#project-note))
 
 **Hoare-style contracts** are a good fit for state-changing operators. Hoare logic's basic idea is that an operation is related to a precondition and a postcondition; ToolGate demonstrates how naturally that maps to agent tool calls. ([Liu et al. 2026](#liu-2026); [Hoare 1969](#hoare-1969)) A bank operation could be expressed schematically as:
 
@@ -528,7 +528,7 @@ These entries are copied from the [shared bibliography]({{< ref "ai/design-resea
 - <span id="liu-2026"></span>Liu, Yanming, et al. (2026). [ToolGate: Contract-Grounded and Verified Tool Execution for LLMs](https://aclanthology.org/2026.findings-acl.470/). Findings of ACL 2026.
 - <span id="lucassen-1988"></span>Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564.
 - <span id="pnueli-1977"></span>Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32.
-- <span id="note-compiler-approach"></span>Project note (user-provided). *compiler-approach.md*.
+- <span id="project-note"></span>Project note (user-provided, not published).
 - <span id="van-der-aalst-1998"></span>van der Aalst, W. M. P. (1998). [The Application of Petri Nets to Workflow Management](https://doi.org/10.1142/S0218126698000043). *Journal of Circuits, Systems and Computers* 8(1):21-66. doi:10.1142/S0218126698000043.
 - <span id="w3c-2013-prov-primer"></span>W3C (2013). [PROV Model Primer](https://www.w3.org/TR/prov-primer/). W3C Working Group Note.
 - <span id="wenz-2026"></span>Wenz, Fabian, Felix Treutwein, Kai Arenja, Çagatay Demiralp, and Michael Stonebraker (2026). [An Alternate Agentic AI Architecture (It's About the Data)](https://arxiv.org/abs/2604.21413). arXiv:2604.21413 (RUBICON).

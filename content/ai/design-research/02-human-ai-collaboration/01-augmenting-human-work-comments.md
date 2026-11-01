@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.1 Comments on Augmenting Human Work"
-description: "Reviews the shift toward shared work and co-writing, distinguishing active roles from agency, faithful rewriting from developing claims, and intended augmentation from demonstrated benefit."
+description: "Limits of a proposal to design AI products around people and AI working toward a shared goal, not around prompts and answers: comments by Codex. The proposal comes from a saved LLM dialogue in the note on augmenting human work (2.1). A chat interface does not show that a system lacks durable state or progress toward a goal, and calling AI a participant does not establish agency, human-like intent or accountability. Augmentation is an intended combined benefit, and the dialogue gives no measurements of quality, learning, time or cost. The commented note ends with a sketch that extends a text rewriter into a shared writing workspace. On that sketch, the comments separate preserving a claim from developing it: better terminology can also change a claim's meaning, scope or certainty, so a later design should show such changes and let the writer accept or reject them. The literature and product claims of the commented note are not verified."
 weight: "11"
 linkTitle: "2.1 Comments"
 ---
@@ -34,7 +34,7 @@ The [collaboration evaluation framework]({{< ref "ai/design-research/06-research
 
 The original heading marked "first part (to rewrite)" and the placeholder remain intact within the imported dialogue. They are part of the source, not instructions followed during reassembly.
 
-All pre-stage bytes of the augmentation note remain an unchanged prefix. A new line terminator and navigation separate that text from the imported passage. The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-5-participant-profiles-and-design-practices) records the boundary and all original ranges.
+All pre-stage bytes of the augmentation note remain an unchanged prefix. A new line terminator and navigation separate that text from the imported passage. The mapping log records the boundary and all original ranges.
 
 The new comments and arrangement select no implementation or experiment.
 
@@ -68,4 +68,4 @@ The [language-intent note]({{< ref "ai/design-research/interactive-systems/07-la
 
 The Matrix statement and closing reflection describe a possible interface and a change in product framing. They do not establish that Matrix is required, that the AI has authority to publish text, or that the combined process improves writing.
 
-The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#co-writer-sketches) records unchanged source text and the original absence of a final newline.
+The audit records unchanged source text and the original absence of a final newline.

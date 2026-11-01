@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "B2B and Professional Job Families"
-description: "A catalog of eight B2B and professional product families, organized by recurring job, each with a possible buyer, users, useful result, and specialist variations for finding where an LLM product fits."
+description: "Recurring jobs in professional and business work where an LLM product might fit, cataloged in eight product families for browsing. The families run from client collaboration and evidence review through research, technical work, service operations, organizational knowledge and team facilitation to professional learning. Each candidate, such as a contract review assistant or a work handover assistant, is listed with a possible buyer, its users, the recurring job and the useful result. For client work, the professional-side, client-side and shared versions are separate product choices. Two shorter parts add creative and creator businesses and broader platform offerings. The list is unranked, and the buyers are plausible budget owners to investigate, not validated markets."
 linkTitle: "B2B Job Families"
 ---
 

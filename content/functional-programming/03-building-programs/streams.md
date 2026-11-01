@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Functional Streams with fs2 and conduit"
-description: "From lazy lists to effectful pull-based streams: why laziness gives modularity, why lazy I/O isn't enough, fs2, conduit and pipes, resource safety, backpressure and stream fusion."
+description: "Processing sequences produced on demand, from lazy lists to effectful streaming libraries: fs2 in Scala; conduit, pipes and streaming in Haskell. Laziness interleaves the stages of a pipeline and, in Hughes's argument, lets a generator and a selector be written separately, but it mixes badly with side effects: a file read through a lazy list may be closed too early or never. Effectful streams keep the compositional style by making a stream an immutable value that describes a program, one that emits elements, runs effects and finishes with a result. Because the consumer pulls each element, a single-threaded pipeline has backpressure built in. Releasing resources needs explicit support, such as Stream.bracket in fs2 or resourcet in Haskell, and stages that run concurrently need bounded buffers. The last part explains how GHC can fuse list stages into one loop, an optimisation the effectful libraries mostly don't rely on."
 weight: "40"
 linkTitle: "Streams"
 ---

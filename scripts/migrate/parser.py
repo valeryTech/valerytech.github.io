@@ -19,6 +19,7 @@ EMBED_LINE_RE = re.compile(r"^!\[\[([^\]]+)\]\]\s*$")
 FENCE_START_RE = re.compile(r"^(\s*)(`{3,}|~{3,})(.*)$")
 # An Obsidian tag at the start of a line, such as #todo, where a heading would need a space.
 TAG_LINE_RE = re.compile(r"^#[A-Za-z][\w/-]*(?:\s|$)")
+QUOTED_ESCAPE_RE = re.compile(r'\\(["\\])')
 
 
 def parse_simple_frontmatter(raw: str) -> dict[str, Any]:
@@ -50,10 +51,10 @@ def parse_scalar(value: str) -> Any:
         return True
     if value in {"false", "False"}:
         return False
-    if (value.startswith('"') and value.endswith('"')) or (
-        value.startswith("'") and value.endswith("'")
-    ):
-        return value[1:-1]
+    if value.startswith('"') and value.endswith('"'):
+        return QUOTED_ESCAPE_RE.sub(r"\1", value[1:-1])
+    if value.startswith("'") and value.endswith("'"):
+        return value[1:-1].replace("''", "'")
     return value
 
 

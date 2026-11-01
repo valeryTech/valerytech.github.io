@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "SVPG Risk Dimensions and Continuous Discovery, Reassembled"
-description: "Risk dimensions cover ways a solution can fail; opportunity trees organize the choices around it. This synthesis explains how concrete assumptions, explicit Ethics, and evidence connect the two while keeping their roles distinct."
+description: "How to combine SVPG's four product risks with Teresa Torres's Opportunity Solution Tree, with a reason given for each choice. Value, usability, feasibility and viability are treated as dimensions of solution risk only; choosing the problem, understanding it, reaching the outcome and routine delivery fall outside them. The tree describes the decision structure, and the dimensions are a separate axis for finding ways a candidate solution could fail. The unit of discovery work is a concrete assumption with its evidence and the consequence if it is false. The synthesis keeps SVPG's word value over Torres's desirability, puts legal and organizational constraints under viability, and makes ethics an explicit fifth dimension. It rearranges passages from two other notes around one argument: a report comparing SVPG with Torres, and early notes on what to call the four dimensions. This is supporting research; the guidance to follow is the shorter model, Risk, Assumptions, and Evidence."
 linkTitle: "Reassembled Report"
 ---
 

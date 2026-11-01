@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Source Notes from the Empowered-Team Draft"
-description: "The fragments connect strategic problems to empowered teams, solution experiments, and production work. They retain planning questions about evidence strength, shared understanding, and the two-way flow between discovery and delivery."
+description: "Leftover fragments of a draft on empowered product teams: a planning list, repeated statements and broken references that the main documents didn't use. They are not part of the AI product operating model, the author's principles for reasoning about product work when it is not yet known which solution will work or how well it will behave. One fragment proposes a chain in which product strategy supplies the problems, empowered teams turn them into solutions, discovery manages the uncertainty, delivery makes the production changes and outcome measurement closes the loop. Others summarize Cagan's account of stakeholders who pick features and pass them to feature teams through a roadmap, and describe the interface between discovery and delivery as a conceptual one inside a single team, not a handoff. Most points about that interface now appear in the author's current note on discovery and delivery, or in separate notes that keep other versions of the interface."
 linkTitle: "Team Draft Source Notes"
 ---
 
@@ -69,4 +69,4 @@ The source repeats that the feature should not be the main lifecycle object. It 
 
 The source says that shared understanding matters but is a property of the continuing team, not an item passed across an interface. It repeats that the interface is two-way, that discovery mainly reduces uncertainty, and that delivery mainly creates something customers can depend on. It also notes that an "effective solution" has not proved the business result. It ends by saying that prototype-as-spec, non-functional requirements, experiment design, evidence strength, and individual risk tests can be explained below the main model.
 
-> **Editorial comment:** Most of these points now appear in [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) or in separate alternative notes. They remain here because the source included them in draft or repeated form.
+> **Editorial comment:** Most of these points now appear in [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) or in separate alternative notes. They remain here because the source included them in draft or repeated form.

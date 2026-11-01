@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Comments on the Design Research Document Map"
-description: "Reviews gaps and evidence behind the conceptual document map, preserving distinctions among protocols, authority, interpretation, and evaluation while proposing question-based navigation and links to interactive systems."
+description: "An account of one editorial pass over the design research document map: which gaps were reviewed, which links were added and what the diagrams do not show. The map shows how the notes in the author's design research notebook relate, with diagrams of suggested links and a catalog that lists the notes. The pass considered 26 notes that were in the catalog but had no suggested link, and connected 25 of them. Each new link rests on a passage that was checked in the notes. The pass verified no cited paper or product claim. The new diagrams keep distinctions in place: a permitted sequence of interactions does not show that participants reached a shared understanding, and a program can express an operation without authority to perform it. Still to be done are navigation by design question, labels that tell dialogue, proposals, examples and new analysis apart, and a companion map for the neighboring collection on interactive systems, in which people inspect and change intermediate work."
 linkTitle: "Document Map Comments"
 ---
 

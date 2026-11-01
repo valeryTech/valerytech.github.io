@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.5 Trusted Effect Boundaries"
-description: "Examines non-bypassable mediation of consequential actions, separating untrusted language data, provenance, task capability, authenticated authority, and authorization of concrete operation arguments from model-generated requests."
+description: "Why an LLM's request to act should pass through a mechanism outside the model that authorizes the concrete operation and its arguments. The model reads user instructions, retrieved data and injected instructions through one channel, so a sentence claiming the CFO's approval proves no authority. The design target is the classical reference monitor, which every proposed effect must pass, and general access to a payment tool is not permission for a refund of a given amount. Three systems serve as examples. CaMeL protects tool-using LLMs from prompt injection by separating trusted control flow from untrusted data. AgentSpec enforces written rules on an agent as it runs, but a mechanism can faithfully enforce a bad policy. seL4 is a formally verified operating-system kernel, and a proof is only as broad as its assumptions. Verification is split into nine questions, each with its own mechanism. The text joins part of a generated report with two passages of LLM dialogue."
 weight: "50"
 linkTitle: "5.5 Trusted Effect Boundaries"
 ---
@@ -137,7 +137,7 @@ These definitions are local copies from the [complete original bibliography]({{<
 
 The following passage from the natural-language interface dialogue (archived source 011) retains the full email example and proposed safeguards. Its statements about models and security remain saved LLM claims rather than independently checked findings from the split.
 
-The [language-intent note]({{< ref "ai/design-research/interactive-systems/07-language-intent-and-hybrid-interaction" >}}) retains the opening request and general argument. The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-7-natural-language-interface-dialogue) records the original range.
+The [language-intent note]({{< ref "ai/design-research/interactive-systems/07-language-intent-and-hybrid-interaction" >}}) retains the opening request and general argument. The audit map records the original range.
 
 <!-- Natural-language instruction-boundary passage begins below. -->
 
@@ -194,7 +194,7 @@ Natural language cannot replace those.
 
 The following passage from the language-interface architecture reply (archived source 012) retains the complete authority example and proposed refusal of a refund. The distinction concerns permission for the concrete operation and its arguments rather than general access to a tool. The passage remains a saved proposal, not an implemented security guarantee.
 
-The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the overall model. The related [operation contract]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) is separate from authority to execute it. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the original range.
+The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the overall model. The related [operation contract]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) is separate from authority to execute it. The stage 8 audit records the original range.
 
 <!-- Concrete-operation authorization passage begins below. -->
 

@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "AI System Design: Research Conversation"
-description: "A conversation about designing systems with people, software, data, and LLMs, separating generative capabilities from workflow control, validation, and authority."
-linkTitle: "Analyze AI System Design"
+description: "Which parts of the work to delegate to an LLM, and what the surrounding system must provide, check and control: an edited two-turn research conversation. The opening message sets out two directions, limiting LLM unreliability and using LLM strengths. The reply turns them into two objectives for every mechanism, since domain models, types, DSLs, tools and sandboxes can serve both. It treats a model's output and the authority granted to it as separate decisions. It also divides guardrails into three kinds: guidance, such as a prompt, which influences generation; judgment, such as an LLM judge's assessment, which can be wrong; and enforcement, such as an authorization check, which controls a specified boundary. The second turn brings in eight overlapping product cases and starts from an activity and its intended result. The reply adds that responsibility for each activity should be allocated between people, models and software, and that a produced output is not yet an accepted result."
+linkTitle: "AI System Design"
 ---
 
 Publication note, 2026-04-28: This dialogue is edited for public release. Private source links and account metadata are omitted; personal details may be generalized.

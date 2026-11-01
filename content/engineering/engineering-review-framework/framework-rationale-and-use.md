@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Engineering Review Framework: Rationale and Use"
-description: "Use the Engineering Review Framework to retain context, choose review depth, and connect checklists, supporting notes, and project guidance."
+description: "The reasoning behind a seven-area checklist for reviewing software changes, how to use it during development and PR review, and how deep to go. Requirements get their own check because an implementation can be internally consistent and still depend on an unconfirmed assumption. Review areas are kept separate from the tests, CI jobs, people and agents that examine them, so a team can change tools and preserve its expectations. Depth depends on what failure would cause, who and what is affected, what remains uncertain and how easily the change can be reversed, not only on the number of changed lines. The framework is to be judged by whether it helps surface missed requirements, defects and avoidable complexity, not by checkbox counts."
 linkTitle: "Rationale and Use"
 ---
 ## Purpose

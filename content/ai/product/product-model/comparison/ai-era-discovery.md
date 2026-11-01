@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Product Discovery in the AI Era: Cagan and Torres"
-description: "An AI-focused comparative research draft combines Cagan’s product risks with Torres’s assumptions and discovery habits, proposing separate customer-evidence and AI-quality loops with risk-specific productization thresholds."
+description: "How AI changes product discovery and its risks, in a research report built on Marty Cagan's four product risks and Teresa Torres's discovery habits. It finds that AI invalidates neither framework: candidate solutions become much cheaper to produce while uncertainty grows, so evidence and judgment become the constraint. Feasibility turns into a question about how errors are distributed, usability includes calibrated trust, and viability takes on inference cost and dependence on model providers. The report proposes an AI risk overlay on top of both frameworks and two evidence loops, one with customers and one on AI quality through traces, error analysis and evals, because a high eval score doesn't show customer value and enthusiastic interviews don't show reliability. A table gives the minimum evidence for each risk before a prototype goes to production. The authors differ most on who answers for each risk and on whether ethics is a category of its own."
 linkTitle: "AI-Era Discovery"
 ---
 ## Executive summary

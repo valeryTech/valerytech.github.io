@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Discovery Platform"
-description: "A discovery platform for AI products is built around the loop from uncertainty to experiment, evidence, and decision, keeping prototypes and environments cheap and disposable while making evidence, failures, and decisions durable."
+description: "A draft design for a platform that supports AI product discovery, where the aim is to reduce uncertainty about candidate solutions quickly and cheaply. The unit of work is a small, timeboxed experiment that names the result that would change the decision to kill, iterate or commit. Each solution has a capability profile, showing how far it gets toward completing the user's job, and a separate risk profile for value, usability, feasibility and viability, because a better technical benchmark is not the same as a more valuable product. Prototypes and environments are disposable; evidence, evaluation datasets, failures and decisions are durable, and what moves on to delivery is evidence, not code. The design also lists what not to build first, such as an agent orchestration framework. It draws on Marty Cagan, Teresa Torres and Uber."
 document_status: "draft"
 linkTitle: "Discovery Platform"
 ---
@@ -29,7 +29,7 @@ Marty Cagan (SVPG) describes AI in discovery as mainly useful for rapid prototyp
 
 The platform is modeled on one loop: **uncertainty -> experiment -> evidence -> decision**.
 
-- **The evolving object is the candidate solution.** The loop runs around a solution, not a workflow around a feature. Problem, outcome, solution idea, prototype, effective solution, production solution, capability, and feature are different concepts, and the solution is the central object. See the [operating-model draft]({{< ref "ai/product/product-model/discovery-delivery/empowered-team-draft" >}}#central-object).
+- **The evolving object is the candidate solution.** The loop runs around a solution, not a workflow around a feature. Problem, outcome, solution idea, prototype, effective solution, production solution, capability, and feature are different concepts, and the solution is the central object. See the [operating-model draft]({{< ref "ai/product/discovery-and-delivery/interface-and-central-object" >}}#central-object).
 - **The experiment is the main unit of work while uncertainty is high.** The capability funnel measures how far the evolving solution has progressed toward solving the user's job.
 
 ```text
@@ -486,7 +486,7 @@ At the commit decision, what passes to delivery by default is:
 
 The prototype can serve as "prototype as spec", in Cagan's term, while delivery still builds the production-quality implementation ([Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/)).
 
-The commit point is a conceptual interface inside the same cross-functional team, not a handoff. Discovery and delivery are continuous activities, and learning flows both ways; see [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}).
+The commit point is a conceptual interface inside the same cross-functional team, not a handoff. Discovery and delivery are continuous activities, and learning flows both ways; see [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}).
 
 The same boundary applies to agents:
 
@@ -530,9 +530,9 @@ Then let repeated experiments show which shared abstractions are actually missin
 - [Evaluation harness and workspace]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace): controlled execution, trace review, version comparison, and human judgment.
 - [Failure understanding]({{< ref "ai-engineering/evaluation/framework-v2/failure-understanding" >}}): turning recurring failures into failure modes and criteria.
 - [AI products need evals, not just tests]({{< ref "ai-engineering/approach/evals-not-just-tests" >}}): evals as behavioral evidence, with a lightweight experiment record and the capability funnel.
-- [Operating-model draft]({{< ref "ai/product/product-model/discovery-delivery/empowered-team-draft" >}}): the solution as central object, the experiment as primary unit of work, and the discovery-delivery interface.
+- [Operating-model draft]({{< ref "ai/product/discovery-and-delivery/interface-and-central-object" >}}): the solution as central object, the experiment as primary unit of work, and the discovery-delivery interface.
 - [Capability Funnel]({{< ref "ai/product/operating-model/working-notes/capability-funnel" >}}): the query-assistant levels; superseded by the [Solution Utility Ladder]({{< ref "ai/product/operating-model/solution-utility-ladder" >}}).
-- [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}): two kinds of work distinguished by purpose, with information moving both ways.
+- [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}): two kinds of work distinguished by purpose, with information moving both ways.
 - [Experiments Vs Features]({{< ref "ai/product/product-model/experiments-vs-features" >}}): practitioner arguments for timeboxed experiments, capability funnels, and sharing failures.
 - Companion platform notes: [Ai Platform Capabilities]({{< ref "ai-engineering/delivery/ai-platform-capabilities" >}}), [Ai Platform Team Loop]({{< ref "ai-engineering/delivery/ai-platform-team-loop" >}}), and [Delivery Capabilities]({{< ref "engineering/platform/delivery-capabilities" >}}) for the delivery side.
 

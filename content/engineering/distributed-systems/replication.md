@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Replication in Distributed Systems"
-description: "How copies of the same data stay in step across machines: single-leader replication and failover, replication logs and change data capture, replication lag, multi-leader conflicts, leaderless quorums and anti-entropy, and a comparison of strategies."
+description: "What it takes to keep copies of the same data in step across machines, and what each replication strategy costs. Strategies differ in where writes go, whether the client is answered before or after the other copies are updated, and how copies that diverged come back together. Single-leader replication avoids conflicting writes and can serve linearizable reads from the leader, but failover under asynchronous replication can lose acknowledged writes and, without fencing, leave two leaders; consensus makes failover safe. Multi-leader and leaderless replication cope better with faulty nodes and network interruptions, at the price of conflict resolution and weaker guarantees: even overlapping read and write quorums do not by themselves make a store linearizable. Further sections cover chain replication, replication logs and change data capture, the anomalies that replication lag causes, and a table for choosing a strategy."
 document_status: "draft"
 linkTitle: "Replication"
 ---

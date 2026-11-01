@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Type-Oriented and Functional Harnesses for AI Agents"
-description: "A proposal for typed functional agent harnesses using explicit effects, contracts, and composable behaviors, compared with inheritance-based specialization and routing."
+description: "A proposal to write agent harnesses as typed functional programs with explicit effects, in answer to a paper that evolves them through class inheritance. Two ideas of that paper, Object-Oriented Harness, are kept: specialized harnesses and choosing one per task. Subclasses are replaced by composed program transformations, which a type and effect checker can reject before any trial run. Model calls, tool calls, memory access and approvals become declared effects, so one program can run live, in a sandbox, as a replay or under audit. The report borrows effect types from ETAS, a language for agent systems, and reversible execution traces from Shepherd, an agent runtime. From Lacuna, a Scala prototype, it borrows the idea of compiling generated code before it runs, and from DSPy, which treats LLM systems as programs, optimization against a metric. That composition will beat inheritance as independent features multiply is the report's expectation; no published experiment has compared them."
 linkTitle: "Type-Oriented Harnesses"
 ---
 ## Executive summary

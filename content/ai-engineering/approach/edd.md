@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Eval-Driven Development"
-description: "An eval pyramid combines fast code checks, model grading, and human calibration. A prompt-change example connects reusable cases and RAG quality measures to local iteration and CI gates."
+description: "A general blueprint for checking prompt changes against a reusable set of cases instead of relying on impressions of the output. It orders evaluation as a pyramid that balances cost and speed: deterministic code checks, then scoring by an LLM judge, then review by human experts, which is used to calibrate the judge. For RAG and agentic systems it suggests measuring context precision, faithfulness, and answer relevance. An example follows one change to a system prompt from a small local run to a regression suite in CI, where a drop in faithfulness fails the build and exposes answers that skip safety warnings. A short checklist asks whether there is a golden dataset, logged inputs and outputs, and a regression test."
 linkTitle: "EDD"
 ---
 ## Resources

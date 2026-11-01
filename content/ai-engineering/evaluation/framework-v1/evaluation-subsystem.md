@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Subsystem"
-description: "An AI evaluation subsystem connects cases and live runs to inspectable traces, reliable judgments, comparisons, and findings through people, data, tools, and practices that grow with repeated evidence needs."
+description: "The people, practices, data and software used to produce, inspect, judge, compare and preserve evidence about an AI product's behavior. A script that runs prompts is not a complete subsystem, and neither is a dashboard of scores without the cases, evidence and criteria behind them. Every step stays linked, from the question to the decision, so that a reviewer can find the evidence behind a judgment and the versions that produced it. An evaluation harness is only the core that runs cases and captures evidence. The subsystem doesn't choose product goals or decide what risk is acceptable. It can start with a named question, a few cases, saved evidence, human review and a short finding, and it grows with repeated evidence needs, not along a fixed maturity sequence. Part of Version 1 of the evaluation framework."
 linkTitle: "Subsystem"
 ---
 ## Purpose

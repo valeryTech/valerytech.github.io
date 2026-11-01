@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Goals of AI Product Delivery"
-description: "Defines user-task success as the top AI delivery goal, then derives behavioral contracts, controlled changes, failure diagnosis, and production feedback as supporting capabilities."
+description: "Five goals for delivering AI products, in an order that starts from the user's task and not from the model, the prompt, the RAG pipeline, or a demo. The top-level goal is to solve the right problem for the user. The others are to define what working means in an explicit behavioral contract, to change prompts, models, retrieval, and tools without losing control of behavior, to make failures attributable and diagnosable, and to turn incidents and real use into better task resolution. A closing sentence, proposed as a statement of purpose, sums up the five."
 linkTitle: "Goals"
 ---
 

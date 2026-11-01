@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "A Practical Review Process"
-description: "Readiness to merge depends on more than code correctness. Eight review steps connect intended behavior and system impact to design, implementation, testing, deployment, recovery, and a recommendation grounded in evidence."
+title: "A Practical Review Process for Software Changes"
+description: "Eight steps for deciding whether a software change is ready to merge, whether people, coding agents or both wrote the code. They run from agreeing on what should change, through reading the system and checking the design, implementation, tests, deployment and recovery, to a conclusion: approve, request changes, or ask for more information or a decision. The depth depends on the change; a small fix may need only a quick pass. Finding no bug isn't enough to approve, and the review says which important parts couldn't be checked. When a check disproves an assumption, the reviewer returns to the decision that relied on it. A template for a short review record is included."
 lastmod: "2026-04-19"
 linkTitle: "Review Process"
 ---

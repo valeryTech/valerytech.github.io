@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Discovery, Prototyping, and Sensemaking: Document Map"
-description: "The reading path starts with the inquiry model and LLM role, then connects sensemaking theory to interactive examples. Annotations explain how discovery, pipeline, and retrieval notes can support the next exploration."
+description: "An annotated reading guide for learning through exploration with LLMs, where a prototype can be thrown away and the understanding it produced is kept. The suggested path starts with the operation model of exploratory design inquiry, a provisional model of work that begins with an unclear situation and progressively constructs an understanding of it. Then come the roles of an LLM in discovery, an account of sensemaking and a small interactive example. Each entry gives the author's own view, as of April 2026, of what a note is good for and how far to rely on it. Beyond the discovery notes, the guide points to related ones on human-AI collaboration, inspectable pipelines, retrieval design and AI prototyping at Uber. It also recommends the uncertainty ladder, five different things that \"we do not know whether this will work\" can mean, from whether it can be done at all to whether it is used and changes anything. The five serve as lenses, not as mandatory stages."
 linkTitle: "Document Map"
 ---
 

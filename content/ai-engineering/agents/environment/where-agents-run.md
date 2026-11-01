@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Where Coding Agents Run"
-description: "The execution environment of a coding agent: who receives the work, where the agent loop and its workspace are, and how the workspace is prepared, across six setups from a developer's terminal to a self-hosted agent server."
+description: "The execution environment of one coding-agent session, from a developer's terminal to a CI runner or a sandbox that a server starts for each task. It is a different thing from the development environment that a team designs and keeps in its repository. Every setup has three parts: a control plane that receives the work, the agent loop, and the workspace. A workspace can be inherited, set up at the start, built from an image, long-lived, copied, or absent, and these modes trade start time against how clean it is. Six common setups are compared, along with isolation, credentials, and whether a person is watching. The repository stays the same across them, but approvals, linked directories and Docker work differently, and workspace preparation is defined in one place when every setup calls the same repository command."
 linkTitle: "Where Agents Run"
 ---
 

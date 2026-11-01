@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Rearrangement Record for the Empowered-Team Draft"
-description: "Decisions about team accountability, discovery interfaces, and solution states shaped the operating-model split. This record maps source passages to their destinations and explains which conceptual alternatives were preserved."
+description: "How a draft on empowered product teams, discovery and delivery was split into separate notes. This editorial record gives the rules used, the destination of each passage and the decisions. One note gives the current explanation of discovery and delivery, another compares feature teams with empowered teams, and others keep alternatives and leftover source text. The draft holds an empowered team accountable for the result. The record leaves open how far that accountability goes, as a business result may depend on pricing, sales and market conditions. Of two lists of what discovery gives delivery, the record selects the later one: a candidate solution, evidence and remaining risk, and known constraints. The earlier list of four included shared understanding, which the later one treats as something the team already has. The draft claims that the main unit of work is the experiment in discovery and the feature later. The record keeps that claim as an alternative to the current explanation."
 linkTitle: "Team Draft Rearrangement"
 ---
 
@@ -36,12 +36,12 @@ The unit here is one problem and the work around possible solutions. This materi
 | File | Role |
 |---|---|
 | [Feature Team And Empowered Team]({{< ref "ai/product/operating-model/comparisons/feature-team-and-empowered-team" >}}) | Comparison. It explains the change from a feature team to an empowered team. It contains a stronger outcome-accountability claim than the current model. |
-| [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) | Selected explanation of discovery, delivery, and their interface. |
+| [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) | Selected explanation of discovery, delivery, and their interface. |
 | [Capability Funnel]({{< ref "ai/product/operating-model/working-notes/capability-funnel" >}}) | Working proposal for evaluating levels of AI product utility. |
 | `solution-as-central-object.md` | Working proposal that treats the solution, rather than the feature, as the main object. |
-| [Solution States And Terms Alternative]({{< ref "ai/product/operating-model/working-notes/solution-states-and-terms-alternative" >}}) | Alternative state sequence and vocabulary. |
+| [solution states and terms alternative]({{< ref "ai/product/discovery-and-delivery/interface-and-central-object" >}}#central-object) | Alternative state sequence and vocabulary. |
 | `experiment-as-primary-unit-alternative.md` | Alternative claim about the experiment and feature as units of work. |
-| [Discovery Delivery Interface Alternative]({{< ref "ai/product/operating-model/working-notes/discovery-delivery-interface-alternative" >}}) | Earlier four-part interface. |
+| [discovery delivery interface alternative]({{< ref "ai/product/discovery-and-delivery/interface-and-central-object" >}}#interface) | Earlier four-part interface. |
 | [`in-model-etc-source-notes.md`]({{< ref "ai/product/operating-model/working-notes/empowered-team-draft-source-notes" >}}) | Planning text, broken references, repeated text, revision comments, and placeholders. |
 
 ## Source disposition

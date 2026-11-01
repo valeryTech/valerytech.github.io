@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Layer 1C: AI-System-Level Causal Features"
-description: "Restored draft of the causal stack's Layer 1C: features of AI systems that cause failures, starting from the principle that AI systems are empirical and must be measured, not only inspected."
+description: "Ten features of whole AI systems, rather than of the model alone, that make failures possible. They come from the former causal stack, an earlier account that explained AI system failures in layers and has since been rewritten as a short guide. The starting principle is that AI systems are empirical: design reasoning, inspection and deterministic tests are necessary but not sufficient, so behavior has to be measured under representative conditions. The features are kept apart from faults. Under runtime context drift, hidden conditions change while the visible input stays the same, so a different answer may be correct. Under change non-locality, a small edit can affect behavior outside its target, for better or worse. Recursive feedback lets a system shape its own future data, and an unsupported output that is stored can later be retrieved as evidence. Other features include tasks with no single correct output, control flow partly delegated to the model, and weak observability."
 linkTitle: "Layer 1C: Causal Features"
 ---
 ## Framing principle -- AI systems are empirical systems

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Ticketmaster: Hello Interview Walkthrough"
-description: "A Ticketmaster source walkthrough covering event browsing, search, booking, reservations, concurrent purchases, high-demand traffic, and interview-level expectations."
+description: "Designing a ticketing site where users view events, search for them, and book tickets without two people paying for the same one. The captured Hello Interview walkthrough goes from requirements, entities and API to a high-level design, putting availability first for viewing and search and consistency first for booking. To hold a ticket during checkout, it rejects long-running database locks, weighs status and expiration fields on the ticket against a Redis lock that expires after ten minutes, and chooses the Redis lock; if that lock fails, the database's own concurrency control still prevents a double booking. It then covers caching and horizontal scaling for event pages, a virtual queue for high-demand events, and Elasticsearch synchronized with PostgreSQL for search, and ends with what is expected of mid-level, senior and staff candidates."
 linkTitle: "Ticketmaster"
 ---
 

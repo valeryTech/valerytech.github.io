@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "2.6 Comments on Human-AI Collaboration Patterns"
-description: "Compares successive pattern taxonomies, questioning classification and selection rules while distinguishing shared reasoning from joint construction and handoff transitions from ongoing collaboration modes."
+description: "Doubts about three successive lists of patterns for dividing work and judgment between a person and an AI: commentary by Codex. The commented note proposes eight patterns, such as delegation and shared reasoning, then seven, then six, called modes. The commentary traces what changed and treats no list as replacing another. The note's questions for choosing a pattern are a starting description, not an algorithm. The first two lists mix patterns defined by a purpose, such as critique, with transfers of responsibility, such as handoff and escalation, and a future classification needs rules to distinguish the two. Handoff and escalation can look alike, but escalation is triggered by something missing, such as authority. Several patterns can apply in one task. A review point does not guarantee oversight, because the reviewer needs context, time and evidence, and reviewing a draft differs from authorizing an external action."
 weight: "61"
 linkTitle: "2.6 Comments"
 ---
@@ -54,7 +54,7 @@ A human review point does not guarantee adequate oversight. The reviewer needs e
 
 Revising shared work can be reversible even when an external effect is not. A future pattern specification should identify what can be undone and what requires separate authority.
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-2-joint-activity-and-collaboration-patterns) records the original ranges and checksums. The reassembly chooses no implementation and does not validate the proposed pattern-selection rules.
+The mapping log records the original ranges and checksums. The reassembly chooses no implementation and does not validate the proposed pattern-selection rules.
 
 ## Later report taxonomy
 
@@ -81,4 +81,4 @@ The product descriptions and empirical numbers have not been independently check
 
 The local footnote definitions are marked copies from the [complete bibliography]({{< ref "ai/design-research/02-human-ai-collaboration/07-collaboration-patterns-research-synthesis" >}}#references). They preserve citation access without changing the original labels or adding independent support.
 
-The [evaluation note]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) retains the overall testing framework. The [new mapping]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-4-collaboration-patterns-research-synthesis) records the imported ranges and preservation of the earlier pattern dialogue.
+The [evaluation note]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) retains the overall testing framework. The new mapping records the imported ranges and preservation of the earlier pattern dialogue.

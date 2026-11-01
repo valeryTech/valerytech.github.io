@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "API Gateway"
-description: "API gateway responsibilities, request routing, shared policies, adoption trade-offs, implementation examples, and how to introduce the component during an interview."
+description: "An API gateway is an entry point that routes client requests to backend services, justified by the routing problem it solves in a given design. It can keep the external API stable while internal services are introduced or refactored. Decide which shared work it takes on, such as authentication, TLS termination or rate limiting, and which stays with the services, then weigh the benefit against the complexity it adds. In the backends-for-frontends variant each kind of client gets its own gateway, at the cost of duplication. This is a short note on a single pattern. The alternative, in which clients call the services directly, is compared with both gateway arrangements in the note on the request path, which is the route a client's request takes to a healthy instance of the right service."
 linkTitle: "API Gateway"
 ---
 

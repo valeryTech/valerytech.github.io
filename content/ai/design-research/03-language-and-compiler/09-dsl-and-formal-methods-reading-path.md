@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "3.9 DSL and Formal Methods Reading Path"
-description: "Connects Fowler-style DSL design and verified agent research to formal ancestors including GOLOG, comparing how declared constraints, planning engines, and symbolic checks limit model-generated programs."
+description: "Before designing a language in which an LLM writes checkable programs, a builder can learn from work on domain-specific languages, formal methods and planning. This annotated reading path comes from saved LLM dialogue, and its claims about the literature are unverified. Martin Fowler and Unmesh Joshi supply the principles of DSL design, to which the dialogue would add effect and capability checks. Five researchers who put checks around a model are suggested as a start: Sanjit Seshia, Sasa Misailovic, Swarat Chaudhuri, Dawn Song and Ryan Greenblatt. A table compares older approaches by what a person declares and what an engine does. The advice is to study three of them before designing a DSL: GOLOG and IndiGolog, whose engine settles choices a program leaves open; MAPGEN and EUROPA, planners whose plans a person can edit; and SKETCH and SyGuS, which complete a partial program. What still looks open is a declarative program that people and models keep refining while the system executes."
 weight: "90"
-linkTitle: "3.9 Formal Methods Reading Path"
+linkTitle: "3.9 Reading Path"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.

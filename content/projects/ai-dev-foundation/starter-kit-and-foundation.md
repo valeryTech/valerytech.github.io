@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Project Foundation: Working Draft"
-description: "Working notes on the AI Project Foundation: an effort to develop shared tools and practices for AI projects, starting from evaluation, system execution, and an expert workbench."
+description: "Which tools and practices can AI projects share? The draft treats this as a question to investigate and allows that the common ground may be small. The approach, inspired by grounded theory but not claimed as a formal method, starts from concrete applications, forms tentative concepts and compares what happens across experiments. Three areas are compared first: evaluation; system execution, such as runners, configurations and provisioning; and an expert workbench where domain experts and engineers explore system behavior together. Each may turn out to be shared, partly shared or specific to one application. If shared parts emerge, an AI Project Starter Kit would package a usable implementation of them. Phased, the author's public prototype that builds an AI product together with its evaluation subsystem, is the first to test some of these parts together in one repository."
 linkTitle: "Working Draft"
 ---
 

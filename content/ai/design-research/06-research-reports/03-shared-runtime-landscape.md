@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.3 Shared Runtime Landscape"
-description: "A saved landscape survey of shared human–AI runtimes and historical computing precedents, comparing candidate generation, authoritative commitments, permissions, durable state, and the risks of prescribing collaboration too tightly."
+description: "A survey of runtimes that people and AI share, from cybernetics and Unix to current agent platforms and the MCP and A2A protocols. The first part sets ServiceNow Action Fabric, Visca, Spacebar, LangGraph and others beside a proposed environment where people, models, programs and tools are peers. State, authority and provenance each have substantial prior art, but the review found no system that unifies them in such an environment. The second part reads recent LLM systems through the split between generating candidates and judging them, where a proposal is not yet a change of state. Two matrices of older and modern sources lead to four conclusions: participant is a more general primitive than agent; tasks are useful, but a general system must also distinguish evidence, proposals, accepted decisions and effects; shared state has several legitimate forms; and conversation should not be the authoritative record. The claims come from saved LLM research and were not independently verified."
 weight: "30"
 linkTitle: "6.3 Shared Runtime Landscape"
 ---

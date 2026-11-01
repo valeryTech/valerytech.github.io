@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cycles in Engineering Work"
-description: "How problem solving and learning repeat at different scales—from one decision inside an activity, through task workflows and project phases, to improving a project's environment and revising the working model across projects."
+description: "Seven cycles of problem solving, delivery, and learning, arranged by scale so that they don't read as competing models. The problem-solving cycle of frame, choose, act, and look back runs at every scale, in minutes for a question or over days for a design decision. Above it, a workflow carries one task through its activities, project phases lead to a milestone decision, and an improvement cycle repeats on the running product. Learning with assistants has three nested speeds: adjusting the next move inside a task, updating a project's docs and checks across tasks, and revising shared workflows and concepts across projects."
 linkTitle: "Cycles"
 ---
 
@@ -14,7 +14,7 @@ The vault describes several cycles that repeat at different scales: one problem 
 | Cycle | Steps | Scale |
 | :--- | :--- | :--- |
 | Problem-solving framework | frame; express options, compare trade-offs, and choose; act on the chosen option; look back and learn | One problem or decision |
-| [Discovery and delivery pattern]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) | frame the decision; act within justified limits; inspect the result; revise the next commitment | One commitment |
+| [Discovery and delivery pattern]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) | frame the decision; act within justified limits; inspect the result; revise the next commitment | One commitment |
 | [Six engineering activities]({{< ref "ai-engineering/agents/sdlc/activities" >}}) | framing; investigation; design decisions; implementation; verification and review; release, operation, and learning | Across a full change (a [task workflow]({{< ref "ai-engineering/agents/sdlc/workflows" >}}) runs the subset a [task type]({{< ref "ai-engineering/agents/sdlc/task-types" >}}) needs) |
 | [Project Design and Delivery Cycle]({{< ref "ai-engineering/delivery/design-and-delivery" >}}) | product and artifact framing; design; baseline and prototyping; build, product evaluation, and release; operation and evolution | One project |
 | [Problem and Response Cycle]({{< ref "ai-engineering/delivery/outer-cycle" >}}) | understand the problem; define the desired outcome; choose a response; define the project and review the results | Before and around a project |
@@ -24,7 +24,7 @@ The vault describes several cycles that repeat at different scales: one problem 
 ## The Problem-Solving Cycle
 
 
-The problem-solving framework and the recurring commitment pattern in [Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}}) share the same four-step shape:
+The problem-solving framework and the recurring commitment pattern in [Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}}) share the same four-step shape:
 
 1. **Frame:** State the problem or decision, what is known, what is assumed, and what evidence could change the choice.
 2. **Choose:** Generate options or hypotheses, compare their trade-offs within constraints, check the uncertainty that would flip the choice, and decide. This is the decision point, and it has an owner.

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "RFC: AI Systems Framework Overview and Adoption (v1)"
-description: "Teams can coordinate product-specific quality decisions through shared evidence artifacts. This adoption RFC connects runtime records and comparisons to release gates, incident response, ownership, and rollout criteria."
+description: "LLM products can return HTTP 200 and still be wrong, so this draft RFC proposes one organization-wide framework for operating and changing them. It sets no single quality score, and product teams keep their own success criteria. What teams share is six artifacts. Four serve measurement: a record of each user interaction, a key that identifies what is measured, metric estimates with their uncertainty, and a comparison of two sets of estimates. The other two report the verdict on a release and a change detected in production. When two measurements aren't comparable or the measurement itself is unhealthy, the verdict is INCONCLUSIVE, and the RFC gives a next action for each common cause. Adoption runs through five compliance levels: runtime records, RAG evidence, slices, release gates, then monitoring and on-call. A slice is a versioned rule that selects a subset of cases, for which a metric is estimated separately. A separate RFC specifies the framework for a single product team."
 linkTitle: "Overview and Adoption RFC"
 ---
 

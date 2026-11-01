@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Four Kinds of Validity"
-description: "Construct, internal, external and conclusion validity name four ways a study can be wrong, and reproducibility adds a fifth question: whether anyone else could repeat it."
+description: "Construct, internal, external and conclusion validity give four questions to ask of an evaluation, such as a study of coding agents. Does the measure capture the concept claimed, did the tool cause the difference, does the result apply to other people, tasks and organizations, and do the data and analysis support the conclusion? A study can do well on one and badly on another: success on a few selected tasks by experienced engineers is evidence for that population, not for software engineering in general. Reproducibility is a fifth question beside the four: whether someone else could repeat the study."
 linkTitle: "Validity"
 ---
 

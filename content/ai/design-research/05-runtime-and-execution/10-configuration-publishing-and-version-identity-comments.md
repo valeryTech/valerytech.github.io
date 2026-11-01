@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.10 Comments on Configuration Publishing and Versions"
-description: "Clarifies logical names, releases, commits, artifacts, and aliases, identifying missing publication enforcement and separating coordinated repository changes from permission to deploy or run a system."
+description: "What keeping versioned configuration in Git leaves unsettled: Codex's comments on an LLM's proposal for publishing and selecting AI system versions. A logical name, a published version, a source commit and a resolved artifact are separate identities, and a mutable alias is only a convenient selector. Naming a version file does not prevent its replacement; that needs publication checks, retained content and rules for concurrent attempts to publish the same version. Publishing a revised configuration need not authorize its production use. The choice of one repository or several is kept as a tradeoff, and drift, rollback and promotion remain open."
 weight: "101"
 linkTitle: "5.10 Comments"
 ---
@@ -35,4 +35,4 @@ The GitOps analogy concerns declared state, automated construction, and deployme
 
 An expert's draft, a published prompt, a published system revision, and a production deployment concern different actions. Publishing a revised configuration need not authorize its production use or the effects of a run. The [trusted-effect discussion]({{< ref "ai/design-research/05-runtime-and-execution/05-trusted-effect-boundaries" >}}) supplies the related distinction.
 
-The next [evaluation-plan note]({{< ref "ai/design-research/05-runtime-and-execution/11-evaluation-plans-and-system-configuration" >}}) references the selected system rather than duplicating its internal definition. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) records the unchanged original exchanges. No repository split, registry implementation, or deployment policy was selected during reassembly.
+The next [evaluation-plan note]({{< ref "ai/design-research/05-runtime-and-execution/11-evaluation-plans-and-system-configuration" >}}) references the selected system rather than duplicating its internal definition. The audit records the unchanged original exchanges. No repository split, registry implementation, or deployment policy was selected during reassembly.

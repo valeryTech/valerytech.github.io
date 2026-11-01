@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Effects, Interpreters and Wiring"
-description: "Supplying interpreters for domain algebras and deciding where effects happen: Reader and Kleisli, free monads, ZIO and algebraic effects, compared by what their types reveal, plus initial and final embedded DSLs."
+description: "Ways to supply an interpreter for a domain algebra, compared by what each lets the types say about dependencies, errors and effects. Seven are set side by side, and most are functional versions of dependency injection. Reader and Kleisli put the dependency in the type, at the cost of an environment that grows with every one added. Free monads turn a program into data, and Granin ranks them best for testability because a test interpreter can inspect or restrict every effect. ZIO's type keeps expected errors apart from defects, and in ZIO 2 services take their dependencies as constructor arguments. Algebraic effects make operations and handlers a language feature, with a type that records which operations a computation may perform. The last part compares deep and shallow embedded DSLs, which Gibbons and Wu show are less different than they look. Tagless final appears only in the comparison and has a note of its own."
 linkTitle: "Effects and Interpreters"
 ---
 

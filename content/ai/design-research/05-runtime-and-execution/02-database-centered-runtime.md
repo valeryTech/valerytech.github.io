@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.2 Database-Centered Runtime"
-description: "Analyzes DBOS durability and Rubicon query planning, proposing an investigation compiler over existing databases rather than a new DBMS, alongside Stonebraker interview passages on metadata and transactions."
+description: "Two of Michael Stonebraker's database projects, DBOS and Rubicon, read as precedents for a runtime that carries out investigations with LLMs. DBOS gives the execution model: state is kept in database tables and changed by transactions, so completed steps survive a crash, but durability doesn't make an LLM's reasoning reliable. Rubicon gives the query-processing model: people supply the tables and join paths, SQL-style planning controls data access, and the LLM is a bounded component. The saved LLM analysis concludes that a new database should not come first. It proposes building an investigation language, algebra and compiler over Postgres and existing search engines, where a logical plan states what evidence is required and an optimizer chooses the physical means. A specialized database would be justified only later, if profiling showed that existing engines are structurally wrong for the workload."
 weight: "20"
 linkTitle: "5.2 Database-Centered Runtime"
 ---

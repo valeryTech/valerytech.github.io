@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Command Layer"
-description: "How a repository exposes its workflows to developers and agents through named, cataloged commands in a task runner. Covers how agents and humans differ at the command line, three-level composition, service lifecycles, risk boundaries, and runbooks."
+title: "Command Layer in the Agent Development Environment"
+description: "Named commands in a task runner that give developers, coding agents, git hooks and CI the same way to set up, check, run and inspect a project. The practices are described from eight existing projects. Without such commands an agent starts every session as a newcomer, falls back on generic habits such as bare pytest, and sees safe and costly actions that look alike. Agents also need start commands that return once services are healthy, and commands that take arguments instead of opening an interactive prompt. The account compares one task runner with two, and covers namespaces with stated ownership, scenarios built from smaller commands, a read-only verification gate, and names that separate commands by risk. AGENTS.md points to the catalog, the task runner says how a command works, and the runbook says when and why to use it. Whether the layer helps agents shows in session traces, not in how tidy the task file looks."
 linkTitle: "Command Layer"
 ---
 

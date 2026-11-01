@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "4.6 Evidence Synthesis over a Bounded Corpus"
-description: "Defines requirements and proposed contracts for bounded-corpus synthesis where omission matters, exposing screening gaps, supporting and conflicting evidence, source-precedence policies, qualified findings, and abstention."
+description: "Requirements and a proposed contract for answering complex questions over a closed set of documents, where an omission is itself a failure. The author asks that results trace back to the original document, that all supplied documents be considered, that source authority be justified, and that the system abstain when evidence is insufficient. In reply, an LLM proposes a coverage ledger that reports what was screened and what remains unresolved, explicit outcomes such as incomplete coverage in place of a confidence percentage, and an inspectable policy on which source prevails in place of a quality score. These are proposals, not requirements the author has accepted."
 weight: "60"
 linkTitle: "4.6 Bounded-Corpus Synthesis"
 ---
@@ -15,7 +15,7 @@ The author's original requirements come first. The original "analysis" heading m
 
 The complete [representation and iterative-retrieval pipeline]({{< ref "ai/design-research/04-investigation-and-epistemics/05-multirepresentation-retrieval-and-projections" >}}#bounded-corpus-retrieval-pipeline) is retained separately. The related [epistemic-contract note]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}) develops compiler obligations and runtime checks.
 
-The source overview links the product descriptions and market hypotheses kept outside this note. Read the [separate comments]({{< ref "ai/design-research/04-investigation-and-epistemics/06-bounded-corpus-evidence-synthesis-comments" >}}) for the grouping and limitations. The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-4-semantic-engineering-dialogue) records the original order.
+The source overview links the product descriptions and market hypotheses kept outside this note. Read the [separate comments]({{< ref "ai/design-research/04-investigation-and-epistemics/06-bounded-corpus-evidence-synthesis-comments" >}}) for the grouping and limitations. The audit map records the original order.
 
 ## Retained source
 

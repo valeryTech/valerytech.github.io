@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "A Strict Evidence Filter for Trend Claims"
-description: "Working source-selection guidance weighs AI capability claims by measurable artifacts, baselines, repeated runs, and builder/operator evidence, proposing a claim ledger that separates trend sensing from demonstrated production results."
+description: "How to judge a claim about where AI is heading, such as that memory is the next platform layer or that agents can now work for days. Seven questions ask, among other things, whether the claim is measurable, has a baseline and repeated runs, was operated in production, and earns its author money if believed. Nothing should be called a trend without three kinds of source: a measurement, a hands-on practitioner and a production adopter. Applied to an earlier assessment of platform trends, the filter gives high confidence to agents completing some much longer tasks, medium to memory as a platform category and low to fully autonomous knowledge work. A source is judged separately from each of its claims: a builder's account of their own agent harness weighs more than their prediction for all of software engineering. Publications and conferences are rated too, and an evidence ledger for expected trends is proposed."
 linkTitle: "Evidence Filter"
 ---
 

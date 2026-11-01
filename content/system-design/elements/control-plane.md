@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Control Plane and Data Plane"
-description: "Pattern note on separating how a system is managed from how it serves traffic: the control plane and data plane split, ways to distribute configuration, desired state and reconciliation, static stability, and where the pattern appears."
+description: "Splitting a system into a control plane and a data plane keeps the work of managing it off the path that serves requests. The data plane handles every request and scales with traffic; the control plane validates, stores and distributes the desired configuration and scales with the rate of change. Configuration can ship with each release, be pushed to instances, be pulled or watched by them, or be declared as a desired state that controllers reconcile. A statically stable data plane keeps working when the control plane is unavailable, so no request waits on the control plane and enough capacity is provisioned in advance. The split appears in Kubernetes, service meshes, feature flags, cell-based architecture, engineering platforms and model gateways."
 linkTitle: "Control Plane"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Semigroups and Monoids"
-description: "Associative combination and the identity element: definitions, laws, examples and uses of semigroups and monoids, and why the identity matters."
+description: "Haskell's Semigroup and Monoid classes: types with an associative way of combining two values, and what an identity element adds. Associativity means a long combination can be grouped in any way, including as a tree computed in parallel chunks; commutativity is not required. The identity gives a fold its starting value and its answer for the empty list, so any list of monoid values can be combined, while a semigroup alone can only fold non-empty structures. Numbers and Bool each have two suitable operations, so newtypes such as Sum, Product, All and Any pick one. Wrapping a semigroup in Maybe turns it into a monoid."
 weight: "60"
 linkTitle: "Semigroup and Monoid"
 ---

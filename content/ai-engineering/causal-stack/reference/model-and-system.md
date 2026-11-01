@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Model and System Behavior"
-description: "Model research can suggest a local check while application traces show inputs, handoffs, state, and effects. The reference separates background findings from incident attribution and tracks feedback into future evidence."
+description: "Background on how language models generate text and what to inspect in the application around them, for forming questions about an AI product. It does not identify the cause of an incident. Three research findings, from Liu et al. on position in long inputs, Turpin et al. on unfaithful explanations and Wallace et al. on instruction priority, are set beside what still needs checking locally. Eight questions then cover the whole application, from what survives retrieval and summaries to what the tools actually changed. Where a product stores its own output, a later source that copied it does not corroborate it. A trace can narrow a diagnosis without revealing the model's internal mechanism, and a control may be useful while the internal cause stays unknown."
 linkTitle: "Model and System Behavior"
 ---
 

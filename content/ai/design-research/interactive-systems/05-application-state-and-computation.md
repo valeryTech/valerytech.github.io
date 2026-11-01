@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Application State and Computation"
-description: "A proposed application architecture routes interaction through explicit state, events, and command/effect boundaries, using a TypeScript sketch to frame editing and out-of-order asynchronous computation as transition problems."
+description: "An architecture sketch for an interactive application with heavy computation: explicit state and events, and slow work behind a command/effect boundary. The view is a projection of the application state, and pure domain logic is kept apart from asynchronous work in workers, APIs or databases. A short TypeScript example defines the states and events. They turn late results into a tractable state-transition problem instead of a tangle of callbacks: for example, the user edits while one calculation is still running, and the result of that calculation arrives after the result of a newer one. The sketch is an LLM's proposal from a saved dialogue, not an accepted specification."
 linkTitle: "State and Computation"
 ---
 
@@ -14,7 +14,7 @@ The passage keeps the complete architecture diagram, TypeScript state and event 
 
 The existing [shared-state note]({{< ref "ai/design-research/interactive-systems/01-shared-investigation-state-and-views" >}}) describes investigation objects and views. The [composition note]({{< ref "ai/design-research/interactive-systems/03-composable-investigation-workspaces" >}}) describes operations people and agents can combine. The passage below concerns application behavior rather than replacing either model.
 
-The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-6-complex-ui-design-dialogue) records the original order.
+The audit map records the original order.
 
 <a id="retained-architecture-passage"></a>
 

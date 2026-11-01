@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "My Perspective on AI Engineering"
-description: "My approach to AI engineering treats behavior as a system concern, combining evaluation with architecture, team practices, and production learning so evidence can guide changes and supported scope."
+description: "A personal statement on engineering AI systems so that their behavior can be understood and evaluated, and the systems changed and operated systematically. The behavior of LLM-based and agentic systems cannot be inferred from implementation structure alone, so it is treated as a system-level concern throughout the product lifecycle. Evaluation, grounded in representative traces and application-specific failures, provides evidence for decisions; the surrounding engineering practices provide the means to act on them. Three principles make this possible: honesty about what is known, willingness to learn and change, and trust and cooperation. The depth of evidence and control follows the consequences of being wrong."
 linkTitle: "My Perspective"
 ---
 # Opening Statement

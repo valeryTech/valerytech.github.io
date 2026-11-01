@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Task Assistance Beyond Dialogue"
-description: "Argues that user tasks, domain state, and authorized action should organize AI assistance, with dialogue and visual controls serving as ways to coordinate that work."
+description: "Why \"dialogue system\" is too narrow a name for AI systems that help people accomplish tasks: it describes the form of interaction, not the purpose. The term stays useful where turn-taking in natural language is central. But practitioner sources from about 2016 to 2026 have moved from dialogue, intents and slots toward assistants, copilots, agents, actions and workflows, with conversation as one way to express intent and coordinate work. The proposed broad category is AI task assistant, and a particular system is defined first by the purpose and authority of its assistance, then by how it executes tasks, and only then by its interaction and surfaces."
 weight: "10"
 linkTitle: "Beyond Dialogue"
 ---

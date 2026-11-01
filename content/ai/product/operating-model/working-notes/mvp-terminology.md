@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "MVP Terminology"
-description: "Calling both a learning prototype and a first production release an MVP hides different obligations. Wallet transaction capture illustrates clearer names for discovery, the commitment to production, and later scope increases."
+description: "Why the term MVP is ambiguous in product work, and which names to use instead. Marty Cagan has used it for a test or prototype in discovery, while many engineering organizations mean the first production version. The advice is to avoid it unless it is qualified and to name the steps: discovery prototype, productization commitment, initial production slice, subsequent slices. Wallet, an expense-recording product, serves as the example. A short working note."
 linkTitle: "MVP Terminology"
 ---
 ## 4. "MVP" becomes ambiguous

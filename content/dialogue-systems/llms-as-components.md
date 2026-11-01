@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "LLMs and Agents as Dialogue-System Components"
-description: "Where an LLM or an agent loop sits in a dialogue system: the classical pipeline as reference architecture, the stages an LLM can take over, three integration patterns, and what the evidence says about control, state and multi-turn reliability."
+description: "Which jobs of a classical dialogue system an LLM or agent loop can take over, which stay explicit, and what is lost or gained in each case. Three integration patterns are compared: prompting an LLM at each stage of the pipeline, a hybrid platform that keeps intents for routing and uses the LLM for language, and one agent loop with tools as the whole system. In the studies cited, LLMs are strong on single stages, especially understanding and generation, and weakest over several turns. A ReAct agent on MultiWOZ had trouble updating the dialogue state and booked too hastily (Elizabeth 2024), and performance fell by 39% on average when a task was revealed over several turns (Laban et al. 2026). The author's synthesis is to give the LLM the stages where language variety is the problem, and to keep the state and the decision to act or ask explicit."
 weight: "20"
 linkTitle: "LLMs as Components"
 ---

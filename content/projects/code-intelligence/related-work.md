@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Related Work on Code Graphs and Coding Agents"
-description: "Research and systems close to the code intelligence design, from code property graphs and graph-guided coding agents to studies of history, runtime evidence and structural tools as LLM context, and the narrower claims that remain after them."
+description: "Published systems for code graphs, code retrieval and coding agents already cover most parts of the author's design for an engineering assistant. The design, called Code Intelligence, has the assistant reason about a codebase as a connected software system. This literature map sets published work against the parts of the design it covers: program slicing with LLMs, graph-guided agents such as LocAgent and CodexGraph, history, runtime evidence and configuration as LLM context, and comparisons of structural tools with text search and grep. What still looks open includes configuration values linked to code, several kinds of evidence combined for open developer questions, and a comparison that adds one level of structure at a time (syntax, symbols, call and data flow, history) and measures each against both a tuned lexical baseline and a grep agent. The project claims no new analysis technique or graph model, and does not claim that structure helps on every task."
 linkTitle: "Related Work"
 ---
 

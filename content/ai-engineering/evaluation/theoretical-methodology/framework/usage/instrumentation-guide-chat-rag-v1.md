@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Instrumentation Guide for Chat and RAG (v1)"
-description: "Diagnosing a RAG answer requires knowing what was retrieved, what entered the prompt, and what the answer cited. Stage records connect that evidence to versions, missingness, sampling, and conformance checks."
+description: "A chatbot that uses retrieval-augmented generation needs a record of every stage, so that a regression can be traced to its cause. This draft guide asks for two outputs together: trace spans for flow and timing, and one structured EpisodeRecord per episode, normally a user turn, emitted even when the episode fails. At its core is the RAG evidence: candidate document and chunk IDs with scores, the chunks selected for the prompt, and whether the token budget cut any of them. Without the selection record, nobody can establish whether the model was given the evidence. The guide also sets immutable version IDs, flags for conditions such as an empty retrieval or a degraded dependency, counts of missing fields, and conformance tests. By default it stores IDs and derived features, and raw text only as sampled exemplars with short retention. An example EpisodeRecord and a build checklist are included; tool-using agents are mostly out of scope."
 linkTitle: "Chat and RAG Instrumentation"
 ---
 

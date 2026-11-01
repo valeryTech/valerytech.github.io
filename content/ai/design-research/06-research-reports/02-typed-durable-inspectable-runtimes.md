@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "6.2 Typed, Durable, Inspectable Runtimes for Investigation"
-description: "A saved investigation-runtime survey proposing certificate-carrying epistemic contracts for coverage, provenance, authority, conflicts, and abstention, while distinguishing enforceable execution obligations from uncertain semantic evidence recall."
+description: "A research survey asking whether evidence requirements can be program contracts that keep an LLM investigation from finishing until they are met. It compares 24 papers, standards and products, from typed agent programs and query compilers to provenance algebra, durable workflows and evidence-seeking systems. These areas have strong solutions, but none of the sources documents contracts for coverage, provenance, authority, contradictions and abstention together. Authority, here the rules on which sources take precedence, is the least developed. Coverage has four meanings: a runtime can certify that every document in a frozen corpus was screened, but whether all relevant evidence was found generally stays an empirical or statistical question. The survey recommends writing a narrow first paper on these epistemic contracts, whose unmet obligations lead to explicit abstention instead of a silently degraded answer. The survey is a saved LLM proposal whose claims were not verified."
 weight: "20"
 linkTitle: "6.2 Typed Durable Runtimes"
 ---
@@ -230,9 +230,9 @@ My strongest recommendation is therefore to make the first paper about **epistem
 37. **DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Report** (2026). [arXiv:2601.08536](https://arxiv.org/abs/2601.08536)
 38. **DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis** (2025). [arXiv:2508.20033](https://arxiv.org/abs/2508.20033)
 39. **PaSa: An LLM Agent for Comprehensive Academic Paper Search** (2025). [arXiv:2501.10120](https://arxiv.org/abs/2501.10120)
-40. User-provided note: **compiler-approach.md**.
-41. User-provided note: **startup-operating-environment.md**.
-42. User-provided note: **startup.md**.
+40. Project note (user-provided, not published).
+41. Project note (user-provided, not published).
+42. Project note (user-provided, not published).
 
 ## Index
 

@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "3.10 Program Authoring and Typed Planning"
-description: "Proposes human and agent authoring over one typed program model, with introspection, compiler-guided repair, type-directed planning, and candidate intent compiled from natural-language requests."
+description: "People and agents can author the same typed program while a compiler rejects invalid drafts and returns errors that an LLM can repair from. In these saved LLM proposals, people write a domain DSL with a model's help, and agents build the program through an API or a constrained syntax tree instead of arbitrary source code. An agent can ask which operations produce a wanted result from the available inputs, plan against types, and then inspect, branch and revise the program. For natural-language requests, the LLM serves as a probabilistic compiler front end: it proposes candidate intent and a typed plan, and rules, permissions and conventional software take over from there. A well-formed plan may still miss what the user meant. The question left open is whether an LLM can reliably synthesize such programs when invalid ones are rejected, the user can inspect the plan and runtime state exposes failures."
 weight: "100"
-linkTitle: "3.10 Authoring and Typed Planning"
+linkTitle: "3.10 Program Authoring"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.
@@ -567,7 +567,7 @@ A planning agent might manipulate the whole program.
 
 The following passage from the natural-language interface dialogue (archived source 011) compares declarative requests with ambiguous language, then proposes candidate intent and a typed plan. Its complete calendar example and research references remain unchanged. The proposal does not establish that a well-formed plan matches the user's intended meaning.
 
-The [opening argument and hybrid-interaction discussion]({{< ref "ai/design-research/interactive-systems/07-language-intent-and-hybrid-interaction" >}}) remain separate. The [audit map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-7-natural-language-interface-dialogue) records the passage's original range.
+The [opening argument and hybrid-interaction discussion]({{< ref "ai/design-research/interactive-systems/07-language-intent-and-hybrid-interaction" >}}) remain separate. The audit map records the passage's original range.
 
 <!-- Natural-language candidate-plan passage begins below. -->
 
@@ -686,7 +686,7 @@ This pattern keeps appearing.
 
 The following passage from the language-interface architecture reply (archived source 012) retains the complete customer-follow-up example, intent representation, compiler diagram, and restricted-program proposal. The model's use of the term compiler does not establish that interpretation has formal semantics or that a candidate plan matches the user's intent.
 
-The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the complete stack proposal. The related [domain and operation passage]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) describes business definitions and operation contracts. The [stage 8 audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#stage-8-language-interfaces-and-architecture) records the passage's original range.
+The [architecture overview]({{< ref "ai/design-research/interactive-systems/09-intent-environments-and-domain-boundaries" >}}) retains the complete stack proposal. The related [domain and operation passage]({{< ref "ai/design-research/03-language-and-compiler/13-domain-semantics-and-operation-contracts" >}}) describes business definitions and operation contracts. The stage 8 audit records the passage's original range.
 
 <!-- Intent-compilation and bounded-program passage begins below. -->
 

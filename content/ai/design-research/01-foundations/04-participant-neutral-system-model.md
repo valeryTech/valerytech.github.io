@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "1.4 Participant-Neutral System Model"
-description: "Proposes a shared typed-state architecture where opaque participants contribute proposals and artifacts, while a runtime validates authority, contracts, and invariants before committing transitions and effects."
+description: "An architecture for shared work in which people, LLMs and programs propose changes, and checks decide which of them alter the shared state. Participants can stay opaque inside. Goals, evidence, decisions and permissions are kept outside all of them, so an LLM need not be the persistent agent. A proposed abstract machine has five parts, principal, artifact, state, transition and effect, and commits or rejects each proposal after validating types, capabilities, contracts and invariants. Agents coordinate through a blackboard of typed artifacts instead of passing messages to one another. For long-running work the note adds eight roles, among them goal steward, verifier and state keeper, which are functions and not necessarily agents: a test suite can be the verifier. The model is an LLM's proposal, from edited dialogue."
 weight: "40"
 linkTitle: "1.4 Participant-Neutral Model"
 ---

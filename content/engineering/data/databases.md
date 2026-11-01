@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Databases and Access Patterns"
-description: "Study notes for matching storage types to access patterns and exploring sharding, indexing, denormalization, and database engineering resources."
+description: "Unfinished study outline of database types and of ways to split and index data. It names SQL, key-value, blob, timeline, graph and spatial stores, and gives advantages for two of them: ACID transactions, strict structure and querying for SQL; caching, a loose schema and speed for key-value. Sharding divides a store into horizontal partitions to improve scalability, which leaves open how to split the data, where to place the shards and how to prevent hot spots. An index maps data for faster retrieval and can cut disk reads substantially. Functional partitioning and denormalization are headings without text. A short list of resources and library sources closes the outline."
 linkTitle: "Databases"
 ---
 data access pattern

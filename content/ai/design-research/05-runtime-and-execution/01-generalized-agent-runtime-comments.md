@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.1 Comments on Generalized Agent Runtime"
-description: "Reviews recovery support for long-running work, distinguishing checkpoints from valid resumption and retries from safe handling of prior effects, with separate controlled and field-study evaluations."
+description: "Codex's comments on a proposed runtime for long-running agent work: why a checkpoint or a retry alone doesn't make recovery correct. The proposal, assembled from saved LLM dialogue, describes a typed, durable and inspectable runtime for agents of any kind. The comments cover only a passage added to it later, which lists mechanisms for preserving long-running work, such as checkpoints, retries and sandboxes, and gives Anthropic's coding harness as an example. A checkpoint preserves state, but a changed goal or environment may call for another decision before an old plan resumes. A retry needs rules for effects that were already performed. Runtime mechanisms should be called necessary only for a defined task and its risks, since the passage doesn't show that every task needs all of them. The comments don't verify the passage's account of Anthropic's harness."
 weight: "11"
 linkTitle: "5.1 Comments"
 ---
@@ -32,4 +32,4 @@ The complete coding-harness example remains beside the mechanism list. Its claim
 
 The original reply continues with the [failure taxonomy and field-study proposal]({{< ref "ai/design-research/06-research-reports/09-long-running-work-failures-and-field-study" >}}). The proposal studies work from practice and remains distinct from the [controlled runtime evaluation]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}).
 
-The [mapping log]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#related-notes-pass-9-long-running-work-model-and-field-study) records the imported range and exact preservation of the earlier runtime note. No runtime implementation or experiment was selected by the arrangement.
+The mapping log records the imported range and exact preservation of the earlier runtime note. No runtime implementation or experiment was selected by the arrangement.

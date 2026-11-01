@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original Mock-Interview Observations"
-description: "Archived observations from mock interviews on problem framing, technical depth, concurrency, quantification, trade-offs, and interviewer collaboration."
+description: "Shorthand notes taken while reviewing mock system design interviews, chiefly a global counter and a promotional-code design. The recurring lesson is to involve the interviewer: identify a trade-off, give the pros and cons, and ask what matters for this problem instead of deciding alone. Others are to resolve race conditions, to avoid reaching for a Bloom filter in place of a proper solution, and to say what each quality target or estimate implies for the design. A problem may also have a core puzzle, such as push versus pull for live comments. A later page, Reviewing Mock System Design Interviews, organizes these original observations and adds a review method."
 document_status: "archived"
 linkTitle: "Mock-Interview Observations"
 ---

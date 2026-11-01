@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Refactoring Functional Code in Haskell"
-description: "Refactoring examples in Haskell: splitting a Collatz step counter into separate jobs, replacing partial functions with types that carry the guarantee, and wholemeal programming."
+description: "Three worked Haskell refactorings that follow one recipe: name each job a function does, find the library function or type for it, and compose them. A Collatz step counter is split into a step function, a sequence built with iterate and takeWhile, and a call to length. A partial function such as head becomes total by returning Maybe or by taking a non-empty list type; the second pays off only if the value is created once, near where the data enters. An explicit recursion becomes a pipeline of filter, map and sum, which doesn't make three passes, because laziness pulls the elements through one at a time. How to recognise code that needs this is left as an open question, with signs taken from the Collatz example, such as recursion shaped like a library function or validation tangled with computation. Explicit recursion stays the right tool when no standard pattern fits."
 weight: "20"
 linkTitle: "Refactoring Functional Code"
 ---

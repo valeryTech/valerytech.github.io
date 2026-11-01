@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Domain Model of Context-Augmented Task Systems"
-description: "Working context is a bounded view of a larger investigation. This domain model links requests, requirements, source identity, assessments, and operation results so revisions and failures remain traceable."
+description: "A domain model that defines the parts of a context-augmented task system, from the user's request to the verified outcome, and how they relate. Acquisition obtains material; assembly selects and structures it into working context, a bounded input view for one named operation; assessment judges that view against stated requirements; and outcome verification checks the result against the task's success criteria. The operation can be performed by a person, deterministic software or a model, so generation is only one kind. Longer inquiries also keep an investigation state of candidates, judgments, claims and gaps, which is wider than any one working context. For each part of the work, from interpreting the task to verifying the outcome, a table states a contract, meaning the main inputs and direct outputs of that part. The contracts are a vocabulary for analysis, to be used in proportion to the task: a direct lookup needs only a small set of checks."
 linkTitle: "Context-Augmented Tasks"
 ---
 ## Task, requirements, and operation

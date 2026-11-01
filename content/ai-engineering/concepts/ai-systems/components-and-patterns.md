@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI System Components and Architectural Patterns"
-description: "The parts an AI system is built from, how an architecture grows from a single model call, and the common architectural patterns, from RAG and workflows to agents."
+description: "How an AI system is put together beyond its model: nine groups of components, the steps by which an architecture grows, and seven common patterns. In Chip Huyen's account, an architecture starts as a single model call and gains retrieval and tools, guardrails, a router and gateway, caches, and then agent patterns; each addition brings new ways to fail and makes debugging harder. The patterns, among them RAG, predefined workflows, tool calling and agents, are not exclusive project types, and a real system often combines several. Because a failure can start in any component, evaluation looks at intermediate steps as well as the final output."
 linkTitle: "Components and Patterns"
 ---
 

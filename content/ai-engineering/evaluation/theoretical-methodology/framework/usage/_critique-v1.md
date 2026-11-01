@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "AI Systems Framework: Methodology Critique (v1)"
-description: "The framework’s controls can also create fragile labels, fragmented baselines, expensive governance, and too many inconclusive results. This assessment connects those costs to mitigations and an order of adoption."
+description: "A critical review of the AI Systems Framework, an early, experimental set of specifications for evaluating LLM systems, weighs its strengths and risks. It matches the framework's seven tools with the problems they solve. One separates what can change between two results: the configuration, the inputs, the environment or the measurement instrument, such as an LLM judge. Another records a fingerprint, a stable identity, for each of these, so that results can be compared. Seven risks come with mitigations: for example, release gates depend on labels that may be costly or coupled to the system under test, frequent INCONCLUSIVE verdicts slow shipping, and privacy gets too little attention. Fingerprints should be adopted first, along with a standard record of each metric's value, sample size and uncertainty. Six revisions, such as separating what ran from how it was judged, came from building Phased, the author's public prototype that builds an AI product with its evaluation subsystem."
 linkTitle: "Methodology Critique"
 ---
 

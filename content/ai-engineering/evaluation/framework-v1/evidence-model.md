@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evidence Model for AI Evaluation"
-description: "Cases specify situations, executions produce trajectories, and traces capture partial evidence; these distinctions anchor judgeability, failure models, operational checks, and causal diagnosis."
+description: "The objects used in AI evaluation, from the test case to the finding, and which claims each of them can support. An execution is one run of the product, its trajectory is everything that happened, and a trace is the record captured about it, which may leave things out. Whether the run finished, whether the required evidence was recorded, whether it is enough for a judgment, and whether the behavior was acceptable are therefore separate questions. Knowledge about failures follows three paths: comparing incidents until they form categories and a failure model, checking a selected behavior repeatedly, and testing a cause hypothesis until a root cause is established. A recurring pattern alone does not establish a cause, and a finding is not yet a decision. The note belongs to Version 1 of the evaluation framework and explains its terms in prose."
 linkTitle: "Evidence Model"
 ---
 ## Purpose

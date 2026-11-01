@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Cognitive Architectures and Agent Memory: Keyed Citations"
-description: "A research synthesis proposing immutable episodes, revisable temporal beliefs, and offline consolidation for personalized agents, with safeguards against reflection echoes, adversarial evaluations, and a graduate curriculum."
+description: "A long-lived, personalized AI agent should keep what it observed apart from what it inferred, and be able to trace every belief back to evidence. That is the main proposal of this research synthesis, whose text is the same as in the version with linked citations. Here the citations are bare keys that the page never expands, so use the linked version to follow a source. Offline consolidation changes beliefs through operations such as supersede, scope and dispute, and the system may stay uncertain when the evidence does not support a single answer. The argument draws on cognitive architectures, memory research and recent agent systems, and comes with a comparison of those systems, a review of benchmarks, a twelve-week curriculum and a reading list."
 linkTitle: "Keyed-Citation Synthesis"
 ---
 ## Executive summary

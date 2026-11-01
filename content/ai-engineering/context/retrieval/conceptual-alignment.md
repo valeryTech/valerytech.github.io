@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Conceptual Alignment and Contract Discipline in RAG"
-description: "A request can serve unchanged as a query while the roles remain distinct. Explicit input and output contracts expose who interprets the task, selects evidence, judges context, and checks the outcome."
+description: "What a retrieval component accepts, what it decides and what it returns, none of which is settled by calling it RAG or retrieval. A user request and a retrieval query are different roles even when an exact identifier serves unchanged as both, so reusing the request is not in itself a failure; the failure is letting a choice of query, source or scope that affects the task escape scrutiny. Acquiring, assembling and assessing context and verifying the outcome also make separate claims: finding the right document does not show that the chosen excerpt includes its exceptions. Separate roles do not require separate services or model calls, only that the assumptions, decisions and checks can be identified."
 linkTitle: "RAG Concepts and Contracts"
 ---
 

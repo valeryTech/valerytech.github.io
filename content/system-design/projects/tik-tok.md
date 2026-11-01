@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "TikTok: Requirements-Gathering Example"
-description: "A TikTok requirements-gathering example demonstrating how to clarify objects, relationships, mutability, access patterns, and important system qualities."
+description: "Gathering requirements for TikTok, a mobile video-sharing app, by asking the interviewer rather than assuming, even when you know the platform. The example, associated with the interviewing.io framework, uses a short dialogue to settle what the app does and then takes three steps: identify the main objects and their relations (accounts and videos), ask what each holds and whether it can change, and state the access patterns, such as getting a user's feed, before adding the writes. Videos are assumed immutable once uploaded. Non-functional requirements get one sentence, favoring performance and availability, and the example stops there, without a design."
 linkTitle: "TikTok"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.8 Comments on Prompt Text, Composition, and Registry"
-description: "Traces corrections from a broad registry to expert-editable text, then identifies unresolved reference-rendering, source-map, version-retention, publication, and production-authority rules."
+description: "Codex's comments on a saved dialogue between the author and an LLM about a prompt registry: what was requested and what was only proposed. The dialogue reduces a broad registry of typed prompt definitions to plain-text prompts with names and versions. The author's request covers named versions, online editing, rendered text, checked references and traceable history, without variables. Three things are the LLM's suggestions and not accepted requirements: an @prompt line that inserts another prompt by name and version, a separate file for each published version, and a workflow from draft to publication. Some rules are still missing: rendering cannot be called exact until they cover the escaping of literal references, whitespace, line endings and references inside quoted examples or code blocks. Permission to edit or publish a prompt is separate from permission to promote it into production."
 weight: "81"
 linkTitle: "5.8 Comments"
 ---
@@ -44,6 +44,6 @@ The [workbench note]({{< ref "ai/design-research/interactive-systems/11-inspecta
 ## Source accounting and limits
 
 
-The prompt-registry archive (archived source 014) remains unchanged. Its body is an exact prefix of the longer configuration dialogue's body. The [audit]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}#declarative-system-configuration-dialogue) maps both histories to the shared retained text, which was imported once.
+The prompt-registry archive (archived source 014) remains unchanged. Its body is an exact prefix of the longer configuration dialogue's body. The audit maps both histories to the shared retained text, which was imported once.
 
 Saved product descriptions and template-library claims were not independently verified. Plain-writing guided only the new commentary and navigation, not the retained source text.

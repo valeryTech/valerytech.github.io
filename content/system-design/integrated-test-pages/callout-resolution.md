@@ -2,8 +2,8 @@
 draft: false
 toc: true
 title: "Callout Resolution Test Note"
-description: "A migration test note with one callout per vault kind, plus title, case, fold sign and joined blockquote cases, to trace how each resolves to a site callout."
-linkTitle: "Callout resolution"
+description: "A test fixture for importing Obsidian callouts into the site, with one callout of each kind the importer knows, such as tip or warning, and then edge cases. Most of the callouts state how they import or render. Unknown kinds import as note, kind matching ignores case, fold signs are dropped, and a missing title falls back to the kind. Other cases show what is not converted: a kind with a hyphen stays a plain blockquote, a second marker in the same blockquote stays as text, formatting in a title appears literally, and nested or indented callouts get the theme's alert style, not the site's callout colors. Two cases with a missing quote sign also say how Obsidian's display differs from the site's."
+linkTitle: "Callout Resolution"
 ---
 
 Each callout below names its vault kind in the title. The import turns each one into a `callout` shortcode, and the site maps that shortcode to a theme type, icon and color.

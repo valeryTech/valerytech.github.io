@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interviewing.io: Queued Design Prompt"
-description: "A queued prompt for designing an interviewing.io-style product, with links to a worked example and the case template."
+description: "A prompt to design interviewing.io, a website where people can schedule anonymous technical interviews with other engineers. It is queued for a later attempt, and no design is recorded yet. The worked example from the interviewing.io guide is a separate entry, and the case template is linked for starting an attempt."
 linkTitle: "Interviewing.io"
 ---
 

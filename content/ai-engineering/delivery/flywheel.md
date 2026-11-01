@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Data Flywheel"
-description: "A governed data flywheel converting product use into traceable evidence and reusable learning assets, connecting curation, interpretation, system changes, release, and production feedback."
+description: "How use of an AI product becomes evidence, then reusable learning assets, then changes to the system, in a recurring cycle of nine stages. Product data becomes useful only after it is selected for a defined purpose, checked for quality, put in context and turned into an asset that can support a decision. The stages run from linked execution records, which are checked for completeness, privacy and permitted use, through selecting and labelling cases to assets such as regression datasets and rubrics, and then to a change, its evaluation and release, and monitoring. Not every finding requires model training. The flywheel works across three learning loops, each defined by the object it changes: the delivered product, the team's account of which behavior matters, and the capability to gather evidence. It is not a fourth loop: the loops say which object is being improved, and the flywheel says how data, knowledge and decisions move between those objects."
 linkTitle: "Data Flywheel"
 ---
 

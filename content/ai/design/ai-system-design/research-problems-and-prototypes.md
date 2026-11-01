@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Twenty Research Problems for AI Systems Design"
-description: "A research agenda connecting twenty foundational problems to end-to-end prototypes, language comparisons, and evidence about construction, composition, human understanding, and change over time."
+description: "A proposed agenda of twenty problems in building and understanding AI systems, each with a prototype comparison and what could be learned from it. The problems fall into five groups: constructing ideas and programs; composition and boundaries; inquiry and evidence; joint work and revision; and a last group on recovery, reuse and what a prototype actually demonstrates. Four prototype families cover them: an evidence investigation, a shared design workspace, a controlled report workflow and a reusable data procedure. The same small scenario would be built in Python, Haskell and Scala 3, chosen as experimental media and not as a ranking of languages. The suggested start is an investigation of a bounded corpus with a missing input, conflicting evidence and one source revision, in Python and Haskell first. The agenda is meant to test and revise the principles in the companion note on representations and composition. It was drafted with Codex and reports no completed prototypes or results."
 linkTitle: "Twenty Research Problems"
 ---
 

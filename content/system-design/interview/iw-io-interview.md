@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Interviewing.io System Design Interview Notes"
-description: "Interviewing.io guidance and personal annotations on interview types, assessment signals, problem navigation, technical depth, pacing, collaboration, and common mistakes."
+description: "How system design interviews are run and judged, in annotated source notes drawn from interviewing.io and Hello Interview. An interviewer is looking for enough evidence to justify a hire, and judges how you explain your trade-offs more than the design itself. The notes separate product, infrastructure and object-oriented design interviews, give the common ways to fail in problem navigation, high-level design, technical excellence and communication, and list red and green flags. The advice is to start with a simple design and improve it, commit to a decision after comparing options, name a generic component instead of a brand you cannot explain, and be honest about gaps. Senior candidates are expected to lead more of the conversation than mid-level ones. Some parts are unfinished, and the interviewing.io framework itself is kept separately, in a full and a short version."
 linkTitle: "Interviewing.io Notes"
 ---
 

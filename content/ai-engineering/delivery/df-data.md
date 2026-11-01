@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Data Foundation: A Cross-Cutting Workstream"
-description: "Defines the cross-cutting data foundation for AI delivery, covering trustworthy source and evaluation data, synthetic-data validation, sufficiency, production shifts, and evidence traceability."
+description: "How to govern the data behind an AI product so that its evidence is trustworthy and fit for use, from discovery to production operation. The guiding principle is to look at the data before designing the solution. This long reference covers production data, evaluation data, model-facing data, and data operations and governance, with activities for each stage of delivery. It takes several positions: evaluation datasets should be separated by purpose instead of relying on one golden dataset; synthetic data widens coverage but is weaker evidence of real-world rates; drift is a reason to investigate, not proof that quality fell; and record count alone doesn't make data sufficient. Detailed guidance follows on sampling, labels, sufficiency, shift, and tracing production failures into evaluation data. The workstream has a stated boundary: it establishes whether evidence is fit for use, while evaluation and experimentation determine what can validly be concluded from it."
 linkTitle: "Data Foundation"
 ---
 ## Definition

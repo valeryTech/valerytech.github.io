@@ -6,6 +6,7 @@ from typing import cast
 from scripts.migrate.conversion import RenderContext, convert_block
 from scripts.migrate.models import Callout, FencedCode, Heading, MarkdownChunk
 from scripts.migrate.parser import parse_document
+from scripts.migrate.render import render_frontmatter
 from tests.migrate.support import FIXTURE_ROOT
 
 
@@ -15,6 +16,13 @@ class ParserTests(unittest.TestCase):
         document = parse_document(content)
         self.assertEqual(document.frontmatter["title"], "Hypertext Transfer Protocol")
         self.assertEqual(document.frontmatter["linkTitle"], "HTTP")
+
+    def test_quoted_front_matter_survives_a_round_trip_without_extra_backslashes(self) -> None:
+        source = '---\ntitle: "A \\"quoted\\" word and a \\\\ backslash"\n---\n'
+        document = parse_document(source)
+        self.assertEqual(document.frontmatter["title"], 'A "quoted" word and a \\ backslash')
+        self.assertEqual(render_frontmatter(document.frontmatter), source)
+        self.assertEqual(parse_document("---\ntitle: 'It''s'\n---\n").frontmatter["title"], "It's")
 
     def test_parse_document_keeps_fenced_code_opaque(self) -> None:
         content = (FIXTURE_ROOT / "source_notes/system-design/topics/api.md").read_text(encoding="utf-8")

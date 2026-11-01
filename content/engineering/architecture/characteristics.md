@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architectural Characteristics"
-description: "Compare operational, structural, cloud, and cross-cutting quality characteristics when discussing architectural requirements and trade-offs."
+description: "Catalog of qualities of software systems, such as availability and privacy, from Richards and Ford's Fundamentals of Software Architecture. Tables of short definitions cover four groups: operational, structural, cloud and cross-cutting characteristics. ISO's definitions follow, reworded by the book's authors, from performance efficiency and compatibility to portability. The authors warn that no list is complete and that there is no universal standard, so each organization interprets the terms for itself. Many terms are ambiguous or overlap: the internet protocol IP, for example, is available but not reliable. They also argue that ISO's functional suitability does not belong here, because it describes the motivation for building the software, not a characteristic of its architecture. Apart from a short introduction, the text is an excerpt from the book."
 linkTitle: "Characteristics"
 ---
 

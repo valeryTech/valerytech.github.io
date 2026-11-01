@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Coding Agents Set Up and Restrict Their Environment"
-description: "The concepts six coding agents use for the environment an agent works in: the workspace, where commands run, how the machine is prepared, and how access is restricted. Compares Codex, Claude Code, OpenCode, Zoo Code, Cline and Roomote."
+description: "What Codex, Claude Code, OpenCode, Zoo Code, Cline and Roomote let an agent work on, where its commands run, and what restricts it. The comparison is based on source code and vendor documentation, mostly read in November 2026. It separates two kinds of controls. Confinement is enforced outside the agent, for example by a sandbox or a container, and holds for any command. Rules, such as approvals and ignore files, are enforced by the harness and cover only actions that pass through its own tools. Among the agents that run locally, only Codex and Claude Code confine anything; OpenCode, Zoo Code and Cline rely on approvals. Roomote, a self-hosted server that gives work to a coding agent, runs the agent in a container or virtual machine. The six differ most in how they handle secrets. Nearly all the control files a repository can supply are read by only one or two harnesses. The exception is a setup command, which works wherever an agent runs, as long as the setup there calls it."
 linkTitle: "Environment Controls"
 ---
 

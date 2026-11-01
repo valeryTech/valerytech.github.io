@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluation Subsystem and Production Learning"
-description: "Build a right-sized evaluation harness and domain workbench, decouple run, judging, and analysis records, place checks across offline, synchronous, and asynchronous planes, and turn live production evidence into updated commitments."
+description: "How an AI evaluation harness should be staged, where its checks run in relation to live requests, and what to learn from use after release. The subsystem around it includes people and practices as well as data and software, and should start small and grow only when a need for evidence keeps recurring. Running, judging and analysis are separate stages, so a corrected rubric or a new check can be applied to saved traces without running the product again. Checks go offline, in the request path or beside it, according to how they touch live users and state. After release, five questions stay separate, from whether the product behaved as promised to whether a wider business result moved, and every live sample states how its traces were selected. Live evidence can also require an explicit update of the production commitment, which states what people may rely on in real use and what the team accepts responsibility for. Part of the AI-generated Version 2 of the evaluation framework."
 linkTitle: "Subsystem and Production"
 ---
 

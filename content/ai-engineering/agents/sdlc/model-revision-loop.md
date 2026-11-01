@@ -1,8 +1,8 @@
 ---
 draft: false
 toc: true
-title: "Testing and Revising the Working Model"
-description: "A loop for the working model of engineering work with assistants: apply its concepts on real tasks, reflect on whether they helped, and revise the model, with what the loop needs to work."
+title: "Testing and Revising the Working Model of Engineering Work"
+description: "A loop in which concepts of engineering work with software assistants, such as activities and phases, are tried on real tasks and revised if they don't help. What a task teaches can change three things: the next step in that same task, the environment of one project (its AGENTS.md, commands, checks and docs), or the concepts themselves. This loop handles the third. After each task it asks which concepts helped, got in the way or were missing, then compares several cases before changing any concept. For a case to test a concept, the concept has to say what it is expected to help with. Still open are how many cases are enough, and how to tell what difference the concepts made when the same person uses them and judges them."
 linkTitle: "Model Revision Loop"
 ---
 

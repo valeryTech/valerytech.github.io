@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Saved Research Conversations"
-description: "An index of exported ChatGPT conversations and completed research reports, with navigation links, export scope, citation recovery details, and companion metadata."
+description: "Index of four edited research conversations on designing LLM systems and on relying on their text, with the reports that three of them produced. The conversation on guardrails led to a report on preventing overreliance on AI-generated text. The conversation on designing LLM systems led to a report that proposes a conceptual design model for such systems. The conversation on modeling hybrid systems, which combine people, LLMs, data and classical models, led to a report on reflection, in which a system represents and evaluates its own operation and acts on the result. The conversation on AI system design has no report. The dialogues are edited records, not verbatim exports: private links are left out and personal details may be generalized. The titles and links of the sources cited in the reports were recovered from the original reports, and sources that could not be identified are marked unresolved."
 linkTitle: "Saved Research Conversations"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Making System Design Decisions"
-description: "System design turns intended behavior into components, data ownership, interactions, and failure rules. Consequential assumptions get focused checks, and decisions record what implementation must preserve or reconsider."
+description: "Which choices a system design for a software change should settle, record and test, and which it can leave to implementation. Some details that look small, such as a uniqueness constraint or a retry rule, determine whether the system works and belong in the design; local names and code organization can usually wait. A choice is worth recording when the alternatives would make a meaningful difference, and worth a small test when the result could change it. A prototype's incidental choices don't automatically become production decisions. A coding agent can suggest options and help write the design, while engineers still need to check the assumptions and, when one fails, revisit the choices that depend on it."
 lastmod: "2026-04-19"
 linkTitle: "Making System Design Decisions"
 ---

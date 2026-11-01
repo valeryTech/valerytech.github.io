@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Dropbox: Personal Preparation Notes"
-description: "Personal Dropbox preparation notes on upload, download, synchronization, large files, integrity, workload assumptions, and questions to resolve before completing the design."
+description: "A partial personal attempt at designing Dropbox, kept apart from Hello Interview's walkthrough of the same problem so that the two can be compared. It covers uploading, downloading and automatically synchronizing files, with provisional assumptions to confirm, such as files of around 50 GB that motivate resumable uploads. No architecture is chosen yet. The open questions are how the operations and object sizes lead to blob storage, how soon a file should appear on another device, what must finish before the client sees success, and what traffic follows from the assumed users. The closing reflection is that preparation should work through the reasoning needed to derive a design independently."
 linkTitle: "Personal Notes"
 ---
 

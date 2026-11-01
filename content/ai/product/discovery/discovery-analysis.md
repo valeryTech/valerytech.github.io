@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Structuring Exploratory Design Inquiry"
-description: "Exploratory inquiry can be organized around what needs framing, learning, expanding, or distinguishing. Five layers connect that choice of move to an evolving situation model, theoretical foundations, and six principles."
+description: "How to choose the next move in exploratory design work by asking what is unclear: the frame, the knowledge, the possibilities, or what tells them apart. An unclear frame calls for observation and reframing, missing knowledge for research, too few possibilities for generating alternatives, many plausible ones for comparison, and a specific uncertainty for an experiment or prototype. This guide is one of five layers in an outline of exploratory design inquiry, work that begins with an unclear situation and progressively constructs an understanding of it. The other layers are the purpose, the evolving model of the situation, six principles, and proposed foundations in Schön, Creative Problem Solving, and Dorst and Cross. The approach makes a prototype when that exposes what thought, observation or research can't show cheaply, instead of improving one prototype after another. The text is a short commentary to read beside the Operation Model note, the provisional model of this work."
 linkTitle: "Structuring Inquiry"
 ---
 

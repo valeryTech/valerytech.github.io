@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Slices v1.1: Slice Types for Gating and Monitoring"
-description: "Comparing variants on requests that happened to use a tool can select different populations. Slice types separate input-defined release cohorts from execution diagnostics, with versioned predicates and promotion rules."
+description: "Which subsets of requests can fairly gate a release of an LLM system, and which are safe only for monitoring and debugging. A slice is a versioned predicate that selects episodes, needed because global averages hide failures. What matters is whether membership is settled before the variant runs. Slices defined by the input, such as non-English or long-context requests, give both variants the same cases and can gate. Slices defined by the trace, such as episodes that used a tool, can change with the variant, so comparing task success on them creates selection bias, though a measure such as the tool failure rate stays valid there. Slices defined by the environment, such as periods of tool rate limiting, are treated as confounders: degraded periods are reported separately or left out of gating. The draft also separates a tool that was used from one that was required or should have been used, and proposes a starting catalog, eligibility rules for gates, and a process for changing slices."
 linkTitle: "Slices v1.1"
 ---
 > Status: Draft (v1.1)

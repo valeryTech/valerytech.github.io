@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "What LLMs Are Good At"
-description: "The useful abilities of LLMs for building products, in plain terms (what you give the model, what you get back, what to check), where the model sits in a product, and when a task is worth building."
+description: "Fifteen LLM abilities a product can be built on, each described by what you give the model, what you get back and what to check before trusting the result. They cover turning unstructured material into structure, working with documents, producing text and code, conversation and tool use, and judging against a rubric. The more structured the output, the more ordinary software can check before it has any effect; a worked example turns web profiles into an ontology. Where the model sits and what it may change are separate choices: four placements, after Janna Lipenkova, run from direct chat to batch processing, and five levels run from informing to acting within limits. Start low and move up as evaluations show the model is reliable on the task. A task is worth building when it needs much language work, its result is easy to check, it repeats, it stays cheaper than manual work with the checking counted, and people want to hand it off."
 linkTitle: "LLM Abilities"
 ---
 

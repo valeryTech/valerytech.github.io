@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Testing, CI, and PR Review Guide"
-description: "Combine tests, CI, author preparation, and human review to assess software changes, with clear expectations and evidence from executed checks."
+description: "How tests, continuous integration and pull request review together help decide whether a software change is ready, and what each can establish. A successful CI run shows only that the checks it ran passed, so review still has to consider missing requirements, gaps in coverage and design decisions. An important test should catch a plausible mistake: where practical, a regression test is shown to fail before the fix and pass after it. For refactoring, the old and new versions run the same scenarios and are judged against the intended contract, so that a known bug does not become a requirement. The guide also advises authors on preparing a pull request and reviewers on discussing and closing one. Commands, coverage figures and approval rules are left to each project."
 linkTitle: "Testing and PR Review"
 ---
 ## Purpose

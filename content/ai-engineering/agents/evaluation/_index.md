@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Evaluating Engineering Work with Agents"
-description: "How a team can tell whether its work with coding agents is any good and whether a change to its setup helps: why reading the setup can't show it, why hidden parameters hide the effect, and how to study a change with experiments."
+description: "Evaluating the work a team does with coding agents: why it is hard to see whether a change to the agent's setup helps, and how to study it. The effect shows only in agent behavior and in the work people do with the agent. Three notes cover the subject. A reasoning log starts from the problem in a developer's words and asks what a good result looks like. A second note takes AGENTS.md as the case and explains why reading the file and checking it can't show an improvement. A primer gives a method, from the engineering decision a study could change to interpreting the results without overclaiming. Start with the log for the problem and the primer for the method. The page also points to sections in other notes. They cover measuring by task type, the problems of telling whether a change helps, and the many parameters a task's result depends on, some of which the team can't see or doesn't record, such as the agent's built-in prompt. Evaluating AI products in general is a separate section."
 linkTitle: "Evaluation"
 ---
 

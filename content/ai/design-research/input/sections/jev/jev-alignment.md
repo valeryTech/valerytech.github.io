@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Jev Research Alignment with Kahneman's System 1"
-description: "An assessment of how Jev research uses Kahneman's System 1 concept, distinguishing bounded fast decisions from automatic cognition, language, and world models."
+description: "A critique that checks earlier research on Jev, TypeSafe AI's model for typed probabilistic decisions inside software, against what Kahneman calls System 1. Its verdict is partial alignment. In his remarks at AI Debate 2, Kahneman separates what happens to you from what you do, so System 1 is automatic thinking, and it includes language, high-level skills, causal intuition and a representation of the world. The critique says the research narrows this to fast, bounded, single-pass decisions, and that good calibration alone can't establish the likeness. It recommends keeping that research as an engineering assessment and opening a separate conceptual track with seven new questions, on automaticity, causal intuition, world models and surprise among others."
 linkTitle: "Kahneman Alignment"
 ---
 ## Alignment assessment: JEV research vs. Kahneman's actual talk

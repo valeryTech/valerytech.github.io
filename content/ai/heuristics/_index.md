@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Heuristics for Finding LLM Product Ideas"
-description: "Short rules, with the notes behind them, for working out what can be built with LLMs, where to look for product ideas, and how to decide whether an idea is worth building."
+description: "Short rules for choosing what to build with LLMs: what the models can do inside software, where to look for problems, and whether an idea is worth building. The model is used for interpretation, while authority stays in deterministic code and human review. Ideas start from problems you have seen, described as people doing a job, and preferably from domains where meanings are stable and procedures vary per case. The best candidates need much language work and give results that are easy to check. Further tests ask whether users want to hand the step off, whether the idea beats a frontier model in a chat window today and in 15 months, and whether it survives bundling by incumbents. Six steps lead from about 50 observed problems to one or two cheap experiments. Many rules link to the note that develops them: the first part begins with What LLMs Are Good At, the second with Finding and Testing Product Ideas."
 linkTitle: "Heuristics"
 ---
 

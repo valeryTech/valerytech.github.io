@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Design and Delivery Framework: Development Notes"
-description: "Development notes for configuring the delivery framework around starting state, transformation intent, uncertainty, and risk, with particular attention to brownfield migration and legacy AI."
+description: "Why the AI product design and delivery framework exists, and a critique that its lifecycle still reads mainly as a path for a product built from scratch. The first part names the recurring problem, that teams lack a shared structure for identifying uncertainty, choosing work and judging whether there is enough evidence to proceed, and sets the goal of a minimum sufficient, adaptable set of decisions, evidence, artifacts and methods. The critique proposes configuring each project by its starting state and its transformation intent (create, augment, refactor, replace, retire and others), so that changing existing systems and modernizing legacy AI become configurations of the same lifecycle. It also asks for requirements on what must not regress, an architecture for the transition, a baseline of the current system, and a workstream for migration and compatibility."
 linkTitle: "Development Notes"
 ---
 # Build

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Original API Gateway Notes"
-description: "Archived API gateway notes on request routing, shared middleware, adoption trade-offs, implementation options, and supporting sources."
+description: "The core reason to put an API gateway in a design is request routing, and it suits microservices rather than a simple client-server system. These are the earlier notes on the subject, made mostly of passages quoted from guides. Without a gateway, clients would have to know about and call several services directly; for a simple monolith or a single client type, it adds unnecessary complexity. The interview advice is to say that it handles routing and middleware and move on, because spending too much time on it is the likelier mistake. The working note that replaced this one adds the backends-for-frontends variant."
 document_status: "archived"
 linkTitle: "API Gateway Notes"
 ---

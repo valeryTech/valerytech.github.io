@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Schema Pack v1.3: Contracts for Framework Artifacts"
-description: "Records for traces, estimates, comparisons, gates, and incidents carry shared identity and provenance rules. The catalog specifies required fields, measurement coverage, and compatibility across those interfaces."
+description: "Data contracts for the records an AI evaluation framework produces, from a single episode's trace to a release gate's verdict. Eight schemas are summarized by purpose and minimum content. A trace records one episode, the unit of work being evaluated. A system's state is recorded in two parts. The state key identifies the configuration, the inputs, the environment and the ruler, which is the measurement instrument applied to traces, such as an LLM judge. The state estimate holds the observed behavior. A delta report compares two estimates, a change packet explains an incident and recommends an action, and a gate report gives the release verdict. The last two schemas describe a ruler version and a catalog of slices, versioned rules that select subsets of cases. Any performance report must state what was excluded and how much was covered. A record that violates its schema is rejected or treated as INCONCLUSIVE. The full JSON files are named but not included."
 linkTitle: "Schema Pack v1.3"
 ---
 

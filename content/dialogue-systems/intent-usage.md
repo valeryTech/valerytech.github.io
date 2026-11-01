@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Intent Usage in the LLM-Based Workflow Era"
-description: "A practical intent-detection guide for LLM workflows, covering routing, ambiguity, taxonomy design, classification methods, speech inputs, and evaluation without reducing intent to the whole task."
+description: "A practical guide to intent detection in LLM products, where a label for what the user wants is a routing signal and not the whole task. It helps when a product has clear branches: choosing a workflow, tool or cheaper model, applying a policy, handing off to a human, or tracking what users ask for. It does harm when open-ended, creative, multi-step or ambiguous requests are forced into one label. Rules, trained classifiers, LLM classification, embedding matching and hybrids are compared by when to use each. The taxonomy should follow what the product can do, include an out-of-scope label, and keep entities separate from intents. Soft routing, which weighs intent together with confidence, context and risk, usually suits LLM products better than hard gating. What matters most in evaluation is whether the system took the right next action. An example prompt, an output schema and starter taxonomies are included."
 linkTitle: "Intent Usage"
 ---
 

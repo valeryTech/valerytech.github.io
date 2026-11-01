@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Generated Instruments"
-description: "An LLM can use text generation to build an instrument instead of writing an answer: a diagram, interactive page, simulation, query, or small tool that something else runs, chosen because it fits the task and the reader better than prose."
+description: "An LLM can write code or markup that something else runs, such as a diagram, simulation, query or small tool, and so build the means instead of the answer. The section's landing page is also its main concept note. It names three things such an artifact has that text does not: a form chosen for the task and the reader, an executor other than the model, and a working model of the subject in place of statements about it. It draws mainly on Larkin and Simon, Scaife and Rogers, Kirsh and Maglio, and Zhang and Norman, whose representational analysis gives a method for choosing what to put in the instrument. The costs are set out too: the reader must know how to read the form, doing is not learning, feeling helped is not being helped, and a program that runs can still be wrong. When the indirection is worth its cost stays open. Two notes follow, the research on visual explanations and the chat that started the section."
 linkTitle: "Generated Instruments"
 ---
 

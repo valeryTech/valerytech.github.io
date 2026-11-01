@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "How Roomote Assembles an Agent Session"
-description: "How Roomote turns a message into a session, builds the session agent's context, delegates tasks, prepares a sandbox and an OpenCode server for each task, and controls tools, approvals, credentials and memory. Based on reading the Roomote source."
+description: "How an agent session works in Roomote, a self-hosted server that takes work from chat, tickets, pull requests and schedules and gives it to a coding agent. That agent is OpenCode, and it runs in two roles: a session agent holds the conversation, and a task agent works in a sandbox. The account is read from the source of Roomote 1.21.0. The session agent runs in the server's own processes, can't edit files or run commands, and delegates that work; task results come back as queued events, and input that arrives during a turn waits for the next one. Each task gets a prepared workspace and its own OpenCode server. For security, Roomote turns off the repository's OpenCode configuration. In OpenCode 1.18.30, the version it uses, this also stops the root AGENTS.md from loading, so Roomote's own instructions tell the agent to read it. Approvals apply only to integration tools, and service API keys stay outside the sandbox. A comparison with Codex and OpenCode closes the note."
 linkTitle: "Roomote Session Assembly"
 ---
 

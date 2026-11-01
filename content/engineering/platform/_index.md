@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Platform and Delivery"
-description: "Notes on the platform side of the application–platform contract: Twelve-Factor, deployment, infrastructure as code, Kubernetes, GitOps and declarative configuration, control planes, and platform engineering and developer experience."
+description: "What a platform does for the applications it runs: building, deploying, configuring, running, observing and securing them. The section treats this as one side of a contract; the application's side is configuration from outside, disposable processes, health and readiness signals, telemetry and an identity. The note on Twelve-Factor and its descendants comes first and follows that contract from 2011 through its rewrites. The notes after it cover how software reaches its users, what a delivery system must be able to do whatever its tools, how environments are created and kept consistent, how to learn Terraform, and how Kubernetes and GitOps keep a running system in its declared state. The last three ask how to make the right way to ship software also the easiest way, how to decide what a platform is for, and how engineering standards are enforced and measured. The control plane pattern is in the system design notes, because it is a structural choice, not a mechanism."
 linkTitle: "Platform and Delivery"
 ---
 

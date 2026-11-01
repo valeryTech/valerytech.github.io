@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Building Blocks"
-description: "An index of system design building blocks organized as design questions: boundaries, data across services, communication, the request path, containing failure, data at scale, and operating services."
+description: "Building blocks for designing a system, organized by the design question they answer. Each of seven questions has a hub, a note that states the question, the forces that bear on it and the competing options. The hubs ask whether to build one deployable unit or several, who owns the data, how services talk to each other, how a request reaches a healthy instance, how to stop a failure from spreading, how to store and serve more than one machine can, and what each service needs in production. Start with the pattern map, a note that shows how the questions lead into each other. To build a prototype, start instead with the note on defaults and triggers, which gives the default option for each question and says when to move past it and how to test the move. A separate note collects the trade-offs that recur across questions, and API gateway, messaging and the control plane have pattern notes of their own."
 linkTitle: "Building Blocks"
 ---
 

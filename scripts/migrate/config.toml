@@ -18,6 +18,10 @@ source_root_kind = "external"
 source_subtree = "system-design"
 target_subtree = "system-design"
 include = ["**/*.md", "*.md"]
+exclude = [
+  # Excerpts copied without a named source, with remarks on a mock-interview candidate.
+  "to_sort/case-study-excerpts.md",
+]
 
 [[imports]]
 name = "engineering"
@@ -71,6 +75,8 @@ root_index_source = "_index.md"
 selection_mode = "opt-out"
 exclude = [
   "design-research/reassembly-map.md",
+  # The audit record of the interactive-systems split, like the map above.
+  "design-research/interactive-systems/reassembly-map.md",
   # Active research coordination files are not publication sources.
   "design/ai-system-design/research-followups-2026-10-30/**",
   # Inboxes are not publication sources (design-research/input stays published).
@@ -82,6 +88,11 @@ exclude = [
   "product/product-model/What Is Product Management Guide.md",
   "product/product-model/input-field-guide.md",
   "product/product-framework/scenarios.md",
+  # Working material behind the discovery and delivery notes, not written for readers.
+  "product/discovery-and-delivery/base-statements.md",
+  "product/discovery-and-delivery/proposed-constructions.md",
+  "product/discovery-and-delivery/constructions-on-cases.md",
+  "product/discovery-and-delivery/alignment-with-cagan-and-torres.md",
 ]
 
 [[imports]]

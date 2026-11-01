@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "CPython Free Threading and Concurrency"
-description: "Explain CPython free threading, the GIL, synchronization of shared data, and the differences between threads, processes, isolated interpreters, and asynchronous tasks."
+description: "Free-threaded CPython lets threads run Python code on several cores in one interpreter, but it does not choose a concurrency model for an application. A free-threaded build and a disabled GIL are separate conditions, because an incompatible C extension can turn the GIL back on, and shared mutable data needs synchronization either way. Above the runtime, the note compares Python's concurrency layers with Java's, contrasts thread, process and isolated-interpreter executors by how they isolate and pass data, and explains why asyncio does not spread calculations across cores. It ends with Behavior-Oriented Concurrency as an experimental programming model."
 linkTitle: "CPython Concurrency"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Causal Claims Need a Comparison"
-description: "A claim that a practice or tool caused an outcome needs a counterfactual: name the experiment that would settle it, then look for the confounders and the patterns that only look like effects."
+description: "Saying that a tool or practice caused an improvement in software delivery takes more than showing that the two occurred together. The claim needs a comparison, found by describing a target trial: the ideal randomized experiment, with its population, treatment, control, outcome, assignment and follow-up, which an analysis of observational data then emulates as closely as possible. A company's claim that coding agents sped up feature delivery is the worked example. Confounders include engineer skill, deadlines and using agents selectively on easy work. Six patterns in organizational data look like the effect of a change without showing it. In one, many other things changed in the same period as the practice being studied. In another, the share of one category rises only because the share of another fell. An overall trend can also come from a change in which teams are active, even when no team changes its behavior."
 linkTitle: "Causal Claims"
 ---
 

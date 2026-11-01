@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "System Design Interview Practice"
-description: "The interview route through the system design flow: study plan, interview frameworks, communication, mock review, assessment criteria, source guidance, and practitioner comments."
+description: "How to prepare for, take and review a system design interview, where the work of designing a system is compressed into about an hour and spoken aloud. An interview is one route through the system design flow, a sequence of steps from context and goal to mechanisms and cases, in which each step asks a question and offers options. The technical content is the same as for prototyping or reviewing a design; what changes is the time limit, the need to narrate choices and the absence of feedback from running code. A table offers a working interpretation that matches each interview step to a step of the flow and to its counterpart when prototyping: a deep dive corresponds to a spike, and tracing a request to a tracer bullet. Start with the study and practice plan, then try a framework on a practice case. Communication phrases, a mock-review method and a draft scoring rubric support the conversation and the review, and two sets of source notes show what interviewers look for."
 linkTitle: "Interview Practice"
 ---
 

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Error Handling as Values"
-description: "Errors as values instead of exceptions: totality, Option, Either and Try, fail-fast versus accumulating validation and why accumulation is applicative, typed errors in effect types, and converting at boundaries."
+description: "Functional code reports failure by returning a value that says so instead of throwing, so the return type tells the caller that a call can fail. Option says only that a value is missing, Either says what went wrong, best with a domain error type, and Try adapts code that throws. The main choice is between failing fast and accumulating: flatMap has to stop at the first error because each step needs the result of the one before, while independent checks, such as the fields of a form, can report every error through an applicative type like Validated in Cats or Validation in Haskell. Inside effect types, ZIO puts typed errors in the signature and keeps them apart from defects, while Volpe, the author of the book Practical FP in Scala, types an error only when the caller will act on it differently. Exceptions become values where throwing code is called, and unrecoverable values become exceptions or defects again at the top of the program."
 weight: "10"
 linkTitle: "Error Handling"
 ---

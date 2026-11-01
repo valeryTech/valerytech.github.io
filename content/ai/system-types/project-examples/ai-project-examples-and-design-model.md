@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Reasoning About AI Projects Through Worked Examples"
-description: "An activity and its intended result provide a starting unit for AI design; eight product cases help separate capabilities, workflow relationships, product scope, and implementation choices."
+description: "Eight AI product cases summarized by the work each one supports, followed by an initial model for designing AI products. The cases run from an assistant held to predefined tasks, through support, analysis, clinical work and agentic coordination, to programmable analytics and coding agents. They are concrete examples for analysis, and one product can combine several. The design model starts from an activity, meaning work directed toward a result such as an explanation, an artifact, a decision or a confirmed change. One customer goal can involve several activities: understanding an unexpected charge and correcting it have different results and permissions. An activity does not imply a separate service, model, agent or screen, because those choices come after the work and its constraints are understood. How the product surface fits into the model is left open."
 linkTitle: "Cases and Design Model"
 ---
 ## Specific cases

@@ -1,7 +1,7 @@
 ---
 draft: false
 toc: true
-title: "Infrastructure References"
-description: "Reference material for infrastructure choices in system-design exercises, currently focused on Snowflake identifiers, implementation details, and comparisons with UUIDs."
+title: "System Design Infrastructure References"
+description: "Reusable reference material on infrastructure for the system design practice cases. It currently holds one source list, on generating Snowflake IDs."
 linkTitle: "Infrastructure"
 ---

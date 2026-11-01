@@ -1,0 +1,80 @@
+---
+draft: false
+toc: true
+title: "Comments on Design Research from the Property Notes"
+description: "What a design guarantee still relies on when a model or a person does part of the work: comments by Claude on the author's design research notebook. The notebook, on designing systems that combine people, conventional software, data, models and LLMs, studies guarantees: behavior that holds on every run because a mechanism excludes the alternatives. The comments read it through the property notes, the author's notes on the capabilities and propensities of AI systems. When a component is a model or a person, the assumption behind a guarantee is an ascription, a statement that attributes a capability or a propensity to that component. Only evidence can support it, so the comments propose writing it beside the guarantee. A mechanism can make the assumption unnecessary, or only lower the cost if it proves wrong. One counterexample refutes a guarantee, while an ascription needs repeated occasions under varied conditions, so evaluation plans should separate the two kinds of evidence."
+linkTitle: "Property Note Comments"
+---
+
+These comments were added by Claude on 2026-12-22 at the user's request. They read the collection with the vocabulary of the [property notes]({{< ref "ai/props" >}}) (capability, propensity, ascription, claim, target), which the retained dialogues and the earlier commentary do not use. They are new commentary. They change no retained note, adopt no definition and select no experiment.
+
+## The half the collection points to
+
+
+The collection studies guarantees: behavior that holds on every run because a mechanism excludes the alternatives. The property notes study dispositions: what a specified system tends to do under stated conditions, which we learn by observing it. [Working position 6]({{< ref "ai/props/working-positions-on-understanding-ai-systems" >}}#6-we-decide-what-to-guarantee-and-what-to-leave-as-a-disposition) joins the two in one sentence about design, and the collection is the vault's fullest account of the first half.
+
+The collection names the second half in several places and develops none of them. [The substrate report]({{< ref "ai/design-research/01-foundations/02-semantic-substrate-design-report" >}}#generative-and-stochastic-participants-sharpen-the-boundary-problem) divides "soft properties of generation" from "hard properties of committed consequences". [The agent-computation report]({{< ref "ai/design-research/06-research-reports/01-programmable-probabilistic-agent-computation" >}}) describes a "probability gap" in formal agent systems. [The formal-models note]({{< ref "ai/design-research/05-runtime-and-execution/04-formal-models-for-agent-execution" >}}) sets "empirical reliability targets" beside hard guarantees. [The multiagent critique]({{< ref "ai/design-research/06-research-reports/12-multiagent-coordination-and-system-semantics" >}}) writes a capability profile as `C(model, conditions)` and asks which properties the environment must enforce "because they cannot be reliably obtained from the intelligence, prompting, or local alignment of individual participants".
+
+Two earlier readings drew the same line. The [collection comments]({{< ref "ai/design-research/00-index-comments" >}}#compiler-validity-and-semantic-truth) ask every soundness claim to state its operator assumptions. An analysis written on 2026-11-25 separates a hard property, which a check enforces in every case, from a measured claim, which holds at a level over a population. It cites the property notes in passing and does not apply them to the collection: it does not separate a capability from a propensity, describe how behavior changes across conditions, or read the participant profiles. The sections below add those.
+
+## An ascription in the assumption slot
+
+
+The formal core already has a place for a disposition. The [assume-guarantee form]({{< ref "ai/design-research/01-foundations/07-constraint-guarantee-and-composition-models" >}}#assume-guarantee-contracts) has a component guarantee \(G\) in every environment that satisfies an assumption \(A\). The proposal and commit model in the same note puts the generator of proposals "outside the trusted state-transition semantics". The [structural soundness statement]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}#the-formal-core) begins "if each physical operator satisfies its declared contract". When the component is a model or a person, what stands in that place is an [ascription]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}}#the-parts-of-an-ascription): a named subject tends to a behavior under stated conditions, with a stated force.
+
+An ascription differs from an ordinary assumption in two ways. No other component's guarantee can discharge it, and only evidence supports it. It also holds in degrees and over a range of conditions. A constraint is then sufficient for a guarantee only given an ascription, and the guarantee is as well founded as that ascription.
+
+I would write each guarantee together with the disposition it still relies on. "Hallucinated programs simply don't compile" ([typed DSL and compiler]({{< ref "ai/design-research/03-language-and-compiler/02-typed-dsl-and-compiler" >}})) is exact about what the compiler removes: the design no longer relies on the model emitting only admissible operations. It still relies on the model's capability to write an admissible program that does the task, and on each model operator inside the program judging its own step correctly. No check supplies either.
+
+## What a mechanism does to a reliance
+
+
+A mechanism can remove a reliance on a disposition: a check at the point of commitment means the design no longer needs the participant to behave well in that respect. Or it can leave the reliance in place and make a miss cheaper, as containment, reversibility, review and escalation do. The analysis of 2026-11-25 counts four moves under the word *constrain* and observes that for the content of a model's output only containment is fully available. So most of what a design can do about a model's judgments is of the second kind.
+
+The second kind turns a design question into a question about a claim. How strong an ascription has to be depends on what a miss costs, which is the step from [an ascription to a commitment]({{< ref "ai/props/the-life-of-a-claim-about-ai-system-behavior" >}}#four-statements-between-a-score-and-a-decision). The practice that autonomy may grow with reversibility ([reversible autonomy]({{< ref "ai/design-research/01-foundations/11-participant-profiles-and-work-allocation" >}}#8-reversible-autonomy)) states this relation: an undo lowers the cost of having relied on an ascription that was wrong. Autonomy in that sense is the size of the commitment a builder makes on an ascription, and not a trait of the participant. The practice "When confidence is high, it may act" ([design practices]({{< ref "ai/design-research/02-human-ai-collaboration/08-collaborative-system-design-practices" >}})) has the same shape, with the model's reported confidence standing where an ascription should be.
+
+A constraint also creates a reliance, because the participants have to be able to do the work inside it. The [proposed extension set]({{< ref "ai/design-research/01-foundations/07-constraint-guarantee-and-composition-models" >}}#generativity-itself-needs-a-better-formal-measure) counts the components a constraint admits. Which of them the participants at hand reach, and how often, is a capability of the configured system with the constraint among its conditions.
+
+## Participant profiles as ascriptions
+
+
+[Participant profiles and work allocation]({{< ref "ai/design-research/01-foundations/11-participant-profiles-and-work-allocation" >}}) allocates work from tables of what people, models and conventional software are like. Each row is an ascription with parts missing: no subject at a stated level, no conditions and no force. The [earlier comments]({{< ref "ai/design-research/01-foundations/11-participant-profiles-and-work-allocation-comments" >}}#profiles-depend-on-tasks-and-conditions) say that the profiles depend on tasks and conditions. The property notes add that the rows are of four kinds, and the kind decides what a design can do about a shortfall.
+
+A [capability]({{< ref "ai/props/capabilities-as-dispositions" >}}#our-working-definitions) is success at a task as its demand varies. A design answers a shortfall by lowering the demand or by giving the step to another participant. A propensity is a tendency toward one behavior that varies with the situation: stating a plausible claim where abstaining was right, proceeding where a question was needed, approving without reading. A design answers it by changing what the participant is given or by removing the choice with a mechanism. Reliability appears in the tables as a trait, and in the property notes [it is not a further disposition]({{< ref "ai/props/is-reliability-a-disposition" >}}#one-reading-for-each-level). Authority, accountability and persistence are assigned by the configuration or the organization, as the revised profile says itself.
+
+[The levels of analysis]({{< ref "ai/design-research/01-foundations/12-research-terms-and-levels-of-analysis" >}}#2-explicit-levels-of-analysis) are the candidate subjects of an ascription, and the profile tables, which say "LLM", name none of them. In a design statement the two halves usually have different subjects: the guarantee belongs to the configured system, and the disposition it relies on belongs to a component inside it.
+
+Checkers and reviewers are participants with profiles of their own. An approval object guarantees that a record exists. Whether a review took place is a disposition of the reviewer under a given load and display, as [verification and acceptance]({{< ref "ai/design-research/01-foundations/09-verification-and-acceptance" >}}) says of a schema check. The rule "Do not ask the same kind of participant to validate its own weakest property" concerns two subjects at once: how often the checker misses what the producer gets wrong. Neither profile states that alone. See [how judge error changes a success rate]({{< ref "ai/props/repetition-judges-and-measurement-error" >}}#how-judge-error-changes-a-success-rate). The property notes define capability and propensity for AI systems, and reading a reviewer's habits as propensities is my extension. [Allocating work among people, models and software]({{< ref "ai/props/allocating-work-among-people-models-and-software" >}}) restates the profiles in these terms.
+
+## A profile where the plans have a rate
+
+
+The evaluation plans report rates over a set of cases. Such a figure belongs to the system together with the mix of cases. What the system owns is [how its behavior changes as a condition changes]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}#how-a-profile-relates-to-an-ascription), and an allocation needs that: along which demand does the behavior break. The collection has one worked case. [Guarantee-driven partitioning]({{< ref "ai/design-research/guarantee-driven-partitioning-and-relational-pushdown" >}}) moves a sub-operation from the model into code when it needs zero variance or degrades with table size. The first is reliability on a fixed input, and the second is a capability profile over one demand.
+
+The same holds for replacing a model. The analysis of 2026-11-25 notes that no refinement relation exists between two models, and proposes that a revision may replace another when it keeps every hard clause and is no worse on the evaluation plan. I would compare the revisions on the conditions the design relies on, since two revisions with the same rate can fail in different places. Whether a comparison of profiles can do for a model what refinement does for a deterministic component is an open question, and it is where the general theory and the property notes meet.
+
+## Two kinds of evidence
+
+
+One counterexample refutes a guarantee, so a guarantee is tested by trying to break its mechanism. The mutation tests and injected faults in [the runtime evaluation]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}) are the instrument for that. One failure does not refute an ascription. It needs repeated occasions under varied conditions and [a level set before the results]({{< ref "ai/props/setting-targets-for-ai-system-behavior" >}}). The metric tables hold both kinds side by side: under an enforcing runtime an unauthorised-action rate tests the implementation of a mechanism, while a critical-evidence omission rate estimates a capability of the screening operator. I would keep the two apart in every plan.
+
+For the comparison that the analysis of 2026-11-25 proposes as the smallest experiment (one property absent, requested in the prompt, and enforced by code), the property notes suggest what to read from each arm. The difference between the first two arms shows how far an instruction moves the behavior, which is a question about a propensity. If the third arm prevents the violation, its rate is zero by construction, and its informative results are what it blocks and what it costs. The result worth having is where along a demand, such as input size, the second arm begins to fail.
+
+## Two words that change sense
+
+
+*Capability* in much of the collection is a token of authority, in the sense of capability-based security: what a participant may do. In the property notes it is a disposition to succeed: what a participant can do. The first is assigned and enforced and the second is measured, so the one word names a thing on each side of the line these comments draw. [Trusted effect boundaries]({{< ref "ai/design-research/05-runtime-and-execution/05-trusted-effect-boundaries" >}}) names the collision and asks that the two stay separate terms.
+
+*Disposition* in the multiagent critique is a trait of an agent, which the critique distrusts. The property notes ascribe a disposition to a named subject and [assert a pattern of behavior and at most a hypothesis about a causal basis]({{< ref "ai/props/ascribing-dispositions-to-ai-systems" >}}#how-much-an-ascription-claims-about-the-system). The critique's own test, "Where does X live?", is the requirement to state the subject.
+
+## The order of work
+
+
+[The builder method]({{< ref "ai/design-research/01-foundations/08-semantic-substrate-builder-method" >}}#begin-with-guarantees) starts from a desired guarantee and lists the behaviors that can violate it. [The postulate of incomplete knowledge]({{< ref "ai/props/starting-from-incomplete-knowledge-of-ai-system-behavior" >}}#the-postulate) says that this list is a conjecture at the start, and [the article captured in the builder-method note]({{< ref "ai/design-research/01-foundations/08-semantic-substrate-builder-method" >}}#the-limits-of-upfront-specification) says the same of a first specification. The partitioning note works in that order: the whole task runs in the model first, and a constraint is added where an observed disposition gives a reason. I would take it as the model of the builder method. The exception is a miss too costly to observe even once, where the mechanism has to come before any case.
+
+These comments do not ask for another pass over the collection. The earlier readings already ask for one question and one case. What the property notes offer is a vocabulary for describing that case once it has been run.
+
+## What these comments leave alone
+
+
+Most of the collection concerns mechanisms and languages, and the property notes add little there beyond naming the reliance that each guarantee leaves. They bear mainly on the participant profiles, the human-AI collaboration notes, the evaluation plans and the multiagent critique. Seven sibling comment notes carry a short section that points here. The reading is mine, the definitions in the property notes are working positions, and the dialogues remain attributed proposals.

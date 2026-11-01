@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "4.5 Multi-Representation Retrieval and Projections"
-description: "Proposes matching structured query and document representations while retaining retrieval signals and candidate histories, using pivotable views, editable information needs, and coverage ledgers for investigation."
+description: "Retrieval as matching several representations of a question against several representations of each document, recording why each candidate was found. The author's approach keeps documents as trees, with summaries and hypothetical questions for each paragraph, not as one embedding each. A user's question may match such a question better than it matches the paragraph's text. The author asks whether this resembles an OLAP cube. The LLM's reply accepts the cube as a view to slice and pivot, not as dense storage, and prefers a graph underneath because it keeps hierarchy and dependencies. Its main advice is not to merge the signals into one score too early. Recording each document's path through screening would give a definite meaning to the statement that the system considered the document. Passages from other dialogues add an inspectable retrieval plan for RAG, a query interpretation the user can edit, and a pipeline that screens a whole corpus. These are proposals, not verified results."
 weight: "50"
-linkTitle: "4.5 Multi-Representation Retrieval"
+linkTitle: "4.5 Retrieval and Projections"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.
@@ -17,7 +17,7 @@ The passage is kept in the investigation collection because it develops represen
 
 Related notes cover [investigation algebra]({{< ref "ai/design-research/04-investigation-and-epistemics/01-investigation-language-and-algebra" >}}), [epistemic contracts]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}), and [provenance]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}).
 
-The [Reassembly Map]({{< ref "ai/design-research/interactive-systems/reassembly-map" >}}) records the original range and checksums. The original heading is retained below.
+The reassembly map records the original range and checksums. The original heading is retained below.
 
 ## Initial questions and proposals
 

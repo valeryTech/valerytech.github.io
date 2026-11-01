@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Uncertainty Ladder"
-description: "Five kinds of unknown stand between an idea and its intended effect: whether it can be done, how, within constraints, in the real environment, and to any effect. For one claim, the ladder names which are open and what evidence would close each."
+description: "When nobody knows whether something will work, the unknown can be one of five kinds, and each calls for different work and different evidence. The uncertainty ladder names them: possibility (can it be done at all), approach (is there a repeatable method), feasibility (does the method hold under our constraints), operation (does it survive the real environment), and value (is it chosen, and does it change what it was meant to change). The rungs are not stages or levels of maturity. The question is which are open for one claim, in one situation, at a stated bar, and the next to work on is the cheapest one whose result could change a decision, often not the lowest. Possibility is tested by an existence probe: hard instances, the best means available, cost ignored. The ladder applies to any undertaking. In AI work the early rungs are open more often, verdicts expire as models change, and a weak evaluation can look like deep uncertainty."
 linkTitle: "Uncertainty Ladder"
 ---
 ## Purpose
@@ -229,9 +229,9 @@ The pressure is not the problem. Treating early-rung work as late-rung delivery 
 | Operation | Production and operation area. Assumption form before the commitment; obligation form after it. | A production commitment does not close this rung. It accepts the remaining uncertainty within limits and states what will be observed. |
 | Value | Value dimension and the intended change, kept separate. | U6 and U7. |
 
-Work on an open rung is discovery. Work to meet an obligation on a closed one is delivery ([Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}})). The same concern moves from one to the other when its rung closes.
+Work on an open rung is discovery. Work to meet an obligation on a closed one is delivery ([Discovery And Delivery]({{< ref "ai/product/discovery-and-delivery/discovery-and-delivery" >}})). The same concern moves from one to the other when its rung closes. [Understanding that we do not understand]({{< ref "ai-engineering/teams-and-practice/understanding-that-we-do-not-understand" >}}) asks how a team can tell whether a rung is really closed.
 
-The [capability notes]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) ask what the observed behavior tells us about the system. The [receipt example]({{< ref "ai/capabilities/empirical-method-map" >}}#13-capability-and-product-claims) distinguishes that question from uncertainty about delivery and benefit to the user.
+The [capability notes]({{< ref "ai/props/what-is-a-capability-claim" >}}) ask what the observed behavior tells us about the system. The [receipt example]({{< ref "ai/props/empirical-method-map" >}}#13-capability-and-product-claims) distinguishes that question from uncertainty about delivery and benefit to the user.
 
 ## Related frameworks
 

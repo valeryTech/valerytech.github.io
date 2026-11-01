@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Rubrics and Annotator Agreement"
-description: "How people agree on what counts as a failure: one trusted expert or several annotators, writing and revising rubrics, measuring inter-annotator agreement with Cohen's kappa, alignment sessions, and criteria drift."
+description: "How people come to judge consistently what counts as a failure when they label the traces of an AI application. Unreliable labels pass their noise on to failure counts, evaluators and decisions. Shankar and Husain's Evals for AI Engineers recommends one trusted domain expert in small and medium companies. Where several annotators are needed, they label the same traces independently, measure agreement for each criterion, and use the disagreements to improve its rubric. Percent agreement misleads when most traces pass, so the book uses Cohen's kappa, which corrects for chance, and aims for at least 0.6 before the labels validate an LLM judge. Standards also drift as people see more traces, and relabeling a small anchor set from time to time shows it."
 linkTitle: "Rubrics and Annotator Agreement"
 ---
 

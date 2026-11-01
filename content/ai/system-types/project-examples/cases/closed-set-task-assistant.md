@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Closed-Set Task Assistant"
-description: "A task assistant can let the model interpret requests and navigate a state machine or constraint graph while application logic enforces valid inputs, transitions, permissions, and execution conditions."
+description: "An assistant with a predefined set of tasks, such as booking or account recovery, can limit the damage from unpredictable LLM behavior. The LLM interprets requests, collects missing information and selects among permitted tasks, while the application enforces valid inputs, transitions, permissions and execution conditions. One possible architecture is a state machine or a graph of constraints, through which the LLM guides the user without a completely scripted conversation. The principle of this project case is flexibility within enforced boundaries. In dialogue-systems terms, this design is the LLM-era form of frame-based dialogue."
 linkTitle: "Closed-Set Task Assistant"
 ---
 

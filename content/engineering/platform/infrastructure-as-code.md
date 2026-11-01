@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Infrastructure as Code"
-description: "Representing infrastructure as reviewed, versioned code: declarative and imperative tools, state and drift, consistency across environments, immutable infrastructure, modules, policy as code, and how to learn it."
+description: "How to create and change environments so that they can be re-created, reviewed and kept consistent with each other. Four styles of tool are compared by how they work and what they cost, from Terraform with its shared state file to Crossplane, which reconciles cloud resources from Kubernetes. The advice is to run plan regularly to detect drift, to automate the creation of environments and not only deployment into them, to replace running instances instead of patching them, and to check policy against the plan before applying it. Most of these tools are run as push; continuous reconciliation is left to the GitOps note."
 linkTitle: "Infrastructure as Code"
 ---
 

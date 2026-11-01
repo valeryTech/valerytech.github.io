@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Architecture Toolbox"
-description: "Hub for the heuristics used to reason about architecture and design: the three laws of software architecture, balanced coupling, ETC, YAGNI, simple design, and named design principles, with how they relate and when each applies."
+description: "How the main heuristics for architecture and design relate, where they conflict, and how to use them together on one decision. A map gives each tool a kind and a question: the laws of software architecture, balanced coupling as a model, ETC (easier to change) as a value, YAGNI as a heuristic, simple design as a practice, and named principles such as SOLID, DRY and KISS. The laws say how to reason, not what to choose. ETC says what to optimize for when you can't tell, and Thomas and Hunt argue that every design principle is a case of it. YAGNI and simple design pull against the view that design should anticipate change. One way to reconcile them is volatility: invest in flexibility where the domain changes often and keep the design simple where it rarely does. Six steps then apply the tools to a decision, from naming the options to recording why one was chosen."
 linkTitle: "Toolbox"
 ---
 

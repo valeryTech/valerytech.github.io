@@ -2,9 +2,9 @@
 draft: false
 toc: true
 title: "6.13 Research Method and Claim Validation"
-description: "A research-method proposal separating observations, construct inferences, mechanisms, generalizations, and forecasts, with claim/evidence records, competing hypotheses, interventions, replication, and explicit limits on LLM-generated authority."
+description: "A proposed method for judging what evidence supports claims about AI systems, especially claims about understanding, trust or autonomy. Such constructs are mostly inferred from behavior and not observed directly, so a single benchmark is not enough to show understanding. The saved LLM reply separates observation, operational result, construct inference, mechanism, generalization and forecast; an experiment may support the first two strongly and the other four weakly. It combines ten established practices, among them pre-registration, ablation, competing hypotheses and replication. An LLM may search literature and challenge definitions, but may not count as the source of a factual claim or decide between theories. Five linked research records are proposed at the end, from a dictionary to an evidence ledger. None of this has been adopted as policy."
 weight: "130"
-linkTitle: "6.13 Method and Claim Validation"
+linkTitle: "6.13 Research Method"
 ---
 
 Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.
@@ -15,7 +15,7 @@ The retained reply proposes how to test concepts, distinguish types of claims, a
 
 The reply begins with [research terms and levels of analysis]({{< ref "ai/design-research/01-foundations/12-research-terms-and-levels-of-analysis" >}}). [Provenance and argumentation]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}) concerns recording derivations and support relations, while the present proposal concerns whether evidence supports an interpretation. The existing [collaboration evaluation]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) and [runtime evaluation]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}) address more specific study questions.
 
-[Accounts of construct validity]({{< ref "ai/capabilities/04-accounts-of-construct-validity" >}}) develops the argument in section 3. [Dispositional measurement and construct validity]({{< ref "ai/capabilities/06-dispositional-measurement-and-construct-validity" >}}) asks what response profiles can add to a validity argument. [What a capability claim says]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) distinguishes the observed result from the claim it may support.
+[Accounts of construct validity]({{< ref "ai/props/accounts-of-construct-validity" >}}) develops the argument in section 3. [Profiles and construct validity]({{< ref "ai/props/conceptualizing-profiles-of-ai-system-behavior" >}}#profiles-and-construct-validity) asks what response profiles can add to a validity argument. [What a capability claim says]({{< ref "ai/props/what-is-a-capability-claim" >}}) distinguishes the observed result from the claim it may support.
 
 ## Research practices and claim records
 

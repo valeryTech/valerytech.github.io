@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Building Functional Programs"
-description: "How real programs are built from pure functions: errors as values, effect systems, ways to structure effectful code, streams, concurrency and parallelism, and property-based testing."
+description: "How real programs are built from pure functions, in six notes on errors, effects, program structure, streams, concurrency and testing. The first is on returning errors as values instead of throwing. Two notes deal with effects: one explains the effect types themselves in Haskell IO, Cats Effect and ZIO, the other compares ways to organize a program that has several effects and replaceable dependencies. The rest cover streams with fs2 and conduit, parallelism and concurrency, and property-based testing with QuickCheck and ScalaCheck."
 weight: "30"
 linkTitle: "Building Programs"
 ---

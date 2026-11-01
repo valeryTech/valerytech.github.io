@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Data Across Services"
-description: "Design question hub on data ownership between services: database per service, sagas, API composition, CQRS, domain events, event sourcing, and publishing changes reliably with an outbox."
+description: "Once each service owns its data, one ACID transaction and one SQL join can no longer keep it consistent or answer queries that span services. A saga replaces the transaction with a sequence of local ones and compensations, coordinated by choreography or orchestration, but without isolation between concurrent sagas. API composition joins current data in memory and depends on every owner being available, while CQRS views and command-side replicas keep copies that lag behind. Committing a change and then publishing a message can lose the message, the dual-write problem, which a transactional outbox or event sourcing avoids. Check the boundary before choosing a coordination pattern: if an invariant must hold atomically across two services in most operations, the data may belong in one service."
 linkTitle: "Data Across Services"
 ---
 

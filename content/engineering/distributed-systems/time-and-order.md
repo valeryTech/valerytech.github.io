@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Time and Order in Distributed Systems"
-description: "How nodes order events without a shared clock: time-of-day and monotonic clocks, drift and NTP, happens-before and Lamport clocks, vector clocks and version vectors, hybrid logical clocks, causal versus total order, leases, and fencing tokens."
+description: "Machines without a shared clock can still order events, but each mechanism gives a different kind of order at a different cost. Last write wins with wall-clock timestamps can silently drop a later write when clocks are skewed. Lamport clocks and hybrid logical clocks give an order consistent with causality but cannot show that two events were concurrent; vector clocks and version vectors can, at the cost of one counter per participant. Causal order needs no coordination, while a total order that survives failures is equivalent to consensus. Two uses follow. A lease that protects data needs a fencing token checked by the storage, or a conditional write, because a paused holder can resume and still write. An ID generator should be chosen by the order its IDs need, from random UUIDs through Snowflake-style IDs to a linearizable generator."
 document_status: "draft"
 linkTitle: "Time and Order"
 ---

@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Independent Verification Workflows for Coding Agents"
-description: "Tests and reviews that an LLM writes after its own code tend to repeat the code's assumptions. These workflows separate who defines correctness, who implements, and who tries to disprove the result, using fresh agents."
+description: "Two orchestrated pipelines, one for design and one for implementation, in which separate agents define what is correct, write the code, and try to break it. When one agent writes both the code and its tests, both come from the same understanding of the task, so a wrong understanding still passes. Here verification is derived from the requirements before any implementation exists, and a separate test author writes tests that should fail against a minimal wrong implementation. Some challenge tests stay hidden from the implementer at first, and a command run by the orchestrator, not a model's statement, decides whether the work is complete. The pipelines are built, but nothing shows yet how well the approach works: in records inspected in November 2026, one of thirteen design runs had completed, and none of the six runs that each coordinate several implementation runs in parallel. Fresh context is only one kind of separation: different agents can still share the same assumptions."
 linkTitle: "Independent Verification"
 ---
 ## Why LLM-written tests are often weak

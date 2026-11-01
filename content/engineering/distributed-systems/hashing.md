@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "Consistent and Rendezvous Hashing"
-description: "Why hash mod N remaps almost every key, consistent hashing on a ring with virtual nodes and replication, rendezvous hashing and its weighting, a comparison of key movement and lookup cost, and how DDIA 2e uses the term consistent hashing."
+description: "Mapping keys to a changing set of nodes so that adding or removing a node moves only a few keys. Hash mod N moves nearly all of them, which in a cache causes a storm of misses. Consistent hashing puts nodes and keys on a ring, so a change affects only its neighbors, and virtual nodes even out the load. Rendezvous hashing scores every node for each key and picks the highest; it needs no ring, but each lookup costs O(N). Fixed partitions, which Dynamo moved to, keep each key in its partition and move whole partitions between nodes. Rendezvous suits small or weighted node sets, a ring suits large, changing ones, and fixed partitions suit a system where a coordination service can hold the map. Jump consistent hashing is compared but not explained. The word consistent here is unrelated to replica consistency."
 document_status: "draft"
 linkTitle: "Hashing"
 ---

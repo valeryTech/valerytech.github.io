@@ -2,7 +2,7 @@
 draft: false
 toc: true
 title: "5.3 Resource-Aware Investigation Planning"
-description: "Proposes explicit investigation budgets and logical-to-physical planning across cost, latency, coverage, and uncertainty, including when reusable compiled procedures justify their initial synthesis expense."
+description: "How an inquiry over a set of documents, written as a program, could state its budget and required coverage and let a compiler choose a plan that fits. Such an inquiry, called an investigation, has to establish its evidence before it states a conclusion. The compiler picks among physical implementations of one logical operator, such as a quick approximate search or a scan of every document, and must reject a cheap one that cannot meet the required coverage. When no plan fits both the coverage and the budget, it says so. An LLM call is treated as one more physical operator with estimated cost and latency. A requirement left open when the budget runs out is reported as unresolved, not as lacking evidence. Compiling a reusable procedure pays when, for example, the operation repeats or can be verified more strongly; for isolated, low-value problems, running the model directly may be better. The planner is a proposal from saved LLM dialogue."
 weight: "30"
 linkTitle: "5.3 Resource-Aware Planning"
 ---
