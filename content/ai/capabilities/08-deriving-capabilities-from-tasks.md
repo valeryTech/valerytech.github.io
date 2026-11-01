@@ -113,7 +113,7 @@ Neural mechanisms suit demands for interpreting ambiguous language, judging sema
 
 These interventions show whether the component causes the improvement.
 
-For running such studies, see the guidelines for empirical software-engineering studies involving LLMs ([Baltes et al. 2025](/sources/c1ccf311d88d7d8a326c7617fb00ce09.bin), [arXiv:2508.15503](https://arxiv.org/abs/2508.15503)) and the [Evaluation]({{< ref "ai-engineering/evaluation" >}}) notes.
+For running such studies, see the guidelines for empirical software-engineering studies involving LLMs ([Baltes et al. 2025](#baltes-2025)) and the [Evaluation]({{< ref "ai-engineering/evaluation" >}}) notes.
 
 ## Summary
 
@@ -132,7 +132,7 @@ For running such studies, see the guidelines for empirical software-engineering 
 
 The central dependency: **capabilities are defined from the structure of the tasks the system must perform.** Reasoning comes in only where the task analysis shows a need for inference, search, planning, diagnosis, or constraint handling. The same analysis may show that retrieval, memory, representation, execution, or verification is the real limit.
 
-## Library sources
+## Further reading
 
 
 - [Cui et al. 2026](/sources/c0787e6b002b3193a564d0d985b75f62.bin), *Measuring the Unmeasurable*
@@ -141,3 +141,8 @@ The central dependency: **capabilities are defined from the structure of the tas
 - [Colelough and Regli 2025](/sources/8d49cb9cb57fe2f184120dfa46ddf052.bin), *Neuro-Symbolic AI in 2024: A Systematic Review* ([arXiv:2501.05435](https://arxiv.org/abs/2501.05435))
 - [Dinu et al. 2024](/sources/2a14b3704dd17a8b46067815a9b6cc54.bin), *SymbolicAI* ([arXiv:2402.00854](https://arxiv.org/abs/2402.00854))
 - [Hamilton et al. 2024](/sources/37affd9279cab197f5ec9c63c8af2c8e.bin), *Is neuro-symbolic AI meeting its promises in natural language processing? A structured review* ([doi:10.3233/SW-223228](https://doi.org/10.3233/SW-223228))
+
+## References
+
+
+- <span id="baltes-2025"></span>Baltes, S., Angermeir, F., Arora, C., et al. (2025). [Guidelines for Empirical Studies in Software Engineering involving Large Language Models](https://arxiv.org/abs/2508.15503). Accepted manuscript, Empirical Software Engineering. [arXiv:2508.15503](https://arxiv.org/abs/2508.15503). [PDF](/sources/c1ccf311d88d7d8a326c7617fb00ce09.bin).

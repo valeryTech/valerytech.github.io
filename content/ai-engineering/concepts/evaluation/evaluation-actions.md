@@ -38,7 +38,7 @@ Every result is about some unit of behavior, and each wider unit needs something
 - **One case** needs repeats. Its repeats are summarized as all pass, all fail, or mixed, and the difference between repeats with nothing changed is the **spread**.
 - **A set of cases** gives a measurement, which holds for the situations the set represents. A challenge set, a regression set, and a set of typical inputs support different statements.
 - **A population of use** needs an **estimate**: a value, such as how often a failure occurs in a month of traffic, inferred from a sample. It holds only when the sample was selected to represent the population, and its uncertainty should be reported as an error bar ([Miller 2024](#miller-2024)). Correcting an LLM judge's pass rate for the judge's known errors is also an estimate, described in [Evaluator alignment]({{< ref "ai-engineering/concepts/evaluation/evaluator-alignment" >}}).
-- **A property of the system,** such as a capability, is a claim about what the system would do across a declared range of situations, including ones never tested. A score on cases is evidence for such a property and a separate claim from it ([The inference ladder]({{< ref "ai/capabilities/00-the-inference-ladder" >}})).
+- **A property of the system.** A [capability claim]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}#a-score-is-not-the-claim) concerns how a system would behave across a specified range of situations. A score on the tested cases provides evidence for that claim.
 
 ## Changes in behavior
 

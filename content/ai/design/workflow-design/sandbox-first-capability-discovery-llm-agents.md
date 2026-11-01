@@ -355,7 +355,7 @@ The following experiments would test the proposed method directly.
 
 The third and sixth experiments test two central assumptions of the method: whether general primitives already support work that might otherwise require a custom implementation, and whether a recurring need is stable enough to justify a shared component.
 
-The capability record above (model, environment, tools, instructions, budget, task class, reliability) is the engineering form of the response-profile account in [Dispositions as response profiles]({{< ref "ai/capabilities/04-dispositions-as-response-profiles" >}}). What it does not yet do is vary a property of the task class and record how reliability changes; [Measuring dispositions]({{< ref "ai/capabilities/05-measuring-dispositions" >}}) describes that step, and [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) maps the two accounts onto each other.
+The capability record above specifies the system, task class and expected reliability. To measure a [response profile]({{< ref "ai/capabilities/05-measuring-dispositions" >}}#how-to-read-the-notation), vary one property of the task class and record how reliability changes. [Capability claims and empirical method]({{< ref "ai/capabilities/empirical-method-map" >}}) relates this measurement to the sandbox experiments.
 
 ### Prioritised bibliography
 

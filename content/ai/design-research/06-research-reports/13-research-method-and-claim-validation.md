@@ -15,7 +15,7 @@ The retained reply proposes how to test concepts, distinguish types of claims, a
 
 The reply begins with [research terms and levels of analysis]({{< ref "ai/design-research/01-foundations/12-research-terms-and-levels-of-analysis" >}}). [Provenance and argumentation]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}) concerns recording derivations and support relations, while the present proposal concerns whether evidence supports an interpretation. The existing [collaboration evaluation]({{< ref "ai/design-research/06-research-reports/11-human-ai-collaboration-evaluation" >}}) and [runtime evaluation]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}) address more specific study questions.
 
-The construct-validity argument of section 3 is developed, with the dispositional measurement it was missing, in [Capability constructs and validity]({{< ref "ai/capabilities/06-capability-constructs-and-validity" >}}); the whole chain from observation to construct is in [The inference ladder]({{< ref "ai/capabilities/00-the-inference-ladder" >}}).
+[Accounts of construct validity]({{< ref "ai/capabilities/04-accounts-of-construct-validity" >}}) develops the argument in section 3. [Dispositional measurement and construct validity]({{< ref "ai/capabilities/06-dispositional-measurement-and-construct-validity" >}}) asks what response profiles can add to a validity argument. [What a capability claim says]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) distinguishes the observed result from the claim it may support.
 
 ## Research practices and claim records
 

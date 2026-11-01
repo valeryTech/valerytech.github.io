@@ -231,7 +231,7 @@ The pressure is not the problem. Treating early-rung work as late-rung delivery 
 
 Work on an open rung is discovery. Work to meet an obligation on a closed one is delivery ([Discovery And Delivery]({{< ref "ai/product/operating-model/discovery-and-delivery" >}})). The same concern moves from one to the other when its rung closes.
 
-The capability notes ask the same per-claim question from the other side. Their [`inference ladder`]({{< ref "ai/capabilities/00-the-inference-ladder" >}}) names what is inferred in saying a system can do something. [`Capability claims and empirical method`]({{< ref "ai/capabilities/empirical-method-map" >}}) lines up the two ladders rung by rung.
+The [capability notes]({{< ref "ai/capabilities/01-what-is-a-capability-claim" >}}) ask what the observed behavior tells us about the system. The [receipt example]({{< ref "ai/capabilities/empirical-method-map" >}}#13-capability-and-product-claims) distinguishes that question from uncertainty about delivery and benefit to the user.
 
 ## Related frameworks
 

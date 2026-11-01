@@ -7,9 +7,7 @@ weight: "120"
 linkTitle: "1.12 Terms and Levels"
 ---
 
-Editorial context, 2026-04-20: The questions, constraints, proposals, disagreements, and caveats below are reformulated from the saved research discussion. LLM recommendations remain attributed proposals, not decisions by the author or independently verified findings. Technical examples and quoted source passages retain their original wording.
 
-<!-- Navigation added during reassembly on 2026-04-01. Source arguments are retained with editorial wording, 2026-04-20; quoted source passages remain exact. -->
 
 The retained reply proposes how to describe systems without treating task performance as evidence of every other cognitive property. The opening motivation, complete dictionary-entry template, learning example, and levels of analysis remain together.
 

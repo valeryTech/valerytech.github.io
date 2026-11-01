@@ -21,6 +21,7 @@ Notes on designing AI systems and understanding how people work with them: what 
 ## Topics
 
 
+- [The problem of understanding AI system behavior]({{< ref "ai/the-problem-of-understanding-ai-system-behavior" >}}) examines what prevents a team from establishing how its system behaves and what users can rely on.
 - [Sensemaking and epistemic action]({{< ref "ai/design-research/02-human-ai-collaboration/02-sensemaking-and-epistemic-action" >}}) -- how people use representations to investigate and revise an idea.
 - [AI product work]({{< ref "ai/product/operating-model/operating-model" >}}) -- assumptions, product decisions, and evidence from use.
 - [AI project examples]({{< ref "ai/system-types/project-examples/ai-project-examples-and-design-model" >}}) -- differences in tasks, participants, architecture, and evaluation.

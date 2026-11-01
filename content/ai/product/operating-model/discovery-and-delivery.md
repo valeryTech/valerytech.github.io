@@ -11,7 +11,7 @@ Discovery and delivery are two kinds of work. They are distinguished by their ma
 - **Discovery** is work done mainly to reduce uncertainty that matters to a decision.
 - **Delivery** is work done mainly to build and operate product behavior intended for production use.
 
-They can happen at the same time. Implementation can expose new questions. Production can provide evidence that cannot be obtained elsewhere. New evidence can change the problem, the solution, or the behavior the product should provide.
+They can happen at the same time. `Implementation` can expose new questions. Production can provide evidence that cannot be obtained elsewhere. New evidence can change the problem, the solution, or the behavior the product should provide.
 
 ## Classify the work by its purpose
 
