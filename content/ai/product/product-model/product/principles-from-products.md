@@ -333,11 +333,11 @@ One consequence is that **"discovery" may not belong as a principle**. It may be
 ## References
 
 
-- Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group. ^cagan-2017
-- Cagan, M. (2020). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group. ^cagan-2020
-- Cagan, M. (2023). [Product Risk Taxonomy](https://www.svpg.com/product-risk-taxonomies/). Silicon Valley Product Group. ^cagan-2023
-- Cagan, M., & Nika, M. (2024). [AI Product Management](https://www.svpg.com/ai-product-management/). Silicon Valley Product Group. ^cagan-2024
-- Torres, T. (2018). [How Much Time Should You Spend in Product Discovery?](https://www.producttalk.org/time-in-product-discovery/). Product Talk. ^torres-2018
-- Torres, T. (2021). [Why There's No Single "Right" Way to Do Discovery: Part 1](https://www.producttalk.org/no-single-right-way/). Product Talk. ^torres-2021
-- Torres, T. (2022). [Discovering Solutions: Quickly Determine Which Ideas Will Work (And Which Won't)](https://www.producttalk.org/discovering-solutions/). Product Talk. ^torres-2022
-- Torres, T. (2023). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk. ^torres-2023
+- <span id="cagan-2017"></span>Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group.
+- <span id="cagan-2020"></span>Cagan, M. (2020). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group.
+- <span id="cagan-2023"></span>Cagan, M. (2023). [Product Risk Taxonomy](https://www.svpg.com/product-risk-taxonomies/). Silicon Valley Product Group.
+- <span id="cagan-2024"></span>Cagan, M., & Nika, M. (2024). [AI Product Management](https://www.svpg.com/ai-product-management/). Silicon Valley Product Group.
+- <span id="torres-2018"></span>Torres, T. (2018). [How Much Time Should You Spend in Product Discovery?](https://www.producttalk.org/time-in-product-discovery/). Product Talk.
+- <span id="torres-2021"></span>Torres, T. (2021). [Why There's No Single "Right" Way to Do Discovery: Part 1](https://www.producttalk.org/no-single-right-way/). Product Talk.
+- <span id="torres-2022"></span>Torres, T. (2022). [Discovering Solutions: Quickly Determine Which Ideas Will Work (And Which Won't)](https://www.producttalk.org/discovering-solutions/). Product Talk.
+- <span id="torres-2023"></span>Torres, T. (2023). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk.

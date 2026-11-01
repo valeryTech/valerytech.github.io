@@ -65,15 +65,15 @@ Original text: [dialogue-systems-mislead.md](/ai/design/dialogue-approach/01-fra
 ## References
 
 
-- Amazon (2025). [Alexa+ now fully available across Canada, free for Prime members](https://www.aboutamazon.com/news/devices/alexa-plus-canada-launch). ^amazon-2025-alexa-canada
-- Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles. ^amazon-be-multimodal
-- Apple (2026). [Apple introduces Siri AI, a profoundly more capable and personal assistant](https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/). Apple Newsroom. ^apple-2026-siri-ai-intro
-- Apple. [Siri](https://developer.apple.com/design/human-interface-guidelines/siri/). Human Interface Guidelines. ^apple-hig-siri
-- Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword. ^google-2025-assistant-gemini
-- Google (2026). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword. ^google-2026-gemini-agentic
-- Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers. ^google-conversation-design
-- IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder). ^ibm-watsonx-agent-builder
-- Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog. ^microsoft-2026-copilot-agentic
-- Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn. ^microsoft-mcp-ui-guidelines
-- OpenAI. [Build with the Apps SDK](https://help.openai.com/en/articles/12515353-build-with-the-apps-sdk). OpenAI Help Center. ^openai-apps-sdk-help
-- Slack. [Work with AI agents in Slack](https://slack.com/help/articles/33076000248851-Work-with-AI-agents-in-Slack). Slack Help Center. ^slack-work-with-ai-agents
+- <span id="amazon-2025-alexa-canada"></span>Amazon (2025). [Alexa+ now fully available across Canada, free for Prime members](https://www.aboutamazon.com/news/devices/alexa-plus-canada-launch).
+- <span id="amazon-be-multimodal"></span>Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles.
+- <span id="apple-2026-siri-ai-intro"></span>Apple (2026). [Apple introduces Siri AI, a profoundly more capable and personal assistant](https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/). Apple Newsroom.
+- <span id="apple-hig-siri"></span>Apple. [Siri](https://developer.apple.com/design/human-interface-guidelines/siri/). Human Interface Guidelines.
+- <span id="google-2025-assistant-gemini"></span>Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword.
+- <span id="google-2026-gemini-agentic"></span>Google (2026). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword.
+- <span id="google-conversation-design"></span>Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers.
+- <span id="ibm-watsonx-agent-builder"></span>IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder).
+- <span id="microsoft-2026-copilot-agentic"></span>Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog.
+- <span id="microsoft-mcp-ui-guidelines"></span>Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn.
+- <span id="openai-apps-sdk-help"></span>OpenAI. [Build with the Apps SDK](https://help.openai.com/en/articles/12515353-build-with-the-apps-sdk). OpenAI Help Center.
+- <span id="slack-work-with-ai-agents"></span>Slack. [Work with AI agents in Slack](https://slack.com/help/articles/33076000248851-Work-with-AI-agents-in-Slack). Slack Help Center.

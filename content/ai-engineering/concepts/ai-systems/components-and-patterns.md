@@ -68,6 +68,6 @@ A failure in a multi-step system can start in any component. Huyen evaluates bot
 ## References
 
 
-- Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents). ^anthropic-2024-agents
-- Huyen, C. (2025). [AI Engineering: Building Applications with Foundation Models](/sources/faff32abd78cc0963d6a4a913c8c129e.bin), chapters 4 and 10. O'Reilly. ^huyen-2025
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 3. O'Reilly. ^shankar-2026
+- <span id="anthropic-2024-agents"></span>Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+- <span id="huyen-2025"></span>Huyen, C. (2025). [AI Engineering: Building Applications with Foundation Models](/sources/faff32abd78cc0963d6a4a913c8c129e.bin), chapters 4 and 10. O'Reilly.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 3. O'Reilly.

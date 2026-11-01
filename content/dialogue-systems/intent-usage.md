@@ -1443,28 +1443,28 @@ It asks:
 ## References
 
 
-- Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents). ^anthropic-2024-agents
-- Arora, G., Jain, S., & Merugu, S. (2024). [Intent Detection in the Age of LLMs](https://arxiv.org/abs/2410.01627). arXiv:2410.01627. ^arora-2024
-- Bodonhelyi, A., et al. (2024). [User Intent Recognition and Satisfaction with Large Language Models: A User Study with ChatGPT](https://arxiv.org/abs/2402.02136). arXiv:2402.02136. [doi:10.1016/j.chbah.2026.100400](https://doi.org/10.1016/j.chbah.2026.100400). ^bodonhelyi-2024
-- Castillo-López, G., de Chalendar, G., & Semmar, N. (2025). [Intent Recognition and Out-of-Scope Detection using LLMs in Multi-party Conversations](https://arxiv.org/abs/2507.22289). arXiv:2507.22289. ^castillo-lopez-2025
-- Chen, L., Zaharia, M., & Zou, J. (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176). arXiv:2305.05176. ^chen-2023
-- Everson, K., et al. (2024). [Towards ASR Robust Spoken Language Understanding Through In-Context Learning With Word Confusion Networks](https://arxiv.org/abs/2401.02921). arXiv:2401.02921. ^everson-2024
-- Freed, A., Jacobs, C., & Rózsa, E. (2025). Effective Conversational AI. Manning. [PDF](/sources/88911fed4ab5167e4282b4d9fb6729ff.bin). ^freed-2025
-- Google Cloud. [Intents](https://docs.cloud.google.com/dialogflow/cx/docs/concept/intent). Dialogflow CX documentation. ^google-dialogflow-cx-intents
-- Liu, J., Tan, Y. K., Fu, B., & Lim, K. H. (2024). [Balancing Accuracy and Efficiency in Multi-Turn Intent Classification for LLM-Powered Dialog Systems in Production](https://arxiv.org/abs/2411.12307). arXiv:2411.12307. ^liu-2024
-- Microsoft (2026a). [Conversational Language Understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview). Microsoft Learn. ^microsoft-2026a
-- Microsoft (2026b). [Conversational language understanding best practices](https://docs.azure.cn/en-us/ai-services/language-service/conversational-language-understanding/concepts/best-practices). Azure documentation. ^microsoft-2026b
-- Microsoft (2026c). [Conversational language understanding model concepts: None intent](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/concepts/evaluation-metrics#none-intent). Microsoft Learn. ^microsoft-2026c
-- Moslem, Y., & Kelleher, J. D. (2026). [Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey](https://arxiv.org/abs/2603.04445). arXiv:2603.04445. ^moslem-2026
-- Olowe, E. A., & Chitnis, D. (2026). [Policy-Governed LLM Routing with Intent Matching for Instrument Laboratories](https://arxiv.org/abs/2604.26955). arXiv:2604.26955. ^olowe-2026
-- Ong, I., et al. (2024). [RouteLLM: Learning to Route LLMs with Preference Data](https://arxiv.org/abs/2406.18665). arXiv:2406.18665. ^ong-2024
-- OpenAI. [Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization). OpenAI API documentation. ^openai-latency-optimization
-- Park, G., et al. (2024). [Dynamic Label Name Refinement for Few-Shot Dialogue Intent Classification](https://arxiv.org/abs/2412.15603). arXiv:2412.15603. ^park-2024
-- Qin, L., et al. (2021). [A Survey on Spoken Language Understanding: Recent Advances and New Frontiers](https://www.ijcai.org/proceedings/2021/622). IJCAI 2021. [doi:10.24963/ijcai.2021/622](https://doi.org/10.24963/ijcai.2021/622). ^qin-2021
-- Rudovic, O., et al. (2024). [Device-Directed Speech Detection for Follow-up Conversations Using Large Language Models](https://arxiv.org/abs/2411.00023). arXiv:2411.00023. ^rudovic-2024
-- Sarkar, R., et al. (2025). [Conversational User-AI Intervention: A Study on Prompt Rewriting for Improved LLM Response Generation](https://arxiv.org/abs/2503.16789). arXiv:2503.16789. ^sarkar-2025
-- Shah, C., et al. (2023). [Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies](https://arxiv.org/abs/2309.13063). arXiv:2309.13063. ^shah-2023
-- Trippas, J. R., et al. (2024). [What do Users Really Ask Large Language Models? An Initial Log Analysis of Google Bard Interactions in the Wild](https://jmmackenzie.io/pdf/tamg24-sigir.pdf). SIGIR 2024. [doi:10.1145/3626772.3657914](https://doi.org/10.1145/3626772.3657914). ^trippas-2024
-- Varangot-Reille, C., et al. (2025). [Doing More with Less: A Survey on Routing Strategies for Resource Optimisation in Large Language Model-Based Systems](https://arxiv.org/abs/2502.00409). arXiv:2502.00409. [doi:10.1613/jair.1.19801](https://doi.org/10.1613/jair.1.19801). ^varangot-reille-2025
-- Wang, J., et al. (2024). [Understanding User Experience in Large Language Model Interactions](https://arxiv.org/abs/2401.08329). arXiv:2401.08329. ^wang-2024
-- Wu, D., et al. (2025). [Multi-Intent Spoken Language Understanding: Methods, Trends, and Challenges](https://arxiv.org/abs/2512.11258). arXiv:2512.11258. ^wu-2025
+- <span id="anthropic-2024-agents"></span>Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+- <span id="arora-2024"></span>Arora, G., Jain, S., & Merugu, S. (2024). [Intent Detection in the Age of LLMs](https://arxiv.org/abs/2410.01627). arXiv:2410.01627.
+- <span id="bodonhelyi-2024"></span>Bodonhelyi, A., et al. (2024). [User Intent Recognition and Satisfaction with Large Language Models: A User Study with ChatGPT](https://arxiv.org/abs/2402.02136). arXiv:2402.02136. [doi:10.1016/j.chbah.2026.100400](https://doi.org/10.1016/j.chbah.2026.100400).
+- <span id="castillo-lopez-2025"></span>Castillo-López, G., de Chalendar, G., & Semmar, N. (2025). [Intent Recognition and Out-of-Scope Detection using LLMs in Multi-party Conversations](https://arxiv.org/abs/2507.22289). arXiv:2507.22289.
+- <span id="chen-2023"></span>Chen, L., Zaharia, M., & Zou, J. (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176). arXiv:2305.05176.
+- <span id="everson-2024"></span>Everson, K., et al. (2024). [Towards ASR Robust Spoken Language Understanding Through In-Context Learning With Word Confusion Networks](https://arxiv.org/abs/2401.02921). arXiv:2401.02921.
+- <span id="freed-2025"></span>Freed, A., Jacobs, C., & Rózsa, E. (2025). Effective Conversational AI. Manning. [PDF](/sources/88911fed4ab5167e4282b4d9fb6729ff.bin).
+- <span id="google-dialogflow-cx-intents"></span>Google Cloud. [Intents](https://docs.cloud.google.com/dialogflow/cx/docs/concept/intent). Dialogflow CX documentation.
+- <span id="liu-2024"></span>Liu, J., Tan, Y. K., Fu, B., & Lim, K. H. (2024). [Balancing Accuracy and Efficiency in Multi-Turn Intent Classification for LLM-Powered Dialog Systems in Production](https://arxiv.org/abs/2411.12307). arXiv:2411.12307.
+- <span id="microsoft-2026a"></span>Microsoft (2026a). [Conversational Language Understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview). Microsoft Learn.
+- <span id="microsoft-2026b"></span>Microsoft (2026b). [Conversational language understanding best practices](https://docs.azure.cn/en-us/ai-services/language-service/conversational-language-understanding/concepts/best-practices). Azure documentation.
+- <span id="microsoft-2026c"></span>Microsoft (2026c). [Conversational language understanding model concepts: None intent](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/concepts/evaluation-metrics#none-intent). Microsoft Learn.
+- <span id="moslem-2026"></span>Moslem, Y., & Kelleher, J. D. (2026). [Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey](https://arxiv.org/abs/2603.04445). arXiv:2603.04445.
+- <span id="olowe-2026"></span>Olowe, E. A., & Chitnis, D. (2026). [Policy-Governed LLM Routing with Intent Matching for Instrument Laboratories](https://arxiv.org/abs/2604.26955). arXiv:2604.26955.
+- <span id="ong-2024"></span>Ong, I., et al. (2024). [RouteLLM: Learning to Route LLMs with Preference Data](https://arxiv.org/abs/2406.18665). arXiv:2406.18665.
+- <span id="openai-latency-optimization"></span>OpenAI. [Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization). OpenAI API documentation.
+- <span id="park-2024"></span>Park, G., et al. (2024). [Dynamic Label Name Refinement for Few-Shot Dialogue Intent Classification](https://arxiv.org/abs/2412.15603). arXiv:2412.15603.
+- <span id="qin-2021"></span>Qin, L., et al. (2021). [A Survey on Spoken Language Understanding: Recent Advances and New Frontiers](https://www.ijcai.org/proceedings/2021/622). IJCAI 2021. [doi:10.24963/ijcai.2021/622](https://doi.org/10.24963/ijcai.2021/622).
+- <span id="rudovic-2024"></span>Rudovic, O., et al. (2024). [Device-Directed Speech Detection for Follow-up Conversations Using Large Language Models](https://arxiv.org/abs/2411.00023). arXiv:2411.00023.
+- <span id="sarkar-2025"></span>Sarkar, R., et al. (2025). [Conversational User-AI Intervention: A Study on Prompt Rewriting for Improved LLM Response Generation](https://arxiv.org/abs/2503.16789). arXiv:2503.16789.
+- <span id="shah-2023"></span>Shah, C., et al. (2023). [Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies](https://arxiv.org/abs/2309.13063). arXiv:2309.13063.
+- <span id="trippas-2024"></span>Trippas, J. R., et al. (2024). [What do Users Really Ask Large Language Models? An Initial Log Analysis of Google Bard Interactions in the Wild](https://jmmackenzie.io/pdf/tamg24-sigir.pdf). SIGIR 2024. [doi:10.1145/3626772.3657914](https://doi.org/10.1145/3626772.3657914).
+- <span id="varangot-reille-2025"></span>Varangot-Reille, C., et al. (2025). [Doing More with Less: A Survey on Routing Strategies for Resource Optimisation in Large Language Model-Based Systems](https://arxiv.org/abs/2502.00409). arXiv:2502.00409. [doi:10.1613/jair.1.19801](https://doi.org/10.1613/jair.1.19801).
+- <span id="wang-2024"></span>Wang, J., et al. (2024). [Understanding User Experience in Large Language Model Interactions](https://arxiv.org/abs/2401.08329). arXiv:2401.08329.
+- <span id="wu-2025"></span>Wu, D., et al. (2025). [Multi-Intent Spoken Language Understanding: Methods, Trends, and Challenges](https://arxiv.org/abs/2512.11258). arXiv:2512.11258.

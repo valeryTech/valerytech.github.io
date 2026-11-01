@@ -70,7 +70,7 @@ Different product shapes run variations of the same seven-step pipeline. Reading
 | Act | P7 | Commit validated record via `M6` | Update profile or draft plan | Produce source-linked synthesis | Insert grounded text or propose tool call |
 | Review | P8, P9 | Period-end reconciliation across entries | Longitudinal summary and trend checks | Propagate staleness when sources change | Record scoped terminology corrections |
 
-Read horizontally, **Ground (`P3`, `P4`), Judge (`P5`), and Sufficiency (`P6`)** are populated in every column—they form a reusable core. **Capture (`P1`)** and **Act (`P7`)** vary sharply by domain and delivery surface; they are what turn that core into a specific product.
+Read horizontally, **Ground (`P3`, `P4`), Judge (`P5`), and Sufficiency (`P6`)** are populated in every column -- they form a reusable core. **Capture (`P1`)** and **Act (`P7`)** vary sharply by domain and delivery surface; they are what turn that core into a specific product.
 
 ## The evidence-and-decision layer
 
@@ -86,7 +86,7 @@ The same underlying machine appears at both small and large scales whenever a pr
 | Result | Grounded request kept distinct from retrieved background context | Source-linked brief that marks downstream findings stale when inputs change |
 | Organizing rule | Sufficiency is relative to the cost of a wrong action | "Unresolved" is a first-class valid output; primary sources stay authoritative |
 
-The shared structure—**input -> candidate set -> explicit evidence -> sufficiency gate that may abstain -> provenance-preserving output**—is the evidence-and-decision layer.
+The shared structure -- **input -> candidate set -> explicit evidence -> sufficiency gate that may abstain -> provenance-preserving output** -- is the evidence-and-decision layer.
 
 ### Guarantees
 

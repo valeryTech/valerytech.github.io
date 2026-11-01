@@ -91,7 +91,7 @@ Three distinct concepts are required:
 2. **Ground-truth requirement (input label):** `tool_required`, `retrieval_required` (defined outside the run)
 3. **Ruler-derived counterfactual label:** `tool_should_have_been_used` (judge/heuristic label)
 
-This separation prevents mixing execution regimes with correctness requirements.
+This separation prevents mixing execution regimes with correctness requirements. The same rule governs **`NOT APPLICABLE`** in offline evaluator comparisons: whenever possible, bind applicability from the input case (`TestSet.case_evaluators`, pre-treatment) so both arms face the exact same applicable denominator; when applicability can only be read from the trace (such as a question-quality check on an answer that emitted zero questions), report the per-arm count of applicable executions as an outcome alongside the pass count so a variant cannot look cleaner by doing less work.
 
 ## 3. Slice quality criteria (expanded)
 

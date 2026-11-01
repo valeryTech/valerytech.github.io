@@ -32,4 +32,4 @@ Coding assistants such as Claude Code or Codex speed up the mechanics: loading t
 ## References
 
 
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 11. O'Reilly. ^shankar-2026
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 11. O'Reilly.

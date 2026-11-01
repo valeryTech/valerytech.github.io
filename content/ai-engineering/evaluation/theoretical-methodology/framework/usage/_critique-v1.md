@@ -287,3 +287,15 @@ Sampling and exemplar capture are mentioned, but most organizations need a stron
 5. **Ruler discipline + anchors** (prevents "measurement drift incidents").
 
 This sequence yields immediate operational value without requiring perfect evaluation from day one.
+
+# 5. What the Phased prototype revised (2026-12-01)
+
+
+Building and running the offline evaluation subsystem in [Phased]({{< ref "projects/phased" >}}) exposed six concrete places where the v1 methodology specifications needed revision, now folded back into the specs:
+
+1. **Split `StateKey` into `ExecutionKey` and `EvaluationKey`, and split `O` into `Trace` and `Result`:** running `(C, I, E)` produces an immutable `Trace` independent of `R`; re-scoring kept traces with a new or recalibrated ruler costs zero SUT calls.
+2. **Model LLM judges in `R` as second stochastic systems `(C_R, I_R, E_R, O_R)`:** single-rule prompts, model configs, ask counts (`m`), pluggable settlement (`unanimous`, `majority`), `DISAGREED` kept apart from `NOT JUDGEABLE`, ruler-health counters (`disagreement_rate`, `judge_error_rate`), and `TPR`/`TNR` measured separately on disjoint `examples` / `tuning` / `validation` human sets.
+3. **Drop the `temperature = 0` determinism assumption:** vLLM batching and provider wrappers vary across calls unless verified by repeats on that serving stack.
+4. **Separate registry identity from manifest budgets via Inversion of Control:** keep `TestSet` and `EvaluatorSet` free of sample counts; put `repeat` + `CasePolicy` (`repeats`, `"rotated"` round order) in `Experiment` and `AskPolicy` in `JudgingManifest`, enabling two-stage multi-fidelity screening (`1` repeat, `1` ask \(\to\) powered confirmation) on identical registry refs.
+5. **Pair small-`n` / unequal-repeat schedules with unbiased `pass^k` and interval rules:** standardize unequal per-case \(K_c\) via \(\binom{X_c}{k_0}/\binom{K_c}{k_0}\), replace unanimity comparisons with Newcombe-Wilson (`wilson-diff`) and deterministic sign-flip/seeded paired-case intervals (`paired-cases`) against TOST margin \(\delta\), and separate `primary + guardrail` conditions from diagnostic readouts.
+6. **Split `INCONCLUSIVE` into `inconclusive` vs. `undetermined`:** keep "interval straddles margin \(\delta\) (underpowered)" (`inconclusive`) distinct from "missing trace, `NOT JUDGEABLE`, or unhealthy ruler" (`undetermined`).

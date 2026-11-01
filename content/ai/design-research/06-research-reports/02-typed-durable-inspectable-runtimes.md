@@ -117,11 +117,11 @@ The table shows an important asymmetry. Programming-languages work is strongest 
 
 The annotations below continue in the linked notes with their original arguments retained and wording edited.
 
-- [Formal languages and verification]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}#formal-languages-and-verification) ^formal-languages-and-verification
-- [Provenance, query processing and scientific workflows]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}#provenance-query-processing-and-scientific-workflows) ^provenance-query-processing-and-scientific-workflows
-- [Durable and inspectable execution]({{< ref "ai/design-research/04-investigation-and-epistemics/02-llm-operated-investigation-runtime" >}}#durable-and-inspectable-execution) ^durable-and-inspectable-execution
-- [Investigation and evidence systems]({{< ref "ai/design-research/06-research-reports/04-investigation-systems-and-related-work" >}}#investigation-and-evidence-systems) ^investigation-and-evidence-systems
-- [Benchmarks and datasets]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}#benchmarks-and-datasets) ^benchmarks-and-datasets
+- <span id="formal-languages-and-verification"></span>[Formal languages and verification]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}#formal-languages-and-verification)
+- <span id="provenance-query-processing-and-scientific-workflows"></span>[Provenance, query processing and scientific workflows]({{< ref "ai/design-research/04-investigation-and-epistemics/04-provenance-and-argumentation-foundations" >}}#provenance-query-processing-and-scientific-workflows)
+- <span id="durable-and-inspectable-execution"></span>[Durable and inspectable execution]({{< ref "ai/design-research/04-investigation-and-epistemics/02-llm-operated-investigation-runtime" >}}#durable-and-inspectable-execution)
+- <span id="investigation-and-evidence-systems"></span>[Investigation and evidence systems]({{< ref "ai/design-research/06-research-reports/04-investigation-systems-and-related-work" >}}#investigation-and-evidence-systems)
+- <span id="benchmarks-and-datasets"></span>[Benchmarks and datasets]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}#benchmarks-and-datasets)
 
 ## Gaps and direction for a first paper
 
@@ -136,9 +136,9 @@ The proposed gap to defend is:
 
 The formal model, compiler example, and evaluation design continue in the linked notes.
 
-- [The formal core]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}#the-formal-core) ^the-formal-core
-- [The compiler and optimiser]({{< ref "ai/design-research/05-runtime-and-execution/03-resource-aware-investigation-planning" >}}#the-compiler-and-optimiser) ^the-compiler-and-optimiser
-- [The evaluation]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}#the-evaluation) ^the-evaluation
+- <span id="the-formal-core"></span>[The formal core]({{< ref "ai/design-research/04-investigation-and-epistemics/03-epistemic-contracts-for-rag" >}}#the-formal-core)
+- <span id="the-compiler-and-optimiser"></span>[The compiler and optimiser]({{< ref "ai/design-research/05-runtime-and-execution/03-resource-aware-investigation-planning" >}}#the-compiler-and-optimiser)
+- <span id="the-evaluation"></span>[The evaluation]({{< ref "ai/design-research/06-research-reports/07-investigation-evaluation-and-benchmarks" >}}#the-evaluation)
 
 ### What looks most novel
 

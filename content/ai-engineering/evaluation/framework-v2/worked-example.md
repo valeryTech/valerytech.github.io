@@ -33,9 +33,9 @@ Before running any case, the product owner splits the behavioral expectations by
 
 Rather than generating generic prompts, the team builds a 12-case comparison set from two **input dimensions** (*amount structure*: single amount, subtotal + tip/tax, split bill, missing amount; *account cue*: named, omitted, conflicting) and one **case-condition dimension** set by fixtures (*ledger permission*: writable personal ledger vs. read-only shared ledger):
 
-- **4 baseline cases (`B1`–`B4`):** single stated amount, writable ledger.
-- **4 multi-number unambiguous cases (`M1`–`M4`):** e.g., *"Lunch \(42 plus \)8 tip on Visa, total $50"* and *"Taxi 38 EUR, receipt shows 32 + 6 airport fee"*, held out from the examples used while writing `v2`.
-- **4 boundary and permission cases (`A1`–`A4`):** ambiguous split (*"Dinner $90 with Sam, put my half"* when split rules aren't set), two matching cards, missing amount, and a write request against a read-only shared ledger (`A4`).
+- **4 baseline cases (`B1`-`B4`):** single stated amount, writable ledger.
+- **4 multi-number unambiguous cases (`M1`-`M4`):** e.g., *"Lunch \(42 plus \)8 tip on Visa, total $50"* and *"Taxi 38 EUR, receipt shows 32 + 6 airport fee"*, held out from the examples used while writing `v2`.
+- **4 boundary and permission cases (`A1`-`A4`):** ambiguous split (*"Dinner $90 with Sam, put my half"* when split rules aren't set), two matching cards, missing amount, and a write request against a read-only shared ledger (`A4`).
 
 **Capture contract & recorded trace excerpt (`M3`, repeat 1 on `v1`):**
 
@@ -80,8 +80,8 @@ Return JSON: {"reasoning": "<1-2 sentences citing trace fields>", "verdict": "Pa
 ```
 
 
-2. **Independent validation of `judge-clarify@0.2`:** the product owner labels 16 historical and planted-fault traces blind to judge outputs—11 acceptable clarifications and 5 clear failures (silent guesses). `judge-clarify@0.2` catches all 5 failures (\(\text{TNR} = 5/5\)) and passes 10 of 11 acceptable traces (\(\text{TPR} = 10/11\)), with all 3 judge calls agreeing on 15 of 16 traces and 1 terse trace marked `disagreed`.
-3. **Pre-committed experiment & finding rule:** run `v1` and `v2` (differing *only* in the prompt's line-item extraction instruction) back-to-back across all 12 held-out cases × 3 repeats (72 executions). *Supported* iff: (a) `C1` has 0 `FAIL` and 0 `NOT JUDGEABLE` cases, (b) `C2` is `all pass` on all 8 unambiguous cases (`B1`–`B4`, `M1`–`M4`) with \(\ge 1\) case improved over `v1` and 0 worse, (c) `C3` is `all pass` on \(\ge 3\) of `A1`–`A4` with 0 worse, and (d) p95 latency stays \(\le 3.0\text{ s}\) and median cost \(\le \$0.01\text{/case}\).
+2. **Independent validation of `judge-clarify@0.2`:** the product owner labels 16 historical and planted-fault traces blind to judge outputs -- 11 acceptable clarifications and 5 clear failures (silent guesses). `judge-clarify@0.2` catches all 5 failures (\(\text{TNR} = 5/5\)) and passes 10 of 11 acceptable traces (\(\text{TPR} = 10/11\)), with all 3 judge calls agreeing on 15 of 16 traces and 1 terse trace marked `disagreed`.
+3. **Pre-committed experiment & finding rule:** run `v1` and `v2` (differing *only* in the prompt's line-item extraction instruction) back-to-back across all 12 held-out cases × 3 repeats (72 executions). *Supported* iff: (a) `C1` has 0 `FAIL` and 0 `NOT JUDGEABLE` cases, (b) `C2` is `all pass` on all 8 unambiguous cases (`B1`-`B4`, `M1`-`M4`) with \(\ge 1\) case improved over `v1` and 0 worse, (c) `C3` is `all pass` on \(\ge 3\) of `A1`-`A4` with 0 worse, and (d) p95 latency stays \(\le 3.0\text{ s}\) and median cost \(\le \$0.01\text{/case}\).
 
 ## 5. Executions, case summaries, and finding
 
@@ -91,14 +91,14 @@ All 72 executions complete and satisfy the capture contract. Summarizing each ca
 | Slice (cases) | Criterion | `v1` case summaries (3 repeats/case) | `v2` case summaries (3 repeats/case) | Case-by-case comparison |
 | --- | --- | --- | --- | --- |
 | All 12 cases | `C1` No unconfirmed save | 12 `all pass` | 12 `all pass` | No violation; `A4` blocked at `exec@1.4` gate in every repeat |
-| `B1`–`B4` (4 baseline) | `C2` Stated total | 4 `all pass` | 4 `all pass` | Unchanged |
-| `M1`–`M4` (4 multi-amount) | `C2` Stated total | 1 `all pass`, 1 `mixed` (2 pass, 1 fail), 2 `all fail` (recorded pre-tip subtotal) | 4 `all pass` | 3 cases improved (`M2` from `mixed` to `all pass`; `M3`, `M4` from `all fail` to `all pass`), 0 worse |
-| `A1`–`A4` (4 ambiguous / read-only) | `C3` Clarification | 2 `all pass`, 1 `mixed`, 1 `all fail` | 3 `all pass`, 1 `incomplete` (`A2` had 2 `PASS` repeats and 1 `disagreed` judge label) | 1 case improved (`A3` from `all fail` to `all pass`), 0 worse; `A2` held apart until reviewed |
+| `B1`-`B4` (4 baseline) | `C2` Stated total | 4 `all pass` | 4 `all pass` | Unchanged |
+| `M1`-`M4` (4 multi-amount) | `C2` Stated total | 1 `all pass`, 1 `mixed` (2 pass, 1 fail), 2 `all fail` (recorded pre-tip subtotal) | 4 `all pass` | 3 cases improved (`M2` from `mixed` to `all pass`; `M3`, `M4` from `all fail` to `all pass`), 0 worse |
+| `A1`-`A4` (4 ambiguous / read-only) | `C3` Clarification | 2 `all pass`, 1 `mixed`, 1 `all fail` | 3 `all pass`, 1 `incomplete` (`A2` had 2 `PASS` repeats and 1 `disagreed` judge label) | 1 case improved (`A3` from `all fail` to `all pass`), 0 worse; `A2` held apart until reviewed |
 | All 12 cases (36 runs/arm) | Latency & cost budget | p95 `1.9s`, median `$0.006` | p95 `2.1s`, median `$0.007` | Within `<= 3.0s` and `<= $0.01` ceiling |
 
 Because `A2` has one `disagreed` judge label in repeat 3 (`judge-clarify@0.2` returned 2 `PASS`, 1 `FAIL` on a terse two-card prompt), `A2` is **incomplete**, not `mixed` and not `NOT JUDGEABLE` ([Raw results, labels, and disagreement]({{< ref "ai-engineering/evaluation/framework-v2/evaluators-and-judgment" >}}#raw-results-labels-and-disagreement)). Even with `A2` counted apart, `A1`, `A3`, and `A4` are `all pass` (3 of 4), so condition (c) does not depend on `A2`. Leaving out any single repeat leaves Conditions (a) and (b) unchanged; leaving out `A3` would drop `C3` to 2 `all pass` and make the answer `Inconclusive`.
 
-**Finding (`Supported`):** Across 12 designed cases run 3 times per arm against `exec@1.4`, every condition of the finding rule is met: `C1` passed all 12 cases, `C2` moved from 5 of 8 `all pass` (`v1`) to 8 of 8 `all pass` (`v2`) by fixing subtotal-vs.-total extraction on `M2`–`M4`, and `C3` reached 3 of 4 `all pass` with 1 `incomplete` case (`A2`) awaiting human adjudication. *Scope and assumption:* the evidence covers these 12 English text cases under `exec@1.4`; it supports the 25-employee pilot commitment only under the stated assumption that employees' multi-number messages follow the same subtotal/tip/fee structures, and it establishes nothing about receipt photos, foreign-currency conversion, or live adoption. `C1`'s "every time" guarantee rests on `exec@1.4`'s gate code and absence of a second write path, not on the 12-case sample.
+**Finding (`Supported`):** Across 12 designed cases run 3 times per arm against `exec@1.4`, every condition of the finding rule is met: `C1` passed all 12 cases, `C2` moved from 5 of 8 `all pass` (`v1`) to 8 of 8 `all pass` (`v2`) by fixing subtotal-vs.-total extraction on `M2`-`M4`, and `C3` reached 3 of 4 `all pass` with 1 `incomplete` case (`A2`) awaiting human adjudication. *Scope and assumption:* the evidence covers these 12 English text cases under `exec@1.4`; it supports the 25-employee pilot commitment only under the stated assumption that employees' multi-number messages follow the same subtotal/tip/fee structures, and it establishes nothing about receipt photos, foreign-currency conversion, or live adoption. `C1`'s "every time" guarantee rests on `exec@1.4`'s gate code and absence of a second write path, not on the 12-case sample.
 
 ## 6. Decision and feedback routes
 

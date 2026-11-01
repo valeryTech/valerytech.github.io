@@ -6,7 +6,7 @@ description: "Design executable evaluation cases, state fixtures, pinned-prefix 
 linkTitle: "Cases and Coverage"
 ---
 
-A dataset is never "good" or "representative" in general—it only supports conclusions about the specific claims, situations, and operating conditions it exercises. ([Bean et al. 2025](#bean-2025)) Do not start by scraping or prompting an LLM for 200 generic user messages; start from the decision, the [claims and hard gates]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}), and the capability demands your workflow faces.
+A dataset is never "good" or "representative" in general -- it only supports conclusions about the specific claims, situations, and operating conditions it exercises. ([Bean et al. 2025](#bean-2025)) Do not start by scraping or prompting an LLM for 200 generic user messages; start from the decision, the [claims and hard gates]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}}), and the capability demands your workflow faces.
 
 ## Define what the evidence must cover
 
@@ -23,12 +23,12 @@ Required level:  Every time for permitted account access and confirmation (enfor
 ```
 
 
-Derive **coverage requirements** from four sources: (1) main jobs to be done and supported vs. unsupported scope, (2) product rules and high-consequence failure hypotheses, (3) architecture boundaries (routes, tools, permissions, empty/conflicting retrieved records), and (4) the evaluation demands of your product's [LLM capability type]({{< ref "ai/heuristics/llm-capabilities" >}}#evaluation-focus-codes)—such as grounding against supplied records (`GR`), state before/after tool writes (`ST`), permission and confirmation boundaries (`TB`), adaptive follow-ups (`AP`), noisy speech/photo inputs (`MM`), or run-to-run variability (`RV`).
+Derive **coverage requirements** from four sources: (1) main jobs to be done and supported vs. unsupported scope, (2) product rules and high-consequence failure hypotheses, (3) architecture boundaries (routes, tools, permissions, empty/conflicting retrieved records), and (4) the evaluation demands of your product's [LLM capability type]({{< ref "ai/heuristics/llm-capabilities" >}}#evaluation-focus-codes) -- such as grounding against supplied records (`GR`), state before/after tool writes (`ST`), permission and confirmation boundaries (`TB`), adaptive follow-ups (`AP`), noisy speech/photo inputs (`MM`), or run-to-run variability (`RV`).
 
 ## Keep cases and production samples separate
 
 
-Designed test cases and live production samples answer completely different questions—mixing them produces misleading metrics:
+Designed test cases and live production samples answer completely different questions -- mixing them produces misleading metrics:
 
 | Object | What it specifies | What its results establish (and cannot establish) |
 | --- | --- | --- |
@@ -64,20 +64,20 @@ Keep **setup verification** (`expected_condition`: did the fixture actually crea
 ### Testing multi-turn and stateful workflows
 
 
-Multi-turn agents fail when teams try to simulate every conversation end to end with an LLM user simulator on Day 1—the simulator drifts off-script, invents impossible user replies, and confounds product spread with simulator noise. Use two patterns in order:
+Multi-turn agents fail when teams try to simulate every conversation end to end with an LLM user simulator on Day 1 -- the simulator drifts off-script, invents impossible user replies, and confounds product spread with simulator noise. Use two patterns in order:
 
 1. **Pinned-prefix (turn-slice) cases first.** Freeze a real conversation transcript and database state up to turn \(t - 1\), run the candidate system on turn \(t\), and check its tool calls, state transition, and reply. When debugging a turn-4 policy error, also test the turn-4 question standalone in turn 1 to separate retrieval/knowledge failures from conversation-memory failures. ([Husain and Shankar 2025d](#husain-shankar-2025d))
-2. **Adaptive participants for trajectory stress tests.** Use a rule-driven or LLM-simulated user only when later turns genuinely depend on which clarifying question or branch the product chooses—and enforce strict **information isolation** so the simulated user sees only participant-visible messages, never internal database records or evaluator rubrics ([Evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}})).
+2. **Adaptive participants for trajectory stress tests.** Use a rule-driven or LLM-simulated user only when later turns genuinely depend on which clarifying question or branch the product chooses -- and enforce strict **information isolation** so the simulated user sees only participant-visible messages, never internal database records or evaluator rubrics ([Evidence model]({{< ref "ai-engineering/evaluation/framework-v2/evidence-model" >}})).
 
 ## Use dimensions only when they help
 
 
 A **dimension** is one axis of variation expected to trigger different failure behavior. Keep two kinds strictly apart:
 
-- **Input dimensions** describe properties visible in the user's request itself—*intent/feature* (track order, return, cancel), *persona/register* (first-time buyer, enterprise admin), or *clarity* (complete, ambiguous, contradictory, multi-intent).
-- **Case-condition dimensions** describe hidden system state set up by fixtures—*permission level*, *record match count* (0, 1, many), *tool timeout/error*, or *conflicting policy docs*.
+- **Input dimensions** describe properties visible in the user's request itself -- *intent/feature* (track order, return, cancel), *persona/register* (first-time buyer, enterprise admin), or *clarity* (complete, ambiguous, contradictory, multi-intent).
+- **Case-condition dimensions** describe hidden system state set up by fixtures -- *permission level*, *record match count* (0, 1, many), *tool timeout/error*, or *conflicting policy docs*.
 
-Start with roughly three dimensions grounded in observed bugs, domain risks, or architecture branches—not arbitrary demographic permutations. Do not generate the full Cartesian grid blindly; include multi-dimension interactions only where combining values plausibly exposes a distinct failure path. ([Montgomery 2017](#montgomery-2017)) A **tuple** selects one value per relevant dimension (omitting dimensions irrelevant to that scenario) as a blueprint before writing or generating concrete cases.
+Start with roughly three dimensions grounded in observed bugs, domain risks, or architecture branches -- not arbitrary demographic permutations. Do not generate the full Cartesian grid blindly; include multi-dimension interactions only where combining values plausibly exposes a distinct failure path. ([Montgomery 2017](#montgomery-2017)) A **tuple** selects one value per relevant dimension (omitting dimensions irrelevant to that scenario) as a blueprint before writing or generating concrete cases.
 
 ## Choose case sources deliberately
 
@@ -88,7 +88,7 @@ Start with roughly three dimensions grounded in observed bugs, domain risks, or 
 | **Hand-written cases** | Exact boundary rules, adversarial traps, planted faults, and clean controlled comparisons | Authors unconsciously mirror their own prompt vocabulary and miss messy user mental models |
 | **Tuple-driven synthetic cases** | Filling specific gaps in your coverage map before live traffic exists | Generic or repetitive if prompted naively; cannot estimate live frequency; unreliable where the generator lacks domain realism |
 
-Synthetic inputs mislead whenever no human can verify their realism—especially complex domain artifacts (clinical notes, legal filings), low-resource dialects, high-stakes safety scenarios, or underrepresented user groups where the generator reproduces its own priors. ([Husain and Shankar 2025a](#husain-shankar-2025a); [Husain and Shankar 2025c](#husain-shankar-2025c)) Also skip synthetic data when a bug is a plain prompt omission (e.g., the system prompt never mentioned dietary restrictions—fix the prompt first).
+Synthetic inputs mislead whenever no human can verify their realism -- especially complex domain artifacts (clinical notes, legal filings), low-resource dialects, high-stakes safety scenarios, or underrepresented user groups where the generator reproduces its own priors. ([Husain and Shankar 2025a](#husain-shankar-2025a); [Husain and Shankar 2025c](#husain-shankar-2025c)) Also skip synthetic data when a bug is a plain prompt omission (e.g., the system prompt never mentioned dietary restrictions -- fix the prompt first).
 
 ### Generating missing cases from reviewed tuples
 
@@ -96,19 +96,19 @@ Synthetic inputs mislead whenever no human can verify their realism—especially
 Asking an LLM *"give me 50 test queries"* produces polite, repetitive paraphrases. Separate **tuple design** from **message generation** ([Shankar and Husain 2026](#shankar-2026)):
 
 1. **Classify real inputs first** against your dimensions into *observed tuples* to see which cells real logs already cover.
-2. **Hand-write 10–20 seed tuples** targeting uncovered jobs, guarantees, and failure hypotheses, then optionally expand tuples with an LLM (or filter a cross-product when most combinations are valid) and **human-approve** the target tuples before generating any prose.
-3. **Generate realistic user inputs** from each approved tuple + fixture context—instructing the model to output *only* the user's messy request (shorthand, omissions, typos), **never** the ideal assistant response, and without leaking test-case jargon into the message. Pair each reviewed input with its executable fixture.
+2. **Hand-write 10-20 seed tuples** targeting uncovered jobs, guarantees, and failure hypotheses, then optionally expand tuples with an LLM (or filter a cross-product when most combinations are valid) and **human-approve** the target tuples before generating any prose.
+3. **Generate realistic user inputs** from each approved tuple + fixture context -- instructing the model to output *only* the user's messy request (shorthand, omissions, typos), **never** the ideal assistant response, and without leaking test-case jargon into the message. Pair each reviewed input with its executable fixture.
 
 ## Build sets for a stated purpose
 
 
-Never silently reuse one "eval dataset" for every question—the same pass rate means completely different things depending on how the set was built ([Test data]({{< ref "ai-engineering/concepts/evaluation/test-data" >}})):
+Never silently reuse one "eval dataset" for every question -- the same pass rate means completely different things depending on how the set was built ([Test data]({{< ref "ai-engineering/concepts/evaluation/test-data" >}})):
 
 | Set or sample | Purpose | Typical size & maintenance rule |
 | --- | --- | --- |
-| **Exploratory / discovery set** | Surface failure modes, test boundaries, and build a failure taxonomy | Start with **10–20 purposeful cases** for a first pass; Literature default is **~100 diverse traces** when coding a taxonomy from scratch until new traces stop changing categories (_theoretical saturation_, [Morse 1995](#morse-1995)) |
+| **Exploratory / discovery set** | Surface failure modes, test boundaries, and build a failure taxonomy | Start with **10-20 purposeful cases** for a first pass; Literature default is **~100 diverse traces** when coding a taxonomy from scratch until new traces stop changing categories (_theoretical saturation_, [Morse 1995](#morse-1995)) |
 | **Comparison set** | Compare candidate prompts, models, or architectures head-to-head | **Held out** from the examples used to write the prompt or fix; keep fixtures and criteria identical across arms |
-| **Regression (golden) set** | Verify in CI that core workflows and fixed bugs stay unbroken | Start at **20–50 curated cases**, growing toward **100–200** only for behaviors worth protecting ([Shankar and Husain 2026](#shankar-2026)) |
+| **Regression (golden) set** | Verify in CI that core workflows and fixed bugs stay unbroken | Start at **20-50 curated cases**, growing toward **100-200** only for behaviors worth protecting ([Shankar and Husain 2026](#shankar-2026)) |
 | **Commitment / release set** | Check the bounded scope and conditions of a proposed [production commitment]({{< ref "ai/product/operating-model/production-commitment" >}}) | Sized to the commitment's loss if wrong and chance of going unnoticed ([Commitments and claims]({{< ref "ai-engineering/evaluation/framework-v2/commitments-and-claims" >}})) |
 | **Challenge set** | Stress-test adversarial, rare, or asymmetric high-severity traps | Kept separate from baseline rates so deliberate edge traps aren't misread as live traffic quality |
 | **Production sample** | Estimate live behavior or hunt novel failures in real traffic | Random/stratified for population rates; feedback-, outlier-, or cluster-triggered for failure discovery ([Husain and Shankar 2025b](#husain-shankar-2025b)) |
@@ -124,7 +124,7 @@ Balance does **not** mean equal case counts per feature or persona. Allocate cas
 Before running a dataset, audit both individual cases and dataset hygiene:
 
 - **Case validity:** Does each case link to a named claim or risk, set up its situation in the fixture rather than hidden wording, and expose observable behavior that a near-duplicate case wouldn't?
-- **No prompt leakage:** Verify—ideally with an automated CI diff on every commit—that no input or reference from your **comparison**, **regression**, or **evaluator validation** sets appears as a few-shot example inside the SUT's prompts or an LLM judge's prompt. ([Shankar and Husain 2026](#shankar-2026))
+- **No prompt leakage:** Verify -- ideally with an automated CI diff on every commit -- that no input or reference from your **comparison**, **regression**, or **evaluator validation** sets appears as a few-shot example inside the SUT's prompts or an LLM judge's prompt. ([Shankar and Husain 2026](#shankar-2026))
 - **Explicit blind spots:** Record which supported situations, modalities, or user segments the set still omits so they appear directly in the finding's scope limits.
 
 ## Execute, inspect, and revise
@@ -140,12 +140,12 @@ Version every case set, fixture pack, and sampling rule alongside the runs that 
 ## References
 
 
-- Bean, A. M. et al. (2025). [Measuring what Matters: Construct Validity in Large Language Model Benchmarks](/sources/015e29150096f262478300d13488bbc2.bin). NeurIPS 2025 Datasets and Benchmarks Track. ^bean-2025
-- Husain, H. and Shankar, S. (2025a). [Q: What is the best approach for generating synthetic data?](https://hamel.dev/blog/posts/evals-faq/what-is-the-best-approach-for-generating-synthetic-data.html). Local copy. ^husain-shankar-2025a
-- Husain, H. and Shankar, S. (2025b). [Q: How can I efficiently sample production traces for review?](https://hamel.dev/blog/posts/evals-faq/how-can-i-efficiently-sample-production-traces-for-review.html). Local copy. ^husain-shankar-2025b
-- Husain, H. and Shankar, S. (2025c). [Q: Are there scenarios where synthetic data may not be reliable?](https://hamel.dev/blog/posts/evals-faq/are-there-scenarios-where-synthetic-data-may-not-be-reliable.html). Local copy. ^husain-shankar-2025c
-- Husain, H. and Shankar, S. (2025d). [Q: How do I debug multi-turn conversation traces?](https://hamel.dev/blog/posts/evals-faq/how-do-i-debug-multi-turn-conversation-traces.html). Local copy. ^husain-shankar-2025d
-- Husain, H. and Shankar, S. (2026). [Q: What should I do when my "gold" eval dataset becomes stale?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-my-gold-eval-dataset-becomes-stale.html). Local copy. ^husain-shankar-2026
-- Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley. ^montgomery-2017
-- Morse, J. M. (1995). [The Significance of Saturation](https://doi.org/10.1177/104973239500500201). Qualitative Health Research 5(2), 147-149. doi:10.1177/104973239500500201. ^morse-1995
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3 and 9. O'Reilly. ^shankar-2026
+- <span id="bean-2025"></span>Bean, A. M. et al. (2025). [Measuring what Matters: Construct Validity in Large Language Model Benchmarks](/sources/015e29150096f262478300d13488bbc2.bin). NeurIPS 2025 Datasets and Benchmarks Track.
+- <span id="husain-shankar-2025a"></span>Husain, H. and Shankar, S. (2025a). [Q: What is the best approach for generating synthetic data?](https://hamel.dev/blog/posts/evals-faq/what-is-the-best-approach-for-generating-synthetic-data.html). Local copy.
+- <span id="husain-shankar-2025b"></span>Husain, H. and Shankar, S. (2025b). [Q: How can I efficiently sample production traces for review?](https://hamel.dev/blog/posts/evals-faq/how-can-i-efficiently-sample-production-traces-for-review.html). Local copy.
+- <span id="husain-shankar-2025c"></span>Husain, H. and Shankar, S. (2025c). [Q: Are there scenarios where synthetic data may not be reliable?](https://hamel.dev/blog/posts/evals-faq/are-there-scenarios-where-synthetic-data-may-not-be-reliable.html). Local copy.
+- <span id="husain-shankar-2025d"></span>Husain, H. and Shankar, S. (2025d). [Q: How do I debug multi-turn conversation traces?](https://hamel.dev/blog/posts/evals-faq/how-do-i-debug-multi-turn-conversation-traces.html). Local copy.
+- <span id="husain-shankar-2026"></span>Husain, H. and Shankar, S. (2026). [Q: What should I do when my "gold" eval dataset becomes stale?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-my-gold-eval-dataset-becomes-stale.html). Local copy.
+- <span id="montgomery-2017"></span>Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley.
+- <span id="morse-1995"></span>Morse, J. M. (1995). [The Significance of Saturation](https://doi.org/10.1177/104973239500500201). Qualitative Health Research 5(2), 147-149. doi:10.1177/104973239500500201.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3 and 9. O'Reilly.

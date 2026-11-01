@@ -99,21 +99,21 @@ A few hundred carefully specified scenarios would be more scientifically useful 
 
 These entries are copied from the [shared bibliography]({{< ref "ai/design-research/06-research-reports/01-programmable-probabilistic-agent-computation" >}}#references).
 
-- Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111. ^banerjee-2026
-- Chen, Ziru, et al. (2024). [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080). arXiv:2410.05080. ^chen-2024
-- DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation. ^dbos-ai-quickstart
-- Debenedetti, Edoardo, et al. (2024). [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352). NeurIPS 2024. arXiv:2406.13352. ^debenedetti-2024
-- Fang, Eric (2026). [AgentVerify: Compositional Formal Verification of AI Agent Safety Properties via LTL Model Checking](https://www.preprints.org/manuscript/202604.1029). Preprints.org 202604.1029. ^fang-2026
-- Harikumar, Pranav (2026). [PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines](https://arxiv.org/abs/2604.13092). arXiv:2604.13092. ^harikumar-2026
-- Jimenez, Carlos E., et al. (2023). [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770). arXiv:2310.06770. ^jimenez-2023
-- Project note (user-provided). *startup.md*. ^note-startup
-- Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub. ^temporal-ai-reference-architecture
-- Wang, Jincheng, Min Zheng, and Tao Wei (2026). [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](https://arxiv.org/abs/2607.25400). arXiv:2607.25400. ^wang-2026
-- Xie, Tianbao, et al. (2024). [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://proceedings.nips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html). NeurIPS 2024 Datasets and Benchmarks Track. ^xie-2024
-- Yao, Shunyu, Noah Shinn, Pedram Razavi, and Karthik Narasimhan (2024). [\(\tau\)-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045. ^yao-2024
-- Zhang, Hanrong, et al. (2024). [Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents](https://arxiv.org/abs/2410.02644). arXiv:2410.02644. ^zhang-2024
-- Zhou, Shuyan, et al. (2024). [WebArena: A Realistic Web Environment for Building Autonomous Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html). ICLR 2024. ^zhou-2024
-- Zong, Xuanjun, Zhiqi Shen, Lei Wang, Yunshi Lan, and Chao Yang (2026). [MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d46f127a80dc58cbc0732a717285c43a-Abstract-Conference.html). ICLR 2026. ^zong-2026
+- <span id="banerjee-2026"></span>Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111.
+- <span id="chen-2024"></span>Chen, Ziru, et al. (2024). [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080). arXiv:2410.05080.
+- <span id="dbos-ai-quickstart"></span>DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation.
+- <span id="debenedetti-2024"></span>Debenedetti, Edoardo, et al. (2024). [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352). NeurIPS 2024. arXiv:2406.13352.
+- <span id="fang-2026"></span>Fang, Eric (2026). [AgentVerify: Compositional Formal Verification of AI Agent Safety Properties via LTL Model Checking](https://www.preprints.org/manuscript/202604.1029). Preprints.org 202604.1029.
+- <span id="harikumar-2026"></span>Harikumar, Pranav (2026). [PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines](https://arxiv.org/abs/2604.13092). arXiv:2604.13092.
+- <span id="jimenez-2023"></span>Jimenez, Carlos E., et al. (2023). [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770). arXiv:2310.06770.
+- <span id="note-startup"></span>Project note (user-provided). *startup.md*.
+- <span id="temporal-ai-reference-architecture"></span>Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub.
+- <span id="wang-2026"></span>Wang, Jincheng, Min Zheng, and Tao Wei (2026). [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](https://arxiv.org/abs/2607.25400). arXiv:2607.25400.
+- <span id="xie-2024"></span>Xie, Tianbao, et al. (2024). [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://proceedings.nips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html). NeurIPS 2024 Datasets and Benchmarks Track.
+- <span id="yao-2024"></span>Yao, Shunyu, Noah Shinn, Pedram Razavi, and Karthik Narasimhan (2024). [\(\tau\)-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045.
+- <span id="zhang-2024"></span>Zhang, Hanrong, et al. (2024). [Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents](https://arxiv.org/abs/2410.02644). arXiv:2410.02644.
+- <span id="zhou-2024"></span>Zhou, Shuyan, et al. (2024). [WebArena: A Realistic Web Environment for Building Autonomous Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html). ICLR 2024.
+- <span id="zong-2026"></span>Zong, Xuanjun, Zhiqi Shen, Lei Wang, Yunshi Lan, and Chao Yang (2026). [MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d46f127a80dc58cbc0732a717285c43a-Abstract-Conference.html). ICLR 2026.
 
 <!-- Navigation added during reassembly on 2026-03-30. Source arguments are retained with editorial wording, 2026-04-20; quoted source passages remain exact. -->
 

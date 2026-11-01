@@ -95,7 +95,7 @@ The interface is a separate choice: chat, ordinary screens, or a hybrid where ch
 ## What the model may change
 
 
-What the model produces and what it may change are separate choices—using the model for *interpretation*, while deterministic code and people hold *authority*. Five levels, adapted from [AI systems classification]({{< ref "ai/system-types/classification/ais-classification" >}}) and [Workflow design]({{< ref "ai/design/workflow-design/workflow-design" >}}):
+What the model produces and what it may change are separate choices -- using the model for *interpretation*, while deterministic code and people hold *authority*. Five levels, adapted from [AI systems classification]({{< ref "ai/system-types/classification/ais-classification" >}}) and [Workflow design]({{< ref "ai/design/workflow-design/workflow-design" >}}):
 
 | Level | The model may | Control around it | Example |
 | --- | --- | --- | --- |
@@ -191,5 +191,5 @@ Why language helps, and what kind of system results:
 ## References
 
 
-- Lipenkova, J. (2025). [The Art of AI Product Development: Delivering Business Value](https://www.manning.com/books/the-art-of-ai-product-development). Manning. PDF; full text in the Lipenkova note. ^lipenkova-2025
-- Lipenkova, J. [AI for Business #15: How to Measure AI Value](https://jannalipenkova.substack.com/p/ai-for-business-15-how-to-measure). Saved copy: clipping. ^lipenkova-ai-value
+- <span id="lipenkova-2025"></span>Lipenkova, J. (2025). [The Art of AI Product Development: Delivering Business Value](https://www.manning.com/books/the-art-of-ai-product-development). Manning. PDF; full text in the Lipenkova note.
+- <span id="lipenkova-ai-value"></span>Lipenkova, J. [AI for Business #15: How to Measure AI Value](https://jannalipenkova.substack.com/p/ai-for-business-15-how-to-measure). Saved copy: clipping.

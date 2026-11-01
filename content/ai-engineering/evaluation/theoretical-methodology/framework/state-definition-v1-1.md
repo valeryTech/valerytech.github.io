@@ -124,28 +124,29 @@ Each plane has a stable, versioned fingerprint:
 - `E_fingerprint_fixed`: tool endpoints/versions, cache TTL policy, retrieval index snapshot policy, platform-default timeouts and concurrency limits
 - `R_fingerprint`: rubric version, judge model, judge prompt version, validator versions, aggregation rules, anchor set id
 
-### 4.2 StateKey vs StateEstimate (normative distinction)
-
-#### StateKey (identity)
+### 4.2 `ExecutionKey`, `EvaluationKey`, and `StateEstimate` (normative distinction)
 
 
-A **StateKey** identifies *what is being evaluated and how*:
+Binding `R_fingerprint` into execution identity makes a rubric edit look like a new system deployment and obscures that kept traces can be re-scored without re-running the SUT. Separate two keys and two observed artifacts:
 
-\[\text{StateKey} = (\text{C\_fingerprint}, \text{I\_fingerprint}, \text{E\_fingerprint\_fixed}, \text{R\_fingerprint})\]
-
-Two evaluations share a StateKey if and only if all four fingerprints match.
-
-#### StateEstimate (measurement)
+#### `ExecutionKey` (what ran)
 
 
-A **StateEstimate** adds:
+\[\text{ExecutionKey} = (\text{C\_fingerprint}, \text{I\_fingerprint}, \text{E\_fingerprint\_fixed})\]
 
-- time window,
-- sample size,
-- estimators used,
-- O-plane metric estimates + uncertainty.
+Execution under an `ExecutionKey` produces immutable **Traces** (with `E_observed` per-call `ProviderReport` and capture-contract verification) and holds no ruler verdict.
 
-This prevents "state explosion" (new state for every minute) while preserving comparability.
+#### `EvaluationKey` (what ran and how it was judged)
+
+
+\[\text{EvaluationKey} = (\text{ExecutionKey}, \text{R\_fingerprint})\]
+
+Two evaluations are strictly comparable if and only if their `EvaluationKey`s match. When `R` includes an LLM judge, `R_fingerprint` covers its own `(C_R, I_R, E_R_fixed)` configuration (prompt, judge model, resolved `asks`, and settlement rule), while its result artifact preserves raw `asks` and keeps `DISAGREED` (split asks), `NOT JUDGEABLE` (unreadable trace or judge call), and `NOT APPLICABLE` (rule outside case scope) distinct.
+
+#### `StateEstimate` (measurement)
+
+
+A **StateEstimate** adds the time/session window, sample counts (`n` cases and per-case `K_c` repeats), estimator method, ruler-health counters (`disagreement_rate`, `judge_error_rate`), and `O`-plane estimates with uncertainty.
 
 ### 4.3 Grouping keys for practical use
 

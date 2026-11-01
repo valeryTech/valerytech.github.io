@@ -423,9 +423,9 @@ The numbers refer to [Problems]({{< ref "ai-engineering/agents/problems/problems
 ## References
 
 
-- Cagan, M. (2018). Inspired: How to Create Tech Products Customers Love. Second edition. Wiley. ^cagan-2018
-- Conventional Commits. [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/). ^conventional-commits
-- ISO/IEC (2011). ISO/IEC 25010:2011 Systems and Software Engineering -- Systems and Software Quality Requirements and Evaluation (SQuaRE) -- System and Software Quality Models. ^iso-2011-25010
-- ISO/IEC/IEEE (2006). ISO/IEC 14764:2006 Software Engineering -- Software Life Cycle Processes -- Maintenance. ^iso-2006-14764
-- Kersten, M. (2018). Project to Product: How to Survive and Thrive in the Age of Digital Disruption with the Flow Framework. IT Revolution. ^kersten-2018
-- Swanson, E. B. (1976). The Dimensions of Maintenance. Proceedings of the 2nd International Conference on Software Engineering, 492-497. ^swanson-1976
+- <span id="cagan-2018"></span>Cagan, M. (2018). Inspired: How to Create Tech Products Customers Love. Second edition. Wiley.
+- <span id="conventional-commits"></span>Conventional Commits. [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/).
+- <span id="iso-2011-25010"></span>ISO/IEC (2011). ISO/IEC 25010:2011 Systems and Software Engineering -- Systems and Software Quality Requirements and Evaluation (SQuaRE) -- System and Software Quality Models.
+- <span id="iso-2006-14764"></span>ISO/IEC/IEEE (2006). ISO/IEC 14764:2006 Software Engineering -- Software Life Cycle Processes -- Maintenance.
+- <span id="kersten-2018"></span>Kersten, M. (2018). Project to Product: How to Survive and Thrive in the Age of Digital Disruption with the Flow Framework. IT Revolution.
+- <span id="swanson-1976"></span>Swanson, E. B. (1976). The Dimensions of Maintenance. Proceedings of the 2nd International Conference on Software Engineering, 492-497.

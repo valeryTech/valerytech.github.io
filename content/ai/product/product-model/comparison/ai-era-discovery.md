@@ -511,33 +511,33 @@ Taken together, these sources support a stable conceptual conclusion. **Cagan's 
 ## References
 
 
-- Amershi, S., et al. (2019). [Guidelines for Human-AI Interaction](https://doi.org/10.1145/3290605.3300233). *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems*. doi:10.1145/3290605.3300233. ^amershi-2019
-- Cagan, M. (2012). [Continuous Discovery](https://www.svpg.com/continuous-discovery/). Silicon Valley Product Group. ^cagan-2012
-- Cagan, M. (2025a). [The Purpose of Prototypes](https://www.svpg.com/the-purpose-of-prototypes/). Silicon Valley Product Group. ^cagan-2025a
-- Cagan, M. (2025b). [Prototypes vs Products](https://www.svpg.com/prototypes-vs-products/). Silicon Valley Product Group. ^cagan-2025b
-- Cagan, M. (2025c). [The AI Productivity Paradox](https://www.svpg.com/the-ai-productivity-paradox/). Silicon Valley Product Group. ^cagan-2025c
-- Cagan, M. (2026a). [A Fresh Definition of The Product Role](https://www.svpg.com/a-fresh-definition-of-the-product-role/). Silicon Valley Product Group. ^cagan-2026a
-- Cagan, M. (2026b). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group. ^cagan-2026b
-- Cagan, M. (2026c). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group. ^cagan-2026c
-- Cagan, M., & Nika, M. (2024). [AI Product Management](https://www.svpg.com/ai-product-management/). Silicon Valley Product Group. ^cagan-nika-2024
-- Google Cloud DORA (2025). [2025 State of AI-Assisted Software Development](https://cloud.google.com/resources/content/2025-dora-ai-assisted-software-development-report). Google Cloud. ^dora-2025
-- McKinsey (2026a). [Responsible AI: Overcoming Adoption Barriers and Risks](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/state-of-ai-trust-in-2026-shifting-to-the-agentic-era). McKinsey & Company. ^mckinsey-2026a
-- McKinsey (2026b). [The State of AI in 2026: On the Road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai). McKinsey & Company. ^mckinsey-2026b
-- NIST. [Appendix B: How AI Risks Differ from Traditional Software Risks](https://airc.nist.gov/airmf-resources/airmf/appendices/app-b-how-ai-risks-differ-from-traditional-software-risks/). NIST AI Resource Center. ^nist-ai-rmf-appendix-b
-- OWASP. [OWASP Top 10 for LLM and GenAI](https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/). OWASP Gen AI Security Project. ^owasp-top-10-llm
-- OWASP. [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). OWASP Gen AI Security Project. ^owasp-llm01-prompt-injection
-- Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/). ^producttalk-continuous-discovery
-- Sambasivan, N., et al. (2021). ["Everyone wants to do the model work, not the data work": Data Cascades in High-Stakes AI](https://doi.org/10.1145/3411764.3445518). *Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems*. doi:10.1145/3411764.3445518. ^sambasivan-2021
-- SVPG. [Product in the AI Era: AI Resource Guide](https://www.svpg.com/ai-resource-guide/). Silicon Valley Product Group. ^svpg-ai-resource-guide
-- SVPG. [Marty Cagan, Author at Silicon Valley Product Group](https://www.svpg.com/author/marty/). Silicon Valley Product Group. ^svpg-cagan-archive
-- Torres, T. (2022). [Who's Responsible for What in the Product Trio?](https://www.producttalk.org/responsibility-in-a-product-trio/). Product Talk. ^torres-2022
-- Torres, T. (2023a). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk. ^torres-2023a
-- Torres, T. (2023b). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk. ^torres-2023b
-- Torres, T. (2023c). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/opportunity-solution-trees/). Product Talk. ^torres-2023c
-- Torres, T. (2024). [Product Trios: What They Are, Why They Matter, and How to Get Started](https://www.producttalk.org/product-trios/). Product Talk. ^torres-2024
-- Torres, T. (2025a). [AI Changes Everything (And Nothing At All)](https://www.producttalk.org/ai-changes-everything-and-nothing-at-all/). Product Talk. ^torres-2025a
-- Torres, T. (2025b). [Lessons from 9 AI Product Teams](https://www.producttalk.org/learning-from-8-ai-product-teams/). Product Talk. ^torres-2025b
-- Torres, T. (2025c). [Quality of Evidence](https://www.producttalk.org/quality-of-evidence-all-things-product-podcast-with-teresa-torres-petra-wille/). Product Talk. ^torres-2025c
-- Torres, T. (2026a). [Ch. 1-2: The What & Why of Continuous Discovery (+Opportunity Solution Trees)](https://www.producttalk.org/lets-read-continuous-discovery-habits-together-january-2026/). Product Talk. ^torres-2026a
-- Torres, T. (2026b). [The Call to Adventure](https://www.producttalk.org/the-call-to-adventure/). Product Talk. ^torres-2026b
-- Torres, T., & Wille, P. (2023). [How Can Product Leaders Support Continuous Discovery?](https://www.producttalk.org/how-leaders-support-continuous-discovery/). Product Talk. ^torres-wille-2023
+- <span id="amershi-2019"></span>Amershi, S., et al. (2019). [Guidelines for Human-AI Interaction](https://doi.org/10.1145/3290605.3300233). *Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems*. doi:10.1145/3290605.3300233.
+- <span id="cagan-2012"></span>Cagan, M. (2012). [Continuous Discovery](https://www.svpg.com/continuous-discovery/). Silicon Valley Product Group.
+- <span id="cagan-2025a"></span>Cagan, M. (2025a). [The Purpose of Prototypes](https://www.svpg.com/the-purpose-of-prototypes/). Silicon Valley Product Group.
+- <span id="cagan-2025b"></span>Cagan, M. (2025b). [Prototypes vs Products](https://www.svpg.com/prototypes-vs-products/). Silicon Valley Product Group.
+- <span id="cagan-2025c"></span>Cagan, M. (2025c). [The AI Productivity Paradox](https://www.svpg.com/the-ai-productivity-paradox/). Silicon Valley Product Group.
+- <span id="cagan-2026a"></span>Cagan, M. (2026a). [A Fresh Definition of The Product Role](https://www.svpg.com/a-fresh-definition-of-the-product-role/). Silicon Valley Product Group.
+- <span id="cagan-2026b"></span>Cagan, M. (2026b). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group.
+- <span id="cagan-2026c"></span>Cagan, M. (2026c). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group.
+- <span id="cagan-nika-2024"></span>Cagan, M., & Nika, M. (2024). [AI Product Management](https://www.svpg.com/ai-product-management/). Silicon Valley Product Group.
+- <span id="dora-2025"></span>Google Cloud DORA (2025). [2025 State of AI-Assisted Software Development](https://cloud.google.com/resources/content/2025-dora-ai-assisted-software-development-report). Google Cloud.
+- <span id="mckinsey-2026a"></span>McKinsey (2026a). [Responsible AI: Overcoming Adoption Barriers and Risks](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/state-of-ai-trust-in-2026-shifting-to-the-agentic-era). McKinsey & Company.
+- <span id="mckinsey-2026b"></span>McKinsey (2026b). [The State of AI in 2026: On the Road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai). McKinsey & Company.
+- <span id="nist-ai-rmf-appendix-b"></span>NIST. [Appendix B: How AI Risks Differ from Traditional Software Risks](https://airc.nist.gov/airmf-resources/airmf/appendices/app-b-how-ai-risks-differ-from-traditional-software-risks/). NIST AI Resource Center.
+- <span id="owasp-top-10-llm"></span>OWASP. [OWASP Top 10 for LLM and GenAI](https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/). OWASP Gen AI Security Project.
+- <span id="owasp-llm01-prompt-injection"></span>OWASP. [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). OWASP Gen AI Security Project.
+- <span id="producttalk-continuous-discovery"></span>Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/).
+- <span id="sambasivan-2021"></span>Sambasivan, N., et al. (2021). ["Everyone wants to do the model work, not the data work": Data Cascades in High-Stakes AI](https://doi.org/10.1145/3411764.3445518). *Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems*. doi:10.1145/3411764.3445518.
+- <span id="svpg-ai-resource-guide"></span>SVPG. [Product in the AI Era: AI Resource Guide](https://www.svpg.com/ai-resource-guide/). Silicon Valley Product Group.
+- <span id="svpg-cagan-archive"></span>SVPG. [Marty Cagan, Author at Silicon Valley Product Group](https://www.svpg.com/author/marty/). Silicon Valley Product Group.
+- <span id="torres-2022"></span>Torres, T. (2022). [Who's Responsible for What in the Product Trio?](https://www.producttalk.org/responsibility-in-a-product-trio/). Product Talk.
+- <span id="torres-2023a"></span>Torres, T. (2023a). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk.
+- <span id="torres-2023b"></span>Torres, T. (2023b). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk.
+- <span id="torres-2023c"></span>Torres, T. (2023c). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/opportunity-solution-trees/). Product Talk.
+- <span id="torres-2024"></span>Torres, T. (2024). [Product Trios: What They Are, Why They Matter, and How to Get Started](https://www.producttalk.org/product-trios/). Product Talk.
+- <span id="torres-2025a"></span>Torres, T. (2025a). [AI Changes Everything (And Nothing At All)](https://www.producttalk.org/ai-changes-everything-and-nothing-at-all/). Product Talk.
+- <span id="torres-2025b"></span>Torres, T. (2025b). [Lessons from 9 AI Product Teams](https://www.producttalk.org/learning-from-8-ai-product-teams/). Product Talk.
+- <span id="torres-2025c"></span>Torres, T. (2025c). [Quality of Evidence](https://www.producttalk.org/quality-of-evidence-all-things-product-podcast-with-teresa-torres-petra-wille/). Product Talk.
+- <span id="torres-2026a"></span>Torres, T. (2026a). [Ch. 1-2: The What & Why of Continuous Discovery (+Opportunity Solution Trees)](https://www.producttalk.org/lets-read-continuous-discovery-habits-together-january-2026/). Product Talk.
+- <span id="torres-2026b"></span>Torres, T. (2026b). [The Call to Adventure](https://www.producttalk.org/the-call-to-adventure/). Product Talk.
+- <span id="torres-wille-2023"></span>Torres, T., & Wille, P. (2023). [How Can Product Leaders Support Continuous Discovery?](https://www.producttalk.org/how-leaders-support-continuous-discovery/). Product Talk.

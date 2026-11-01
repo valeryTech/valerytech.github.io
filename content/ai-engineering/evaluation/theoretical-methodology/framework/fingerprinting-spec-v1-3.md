@@ -49,11 +49,10 @@ The canonical representation is a JSON object serialized with:
 - Exclude all runtime/observed fields (timestamps, request ids, latencies).
 - Exclude derived defaults **only if** the default is explicitly part of the canonicalization contract.
 
-**Default-handling rule (recommended):**
+**Default-handling and execution/evaluation split rules (normative):**
 
-- Canonicalizer MUST expand defaults to explicit values before hashing.
-
-This prevents "implicit default changed" from silently changing behavior while fingerprint stays constant.
+- Canonicalizer MUST expand defaults and manifest policy overrides to explicit resolved values before hashing and recording (for example, writing the exact scheduled `cases` of a round into `run.yaml` and the resolved `(model, asks, settle)` of every LLM judge into `judging.yaml`), so kept records never depend on historical code defaults.
+- Keep **`ExecutionKey = (C_fingerprint, I_fingerprint, E_fingerprint_fixed)`** separate from **`R_fingerprint`**, and store `sha256` content digests alongside human-assigned `name@version` refs: editing a ruler or adding a new evaluator changes `EvaluationKey = (ExecutionKey, R_fingerprint)` without invalidating kept execution records, while any in-place file edit under a fixed version ref is caught immediately by a digest mismatch.
 
 ### 1.3 Conditional knobs
 

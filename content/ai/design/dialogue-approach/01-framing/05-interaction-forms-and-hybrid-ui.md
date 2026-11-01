@@ -84,14 +84,14 @@ Original text: [dialogue-systems-mislead.md](/ai/design/dialogue-approach/01-fra
 ## References
 
 
-- Amazon. [About Proactive Events](https://developer.amazon.com/en-US/docs/alexa/smapi/proactive-events-api.html). Alexa Skills Kit documentation. ^amazon-proactive-events
-- Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles. ^amazon-be-multimodal
-- Apple. [Snippets](https://developer.apple.com/design/human-interface-guidelines/snippets). Human Interface Guidelines. ^apple-snippets
-- Bank of America. [Online Banking Service Agreement](https://secure.bankofamerica.com/login/enroll/displaysa.go). Section on Erica, the Virtual Financial Assistant. ^bank-of-america-online-banking-agreement
-- Google (2026a). [Android Halo helps you stay in sync with your AI agent](https://blog.google/products-and-platforms/platforms/android/android-halo/). The Keyword. ^google-2026-android-halo
-- Google (2026b). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword. ^google-2026-gemini-agentic
-- Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers. ^google-conversation-design
-- Intercom. [Fin AI Agent explained](https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained). Intercom Help Center. ^intercom-fin-explained
-- Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn. ^microsoft-mcp-ui-guidelines
-- Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/). ^nngroup-2024-ai-chat
-- Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm). ^rasa-calm
+- <span id="amazon-proactive-events"></span>Amazon. [About Proactive Events](https://developer.amazon.com/en-US/docs/alexa/smapi/proactive-events-api.html). Alexa Skills Kit documentation.
+- <span id="amazon-be-multimodal"></span>Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles.
+- <span id="apple-snippets"></span>Apple. [Snippets](https://developer.apple.com/design/human-interface-guidelines/snippets). Human Interface Guidelines.
+- <span id="bank-of-america-online-banking-agreement"></span>Bank of America. [Online Banking Service Agreement](https://secure.bankofamerica.com/login/enroll/displaysa.go). Section on Erica, the Virtual Financial Assistant.
+- <span id="google-2026-android-halo"></span>Google (2026a). [Android Halo helps you stay in sync with your AI agent](https://blog.google/products-and-platforms/platforms/android/android-halo/). The Keyword.
+- <span id="google-2026-gemini-agentic"></span>Google (2026b). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword.
+- <span id="google-conversation-design"></span>Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers.
+- <span id="intercom-fin-explained"></span>Intercom. [Fin AI Agent explained](https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained). Intercom Help Center.
+- <span id="microsoft-mcp-ui-guidelines"></span>Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn.
+- <span id="nngroup-2024-ai-chat"></span>Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/).
+- <span id="rasa-calm"></span>Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm).

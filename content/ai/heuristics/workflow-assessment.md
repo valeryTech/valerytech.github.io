@@ -100,5 +100,5 @@ The method answers where in the journey AI should come in. It does not model how
 ## References
 
 
-- Lipenkova, J. (2025). [The Art of AI Product Development: Delivering Business Value](https://www.manning.com/books/the-art-of-ai-product-development). Manning. PDF; full text in the Lipenkova note. ^lipenkova-2025
-- Lipenkova, J. [AI for Business #15: How to Measure AI Value](https://jannalipenkova.substack.com/p/ai-for-business-15-how-to-measure). Saved copy: clipping. ^lipenkova-ai-value
+- <span id="lipenkova-2025"></span>Lipenkova, J. (2025). [The Art of AI Product Development: Delivering Business Value](https://www.manning.com/books/the-art-of-ai-product-development). Manning. PDF; full text in the Lipenkova note.
+- <span id="lipenkova-ai-value"></span>Lipenkova, J. [AI for Business #15: How to Measure AI Value](https://jannalipenkova.substack.com/p/ai-for-business-15-how-to-measure). Saved copy: clipping.

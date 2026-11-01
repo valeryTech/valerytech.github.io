@@ -77,7 +77,7 @@ The main difference is completeness. The book defines a trace as complete. The f
 ## References
 
 
-- Husain, H. and Shankar, S. (2025). [Q: What is a trace?](https://hamel.dev/blog/posts/evals-faq/what-is-a-trace.html). Local copy. ^husain-shankar-2025
-- Miller, E. (2024). [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](https://arxiv.org/abs/2411.00640). arXiv:2411.00640. ^miller-2024
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3, 6, and 9. O'Reilly. ^shankar-2026
-- Yao, S. et al. (2024). [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045. [PDF](/sources/271cbb826296fcfb4c240f8c381566ad.bin). ^yao-2024
+- <span id="husain-shankar-2025"></span>Husain, H. and Shankar, S. (2025). [Q: What is a trace?](https://hamel.dev/blog/posts/evals-faq/what-is-a-trace.html). Local copy.
+- <span id="miller-2024"></span>Miller, E. (2024). [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](https://arxiv.org/abs/2411.00640). arXiv:2411.00640.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3, 6, and 9. O'Reilly.
+- <span id="yao-2024"></span>Yao, S. et al. (2024). [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045. [PDF](/sources/271cbb826296fcfb4c240f8c381566ad.bin).

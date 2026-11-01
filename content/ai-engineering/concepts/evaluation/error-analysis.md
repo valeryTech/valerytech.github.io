@@ -112,9 +112,9 @@ The two differ in how they treat causes. The book splits failure modes partly by
 ## References
 
 
-- Charmaz, K. (2014). [Constructing Grounded Theory](/sources/13da3beb3d611915751782b45ab1faf8.bin). Second edition. SAGE. ^charmaz-2014
-- Glaser, B. G. and Strauss, A. L. (1967). [The Discovery of Grounded Theory: Strategies for Qualitative Research](/sources/9770487259f3f344ce2a0749d1c5599c.bin). Aldine. ^glaser-1967
-- Husain, H. (2025). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy. ^husain-2025
-- Saha, A. and Husain, H. (2025). [Do Automated Evals Work?](https://parlance-labs.com/blog/posts/auto-evals/index.html). Local copy. ^saha-2025
-- Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272. ^shankar-2024
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 3. O'Reilly. ^shankar-2026
+- <span id="charmaz-2014"></span>Charmaz, K. (2014). [Constructing Grounded Theory](/sources/13da3beb3d611915751782b45ab1faf8.bin). Second edition. SAGE.
+- <span id="glaser-1967"></span>Glaser, B. G. and Strauss, A. L. (1967). [The Discovery of Grounded Theory: Strategies for Qualitative Research](/sources/9770487259f3f344ce2a0749d1c5599c.bin). Aldine.
+- <span id="husain-2025"></span>Husain, H. (2025). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy.
+- <span id="saha-2025"></span>Saha, A. and Husain, H. (2025). [Do Automated Evals Work?](https://parlance-labs.com/blog/posts/auto-evals/index.html). Local copy.
+- <span id="shankar-2024"></span>Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 3. O'Reilly.

@@ -118,7 +118,7 @@ The framework has no measure of agreement between people; kappa fills that gap.
 ## References
 
 
-- Cohen, J. (1960). [A Coefficient of Agreement for Nominal Scales](https://doi.org/10.1177/001316446002000104). Educational and Psychological Measurement 20(1), 37-46. doi:10.1177/001316446002000104. ^cohen-1960
-- Landis, J. R. and Koch, G. G. (1977). [The Measurement of Observer Agreement for Categorical Data](https://doi.org/10.2307/2529310). Biometrics 33(1), 159-174. doi:10.2307/2529310. ^landis-1977
-- Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272. ^shankar-2024
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 4. O'Reilly. ^shankar-2026
+- <span id="cohen-1960"></span>Cohen, J. (1960). [A Coefficient of Agreement for Nominal Scales](https://doi.org/10.1177/001316446002000104). Educational and Psychological Measurement 20(1), 37-46. doi:10.1177/001316446002000104.
+- <span id="landis-1977"></span>Landis, J. R. and Koch, G. G. (1977). [The Measurement of Observer Agreement for Categorical Data](https://doi.org/10.2307/2529310). Biometrics 33(1), 159-174. doi:10.2307/2529310.
+- <span id="shankar-2024"></span>Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 4. O'Reilly.

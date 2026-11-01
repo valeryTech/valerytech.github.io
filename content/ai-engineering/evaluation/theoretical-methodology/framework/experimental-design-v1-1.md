@@ -69,37 +69,28 @@ producing **O-plane** observations (metrics with uncertainty).
 
 **Override rule:** if the application explicitly configures a knob, it moves from E_fixed into C-plane and MUST change `C_fingerprint`.
 
-### 1.3 Estimands (the estimation targets)
+### 1.4 Estimands (the estimation targets)
 
 
 An experiment MUST state the estimand explicitly:
 
-- Global expectation:
-  \[
-  \mu(c) = \mathbb{E}_{x\sim\mathcal{D}, e\sim\mathcal{E}}[m(x,c,e)]
-  
-\]
-- Slice-conditional expectation:
-  \[
-  \mu_s(c) = \mathbb{E}[m \mid s=1]
-  
-\]
-- Tail risk / quantiles (latency p95/p99).
-- Composite (e.g., `success@budget`).
+- Global expectation: \(\mu(c) = \mathbb{E}_{x\sim\mathcal{D}, e\sim\mathcal{E}}[m(x,c,e)]\) (`pass^1` for binary verdicts)
+- Strict multi-run reliability: \(\text{pass}^k = \mathbb{E}_{x\sim\mathcal{D}}[p_x^k]\), standardized across unequal per-case repeats \(K_x \ge k_0\) via \(\binom{X_x}{k_0}/\binom{K_x}{k_0}\)
+- Slice-conditional expectation: \(\mu_s(c) = \mathbb{E}[m \mid s=1]\)
+- Tail risk / quantiles (latency p95/p99) and composites (e.g., `success@budget`).
 
 It must also state whether the estimand is **conditioned on regimes**, e.g. `tool_health=healthy`.
 
 ## 2. Experiment types and when to use them
 
-### 2.1 Offline paired (default)
+### 2.1 Offline paired and scheduled repeats (default for discovery and pre-merge gates)
 
 
-**Use when:** the same inputs can be run through both variants to compare within-input differences.
+**Use when:** fixed cases (`n = 1–20` in early discovery, larger in regression suites) can be run through variants while holding `I` and `R` fixed and interleaving arms round by round so within-session `E(t)` drift falls on every arm alike.
 
-- Pros: high power, excellent attribution, fast iteration.
-- Cons: representativeness risk (I-plane mismatch), overfitting risk, limited realism for tool/environment effects.
-
-**Default:** offline paired is the standard gate before online exposure.
+- **Single-slot rule:** arms in one comparison differ in at most one slot (`system` or `model` in `C`, or `testset` in `I`), unless an explicit full-factorial grid is run to measure interaction.
+- **Scheduled repeats (`CasePolicy` & `AskPolicy`):** keep `TestSet` and `EvaluatorSet` free of execution counts; declare a baseline repeat floor (`repeat`) plus per-case overrides (`K_c >= repeat`) and optional deterministic cyclic rotation (`order: rotated`) in `Experiment`, and judge ask overrides (`AskPolicy`) in `JudgingManifest`. Screen cheaply (`repeat = 1`, `asks = 1`) before paying confirmation budgets (`repeat = 3–5`, `K_c = 10–15` on critical cases, `asks = 3`).
+- **Limits:** representativeness (`I`-plane mismatch), tuning-set exhaustion on reused cases, and inability to test *behavioral fragility* unless perturbed twin cases are included.
 
 ### 2.2 Online randomized A/B
 
@@ -282,29 +273,15 @@ missingness:
   judge_error: exclude_with_counter  # exclude_with_counter|fail_closed
 ```
 
-## 5. Decision doctrine (PASS / FAIL / INCONCLUSIVE)
+## 5. Decision doctrine: four-way conclusions (`supported / contradicted / inconclusive / undetermined`)
 
 
-Shipping decisions MUST be based on a precommitted gate policy.
+Folding "the confidence interval is too wide for margin `δ`" and "a trace, judge call, or ruler health check broke" into a single `INCONCLUSIVE` bucket hides whether the team needs **more cases/repeats** or **an infrastructure/judge fix**. Precommitted analysis plans evaluate **gating conditions** (1-3 primary endpoints + hard safety/format/citation guardrails, keeping all remaining checks as diagnostic readouts so 36 simultaneous checks do not lock up decisions) into four conclusions, checked in this precedence order:
 
-### 5.1 Default gate logic
-
-
-- **PASS** if:
-	- All guardrails satisfy their decision rules, and
-	- All primary endpoints satisfy their decision rules, and
-	- No Tier-1 slice shows regression beyond its margin (or is INCONCLUSIVE due to low n), and
-	- Ruler health is within thresholds, and
-	- No contamination control is violated.
-- **FAIL** if:
-	- Any guardrail violates its decision rule, or
-	- Any hard budget constraint fails, or
-	- Clear regression on primary endpoint beyond margin.
-- **INCONCLUSIVE** otherwise:
-	- CI too wide / insufficient n,
-	- ruler instability,
-	- regime incidents not controlled,
-	- contamination suspected.
+1. **`undetermined`:** any required repeat or trace is missing, any gating verdict is `NOT JUDGEABLE`, or ruler health (`disagreement_rate`, `judge_error_rate`) or contamination checks failed. (Note: unreadable or truncated SUT outputs, `finish_reason == "length"`, count fail-closed as `FAIL`, never `NOT JUDGEABLE`.)
+2. **`contradicted`:** evidence is complete and ruler health holds, and at least one guardrail violated its bound or a primary endpoint regressed beyond its margin (`U_Δ < -δ`).
+3. **`supported`:** evidence is complete, ruler health holds, and every primary and guardrail condition cleared its margin (`L_Δ > 0` for superiority, `L_Δ > -δ` for non-inferiority, `[L_Δ, U_Δ] ⊂ (-δ, +δ)` for equivalence).
+4. **`inconclusive`:** evidence is complete and ruler health holds, and at least one condition's interval straddles its decision boundary (`L_Δ <= -δ <= U_Δ` -- the `(n, K_c)` budget lacked statistical power for `δ`).
 
 ### 5.2 Margins (δ) must be justified
 
@@ -593,20 +570,18 @@ verdict:
 next_actions:
   - "Run offline paired focused on tool-required slice with oversampling."
   - "Investigate degraded tool regime; add fault-injection eval."
-## 13. Gate eligibility rules (enforceable defaults)
+```
+
+## 14. Gate eligibility and slice addition rules
+
+
 - Tier-1 gate slices must be **pre-treatment** and **input-defined** by default.
 - Post-treatment trace-defined slices are **monitor/stratify-only** unless an explicit causal waiver exists.
-- New Tier-1 slices require re-running baselines and updating the EvaluationContextKey.
-## 14. How to add a slice (checklist)
-- Define `slice_id`, `type`, `treatment_time`, `gating_role`, and `tier`.
-- Validate determinism + required fields coverage; record missingness policy.
-- Backfill membership on baselines and confirm min-n feasibility.
-- If Tier-1: update EvaluationContextKey and re-run gates.
-```
+- Adding a slice: define `slice_id`, `type`, `treatment_time`, `gating_role`, and `tier`; validate determinism and field coverage; backfill on kept baselines and verify `min_n` feasibility before promoting to Tier-1.
 
 ## 15. Checklists (minimum operational compliance)
 
-### 14.1 Pre-run checklist
+### 15.1 Pre-run checklist
 
 
 - [ ] Episode boundaries defined (if relevant).
@@ -621,62 +596,65 @@ next_actions:
 - [ ] Stopping rule predeclared (fixed horizon or sequential plan).
 - [ ] Logging and assignment recorded.
 
-### 14.2 Post-run checklist
+### 15.2 Post-run checklist
 
 
-- [ ] Traffic mix checks across variants.
+- [ ] Traffic mix checks across variants (or round-order verification offline).
 - [ ] Tool health incidents logged and regime-conditioned metrics reported.
-- [ ] Ruler health reported; thresholds satisfied or verdict INCONCLUSIVE.
+- [ ] Ruler health reported (`disagreement_rate`, `judge_error_rate`); thresholds satisfied or conclusion `undetermined`.
 - [ ] Contamination checks executed and documented.
-- [ ] Report includes estimates, CIs, n, method, and decisions.
-- [ ] Verdict computed mechanically from gate policy.
+- [ ] Report includes estimates, CIs, `n` cases, `K_c` repeats, method, and 4-way conclusions.
 
-## 15. Worked examples (end-to-end)
+## 16. Worked examples (end-to-end)
 
-### 15.1 Offline paired gating example (prompt change)
+### 16.1 Offline paired + scheduled repeats example (`15` cases, prompt change)
 
 
-**Goal:** increase groundedness without regressing success.
+**Goal:** improve `no-suggested-answer` compliance without regressing `format` or `cited values`.
 
-**Design:** offline paired on `holdout_v3` with frozen retrieval snapshot and frozen ruler.
+**Design:** offline paired across `15` cases (`repeat: 3` baseline floor, `cases: {repeats: {hard_case_1: 12, hard_case_2: 12}, order: rotated}`), judged under a frozen `EvaluatorSet` (`asks: 3`, `settle: majority@1`, `max_disagreement_rate: 0.25`).
 
 **Spec excerpt:**
 
 ```yaml
-design: {type: offline_paired, analysis_unit: episode}
+design:
+  type: offline_paired
+  analysis_unit: case
+  repeat: 3
+  cases:
+    repeats: {hard_case_1: 12, hard_case_2: 12}
+    order: rotated
 planes:
-  I: {target_distribution: {type: offline_dataset, definition: {dataset: holdout_v3}}}
-  E: {assumptions: {retrieval: {index_snapshot: idx_v9, update_policy: frozen}}}
-  R: {ruler: {rubric_version: rubric_v4, judge: {model: gpt-*, prompt_version: judge_v7, decoding: {temperature: 0.0}}}}
+  I: {dataset: understanding_v4}
+  R:
+    evaluator_set: understanding_meaning_v4
+    asks_policy: {default: 3, settle: majority@1}
 endpoints:
   primary:
-    - metric: groundedness_score
+    - metric: no_suggested_answer
       direction: higher_better
-      margin: {type: absolute, delta: 0.01}
-      decision_rule: "CI_lower(delta) > -delta"
+      decision_rule: "CI_lower(delta) > 0 and min_case_CI_upper >= 0"
   guardrails:
-    - metric: task_success
+    - metric: cited_values
       direction: higher_better
-      margin: {type: absolute, delta: 0.005}
-      decision_rule: "CI_lower(delta) > -delta"
+      margin: {type: absolute, delta: 0.10}
+      decision_rule: "CI_lower(delta) > -0.10 and min_case_CI_upper >= 0"
 inference:
-  method_defaults: {continuous_mean: paired_bootstrap}
+  method_defaults: {binary_rate: paired_cases_sign_flip}
 ```
 
 
 **Analysis:**
 
-- Run A and B on the same inputs.
-- Compute per-input difference in groundedness.
-- Paired bootstrap over inputs -> CI for delta.
-- PASS if both rules pass; otherwise FAIL/INCONCLUSIVE.
+- Collapse each `(arm, case)` into its `CaseSummary` (`X_c / K_c`), then compute paired per-case differences \(d_c = \hat{p}_{B,c} - \hat{p}_{A,c}\) and exact \(2^n\) sign-flip CI `[L_d, U_d]`.
+- Conclude `supported`, `contradicted`, `inconclusive`, or `undetermined` (if any trace is missing or judge `disagreement_rate > 0.25`).
 
 **Common pitfalls:**
 
-- tuning prompt on holdout; must keep a separate dev set.
-- changing the judge prompt mid-run.
+- tuning prompt on holdout; keep tuning and holdout sets disjoint.
+- putting `repeat` counts inside `TestSet` instead of `Experiment`.
 
-### 15.2 Online A/B (session-randomized) example (router change)
+### 16.2 Online A/B (session-randomized) example (router change)
 
 
 **Goal:** improve task success while keeping latency budget and safety guardrails.
@@ -693,7 +671,7 @@ inference:
 
 - PASS only if global + Tier-1 slices meet CI+margins and budgets.
 
-### 15.3 Switchback example (shared tool rate limiting)
+### 16.3 Switchback example (shared tool rate limiting)
 
 
 **Problem:** tool rate limits cause interference; standard A/B violates independence.
@@ -735,7 +713,7 @@ inference:
 - blocks too short -> carryover dominates.
 - too few blocks -> variance poorly estimated.
 
-## 16. Minimal implementation guidance (what to build in code)
+## 17. Minimal implementation guidance (what to build in code)
 
 
 To make this doctrine executable, build:

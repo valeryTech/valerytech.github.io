@@ -43,9 +43,9 @@ Alignment holds only for the judge's prompt, its model, and the kind of traces i
 ## References
 
 
-- Husain, H. (2024). [Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/index.html). Local copy. ^husain-2024
-- Husain, H. and Shankar, S. (2026). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy. ^husain-shankar-2026
-- Pita, M. (2026). [Correct codes for the wrong reasons? Validating LLMs as measurement instruments for theoretical constructs](https://arxiv.org/abs/2606.28574). arXiv:2606.28574. [PDF](/sources/e927379435f1073f97f490f01b8bffcf.bin). ^pita-2026
-- Rogan, W. J. and Gladen, B. (1978). [Estimating Prevalence from the Results of a Screening Test](https://doi.org/10.1093/oxfordjournals.aje.a112510). American Journal of Epidemiology 107(1), 71-76. doi:10.1093/oxfordjournals.aje.a112510. ^rogan-1978
-- Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272. ^shankar-2024
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 5. O'Reilly. ^shankar-2026
+- <span id="husain-2024"></span>Husain, H. (2024). [Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/index.html). Local copy.
+- <span id="husain-shankar-2026"></span>Husain, H. and Shankar, S. (2026). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy.
+- <span id="pita-2026"></span>Pita, M. (2026). [Correct codes for the wrong reasons? Validating LLMs as measurement instruments for theoretical constructs](https://arxiv.org/abs/2606.28574). arXiv:2606.28574. [PDF](/sources/e927379435f1073f97f490f01b8bffcf.bin).
+- <span id="rogan-1978"></span>Rogan, W. J. and Gladen, B. (1978). [Estimating Prevalence from the Results of a Screening Test](https://doi.org/10.1093/oxfordjournals.aje.a112510). American Journal of Epidemiology 107(1), 71-76. doi:10.1093/oxfordjournals.aje.a112510.
+- <span id="shankar-2024"></span>Shankar, S. et al. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 5. O'Reilly.

@@ -144,12 +144,12 @@ The table and the evaluator set below use a clinical AI assistant as the example
 ## References
 
 
-- Husain, H. (2024). [Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/index.html). Local copy. ^husain-2024
-- Husain, H. (2025a). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy. ^husain-2025a
-- Husain, H. (2025b). [Case Study: Putting Evals Into Production](https://hamel.dev/notes/llm/ai-product-engineering/evals-production.html). Local copy. ^husain-2025b
-- Husain, H. and Shankar, S. (2025). [Q: How do I debug multi-turn conversation traces?](https://hamel.dev/blog/posts/evals-faq/how-do-i-debug-multi-turn-conversation-traces.html). Local copy. ^husain-shankar-2025
-- Husain, H. and Shankar, S. (2026a). [Q: How much context should I give a LLM judge?](https://hamel.dev/blog/posts/evals-faq/how-much-of-a-trace-should-i-give-an-llm-judge.html). Local copy. ^husain-shankar-2026a
-- Husain, H. and Shankar, S. (2026b). [Q: What model or LLM should I use to build automated evals?](https://hamel.dev/blog/posts/evals-faq/what-model-or-llm-should-i-use-to-build-automated-evals.html). Local copy. ^husain-shankar-2026b
-- Husain, H. and Shankar, S. (2026c). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy. ^husain-shankar-2026c
-- Saha, A. and Husain, H. (2025). [Do Automated Evals Work?](https://parlance-labs.com/blog/posts/auto-evals/index.html). Local copy. ^saha-2025
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 5, "Implementing Automated Evaluators". O'Reilly. ^shankar-2026
+- <span id="husain-2024"></span>Husain, H. (2024). [Using LLM-as-a-Judge For Evaluation: A Complete Guide](https://hamel.dev/blog/posts/llm-judge/index.html). Local copy.
+- <span id="husain-2025a"></span>Husain, H. (2025a). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy.
+- <span id="husain-2025b"></span>Husain, H. (2025b). [Case Study: Putting Evals Into Production](https://hamel.dev/notes/llm/ai-product-engineering/evals-production.html). Local copy.
+- <span id="husain-shankar-2025"></span>Husain, H. and Shankar, S. (2025). [Q: How do I debug multi-turn conversation traces?](https://hamel.dev/blog/posts/evals-faq/how-do-i-debug-multi-turn-conversation-traces.html). Local copy.
+- <span id="husain-shankar-2026a"></span>Husain, H. and Shankar, S. (2026a). [Q: How much context should I give a LLM judge?](https://hamel.dev/blog/posts/evals-faq/how-much-of-a-trace-should-i-give-an-llm-judge.html). Local copy.
+- <span id="husain-shankar-2026b"></span>Husain, H. and Shankar, S. (2026b). [Q: What model or LLM should I use to build automated evals?](https://hamel.dev/blog/posts/evals-faq/what-model-or-llm-should-i-use-to-build-automated-evals.html). Local copy.
+- <span id="husain-shankar-2026c"></span>Husain, H. and Shankar, S. (2026c). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy.
+- <span id="saha-2025"></span>Saha, A. and Husain, H. (2025). [Do Automated Evals Work?](https://parlance-labs.com/blog/posts/auto-evals/index.html). Local copy.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapter 5, "Implementing Automated Evaluators". O'Reilly.

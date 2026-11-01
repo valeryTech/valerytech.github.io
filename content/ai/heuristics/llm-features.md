@@ -163,4 +163,4 @@ The labels are a vocabulary for designing ideas and for forming hypotheses. They
 ## References
 
 
-- Queen and Zou (2026). [The shelf life of LLM findings](https://zou-group.github.io/llm-claims-shelf-life/). Saved copy: [The shelf life of LLM findings]({{< ref "ai/capabilities/input/shelf-life" >}}). ^queen-2026
+- <span id="queen-2026"></span>Queen and Zou (2026). [The shelf life of LLM findings](https://zou-group.github.io/llm-claims-shelf-life/). Saved copy: [The shelf life of LLM findings]({{< ref "ai/capabilities/input/shelf-life" >}}).

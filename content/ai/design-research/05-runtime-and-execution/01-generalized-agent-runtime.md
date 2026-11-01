@@ -736,19 +736,19 @@ This keeps the paper focused on the semantic contribution and avoids spending mo
 
 These entries are copied from the [shared bibliography]({{< ref "ai/design-research/06-research-reports/01-programmable-probabilistic-agent-computation" >}}#references).
 
-- DBOS, Inc. [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py). GitHub repository; MIT License. ^dbos-transact-py
-- DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation. ^dbos-ai-quickstart
-- DBOS. [Use DBOS With the Vercel AI SDK](https://docs.dbos.dev/integrations/vercel-ai). DBOS documentation. ^dbos-vercel-ai-sdk
-- Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024. ^khattab-2024
-- LangChain. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). LangGraph documentation. ^langchain-interrupts
-- LangChain. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph). GitHub repository; MIT License. ^langchain-langgraph
-- LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation. ^langchain-persistence
-- Project note (user-provided). *db-approach.md*. ^note-db-approach
-- Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms. ^restate-repository
-- Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454. ^skiadopoulos-2021
-- Stanford NLP. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy). GitHub repository; MIT License. ^stanford-nlp-dspy
-- Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub. ^temporal-ai-reference-architecture
-- Temporal Technologies. [temporalio/temporal](https://github.com/temporalio/temporal). GitHub repository; MIT License. ^temporal-repository
+- <span id="dbos-transact-py"></span>DBOS, Inc. [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py). GitHub repository; MIT License.
+- <span id="dbos-ai-quickstart"></span>DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation.
+- <span id="dbos-vercel-ai-sdk"></span>DBOS. [Use DBOS With the Vercel AI SDK](https://docs.dbos.dev/integrations/vercel-ai). DBOS documentation.
+- <span id="khattab-2024"></span>Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024.
+- <span id="langchain-interrupts"></span>LangChain. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). LangGraph documentation.
+- <span id="langchain-langgraph"></span>LangChain. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph). GitHub repository; MIT License.
+- <span id="langchain-persistence"></span>LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation.
+- <span id="note-db-approach"></span>Project note (user-provided). *db-approach.md*.
+- <span id="restate-repository"></span>Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms.
+- <span id="skiadopoulos-2021"></span>Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454.
+- <span id="stanford-nlp-dspy"></span>Stanford NLP. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy). GitHub repository; MIT License.
+- <span id="temporal-ai-reference-architecture"></span>Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub.
+- <span id="temporal-repository"></span>Temporal Technologies. [temporalio/temporal](https://github.com/temporalio/temporal). GitHub repository; MIT License.
 
 <!-- Navigation added during reassembly on 2026-03-30. Source arguments are retained with editorial wording, 2026-04-20; quoted source passages remain exact. -->
 

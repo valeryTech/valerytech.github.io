@@ -102,15 +102,15 @@ Dialogue frameworks and state tracking:
 ## References
 
 
-- Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles. ^amazon-be-multimodal
-- Apple (2026). [Siri AI, a profoundly more capable and personal assistant, is here](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/). Apple Newsroom. ^apple-2026-siri-ai-launch
-- Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword. ^google-2025-assistant-gemini
-- Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers. ^google-conversation-design
-- Horvitz, E. (1999). [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/). CHI 1999. [doi:10.1145/302979.303030](https://doi.org/10.1145/302979.303030). ^horvitz-1999
-- IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder). ^ibm-watsonx-agent-builder
-- Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog. ^microsoft-2026-copilot-agentic
-- Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn. ^microsoft-mcp-ui-guidelines
-- Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/). ^nngroup-2024-ai-chat
-- OpenAI. [Build with the Apps SDK](https://help.openai.com/en/articles/12515353-build-with-the-apps-sdk). OpenAI Help Center. ^openai-apps-sdk-help
-- Qin, L., et al. (2023). [End-to-end Task-oriented Dialogue: A Survey of Tasks, Methods, and Future Directions](https://aclanthology.org/2023.emnlp-main.363/). EMNLP 2023. [doi:10.18653/v1/2023.emnlp-main.363](https://doi.org/10.18653/v1/2023.emnlp-main.363). ^qin-2023
-- Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm). ^rasa-calm
+- <span id="amazon-be-multimodal"></span>Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles.
+- <span id="apple-2026-siri-ai-launch"></span>Apple (2026). [Siri AI, a profoundly more capable and personal assistant, is here](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/). Apple Newsroom.
+- <span id="google-2025-assistant-gemini"></span>Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword.
+- <span id="google-conversation-design"></span>Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers.
+- <span id="horvitz-1999"></span>Horvitz, E. (1999). [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/). CHI 1999. [doi:10.1145/302979.303030](https://doi.org/10.1145/302979.303030).
+- <span id="ibm-watsonx-agent-builder"></span>IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder).
+- <span id="microsoft-2026-copilot-agentic"></span>Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog.
+- <span id="microsoft-mcp-ui-guidelines"></span>Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn.
+- <span id="nngroup-2024-ai-chat"></span>Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/).
+- <span id="openai-apps-sdk-help"></span>OpenAI. [Build with the Apps SDK](https://help.openai.com/en/articles/12515353-build-with-the-apps-sdk). OpenAI Help Center.
+- <span id="qin-2023"></span>Qin, L., et al. (2023). [End-to-end Task-oriented Dialogue: A Survey of Tasks, Methods, and Future Directions](https://aclanthology.org/2023.emnlp-main.363/). EMNLP 2023. [doi:10.18653/v1/2023.emnlp-main.363](https://doi.org/10.18653/v1/2023.emnlp-main.363).
+- <span id="rasa-calm"></span>Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm).

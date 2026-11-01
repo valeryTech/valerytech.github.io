@@ -653,8 +653,8 @@ Proposed level of detail for the main model: explain prototype-as-spec, NFRs, ex
 ## References
 
 
-- Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group. ^cagan-2017
-- Cagan, M. (2019). [Product vs Feature Teams](https://www.svpg.com/product-vs-feature-teams/). Silicon Valley Product Group. ^cagan-2019
-- Cagan, M. (2020a). [Product Strategy - Overview](https://www.svpg.com/product-strategy-overview/). Silicon Valley Product Group. ^cagan-2020a
-- Cagan, M. (2020b). [Team Objectives - Summary](https://www.svpg.com/team-objectives-summary/). Silicon Valley Product Group. ^cagan-2020b
-- Cagan, M. (2020c). [Discovery - Delivery](https://www.svpg.com/discovery-delivery/). Silicon Valley Product Group. ^cagan-2020c
+- <span id="cagan-2017"></span>Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group.
+- <span id="cagan-2019"></span>Cagan, M. (2019). [Product vs Feature Teams](https://www.svpg.com/product-vs-feature-teams/). Silicon Valley Product Group.
+- <span id="cagan-2020a"></span>Cagan, M. (2020a). [Product Strategy - Overview](https://www.svpg.com/product-strategy-overview/). Silicon Valley Product Group.
+- <span id="cagan-2020b"></span>Cagan, M. (2020b). [Team Objectives - Summary](https://www.svpg.com/team-objectives-summary/). Silicon Valley Product Group.
+- <span id="cagan-2020c"></span>Cagan, M. (2020c). [Discovery - Delivery](https://www.svpg.com/discovery-delivery/). Silicon Valley Product Group.

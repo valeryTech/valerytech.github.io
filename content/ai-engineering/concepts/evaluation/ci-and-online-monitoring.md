@@ -104,6 +104,6 @@ Two differences in meaning:
 ## References
 
 
-- Chen, L., Zaharia, M. and Zou, J. (2024). [How Is ChatGPT's Behavior Changing over Time?](https://arxiv.org/abs/2307.09009). Harvard Data Science Review 6. arXiv:2307.09009. ^chen-2024
-- Huyen, C. (2025). [AI Engineering: Building Applications with Foundation Models](/sources/faff32abd78cc0963d6a4a913c8c129e.bin), chapter 10. O'Reilly. ^huyen-2025
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 1 and 9. O'Reilly. ^shankar-2026
+- <span id="chen-2024"></span>Chen, L., Zaharia, M. and Zou, J. (2024). [How Is ChatGPT's Behavior Changing over Time?](https://arxiv.org/abs/2307.09009). Harvard Data Science Review 6. arXiv:2307.09009.
+- <span id="huyen-2025"></span>Huyen, C. (2025). [AI Engineering: Building Applications with Foundation Models](/sources/faff32abd78cc0963d6a4a913c8c129e.bin), chapter 10. O'Reilly.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 1 and 9. O'Reilly.

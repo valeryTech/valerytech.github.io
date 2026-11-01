@@ -240,38 +240,32 @@ These defaults tie the estimator choices to explicit output contracts.
 - Default: bootstrap the ratio/composite directly (paired where applicable)
 - Never compute "CI numerator" and "CI denominator" separately and combine informally
 
-## 5. Stochasticity and replication (what to do about randomness)
+## 5. Stochasticity, repeats, asks, and small-`n` offline estimation
 
 
-Both deterministic gating (temperature 0) and replicated estimation are supported, with explicit tradeoffs.
+Setting `temperature = 0` does **not** make live LLM endpoints deterministic: server batching, GPU floating-point reductions, and provider wrappers still produce different outputs across calls (`Atil et al. 2024`). Treat determinism as verified only for scripted fixtures or when repeated runs on that exact serving stack confirm zero spread.
 
-### 5.1 Deterministic gating (MVP)
-
-
-- For offline gates: fixed decoding (often temperature 0) for stable signals.
-- Document that this is an *engineering proxy* that may under-represent production randomness.
-
-### 5.2 Replicated estimation (more faithful)
+### 5.1 Two distinct sources of repeat variance
 
 
-- Run K replicates per input (e.g., K=3-10).
-- Treat **inputs as the bootstrap unit**, not replicate calls:
-	- compute per-input mean \(\bar{m}_i\)
-	- bootstrap over inputs
+1. **SUT repeats (`K_c` runs per case):** variation across repeats of one case is **part of product behavior**, never measurement noise around a single true output. Collapse each case first into a `CaseSummary` before aggregating across `n` cases (`Miller 2024`), so every case weighs `1 / n` rather than pooling raw traces.
+   - **Single-run expected rate (`pass^1`):** \(\hat{p}_c = X_c / K_c\).
+   - **Strict multi-run reliability (`pass^k`):** \(p_c^k\), the probability that all \(k\) independent runs pass (`Yao et al. 2024`). Passing `3 of 3` still leaves single-run failure rates up to `63%` unruled-out at 95% confidence (`26%` at `K = 10`, `10%` at `K = 30`).
+   - **Standardizing `pass^k` across unequal `K_c`:** when `CasePolicy` assigns a baseline floor \(K_{\text{base}}\) across the test set and higher \(K_c \ge K_{\text{base}}\) to mixed or critical cases, raw `"all pass"` (\(X_c = K_c\)) mixes exponents and penalizes cases observed more often. Standardize every case to target horizon \(k_0 \le K_{\text{base}}\) via the **minimum-variance unbiased hypergeometric estimator** (`Chen et al. 2021`):
+     \[
+     \widehat{\text{pass}}^{k_0}_c = \frac{\binom{X_c}{k_0}}{\binom{K_c}{k_0}}
+     
+\]
+     which equals `0` or `1` when \(K_c = k_0\) and gives an unbiased, lower-variance estimate when \(K_c > k_0\).
+2. **Judge asks (`m` asks per fixed trace):** variation across asks on the *same* trace is **measurement error**. Keep all raw `asks` on disk, separate `DISAGREED` (readable asks split) from `NOT JUDGEABLE` (unreadable SUT output or broken judge call), and pair non-unanimous settlement (`majority` on odd `m >= 3`) with a **ruler-health gate** (`disagreement_rate` and `judge_error_rate` below predeclared bounds) so a noisy or coin-flipping judge cannot hide behind `2–1` majorities.
 
-### 5.3 When to adopt replication (decision factors)
+### 5.2 Small-`n` and moderate-`n` paired estimators (avoiding unanimity lockup)
 
 
-Use replication when:
+Unanimity rules (`0 of K` vs. `K of K`, or `m of m` judge asks) **lose power as `K` and `m` grow** whenever \(0 < p < 1\). Use interval estimators that narrow monotonically with more repeats and preserve deterministic replay:
 
-- the evaluated change is sensitive to stochasticity (prompt routing, tool selection),
-- the ruler is noisy and decisions are frequently INCONCLUSIVE,
-- the tuning goal is "consistency" rather than average quality.
-
-Avoid replication when:
-
-- cost constraints dominate,
-- many candidates require screening (use cheaper multi-fidelity screening first).
+- **Single-case delta (`wilson-diff`):** **Newcombe-Wilson score interval** \([L_c, U_c]\) for \(\Delta_c = p_{B,c} - p_{A,c}\) (`Newcombe 1998`), well-behaved at boundary counts (`0/K` and `K/K`) and unequal \(K_c\).
+- **Paired test-set delta (`paired-cases`, `n >= 10`):** paired per-case difference \(d_c = \hat{p}_{B,c} - \hat{p}_{A,c}\) (canceling between-case difficulty variance \(\sigma^2_{\text{between}}\)), with \([L_{\bar{d}}, U_{\bar{d}}]\) computed by **exact \(2^n\) sign-flip enumeration** (for \(n \le 20\)) or a **hash-seeded paired bootstrap** so re-running estimation on the same files yields identical numbers, tested against pre-committed non-inferiority / equivalence margins \(\delta\) (`Lakens 2017`).
 
 ## 6. Missingness, censoring, and integrity as first-class inputs
 
@@ -454,5 +448,15 @@ A team can claim estimation discipline exists when:
 
 A minimal offline-gating implementation includes:
 
-- paired delta + paired bootstrap CI per metric and slice
-- CI+margins gating and export of A/B state + delta + gate results.
+- per-case `CaseSummary` collapsed before `Measurement`, Newcombe-Wilson per-case intervals (`wilson-diff`), and deterministic sign-flip or seeded paired-case intervals (`paired-cases`) against predeclared margins \(\delta\)
+- explicit separation of SUT fail-closed errors (unreadable JSON, `finish_reason == "length"` truncation) from `NOT JUDGEABLE`, `DISAGREED`, and `NOT APPLICABLE`, plus ruler-health gates (`disagreement_rate`, `judge_error_rate`).
+
+## References
+
+
+- <span id="atil-2024"></span>Atil, B. et al. (2024). [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667). arXiv:2408.04667.
+- <span id="chen-2021"></span>Chen, M. et al. (2021). [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374). arXiv:2107.03374.
+- <span id="lakens-2017"></span>Lakens, D. (2017). [Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses](https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906). Social Psychological and Personality Science 8(4):355-362.
+- <span id="miller-2024"></span>Miller, E. (2024). [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](https://arxiv.org/abs/2411.00640). arXiv:2411.00640.
+- <span id="newcombe-1998"></span>Newcombe, R. G. (1998). [Interval estimation for the difference between independent proportions: comparison of eleven methods](https://doi.org/10.1002/(SICI)1097-0258(19980430)17:8%3C873::AID-SIM779%3E3.0.CO;2-I). Statistics in Medicine 17(8):873-890.
+- <span id="yao-2024"></span>Yao, S., Shinn, N., Razavi, P. and Narasimhan, K. (2024). [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045.

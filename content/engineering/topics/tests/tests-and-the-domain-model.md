@@ -119,11 +119,11 @@ They describe this as changing gears. When starting a project or working on a ha
 ## References
 
 
-- Feathers, M. (2005). [Working Effectively with Legacy Code](/sources/241d9c43d55ce32020da4c5ffc75bc2e.bin). Prentice Hall. ^feathers-2005
-- Ghosh, D. (2017). [Functional and Reactive Domain Modeling](/sources/50beef97eed4ab65bbee6a1c7ea06890.bin). Manning. ^ghosh-2017
-- Khononov, V. (2021). [Learning Domain-Driven Design](/sources/deaedd205f4448340ac88de7be2f3116.bin). O'Reilly. ^khononov-2021
-- Khorikov, V. (2020). Unit Testing Principles, Practices, and Patterns. Manning. ^khorikov-2020
-- Millett, S., & Tune, N. (2015). [Patterns, Principles, and Practices of Domain-Driven Design](/sources/9d5539a5016c513dd6cba96230483320.bin). Wrox. ^millett-2015
-- Percival, H., & Gregory, B. (2020). [Architecture Patterns with Python](/sources/1b11fd9a1f1b2a8156524d833d153d29.bin). O'Reilly. ^percival-2020
-- Vernon, V. (2016). [Domain-Driven Design Distilled](/sources/b38f90837dd74283bea4b629417e8718.bin). Addison-Wesley. ^vernon-2016
-- Wlaschin, S. (2018). [Domain Modeling Made Functional](/sources/3165b993e939de6a47737a073d7633a4.bin). Pragmatic Bookshelf. ^wlaschin-2018
+- <span id="feathers-2005"></span>Feathers, M. (2005). [Working Effectively with Legacy Code](/sources/241d9c43d55ce32020da4c5ffc75bc2e.bin). Prentice Hall.
+- <span id="ghosh-2017"></span>Ghosh, D. (2017). [Functional and Reactive Domain Modeling](/sources/50beef97eed4ab65bbee6a1c7ea06890.bin). Manning.
+- <span id="khononov-2021"></span>Khononov, V. (2021). [Learning Domain-Driven Design](/sources/deaedd205f4448340ac88de7be2f3116.bin). O'Reilly.
+- <span id="khorikov-2020"></span>Khorikov, V. (2020). Unit Testing Principles, Practices, and Patterns. Manning.
+- <span id="millett-2015"></span>Millett, S., & Tune, N. (2015). [Patterns, Principles, and Practices of Domain-Driven Design](/sources/9d5539a5016c513dd6cba96230483320.bin). Wrox.
+- <span id="percival-2020"></span>Percival, H., & Gregory, B. (2020). [Architecture Patterns with Python](/sources/1b11fd9a1f1b2a8156524d833d153d29.bin). O'Reilly.
+- <span id="vernon-2016"></span>Vernon, V. (2016). [Domain-Driven Design Distilled](/sources/b38f90837dd74283bea4b629417e8718.bin). Addison-Wesley.
+- <span id="wlaschin-2018"></span>Wlaschin, S. (2018). [Domain Modeling Made Functional](/sources/3165b993e939de6a47737a073d7633a4.bin). Pragmatic Bookshelf.

@@ -429,15 +429,15 @@ These are the problems I can't match to something older. This part is my own rea
 ## References
 
 
-- Bacchelli, A., & Bird, C. (2013). [Expectations, outcomes, and challenges of modern code review](https://doi.org/10.1109/ICSE.2013.6606617). ICSE 2013. DOI:10.1109/ICSE.2013.6606617. ^bacchelli-2013
-- Bainbridge, L. (1983). [Ironies of automation](https://doi.org/10.1016/0005-1098(83)90046-8). Automatica 19(6). DOI:10.1016/0005-1098(83)90046-8. ^bainbridge-1983
-- Brooks, F. P. (1987). [No Silver Bullet: Essence and Accidents of Software Engineering](https://doi.org/10.1109/MC.1987.1663532). Computer 20(4). DOI:10.1109/MC.1987.1663532. ^brooks-1987
-- Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B., & Butler, J. (2021). [The SPACE of Developer Productivity](https://doi.org/10.1145/3454122.3454124). ACM Queue 19(1). DOI:10.1145/3454122.3454124. ^forsgren-2021
-- Frensch, P. A., & Funke, J. (Eds.) (1995). [Complex Problem Solving: The European Perspective](/sources/fa071f1fee948fe9ce3ecbd3bafae933.bin). Lawrence Erlbaum. ^frensch-1995
-- Inozemtseva, L., & Holmes, R. (2014). [Coverage is not strongly correlated with test suite effectiveness](https://doi.org/10.1145/2568225.2568271). ICSE 2014. DOI:10.1145/2568225.2568271. ^inozemtseva-2014
-- Lehman, M. M. (1980). [Programs, life cycles, and laws of software evolution](https://doi.org/10.1109/PROC.1980.11805). Proceedings of the IEEE 68(9). DOI:10.1109/PROC.1980.11805. ^lehman-1980
-- Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley. ^montgomery-2017
-- Naur, P. (1985). [Programming as theory building](https://doi.org/10.1016/0165-6074(85)90032-8). Microprocessing and Microprogramming 15(5). DOI:10.1016/0165-6074(85)90032-8. ^naur-1985
-- Parasuraman, R., & Manzey, D. H. (2010). [Complacency and Bias in Human Use of Automation: An Attentional Integration](https://doi.org/10.1177/0018720810376055). Human Factors 52(3). DOI:10.1177/0018720810376055. ^parasuraman-2010
-- Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T., Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., & Dennison, D. (2015). [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems). NeurIPS 2015. ^sculley-2015
-- Weyuker, E. J. (1982). [On Testing Non-Testable Programs](https://doi.org/10.1093/comjnl/25.4.465). The Computer Journal 25(4). DOI:10.1093/comjnl/25.4.465. ^weyuker-1982
+- <span id="bacchelli-2013"></span>Bacchelli, A., & Bird, C. (2013). [Expectations, outcomes, and challenges of modern code review](https://doi.org/10.1109/ICSE.2013.6606617). ICSE 2013. DOI:10.1109/ICSE.2013.6606617.
+- <span id="bainbridge-1983"></span>Bainbridge, L. (1983). [Ironies of automation](https://doi.org/10.1016/0005-1098(83)90046-8). Automatica 19(6). DOI:10.1016/0005-1098(83)90046-8.
+- <span id="brooks-1987"></span>Brooks, F. P. (1987). [No Silver Bullet: Essence and Accidents of Software Engineering](https://doi.org/10.1109/MC.1987.1663532). Computer 20(4). DOI:10.1109/MC.1987.1663532.
+- <span id="forsgren-2021"></span>Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B., & Butler, J. (2021). [The SPACE of Developer Productivity](https://doi.org/10.1145/3454122.3454124). ACM Queue 19(1). DOI:10.1145/3454122.3454124.
+- <span id="frensch-1995"></span>Frensch, P. A., & Funke, J. (Eds.) (1995). [Complex Problem Solving: The European Perspective](/sources/fa071f1fee948fe9ce3ecbd3bafae933.bin). Lawrence Erlbaum.
+- <span id="inozemtseva-2014"></span>Inozemtseva, L., & Holmes, R. (2014). [Coverage is not strongly correlated with test suite effectiveness](https://doi.org/10.1145/2568225.2568271). ICSE 2014. DOI:10.1145/2568225.2568271.
+- <span id="lehman-1980"></span>Lehman, M. M. (1980). [Programs, life cycles, and laws of software evolution](https://doi.org/10.1109/PROC.1980.11805). Proceedings of the IEEE 68(9). DOI:10.1109/PROC.1980.11805.
+- <span id="montgomery-2017"></span>Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley.
+- <span id="naur-1985"></span>Naur, P. (1985). [Programming as theory building](https://doi.org/10.1016/0165-6074(85)90032-8). Microprocessing and Microprogramming 15(5). DOI:10.1016/0165-6074(85)90032-8.
+- <span id="parasuraman-2010"></span>Parasuraman, R., & Manzey, D. H. (2010). [Complacency and Bias in Human Use of Automation: An Attentional Integration](https://doi.org/10.1177/0018720810376055). Human Factors 52(3). DOI:10.1177/0018720810376055.
+- <span id="sculley-2015"></span>Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T., Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., & Dennison, D. (2015). [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems). NeurIPS 2015.
+- <span id="weyuker-1982"></span>Weyuker, E. J. (1982). [On Testing Non-Testable Programs](https://doi.org/10.1093/comjnl/25.4.465). The Computer Journal 25(4). DOI:10.1093/comjnl/25.4.465.

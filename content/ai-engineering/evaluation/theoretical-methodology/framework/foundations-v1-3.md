@@ -159,10 +159,11 @@ The ruler (judge/rubric/validators) produces noisy proxy labels for latent prope
 
 **Required safeguards**
 
-- R-plane fingerprinting (judge model/prompt + rubric + validators)
-- calibration and anchor sets; disagreement tracking
-- ruler drift checks and a change protocol
-- orthogonal checks (validators, second judge/human audits where needed)
+- `R_fingerprint` recorded separately from `ExecutionKey` so kept traces can be re-scored under upgraded rulers at zero SUT cost
+- calibration against domain-expert labels in three disjoint sets (`examples`, `tuning`, `validation`), reporting **`TPR`** (pass recall) and **`TNR`** (failure recall) separately rather than raw accuracy (which base rates distort)
+- separating **intra-rater agreement** across `asks` on one trace (reliability) from **alignment** (`TPR`/`TNR`, validity), and keeping `DISAGREED` (split asks) distinct from `NOT JUDGEABLE` (unreadable trace or judge call)
+- ruler-health gates (`disagreement_rate`, `judge_error_rate` -> `undetermined` when exceeded) so majority voting cannot mask a degraded judge
+- orthogonal checks (deterministic validators, second judge model, and human holdout audits)
 
 **Goodhart clause (explicit):** any metric used for optimization becomes a target.
 

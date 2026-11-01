@@ -429,4 +429,4 @@ Once this gate is met, defining tests mainly means *mapping evidence to risks*, 
 ## References
 
 
-- Vocke, H. (2018). [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html). ^vocke-2018
+- <span id="vocke-2018"></span>Vocke, H. (2018). [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html).

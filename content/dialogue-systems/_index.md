@@ -106,4 +106,4 @@ The main folder is `sources/nlp/dialogue-systems/`; see its `_map.md` for summar
 ## References
 
 
-- Deriu, J., Rodrigo, A., Otegi, A., et al. (2021). [Survey on evaluation methods for dialogue systems](https://doi.org/10.1007/s10462-020-09866-x). Artificial Intelligence Review, 54, 755-810. [doi:10.1007/s10462-020-09866-x](https://doi.org/10.1007/s10462-020-09866-x). [PDF](/sources/74dc040cbadfee815ee111f1fb0fd20f.bin). ^deriu-2021
+- <span id="deriu-2021"></span>Deriu, J., Rodrigo, A., Otegi, A., et al. (2021). [Survey on evaluation methods for dialogue systems](https://doi.org/10.1007/s10462-020-09866-x). Artificial Intelligence Review, 54, 755-810. [doi:10.1007/s10462-020-09866-x](https://doi.org/10.1007/s10462-020-09866-x). [PDF](/sources/74dc040cbadfee815ee111f1fb0fd20f.bin).

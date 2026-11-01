@@ -106,4 +106,4 @@ To try it by hand, follow [Try it](https://github.com/valery-judah/phased#try-it
 ## References
 
 
-- Atil, B. et al. (2024). [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667). arXiv:2408.04667. ^atil-2024
+- <span id="atil-2024"></span>Atil, B. et al. (2024). [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667). arXiv:2408.04667.

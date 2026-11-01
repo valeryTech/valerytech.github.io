@@ -79,8 +79,8 @@ The framework adds a **fixture**, the data, permissions, tools, and state that m
 ## References
 
 
-- Husain, H. and Shankar, S. (2025a). [Q: What is the best approach for generating synthetic data?](https://hamel.dev/blog/posts/evals-faq/what-is-the-best-approach-for-generating-synthetic-data.html). Local copy. ^husain-shankar-2025a
-- Husain, H. and Shankar, S. (2025b). [Q: How can I efficiently sample production traces for review?](https://hamel.dev/blog/posts/evals-faq/how-can-i-efficiently-sample-production-traces-for-review.html). Local copy. ^husain-shankar-2025b
-- Husain, H. and Shankar, S. (2025c). [Q: Are there scenarios where synthetic data may not be reliable?](https://hamel.dev/blog/posts/evals-faq/are-there-scenarios-where-synthetic-data-may-not-be-reliable.html). Local copy. ^husain-shankar-2025c
-- Husain, H. and Shankar, S. (2026). [Q: What should I do when my "gold" eval dataset becomes stale?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-my-gold-eval-dataset-becomes-stale.html). Local copy. ^husain-shankar-2026
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3 and 9. O'Reilly. ^shankar-2026
+- <span id="husain-shankar-2025a"></span>Husain, H. and Shankar, S. (2025a). [Q: What is the best approach for generating synthetic data?](https://hamel.dev/blog/posts/evals-faq/what-is-the-best-approach-for-generating-synthetic-data.html). Local copy.
+- <span id="husain-shankar-2025b"></span>Husain, H. and Shankar, S. (2025b). [Q: How can I efficiently sample production traces for review?](https://hamel.dev/blog/posts/evals-faq/how-can-i-efficiently-sample-production-traces-for-review.html). Local copy.
+- <span id="husain-shankar-2025c"></span>Husain, H. and Shankar, S. (2025c). [Q: Are there scenarios where synthetic data may not be reliable?](https://hamel.dev/blog/posts/evals-faq/are-there-scenarios-where-synthetic-data-may-not-be-reliable.html). Local copy.
+- <span id="husain-shankar-2026"></span>Husain, H. and Shankar, S. (2026). [Q: What should I do when my "gold" eval dataset becomes stale?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-my-gold-eval-dataset-becomes-stale.html). Local copy.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 3 and 9. O'Reilly.

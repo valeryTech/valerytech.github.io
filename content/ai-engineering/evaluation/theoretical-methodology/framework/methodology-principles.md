@@ -47,52 +47,52 @@ Intended audience: engineers and researchers building LLM applications, agents, 
 - **Trace**: the structured record of what happened: spans, tool calls, retrieved docs, prompts, model outputs, validators, retries, timeouts.
 - **Outcome**: the terminal result summarized by one or more metrics (success, groundedness), plus operational signals (latency, cost, safety).
 
-### 1.2 The five planes (C / I / E / R / O)
+### 1.2 The five planes (C / I / E / R / O) and the capture boundary
 
 
-Every system state decomposes across five planes:
+Every evaluation decomposes across five planes plus an explicit capture contract between execution and measurement:
 
-- **C-plane (Configuration)**: what can be changed intentionally.
-  Prompts, model choice, decoding params, router policy, retrieval `top_k`, tool schemas, safety posture, fallback policy.
-- **I-plane (Input regime)**: what the system will face.
-  Traffic distribution, offline eval set, language/domain mix, long-context prevalence, adversarial prompts.
-- **E-plane (Environment)**: exogenous conditions and dependencies.
-  Tool availability, tool latency, rate limits, external APIs, vector index health.
-- **R-plane (Ruler)**: how outcomes are measured.
-  Rubrics, judge model and prompts, deterministic validators, aggregation rules.
-- **O-plane (Observed behavior)**: measured outcomes and uncertainty.
-  Success rate with CI, p95 latency with CI, slice failure matrix, drift statistics.
+- **C-plane (Configuration)**: what the team changes intentionally -- prompts, phase wiring, model choice, decoding settings, router policy, retrieval `top_k`, tool and output schemas. Any runtime knob explicitly set by the application moves from `E_fixed` into `C` and changes `C`'s fingerprint.
+- **I-plane (Input regime)**: what situations the system faces and how they are selected, ordered or weighted -- offline `TestSet` cases (`bundle.json`), between-case policies (`CasePolicy`), or online traffic windows.
+- **E-plane (Environment)**: exogenous conditions and dependencies outside `C` -- split into **`E_fixed`** (pinned serving stack, runner, lockfiles, endpoints) and **`E_observed`** (runtime `ProviderReport`: reported model id, `finish_reason`, tokens, latency, tool health).
+- **Capture contract**: the boundary stating which parts of the runtime trajectory must reach the recorded **Trace** before an execution counts as complete.
+- **R-plane (Ruler)**: the measurement instrument applied to traces -- deterministic checks, LLM judge prompts and models, case references, ask counts, ask-settlement rules, and comparison rules.
+- **O-plane (Observed behavior)**: split across **two separate, immutable artifacts** that never share a file:
+  1. **Unjudged Execution Trace** (produced by `(C, I, E)` alone, holding no score or label), and
+  2. **Judged Result & StateEstimate** (produced by applying `R` to kept traces, with uncertainty, driver counters, and ruler health).
 
-**Rule (Plane separation):** do not attribute an O-plane change to C-plane "improvement" unless I/E/R are controlled or explicitly accounted for.
+**Rules (Plane separation and provenance-defined chance):**
 
-### 1.3 System state vs agent internal state
+- Do not attribute an O-plane change to C-plane improvement unless I, E, Capture, and R are held fixed (proven by matching digests) or explicitly balanced (such as arms alternating round by round).
+- **"Chance" is a residual defined by provenance:** it is whatever still varies when recorded `(C, I, E)` fingerprints and digests match; unrecorded provider updates masquerade as chance until `E_observed` captures them.
+- **Time sits above repeats:** within one session, alternating arms balances `E(t)`; across days, time forms a nested hierarchy (`day -> round -> case`).
 
-
-- **System state (snapshot)** here is *not* MDP/POMDP latent state. It is an **auditable snapshot**: fingerprints of C/I/E/R plus measured O.
-- **Agent internal state** (memory/scratchpad/beliefs) is part of the trace and is a C-plane design choice.
-
-## 2. Formal model (the measurement target)
+### 1.3 System state keys: `ExecutionKey` vs. `EvaluationKey`
 
 
-This section makes "did it improve?" well-posed.
+- **`ExecutionKey = (C_fingerprint, I_fingerprint, E_fingerprint_fixed)`**: pins *what ran*, independent of `R`, so kept traces can be re-scored later under new or recalibrated rulers at zero SUT cost.
+- **`EvaluationKey = (ExecutionKey, R_fingerprint)`**: pins *what ran and how it was judged*, identifying comparable `StateEstimate`s.
+- **Agent internal state** (memory/scratchpad/intermediate phase outputs) belongs inside the **Trace** and is governed by `C` and the capture contract.
 
-### 2.1 Generative view
+## 2. Formal model (the two-stage measurement target)
+
+### 2.1 Two-stage generative view
 
 
-Let:
+Let \(x \sim \mathcal{D}\) be an input case (I-plane), \(c\) be configuration (C-plane), \(e\) be the serving environment (E-plane), and \(r\) be a ruler running in judge environment \(e_R\) (R-plane):
 
-- \(x \sim \mathcal{D}\) be an input drawn from distribution \(\mathcal{D}\) (I-plane).
-- \(c\) be configuration (C-plane).
-- \(e\) be environment condition/regime (E-plane).
-- \(r\) be the measurement instrument / ruler (R-plane).
+1. **SUT execution (depends on C, I, E only):**
+   \[
+   \tau \sim P_{\text{SUT}}(\cdot \mid x, c, e)
+   
+\]
+2. **Ruler evaluation on a fixed trace (deterministic code or stochastic LLM judge):**
+   \[
+   m \sim P_{\text{Ruler}}(\cdot \mid x, \tau, r, e_R)
+   
+\]
 
-The system produces a stochastic trace/outcome:
-
-- \((\tau, y) \sim P(\cdot \mid x, c, e)\)
-
-The ruler produces a measurement \(m\) (possibly noisy):
-
-- \(m = r(x, \tau, y)\)
+Only the offline plane can hold \((x, c)\) fixed across `K` SUT **repeats** to isolate \(P_{\text{SUT}}\) variation (which is **part of product behavior**, never measurement noise around a single true output), and hold \(\tau\) fixed across `M` judge **asks** to isolate \(P_{\text{Ruler}}\) variation (which is **measurement error**).
 
 ### 2.2 Estimands (targets)
 
@@ -159,25 +159,15 @@ A delta claim is credible only under one of these conditions:
 
 **Failure mode prevented:** attributing an observed lift to prompts when judge drift or easier traffic caused it.
 
-### 3.2 Treat the system as a stochastic process, not a function
+### 3.2 Treat both the SUT and LLM judges as stochastic, and separate non-determinism from fragility
 
 
-**Principle:** behavior is a distribution; reliability is a probability.
+**Principle:** behavior is a distribution; `temperature = 0` does not guarantee determinism across GPU batching, vLLM kernels, or provider wrappers. ([Atil et al. 2024](#atil-2024))
 
-Sources:
-
-- LLM sampling / decoding nondeterminism
-- tool latency and retries
-- retrieval nondeterminism (index updates, approximate search)
-- concurrency / queueing
-- traffic and environment drift
-
-**Operational requirements**
-
-- Offline gating MUST either:
-	- use deterministic decoding (temperature 0 / fixed seeds), or
-	- use K replicates per input and treat the input as the unit (bootstrap over inputs).
-- Online evaluation MUST assume stochasticity is part of the product and rely on randomization + sufficient N.
+- **Empirical determinism only:** treat a setup as deterministic only when scripted or verified by repeated runs on that exact serving stack; otherwise run `K` repeats per case (`repeat`, `CasePolicy`) and treat **the case as the unit of analysis**, never pooling raw traces across cases. ([Miller 2024](#miller-2024))
+- **Non-determinism vs. behavioral fragility:** `K` repeats on an identical case measure *non-determinism*; sensitivity to semantically irrelevant changes (row order, neutral IDs, context phrasing) is *behavioral fragility* and requires perturbed twin cases. ([Sclar et al. 2023](#sclar-2023))
+- **Acceptable vs. material variation:** two runs need not emit identical prose or item positions; pair structured output items across repeats and arms by the input entity IDs they reference, never by list index.
+- **Registry identity apart from manifest budget:** keep reusable registry definitions (`System`, `TestSet`, `Evaluator`, `EvaluatorSet`) free of execution counts; declare `repeat`, `CasePolicy` (per-case counts `K_c >= K_base` and deterministic `"rotated"` ordering), and `AskPolicy` inside evaluation manifests, projecting scheduled cases into a single-run executor via Inversion of Control and writing resolved defaults into records.
 
 ### 3.3 Define "system state" as a measurable object
 
@@ -284,30 +274,21 @@ This frame is complementary to the internal loop above:
 
 R-plane is a frequent hidden failure mode: measurement is noisy, drifting, and gameable.
 
-### 4.1 What a ruler is
+### 4.1 What a ruler is: deterministic checks and LLM judges as second systems
 
 
-A **ruler** is a versioned instrument consisting of:
+A **ruler** is a versioned instrument: either **deterministic code** (exact checks or unthresholded measures, executed once per trace) or an **LLM judge**, which is itself a configured LLM system with its own `(C_R, I_R, E_R, O_R)` planes:
 
-- rubric spec (criteria, weights, thresholds)
-- judge implementation (model + prompt + decoding params)
-- deterministic validators (schema, citations, safety filters)
-- aggregation rules
-- calibration artifacts (human labels, gold sets, anchor items)
+- **`C_R`:** single-rule rubric prompt, judge model config, ask count (`m`), and versioned ask-settlement rule (`unanimous`, `majority`).
+- **`I_R`:** the recorded SUT trace (never the arm name, experiment, or candidate version, preventing self-/variant-bias) plus case references (`answer_key`, `golden`).
+- **`E_R`:** the judge provider's runtime state, recorded per ask (`model`, `finish_reason`, tokens, seconds).
+- **`O_R`:** raw `asks` kept immutable on disk below the settled verdict, keeping **`DISAGREED`** (readable asks split) distinct from **`NOT JUDGEABLE`** (unreadable SUT output or broken judge call) and **`NOT APPLICABLE`** (rule does not apply to the case).
 
-### 4.2 Validity and reliability (minimum requirements)
+### 4.2 Validity, intra-rater agreement, and ruler health
 
 
-- **Construct validity:** measures the intended construct (groundedness vs style).
-- **Reliability:** repeated scoring is consistent (or noise is quantified).
-- **Stability:** ruler changes are deliberate and versioned; drift is monitored.
-
-Minimum ruler health:
-
-- fixed **anchor set** scored on every ruler version
-- periodic **double scoring** (judge+judge or judge+human)
-- tracked **disagreement rate** and drift time series
-- a formal ruler change protocol
+- **Self-agreement is reliability, not validity:** `m` asks agreeing on one trace measure *intra-rater reliability*; a judge can agree `3 of 3` times and still misread the rule or flip on a paraphrased answer. Construct validity requires **alignment** against domain-expert labels on three disjoint sets (`examples`, `tuning`, `validation`), reported as **`TPR`** (pass recall) and **`TNR`** (failure recall) separately -- never raw accuracy, which a 95%-base-rate dataset flatters. ([Shankar et al. 2024](#shankar-2024))
+- **Ruler-health guardrail for majority settlement:** under `majority` at `m = 3`, even a 50/50 coin-flipping judge produces a `2–1` majority on every trace; gate any decision that reads an LLM judge on bounded `disagreement_rate` and `judge_error_rate`.
 
 ### 4.3 Judge noise is first-class
 
@@ -865,7 +846,16 @@ tier1_slices:
   - retrieval_required
   - long_context
 verdicts:
-  pass: all rules pass
-  fail: any guardrail fails or any tier1 slice clear regression beyond margin
-  inconclusive: otherwise
+  supported: all primary and guardrail conditions pass and ruler health holds
+  contradicted: any guardrail fails or any primary regresses beyond margin
+  inconclusive: evidence is complete and ruler healthy, and CI straddles margin (underpowered)
+  undetermined: missing trace, NOT JUDGEABLE, or ruler health violated
 ```
+
+## References
+
+
+- <span id="atil-2024"></span>Atil, B. et al. (2024). [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667). arXiv:2408.04667.
+- <span id="miller-2024"></span>Miller, E. (2024). [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](https://arxiv.org/abs/2411.00640). arXiv:2411.00640.
+- <span id="sclar-2023"></span>Sclar, M., Choi, Y., Tsvetkov, Y. and Suhr, A. (2023). [Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design](https://arxiv.org/abs/2310.11324). arXiv:2310.11324.
+- <span id="shankar-2024"></span>Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A. G. and Arawjo, I. (2024). [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/abs/2404.12272). arXiv:2404.12272.

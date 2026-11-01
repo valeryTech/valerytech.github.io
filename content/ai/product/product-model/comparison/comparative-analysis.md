@@ -309,63 +309,63 @@ Taken as a whole, these sources support a clear choice of emphasis rather than a
 ## References
 
 
-- Cagan, M. (2009). [Product Roadmaps](https://www.svpg.com/product-roadmaps/). Silicon Valley Product Group. ^cagan-2009
-- Cagan, M. (2011). [The Two Core Competencies](https://www.svpg.com/the-two-core-competencies/). Silicon Valley Product Group. ^cagan-2011
-- Cagan, M. (2012). [Continuous Discovery](https://www.svpg.com/continuous-discovery/). Silicon Valley Product Group. ^cagan-2012
-- Cagan, M. (2015). [The Alternative to Roadmaps](https://www.svpg.com/the-alternative-to-roadmaps/). Silicon Valley Product Group. ^cagan-2015
-- Cagan, M. (2016). [Vision vs. Strategy](https://www.svpg.com/vision-vs-strategy/). Silicon Valley Product Group. ^cagan-2016
-- Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group. ^cagan-2017
-- Cagan, M. (2020a). [Coaching - Ethics](https://www.svpg.com/coaching-ethics/). Silicon Valley Product Group. ^cagan-2020a
-- Cagan, M. (2020b). [Product Strategy - Management](https://www.svpg.com/product-strategy-management/). Silicon Valley Product Group. ^cagan-2020b
-- Cagan, M. (2020c). [Team Objectives - Overview](https://www.svpg.com/team-objectives-overview/). Silicon Valley Product Group. ^cagan-2020c
-- Cagan, M. (2020d). [Team Objectives - Ambition](https://www.svpg.com/team-objectives-ambition/). Silicon Valley Product Group. ^cagan-2020d
-- Cagan, M. (2020e). [Team Objectives - Commitments](https://www.svpg.com/team-objectives-commitments/). Silicon Valley Product Group. ^cagan-2020e
-- Cagan, M. (2020f). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group. ^cagan-2020f
-- Cagan, M. (2020g). [Product Manager Job Description](https://www.svpg.com/product-manager-job-description/). Silicon Valley Product Group. ^cagan-2020g
-- Cagan, M. (2020h). [Inspired and Empowered](https://www.svpg.com/inspired-and-empowered/). Silicon Valley Product Group. ^cagan-2020h
-- Cagan, M. (2023). [Transformation Fail](https://www.svpg.com/transformation-fail/). Silicon Valley Product Group. ^cagan-2023
-- Cagan, M. (2024). [Book Discussion Guide](https://www.svpg.com/book-discussion-guide/). Silicon Valley Product Group. ^cagan-2024
-- Cagan, M. (2025). [INSPIRED in the Generative AI Era](https://www.svpg.com/inspired-in-the-generative-ai-era/). Silicon Valley Product Group. ^cagan-2025
-- Cagan, M. (2026). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group. ^cagan-2026
-- Cagan, M., & Castro, F. (2025). [Outcomes Are Hard](https://www.svpg.com/outcomes-are-hard/). Silicon Valley Product Group. ^cagan-castro-2025
-- Cagan, M., & Russell, R. (2024). [The Product Model at Amazon](https://www.svpg.com/product-model-at-amazon/). Silicon Valley Product Group. ^cagan-russell-2024
-- Cagan, M., & Sundén, J. (2023). [The Product Model at Spotify](https://www.svpg.com/product-model-at-spotify/). Silicon Valley Product Group. ^cagan-sunden-2023
-- Cagan, M., Hickman, L., Idiodi, C., Jones, C., & Moore, J. [TRANSFORMED: Moving to the Product Operating Model](https://www.svpg.com/books/transformed-moving-to-the-product-operating-model/). Silicon Valley Product Group. ^cagan-transformed
-- Fagerholm, F., et al. (2017). [The RIGHT model for Continuous Experimentation](https://doi.org/10.1016/j.jss.2016.03.034). *Journal of Systems and Software*. doi:10.1016/j.jss.2016.03.034. ^fagerholm-2017
-- Patanakul, P., Chen, J., & Lynn, G. S. (2012). [Autonomous Teams and New Product Development](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-5885.2012.00934.x). *Journal of Product Innovation Management*. doi:10.1111/j.1540-5885.2012.00934.x. ^patanakul-2012
-- Product Talk. [Customer Recruiting for Continuous Discovery](https://www.producttalk.org/2024/10/customer-recruiting/). ^producttalk-customer-recruiting
-- Product Talk. [Accountability](https://www.producttalk.org/glossary-discovery-accountability/). ^producttalk-accountability
-- Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/). ^producttalk-continuous-discovery
-- Ros, R., Bjarnason, E., & Runeson, P. (2024). [A theory of factors affecting continuous experimentation (FACE)](https://doi.org/10.1007/s10664-023-10358-z). *Empirical Software Engineering*. doi:10.1007/s10664-023-10358-z. ^ros-2024
-- Sethi, R., Smith, D. C., & Park, C. W. (2001). [Cross-Functional Product Development Teams, Creativity, and the Innovativeness of New Consumer Products](https://journals.sagepub.com/doi/10.1509/jmkr.38.1.73.18833). *Journal of Marketing Research*. doi:10.1509/jmkr.38.1.73.18833. ^sethi-2001
-- Suzuno, M. (2021). [Tools of the Trade: A Look at the Discovery Tech Stack at 99designs](https://www.producttalk.org/tools-99-designs/). Product Talk. ^suzuno-2021
-- Suzuno, M. (2023). [Product in Practice: One Product Manager's Quest to Adopt Continuous Discovery at Her Company](https://www.producttalk.org/one-product-managers-quest-to-adopt-cdh/). Product Talk. ^suzuno-2023
-- Suzuno, M. (2024a). [Ask the Community: What's a Mistake You Made Early in Your Continuous Discovery Journey?](https://www.producttalk.org/common-discovery-mistakes/). Product Talk. ^suzuno-2024a
-- Suzuno, M. (2024b). [Product in Practice: Why Ramsey Solutions Rotates Engineers in Their Product Trios](https://www.producttalk.org/rotate-engineers-product-trio/). Product Talk. ^suzuno-2024b
-- Suzuno, M. (2025). [The Product Operating Model Explained: From Pilot Teams to Full Transformation](https://www.producttalk.org/the-product-operating-model/). Product Talk. ^suzuno-2025
-- Torres, T. (2016). [Why This Opportunity Solution Tree is Changing the Way Product Teams Work](https://www.producttalk.org/opportunity-solution-tree-origin/). Product Talk. ^torres-2016
-- Torres, T. (2017). [This Keystone Habit Will Fuel the Rest of Your Continuous Discovery Habits](https://www.producttalk.org/keystone-habit/). Product Talk. ^torres-2017
-- Torres, T. (2018). [What a Good Continuous Discovery Team Looks Like [Case Study]](https://www.producttalk.org/2018/03/continuous-discovery-case-study/). Product Talk. ^torres-2018
-- Torres, T. (2020). [Why Product Trios Should Interview Customers Together](https://www.producttalk.org/interview-customers-together/). Product Talk. ^torres-2020
-- Torres, T. (2021a). [Why There's No Single "Right" Way to Do Discovery: Part 2](https://www.producttalk.org/no-single-right-way-2/). Product Talk. ^torres-2021a
-- Torres, T. (2021b). [Why There's No Single "Right" Way to Do Discovery: Part 3](https://www.producttalk.org/no-single-right-way-3/). Product Talk. ^torres-2021b
-- Torres, T. (2021c). [Rethinking Product Discovery with Justice, Equity, Diversity, and Inclusion in Mind](https://www.producttalk.org/design-justice/). Product Talk. ^torres-2021c
-- Torres, T. (2021d). [Continuous Discovery Habits (the Book) is Finally Here!](https://www.producttalk.org/continuous-discovery-habits/). Product Talk. ^torres-2021d
-- Torres, T. (2021e). [Core Concept: What Roles are Represented in a Product Trio?](https://www.producttalk.org/roles-in-a-product-trio/). Product Talk. ^torres-2021e
-- Torres, T. (2021f). [Discovery Hand-Offs Kill Momentum: Here's What to Do Instead](https://www.producttalk.org/2021/11/discovery-handoffs/). Product Talk. ^torres-2021f
-- Torres, T. (2022). [Ask Teresa: My Sales Team Won't Let Me Talk To Customers. What Now?](https://www.producttalk.org/sales-owns-customer-relationships/). Product Talk. ^torres-2022
-- Torres, T. (2023a). [Ask Teresa: My Leaders Still Want Roadmaps with Timelines -- What Should I Do?](https://www.producttalk.org/roadmaps-with-timelines/). Product Talk. ^torres-2023a
-- Torres, T. (2023b). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk. ^torres-2023b
-- Torres, T. (2023c). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk. ^torres-2023c
-- Torres, T. (2023d). [The Power of Opportunity Solution Trees: 7 Key Benefits Revealed](https://www.producttalk.org/2023/11/benefits-of-opportunity-solution-trees/). Product Talk. ^torres-2023d
-- Torres, T. (2023e). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/2016/08/opportunity-solution-tree/). Product Talk. ^torres-2023e
-- Torres, T. (2024a). [Ask Teresa: Does the Engineer in the Product Trio Need to be the Tech Lead?](https://www.producttalk.org/engineer-lead-product-trio/). Product Talk. ^torres-2024a
-- Torres, T. (2024b). [Y Oslo 2024: When It Comes to Discovery, Something is Better Than Nothing](https://www.producttalk.org/y-oslo-2024/). Product Talk. ^torres-2024b
-- Torres, T. (2025a). [Avoid This Common Organizational Transformation Mistake (And What to Do Instead)](https://www.producttalk.org/2025/03/pilot-teams/). Product Talk. ^torres-2025a
-- Torres, T. (2025b). [How to Choose the Right Pilot Teams for a Product Operating Model Transformation](https://www.producttalk.org/choosing-pilot-teams-product-operating-model/). Product Talk. ^torres-2025b
-- Torres, T. (2025c). [Preparing Leaders and Stakeholders to Support Product Operating Model Pilot Teams](https://www.producttalk.org/preparing-leaders-and-stakeholders/). Product Talk. ^torres-2025c
-- Torres, T. (2025d). [Managing Pushback: Handling Pilot Team Resistance During Product Operating Model Rollout](https://www.producttalk.org/pilot-team-resistance/). Product Talk. ^torres-2025d
-- Torres, T. (2025e). [Expecting Resistance: Handling Stakeholder & Leader Concerns During Product Operating Model Pilot](https://www.producttalk.org/expect-stakeholder-resistance/). Product Talk. ^torres-2025e
-- Torres, T. (2025f). [AI Changes Everything (And Nothing At All)](https://www.producttalk.org/ai-changes-everything-and-nothing-at-all/). Product Talk. ^torres-2025f
-- Torres, T. (2026a). [The Call to Adventure](https://www.producttalk.org/the-call-to-adventure/). Product Talk. ^torres-2026a
-- Torres, T. (2026b). [Product Roadmaps: How the Best Product Teams Plan for Uncertainty](https://www.producttalk.org/product-roadmaps/). Product Talk. ^torres-2026b
+- <span id="cagan-2009"></span>Cagan, M. (2009). [Product Roadmaps](https://www.svpg.com/product-roadmaps/). Silicon Valley Product Group.
+- <span id="cagan-2011"></span>Cagan, M. (2011). [The Two Core Competencies](https://www.svpg.com/the-two-core-competencies/). Silicon Valley Product Group.
+- <span id="cagan-2012"></span>Cagan, M. (2012). [Continuous Discovery](https://www.svpg.com/continuous-discovery/). Silicon Valley Product Group.
+- <span id="cagan-2015"></span>Cagan, M. (2015). [The Alternative to Roadmaps](https://www.svpg.com/the-alternative-to-roadmaps/). Silicon Valley Product Group.
+- <span id="cagan-2016"></span>Cagan, M. (2016). [Vision vs. Strategy](https://www.svpg.com/vision-vs-strategy/). Silicon Valley Product Group.
+- <span id="cagan-2017"></span>Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group.
+- <span id="cagan-2020a"></span>Cagan, M. (2020a). [Coaching - Ethics](https://www.svpg.com/coaching-ethics/). Silicon Valley Product Group.
+- <span id="cagan-2020b"></span>Cagan, M. (2020b). [Product Strategy - Management](https://www.svpg.com/product-strategy-management/). Silicon Valley Product Group.
+- <span id="cagan-2020c"></span>Cagan, M. (2020c). [Team Objectives - Overview](https://www.svpg.com/team-objectives-overview/). Silicon Valley Product Group.
+- <span id="cagan-2020d"></span>Cagan, M. (2020d). [Team Objectives - Ambition](https://www.svpg.com/team-objectives-ambition/). Silicon Valley Product Group.
+- <span id="cagan-2020e"></span>Cagan, M. (2020e). [Team Objectives - Commitments](https://www.svpg.com/team-objectives-commitments/). Silicon Valley Product Group.
+- <span id="cagan-2020f"></span>Cagan, M. (2020f). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group.
+- <span id="cagan-2020g"></span>Cagan, M. (2020g). [Product Manager Job Description](https://www.svpg.com/product-manager-job-description/). Silicon Valley Product Group.
+- <span id="cagan-2020h"></span>Cagan, M. (2020h). [Inspired and Empowered](https://www.svpg.com/inspired-and-empowered/). Silicon Valley Product Group.
+- <span id="cagan-2023"></span>Cagan, M. (2023). [Transformation Fail](https://www.svpg.com/transformation-fail/). Silicon Valley Product Group.
+- <span id="cagan-2024"></span>Cagan, M. (2024). [Book Discussion Guide](https://www.svpg.com/book-discussion-guide/). Silicon Valley Product Group.
+- <span id="cagan-2025"></span>Cagan, M. (2025). [INSPIRED in the Generative AI Era](https://www.svpg.com/inspired-in-the-generative-ai-era/). Silicon Valley Product Group.
+- <span id="cagan-2026"></span>Cagan, M. (2026). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group.
+- <span id="cagan-castro-2025"></span>Cagan, M., & Castro, F. (2025). [Outcomes Are Hard](https://www.svpg.com/outcomes-are-hard/). Silicon Valley Product Group.
+- <span id="cagan-russell-2024"></span>Cagan, M., & Russell, R. (2024). [The Product Model at Amazon](https://www.svpg.com/product-model-at-amazon/). Silicon Valley Product Group.
+- <span id="cagan-sunden-2023"></span>Cagan, M., & Sundén, J. (2023). [The Product Model at Spotify](https://www.svpg.com/product-model-at-spotify/). Silicon Valley Product Group.
+- <span id="cagan-transformed"></span>Cagan, M., Hickman, L., Idiodi, C., Jones, C., & Moore, J. [TRANSFORMED: Moving to the Product Operating Model](https://www.svpg.com/books/transformed-moving-to-the-product-operating-model/). Silicon Valley Product Group.
+- <span id="fagerholm-2017"></span>Fagerholm, F., et al. (2017). [The RIGHT model for Continuous Experimentation](https://doi.org/10.1016/j.jss.2016.03.034). *Journal of Systems and Software*. doi:10.1016/j.jss.2016.03.034.
+- <span id="patanakul-2012"></span>Patanakul, P., Chen, J., & Lynn, G. S. (2012). [Autonomous Teams and New Product Development](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-5885.2012.00934.x). *Journal of Product Innovation Management*. doi:10.1111/j.1540-5885.2012.00934.x.
+- <span id="producttalk-customer-recruiting"></span>Product Talk. [Customer Recruiting for Continuous Discovery](https://www.producttalk.org/2024/10/customer-recruiting/).
+- <span id="producttalk-accountability"></span>Product Talk. [Accountability](https://www.producttalk.org/glossary-discovery-accountability/).
+- <span id="producttalk-continuous-discovery"></span>Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/).
+- <span id="ros-2024"></span>Ros, R., Bjarnason, E., & Runeson, P. (2024). [A theory of factors affecting continuous experimentation (FACE)](https://doi.org/10.1007/s10664-023-10358-z). *Empirical Software Engineering*. doi:10.1007/s10664-023-10358-z.
+- <span id="sethi-2001"></span>Sethi, R., Smith, D. C., & Park, C. W. (2001). [Cross-Functional Product Development Teams, Creativity, and the Innovativeness of New Consumer Products](https://journals.sagepub.com/doi/10.1509/jmkr.38.1.73.18833). *Journal of Marketing Research*. doi:10.1509/jmkr.38.1.73.18833.
+- <span id="suzuno-2021"></span>Suzuno, M. (2021). [Tools of the Trade: A Look at the Discovery Tech Stack at 99designs](https://www.producttalk.org/tools-99-designs/). Product Talk.
+- <span id="suzuno-2023"></span>Suzuno, M. (2023). [Product in Practice: One Product Manager's Quest to Adopt Continuous Discovery at Her Company](https://www.producttalk.org/one-product-managers-quest-to-adopt-cdh/). Product Talk.
+- <span id="suzuno-2024a"></span>Suzuno, M. (2024a). [Ask the Community: What's a Mistake You Made Early in Your Continuous Discovery Journey?](https://www.producttalk.org/common-discovery-mistakes/). Product Talk.
+- <span id="suzuno-2024b"></span>Suzuno, M. (2024b). [Product in Practice: Why Ramsey Solutions Rotates Engineers in Their Product Trios](https://www.producttalk.org/rotate-engineers-product-trio/). Product Talk.
+- <span id="suzuno-2025"></span>Suzuno, M. (2025). [The Product Operating Model Explained: From Pilot Teams to Full Transformation](https://www.producttalk.org/the-product-operating-model/). Product Talk.
+- <span id="torres-2016"></span>Torres, T. (2016). [Why This Opportunity Solution Tree is Changing the Way Product Teams Work](https://www.producttalk.org/opportunity-solution-tree-origin/). Product Talk.
+- <span id="torres-2017"></span>Torres, T. (2017). [This Keystone Habit Will Fuel the Rest of Your Continuous Discovery Habits](https://www.producttalk.org/keystone-habit/). Product Talk.
+- <span id="torres-2018"></span>Torres, T. (2018). [What a Good Continuous Discovery Team Looks Like [Case Study]](https://www.producttalk.org/2018/03/continuous-discovery-case-study/). Product Talk.
+- <span id="torres-2020"></span>Torres, T. (2020). [Why Product Trios Should Interview Customers Together](https://www.producttalk.org/interview-customers-together/). Product Talk.
+- <span id="torres-2021a"></span>Torres, T. (2021a). [Why There's No Single "Right" Way to Do Discovery: Part 2](https://www.producttalk.org/no-single-right-way-2/). Product Talk.
+- <span id="torres-2021b"></span>Torres, T. (2021b). [Why There's No Single "Right" Way to Do Discovery: Part 3](https://www.producttalk.org/no-single-right-way-3/). Product Talk.
+- <span id="torres-2021c"></span>Torres, T. (2021c). [Rethinking Product Discovery with Justice, Equity, Diversity, and Inclusion in Mind](https://www.producttalk.org/design-justice/). Product Talk.
+- <span id="torres-2021d"></span>Torres, T. (2021d). [Continuous Discovery Habits (the Book) is Finally Here!](https://www.producttalk.org/continuous-discovery-habits/). Product Talk.
+- <span id="torres-2021e"></span>Torres, T. (2021e). [Core Concept: What Roles are Represented in a Product Trio?](https://www.producttalk.org/roles-in-a-product-trio/). Product Talk.
+- <span id="torres-2021f"></span>Torres, T. (2021f). [Discovery Hand-Offs Kill Momentum: Here's What to Do Instead](https://www.producttalk.org/2021/11/discovery-handoffs/). Product Talk.
+- <span id="torres-2022"></span>Torres, T. (2022). [Ask Teresa: My Sales Team Won't Let Me Talk To Customers. What Now?](https://www.producttalk.org/sales-owns-customer-relationships/). Product Talk.
+- <span id="torres-2023a"></span>Torres, T. (2023a). [Ask Teresa: My Leaders Still Want Roadmaps with Timelines -- What Should I Do?](https://www.producttalk.org/roadmaps-with-timelines/). Product Talk.
+- <span id="torres-2023b"></span>Torres, T. (2023b). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk.
+- <span id="torres-2023c"></span>Torres, T. (2023c). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk.
+- <span id="torres-2023d"></span>Torres, T. (2023d). [The Power of Opportunity Solution Trees: 7 Key Benefits Revealed](https://www.producttalk.org/2023/11/benefits-of-opportunity-solution-trees/). Product Talk.
+- <span id="torres-2023e"></span>Torres, T. (2023e). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/2016/08/opportunity-solution-tree/). Product Talk.
+- <span id="torres-2024a"></span>Torres, T. (2024a). [Ask Teresa: Does the Engineer in the Product Trio Need to be the Tech Lead?](https://www.producttalk.org/engineer-lead-product-trio/). Product Talk.
+- <span id="torres-2024b"></span>Torres, T. (2024b). [Y Oslo 2024: When It Comes to Discovery, Something is Better Than Nothing](https://www.producttalk.org/y-oslo-2024/). Product Talk.
+- <span id="torres-2025a"></span>Torres, T. (2025a). [Avoid This Common Organizational Transformation Mistake (And What to Do Instead)](https://www.producttalk.org/2025/03/pilot-teams/). Product Talk.
+- <span id="torres-2025b"></span>Torres, T. (2025b). [How to Choose the Right Pilot Teams for a Product Operating Model Transformation](https://www.producttalk.org/choosing-pilot-teams-product-operating-model/). Product Talk.
+- <span id="torres-2025c"></span>Torres, T. (2025c). [Preparing Leaders and Stakeholders to Support Product Operating Model Pilot Teams](https://www.producttalk.org/preparing-leaders-and-stakeholders/). Product Talk.
+- <span id="torres-2025d"></span>Torres, T. (2025d). [Managing Pushback: Handling Pilot Team Resistance During Product Operating Model Rollout](https://www.producttalk.org/pilot-team-resistance/). Product Talk.
+- <span id="torres-2025e"></span>Torres, T. (2025e). [Expecting Resistance: Handling Stakeholder & Leader Concerns During Product Operating Model Pilot](https://www.producttalk.org/expect-stakeholder-resistance/). Product Talk.
+- <span id="torres-2025f"></span>Torres, T. (2025f). [AI Changes Everything (And Nothing At All)](https://www.producttalk.org/ai-changes-everything-and-nothing-at-all/). Product Talk.
+- <span id="torres-2026a"></span>Torres, T. (2026a). [The Call to Adventure](https://www.producttalk.org/the-call-to-adventure/). Product Talk.
+- <span id="torres-2026b"></span>Torres, T. (2026b). [Product Roadmaps: How the Best Product Teams Plan for Uncertainty](https://www.producttalk.org/product-roadmaps/). Product Talk.

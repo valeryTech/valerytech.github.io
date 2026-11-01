@@ -332,66 +332,66 @@ As of **25 August 2026**, the proposal is to characterise the opportunity this w
 
 The sections below continue in the linked notes with their original arguments retained and wording edited.
 
-- [Formal foundations and architectural synthesis]({{< ref "ai/design-research/05-runtime-and-execution/04-formal-models-for-agent-execution" >}}#formal-foundations-and-architectural-synthesis) ^formal-foundations-and-architectural-synthesis
-- [Durable runtimes, open-source systems and industry practice]({{< ref "ai/design-research/05-runtime-and-execution/01-generalized-agent-runtime" >}}#durable-runtimes-open-source-systems-and-industry-practice) ^durable-runtimes-open-source-systems-and-industry-practice
-- [Benchmarks, baselines and experimental design]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}#benchmarks-baselines-and-experimental-design) ^benchmarks-baselines-and-experimental-design
-- [Patents, legal and ethical considerations]({{< ref "ai/design-research/06-research-reports/06-governance-patents-and-specification-trust" >}}#patents-legal-and-ethical-considerations) ^patents-legal-and-ethical-considerations
+- <span id="formal-foundations-and-architectural-synthesis"></span>[Formal foundations and architectural synthesis]({{< ref "ai/design-research/05-runtime-and-execution/04-formal-models-for-agent-execution" >}}#formal-foundations-and-architectural-synthesis)
+- <span id="durable-runtimes-open-source-systems-and-industry-practice"></span>[Durable runtimes, open-source systems and industry practice]({{< ref "ai/design-research/05-runtime-and-execution/01-generalized-agent-runtime" >}}#durable-runtimes-open-source-systems-and-industry-practice)
+- <span id="benchmarks-baselines-and-experimental-design"></span>[Benchmarks, baselines and experimental design]({{< ref "ai/design-research/06-research-reports/05-agent-runtime-evaluation-and-benchmarks" >}}#benchmarks-baselines-and-experimental-design)
+- <span id="patents-legal-and-ethical-considerations"></span>[Patents, legal and ethical considerations]({{< ref "ai/design-research/06-research-reports/06-governance-patents-and-specification-trust" >}}#patents-legal-and-ethical-considerations)
 
 ## References
 
 
-- Autio, Chloe, et al. (2024). [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1). NIST AI 600-1. doi:10.6028/NIST.AI.600-1. ^autio-2024
-- Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111. ^banerjee-2026
-- Chen, Ziru, et al. (2024). [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080). arXiv:2410.05080. ^chen-2024
-- Cheney, James, Paolo Missier, and Luc Moreau, eds. (2013). [Constraints of the PROV Data Model](https://www.w3.org/TR/prov-constraints/). W3C Recommendation. ^cheney-2013
-- Citibank. [US12111754B1](https://patents.google.com/patent/US12111754B1/en). U.S. patent concerning dynamic validation of AI applications against compliance requirements. ^citibank-compliance-patent
-- Citibank. [US20250348707A1](https://patents.google.com/patent/US20250348707A1/en) / [US12536406B2](https://patents.google.com/patent/US12536406B2/en). U.S. patent family concerning dynamic AI-agent orchestration. ^citibank-orchestration-patents
-- DBOS, Inc. [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py). GitHub repository; MIT License. ^dbos-transact-py
-- DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation. ^dbos-ai-quickstart
-- DBOS. [Use DBOS With the Vercel AI SDK](https://docs.dbos.dev/integrations/vercel-ai). DBOS documentation. ^dbos-vercel-ai-sdk
-- Debenedetti, Edoardo, et al. (2024). [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352). NeurIPS 2024. arXiv:2406.13352. ^debenedetti-2024
-- European Commission (2024). [AI Act enters into force](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en), 1 August 2024; see also the Commission [AI Act regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) for the application timeline. ^european-commission-2024-ai-act-entry
-- European Commission, AI Act Service Desk. [Article 14: Human oversight](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14). Regulation (EU) 2024/1689. ^european-commission-ai-act-article-14
-- Fang, Eric (2026). [AgentVerify: Compositional Formal Verification of AI Agent Safety Properties via LTL Model Checking](https://www.preprints.org/manuscript/202604.1029). Preprints.org 202604.1029. ^fang-2026
-- Harikumar, Pranav (2026). [PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines](https://arxiv.org/abs/2604.13092). arXiv:2604.13092. ^harikumar-2026
-- Hoare, C. A. R. (1969). [An Axiomatic Basis for Computer Programming](https://doi.org/10.1145/363235.363259). *Communications of the ACM* 12(10):576-580. doi:10.1145/363235.363259. ^hoare-1969
-- Jimenez, Carlos E., et al. (2023). [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770). arXiv:2310.06770. ^jimenez-2023
-- JPMorgan Chase. [US12061970B1](https://patents.google.com/patent/US12061970B1/en). U.S. patent concerning LLM-driven orchestration of task-specific machine-learning agents. ^jpmorgan-orchestration-patent
-- JPMorgan Chase. [US12399691B2](https://patents.google.com/patent/US12399691B2/en). U.S. patent concerning automatic workflow generation using large language models. ^jpmorgan-workflow-patent
-- Kamath, Adharsh, et al. (2025). [Enforcing Temporal Constraints for LLM Agents](https://arxiv.org/abs/2512.23738). arXiv:2512.23738 (Agent-C). ^kamath-2025
-- Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024. ^khattab-2024
-- LangChain. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). LangGraph documentation. ^langchain-interrupts
-- LangChain. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph). GitHub repository; MIT License. ^langchain-langgraph
-- LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation. ^langchain-persistence
-- Liu, Yanming, et al. (2026). [ToolGate: Contract-Grounded and Verified Tool Execution for LLMs](https://aclanthology.org/2026.findings-acl.470/). Findings of ACL 2026. ^liu-2026
-- Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564. ^lucassen-1988
-- Mercado, Alejandro J., and Alessio Lomuscio (2026). [Formal Verification of Agentic Systems over Operational Data](https://arxiv.org/abs/2608.03609). arXiv:2608.03609. ^mercado-2026
-- Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32. ^pnueli-1977
-- Project note (user-provided). *compiler-approach.md*. ^note-compiler-approach
-- Project note (user-provided). *db-approach.md*. ^note-db-approach
-- Project note (user-provided). *investigation-lang-alg-llm-layer.md*. ^note-investigation-lang-alg-llm-layer
-- Project note (user-provided). *startup-operating-environment.md*. ^note-startup-operating-environment
-- Project note (user-provided). *startup.md*. ^note-startup
-- Project note (user-provided). *visual-programming-env.md*. ^note-visual-programming-env
-- Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms. ^restate-repository
-- Shi, Tianneng, et al. (2025). [Progent: Programmable Privilege Control for LLM Agents](https://arxiv.org/abs/2504.11703). arXiv:2504.11703. ^shi-2025
-- Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454. ^skiadopoulos-2021
-- Stanford NLP. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy). GitHub repository; MIT License. ^stanford-nlp-dspy
-- Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub. ^temporal-ai-reference-architecture
-- Temporal Technologies. [temporalio/temporal](https://github.com/temporalio/temporal). GitHub repository; MIT License. ^temporal-repository
-- [US20240289545A1](https://patents.google.com/patent/US20240289545A1/en). U.S. patent application concerning hierarchical plan generation/execution and dynamic control flow for LLM systems. ^patent-us20240289545a1
-- van der Aalst, W. M. P. (1998). [The Application of Petri Nets to Workflow Management](https://doi.org/10.1142/S0218126698000043). *Journal of Circuits, Systems and Computers* 8(1):21-66. doi:10.1142/S0218126698000043. ^van-der-aalst-1998
-- W3C (2013). [PROV Model Primer](https://www.w3.org/TR/prov-primer/). W3C Working Group Note. ^w3c-2013-prov-primer
-- Wang, Haoyu, Christopher M. Poskitt, and Jun Sun (2025). [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666). arXiv:2503.18666. ^wang-2025
-- Wang, Jincheng, Min Zheng, and Tao Wei (2026). [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](https://arxiv.org/abs/2607.25400). arXiv:2607.25400. ^wang-2026
-- Wen, Cheng, et al. (2026b). [Formally Specifying the Intended Behavior of the Program: LLM-Driven Neuro-Symbolic Program Specification Synthesis](https://aclanthology.org/2026.acl-demo.66/). ACL 2026 System Demonstrations (AutoSpec+). ^wen-2026b
-- Wen, Xiangyu, et al. (2026a). [From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers](https://arxiv.org/abs/2604.18652). arXiv:2604.18652 (Arbiter-K). ^wen-2026a
-- Wenz, Fabian, Felix Treutwein, Kai Arenja, Çagatay Demiralp, and Michael Stonebraker (2026). [An Alternate Agentic AI Architecture (It's About the Data)](https://arxiv.org/abs/2604.21413). arXiv:2604.21413 (RUBICON). ^wenz-2026
-- Xie, Tianbao, et al. (2024). [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://proceedings.nips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html). NeurIPS 2024 Datasets and Benchmarks Track. ^xie-2024
-- Yao, Shunyu, Noah Shinn, Pedram Razavi, and Karthik Narasimhan (2024). [\(\tau\)-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045. ^yao-2024
-- Zhang, Hanrong, et al. (2024). [Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents](https://arxiv.org/abs/2410.02644). arXiv:2410.02644. ^zhang-2024
-- Zhou, Shuyan, et al. (2024). [WebArena: A Realistic Web Environment for Building Autonomous Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html). ICLR 2024. ^zhou-2024
-- Zong, Xuanjun, Zhiqi Shen, Lei Wang, Yunshi Lan, and Chao Yang (2026). [MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d46f127a80dc58cbc0732a717285c43a-Abstract-Conference.html). ICLR 2026. ^zong-2026
+- <span id="autio-2024"></span>Autio, Chloe, et al. (2024). [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1). NIST AI 600-1. doi:10.6028/NIST.AI.600-1.
+- <span id="banerjee-2026"></span>Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111.
+- <span id="chen-2024"></span>Chen, Ziru, et al. (2024). [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080). arXiv:2410.05080.
+- <span id="cheney-2013"></span>Cheney, James, Paolo Missier, and Luc Moreau, eds. (2013). [Constraints of the PROV Data Model](https://www.w3.org/TR/prov-constraints/). W3C Recommendation.
+- <span id="citibank-compliance-patent"></span>Citibank. [US12111754B1](https://patents.google.com/patent/US12111754B1/en). U.S. patent concerning dynamic validation of AI applications against compliance requirements.
+- <span id="citibank-orchestration-patents"></span>Citibank. [US20250348707A1](https://patents.google.com/patent/US20250348707A1/en) / [US12536406B2](https://patents.google.com/patent/US12536406B2/en). U.S. patent family concerning dynamic AI-agent orchestration.
+- <span id="dbos-transact-py"></span>DBOS, Inc. [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py). GitHub repository; MIT License.
+- <span id="dbos-ai-quickstart"></span>DBOS. [AI Quickstart](https://docs.dbos.dev/ai/ai-quickstart). DBOS documentation.
+- <span id="dbos-vercel-ai-sdk"></span>DBOS. [Use DBOS With the Vercel AI SDK](https://docs.dbos.dev/integrations/vercel-ai). DBOS documentation.
+- <span id="debenedetti-2024"></span>Debenedetti, Edoardo, et al. (2024). [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352). NeurIPS 2024. arXiv:2406.13352.
+- <span id="european-commission-2024-ai-act-entry"></span>European Commission (2024). [AI Act enters into force](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en), 1 August 2024; see also the Commission [AI Act regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) for the application timeline.
+- <span id="european-commission-ai-act-article-14"></span>European Commission, AI Act Service Desk. [Article 14: Human oversight](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14). Regulation (EU) 2024/1689.
+- <span id="fang-2026"></span>Fang, Eric (2026). [AgentVerify: Compositional Formal Verification of AI Agent Safety Properties via LTL Model Checking](https://www.preprints.org/manuscript/202604.1029). Preprints.org 202604.1029.
+- <span id="harikumar-2026"></span>Harikumar, Pranav (2026). [PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines](https://arxiv.org/abs/2604.13092). arXiv:2604.13092.
+- <span id="hoare-1969"></span>Hoare, C. A. R. (1969). [An Axiomatic Basis for Computer Programming](https://doi.org/10.1145/363235.363259). *Communications of the ACM* 12(10):576-580. doi:10.1145/363235.363259.
+- <span id="jimenez-2023"></span>Jimenez, Carlos E., et al. (2023). [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770). arXiv:2310.06770.
+- <span id="jpmorgan-orchestration-patent"></span>JPMorgan Chase. [US12061970B1](https://patents.google.com/patent/US12061970B1/en). U.S. patent concerning LLM-driven orchestration of task-specific machine-learning agents.
+- <span id="jpmorgan-workflow-patent"></span>JPMorgan Chase. [US12399691B2](https://patents.google.com/patent/US12399691B2/en). U.S. patent concerning automatic workflow generation using large language models.
+- <span id="kamath-2025"></span>Kamath, Adharsh, et al. (2025). [Enforcing Temporal Constraints for LLM Agents](https://arxiv.org/abs/2512.23738). arXiv:2512.23738 (Agent-C).
+- <span id="khattab-2024"></span>Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024.
+- <span id="langchain-interrupts"></span>LangChain. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). LangGraph documentation.
+- <span id="langchain-langgraph"></span>LangChain. [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph). GitHub repository; MIT License.
+- <span id="langchain-persistence"></span>LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation.
+- <span id="liu-2026"></span>Liu, Yanming, et al. (2026). [ToolGate: Contract-Grounded and Verified Tool Execution for LLMs](https://aclanthology.org/2026.findings-acl.470/). Findings of ACL 2026.
+- <span id="lucassen-1988"></span>Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564.
+- <span id="mercado-2026"></span>Mercado, Alejandro J., and Alessio Lomuscio (2026). [Formal Verification of Agentic Systems over Operational Data](https://arxiv.org/abs/2608.03609). arXiv:2608.03609.
+- <span id="pnueli-1977"></span>Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32.
+- <span id="note-compiler-approach"></span>Project note (user-provided). *compiler-approach.md*.
+- <span id="note-db-approach"></span>Project note (user-provided). *db-approach.md*.
+- <span id="note-investigation-lang-alg-llm-layer"></span>Project note (user-provided). *investigation-lang-alg-llm-layer.md*.
+- <span id="note-startup-operating-environment"></span>Project note (user-provided). *startup-operating-environment.md*.
+- <span id="note-startup"></span>Project note (user-provided). *startup.md*.
+- <span id="note-visual-programming-env"></span>Project note (user-provided). *visual-programming-env.md*.
+- <span id="restate-repository"></span>Restate. [restatedev/restate](https://github.com/restatedev/restate). GitHub repository; Business Source License 1.1, with the repository-specified change license/date terms.
+- <span id="shi-2025"></span>Shi, Tianneng, et al. (2025). [Progent: Programmable Privilege Control for LLM Agents](https://arxiv.org/abs/2504.11703). arXiv:2504.11703.
+- <span id="skiadopoulos-2021"></span>Skiadopoulos, Athinagoras, et al. (2021). [DBOS: a DBMS-oriented operating system](https://mast.stanford.edu/pubs/dbos_a_proposal_for_a_data_centric_operating_system/). PVLDB. doi:10.14778/3485450.3485454.
+- <span id="stanford-nlp-dspy"></span>Stanford NLP. [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy). GitHub repository; MIT License.
+- <span id="temporal-ai-reference-architecture"></span>Temporal Technologies. [AI Agent Reference Architecture](https://go.temporal.io/platform-hub/ai-engineering/ai-reference-architecture). Temporal Platform Hub.
+- <span id="temporal-repository"></span>Temporal Technologies. [temporalio/temporal](https://github.com/temporalio/temporal). GitHub repository; MIT License.
+- <span id="patent-us20240289545a1"></span>[US20240289545A1](https://patents.google.com/patent/US20240289545A1/en). U.S. patent application concerning hierarchical plan generation/execution and dynamic control flow for LLM systems.
+- <span id="van-der-aalst-1998"></span>van der Aalst, W. M. P. (1998). [The Application of Petri Nets to Workflow Management](https://doi.org/10.1142/S0218126698000043). *Journal of Circuits, Systems and Computers* 8(1):21-66. doi:10.1142/S0218126698000043.
+- <span id="w3c-2013-prov-primer"></span>W3C (2013). [PROV Model Primer](https://www.w3.org/TR/prov-primer/). W3C Working Group Note.
+- <span id="wang-2025"></span>Wang, Haoyu, Christopher M. Poskitt, and Jun Sun (2025). [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666). arXiv:2503.18666.
+- <span id="wang-2026"></span>Wang, Jincheng, Min Zheng, and Tao Wei (2026). [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](https://arxiv.org/abs/2607.25400). arXiv:2607.25400.
+- <span id="wen-2026b"></span>Wen, Cheng, et al. (2026b). [Formally Specifying the Intended Behavior of the Program: LLM-Driven Neuro-Symbolic Program Specification Synthesis](https://aclanthology.org/2026.acl-demo.66/). ACL 2026 System Demonstrations (AutoSpec+).
+- <span id="wen-2026a"></span>Wen, Xiangyu, et al. (2026a). [From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers](https://arxiv.org/abs/2604.18652). arXiv:2604.18652 (Arbiter-K).
+- <span id="wenz-2026"></span>Wenz, Fabian, Felix Treutwein, Kai Arenja, Çagatay Demiralp, and Michael Stonebraker (2026). [An Alternate Agentic AI Architecture (It's About the Data)](https://arxiv.org/abs/2604.21413). arXiv:2604.21413 (RUBICON).
+- <span id="xie-2024"></span>Xie, Tianbao, et al. (2024). [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://proceedings.nips.cc/paper_files/paper/2024/hash/5d413e48f84dc61244b6be550f1cd8f5-Abstract-Datasets_and_Benchmarks_Track.html). NeurIPS 2024 Datasets and Benchmarks Track.
+- <span id="yao-2024"></span>Yao, Shunyu, Noah Shinn, Pedram Razavi, and Karthik Narasimhan (2024). [\(\tau\)-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045.
+- <span id="zhang-2024"></span>Zhang, Hanrong, et al. (2024). [Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents](https://arxiv.org/abs/2410.02644). arXiv:2410.02644.
+- <span id="zhou-2024"></span>Zhou, Shuyan, et al. (2024). [WebArena: A Realistic Web Environment for Building Autonomous Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html). ICLR 2024.
+- <span id="zong-2026"></span>Zong, Xuanjun, Zhiqi Shen, Lei Wang, Yunshi Lan, and Chao Yang (2026). [MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d46f127a80dc58cbc0732a717285c43a-Abstract-Conference.html). ICLR 2026.
 
 ## Index
 

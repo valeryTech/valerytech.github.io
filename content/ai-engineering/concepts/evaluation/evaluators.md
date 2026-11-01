@@ -106,7 +106,7 @@ The framework also records two results that the book's binary scale lacks: `NOT 
 ## References
 
 
-- Husain, H. (2025). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy. ^husain-2025
-- Husain, H. and Shankar, S. (2026). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy. ^husain-shankar-2026
-- Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 2 and 5. O'Reilly. ^shankar-2026
-- Zheng, L. et al. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). arXiv:2306.05685. ^zheng-2023
+- <span id="husain-2025"></span>Husain, H. (2025). [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/index.html). Local copy.
+- <span id="husain-shankar-2026"></span>Husain, H. and Shankar, S. (2026). [Q: What should I do when I can't get my LLM judge to agree with human reviewers?](https://hamel.dev/blog/posts/evals-faq/what-should-i-do-when-i-cant-get-my-llm-judge-to-agree-with-human-reviewers.html). Local copy.
+- <span id="shankar-2026"></span>Shankar, S. and Husain, H. (2026). Evals for AI Engineers, chapters 2 and 5. O'Reilly.
+- <span id="zheng-2023"></span>Zheng, L. et al. (2023). [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). arXiv:2306.05685.

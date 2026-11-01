@@ -69,23 +69,23 @@ Original text: [dialogue-systems-obsidian-references.md](/ai/design/dialogue-app
 ## References
 
 
-- Amazon (2025). [Alexa+ now fully available across Canada, free for Prime members](https://www.aboutamazon.com/news/devices/alexa-plus-canada-launch). ^amazon-2025-alexa-canada
-- Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles. ^amazon-be-multimodal
-- Amazon. [Create Intents, Utterances, and Slots](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-intents-utterances-and-slots.html). Alexa Skills Kit documentation. ^amazon-alexa-intents
-- Apple (2026). [Siri AI, a profoundly more capable and personal assistant, is here](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/). Apple Newsroom. ^apple-2026-siri-ai-launch
-- Apple. [AppIntent](https://developer.apple.com/documentation/AppIntents/AppIntent). Apple Developer Documentation. ^apple-appintent
-- Apple. [Snippets](https://developer.apple.com/design/human-interface-guidelines/snippets). Human Interface Guidelines. ^apple-snippets
-- Bang, N., Lee, J., & Koo, M.-W. (2023). [Task-Optimized Adapters for an End-to-End Task-Oriented Dialogue System](https://aclanthology.org/2023.findings-acl.464/). Findings of ACL 2023. [doi:10.18653/v1/2023.findings-acl.464](https://doi.org/10.18653/v1/2023.findings-acl.464). ^bang-2023
-- Bank of America. [Online Banking Service Agreement](https://secure.bankofamerica.com/login/enroll/displaysa.go). Section on Erica, the Virtual Financial Assistant. ^bank-of-america-online-banking-agreement
-- Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword. ^google-2025-assistant-gemini
-- Google (2026). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword. ^google-2026-gemini-agentic
-- Google Cloud. [Flow-based agent basics](https://docs.cloud.google.com/dialogflow/cx/docs/basics). Dialogflow CX documentation. ^google-dialogflow-cx
-- Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers. ^google-conversation-design
-- Horvitz, E. (1999). [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/). CHI 1999. [doi:10.1145/302979.303030](https://doi.org/10.1145/302979.303030). ^horvitz-1999
-- IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder). ^ibm-watsonx-agent-builder
-- Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog. ^microsoft-2026-copilot-agentic
-- Microsoft Research. [SIGMA: An open-source mixed-reality system for research on physical task assistance](https://www.microsoft.com/en-us/research/blog/sigma-an-open-source-mixed-reality-system-for-research-on-physical-task-assistance/). Microsoft Research Blog. ^microsoft-research-sigma
-- Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn. ^microsoft-mcp-ui-guidelines
-- Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/). ^nngroup-2024-ai-chat
-- Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm). ^rasa-calm
-- Slack. [Work with AI agents in Slack](https://slack.com/help/articles/33076000248851-Work-with-AI-agents-in-Slack). Slack Help Center. ^slack-work-with-ai-agents
+- <span id="amazon-2025-alexa-canada"></span>Amazon (2025). [Alexa+ now fully available across Canada, free for Prime members](https://www.aboutamazon.com/news/devices/alexa-plus-canada-launch).
+- <span id="amazon-be-multimodal"></span>Amazon. [Be Multimodal](https://developer.amazon.com/en-US/alexa/alexa-haus/design-principles/be-multimodal). Alexa design principles.
+- <span id="amazon-alexa-intents"></span>Amazon. [Create Intents, Utterances, and Slots](https://developer.amazon.com/en-US/docs/alexa/custom-skills/create-intents-utterances-and-slots.html). Alexa Skills Kit documentation.
+- <span id="apple-2026-siri-ai-launch"></span>Apple (2026). [Siri AI, a profoundly more capable and personal assistant, is here](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/). Apple Newsroom.
+- <span id="apple-appintent"></span>Apple. [AppIntent](https://developer.apple.com/documentation/AppIntents/AppIntent). Apple Developer Documentation.
+- <span id="apple-snippets"></span>Apple. [Snippets](https://developer.apple.com/design/human-interface-guidelines/snippets). Human Interface Guidelines.
+- <span id="bang-2023"></span>Bang, N., Lee, J., & Koo, M.-W. (2023). [Task-Optimized Adapters for an End-to-End Task-Oriented Dialogue System](https://aclanthology.org/2023.findings-acl.464/). Findings of ACL 2023. [doi:10.18653/v1/2023.findings-acl.464](https://doi.org/10.18653/v1/2023.findings-acl.464).
+- <span id="bank-of-america-online-banking-agreement"></span>Bank of America. [Online Banking Service Agreement](https://secure.bankofamerica.com/login/enroll/displaysa.go). Section on Erica, the Virtual Financial Assistant.
+- <span id="google-2025-assistant-gemini"></span>Google (2025). [The Assistant experience on mobile is upgrading to Gemini](https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/). The Keyword.
+- <span id="google-2026-gemini-agentic"></span>Google (2026). [The Gemini app becomes more agentic, delivering proactive, 24/7 help](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/). The Keyword.
+- <span id="google-dialogflow-cx"></span>Google Cloud. [Flow-based agent basics](https://docs.cloud.google.com/dialogflow/cx/docs/basics). Dialogflow CX documentation.
+- <span id="google-conversation-design"></span>Google. [Conversation Design](https://developers.google.com/assistant/conversation-design/what-is-conversation-design). Google for Developers.
+- <span id="horvitz-1999"></span>Horvitz, E. (1999). [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/publication/principles-mixed-initiative-user-interfaces/). CHI 1999. [doi:10.1145/302979.303030](https://doi.org/10.1145/302979.303030).
+- <span id="ibm-watsonx-agent-builder"></span>IBM. [AI Agent Builder | IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate/ai-assistant-builder).
+- <span id="microsoft-2026-copilot-agentic"></span>Microsoft (2026). [Copilot's agentic capabilities in Word, Excel, and PowerPoint are generally available](https://www.microsoft.com/en-us/copilot/blog/2026/04/22/copilots-agentic-capabilities-in-word-excel-and-powerpoint-are-generally-available/). Microsoft Copilot Blog.
+- <span id="microsoft-research-sigma"></span>Microsoft Research. [SIGMA: An open-source mixed-reality system for research on physical task assistance](https://www.microsoft.com/en-us/research/blog/sigma-an-open-source-mixed-reality-system-for-research-on-physical-task-assistance/). Microsoft Research Blog.
+- <span id="microsoft-mcp-ui-guidelines"></span>Microsoft. [User experience guidelines for MCP apps in declarative agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-ui-widgets-guidelines). Microsoft Learn.
+- <span id="nngroup-2024-ai-chat"></span>Nielsen Norman Group (2024). [AI Chat Is Not (Always) the Answer](https://www.nngroup.com/articles/ai-chat-not-the-answer/).
+- <span id="rasa-calm"></span>Rasa. [Rasa CALM | High-Trust Conversational AI Without Hallucinations](https://rasa.com/calm).
+- <span id="slack-work-with-ai-agents"></span>Slack. [Work with AI agents in Slack](https://slack.com/help/articles/33076000248851-Work-with-AI-agents-in-Slack). Slack Help Center.

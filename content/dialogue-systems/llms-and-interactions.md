@@ -360,38 +360,38 @@ Sources from the original source list that the text doesn't cite.
 ## References
 
 
-- Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents). ^anthropic-2024-effective-agents
-- Anthropic (2025). [Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents). Engineering at Anthropic. ^anthropic-2025-writing-tools
-- Anthropic. [Memory tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool). Claude Platform Docs. ^anthropic-memory-tool
-- Anthropic. [Tool use with Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview). Claude Platform Docs. ^anthropic-tool-use
-- Díaz, S., Kern, C., & Olive, K. (2025). [Google's Approach for Secure AI Agents: An Introduction](https://storage.googleapis.com/gweb-research2023-media/pubtools/1018686.pdf). Google whitepaper. ^diaz-2025
-- Google Cloud. [Choose a design pattern for your agentic AI system](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system). Cloud Architecture Center. ^google-cloud-agentic-design-patterns
-- Google Cloud. [Gemini Enterprise Agent Platform and zero data retention](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/vertex-ai-zero-data-retention). Google Cloud documentation. ^google-cloud-zero-data-retention
-- Google. [Conversational context](https://google.github.io/adk-docs/sessions/). Agent Development Kit documentation. ^google-adk-sessions
-- Google. [Human input workflows](https://google.github.io/adk-docs/workflows/human-input/). Agent Development Kit documentation. ^google-adk-human-input
-- Google. [Workflows: multi-agent, multi-node applications](https://google.github.io/adk-docs/workflows/). Agent Development Kit documentation. ^google-adk-workflows
-- LangChain. [Graph API overview](https://docs.langchain.com/oss/python/langgraph/graph-api). LangGraph documentation. ^langchain-langgraph-graph-api
-- LangChain. [LangSmith Evaluation](https://docs.langchain.com/langsmith/evaluation). LangSmith documentation. ^langchain-langsmith-evaluation
-- LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation. ^langchain-langgraph-persistence
-- Li, Z., et al. (2024). [Large Language Models as Zero-shot Dialogue State Tracker through Function Calling](https://aclanthology.org/2024.acl-long.471/). ACL 2024. [doi:10.18653/v1/2024.acl-long.471](https://doi.org/10.18653/v1/2024.acl-long.471). [arXiv:2402.10466](https://arxiv.org/abs/2402.10466). [PDF](/sources/285f21a7617ef3da5713436836339fd5.bin). ^li-2024
-- Microsoft. [Agent Evaluators for Generative AI](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/agent-evaluators). Microsoft Foundry documentation. ^microsoft-foundry-agent-evaluators
-- Microsoft. [AI Agent Orchestration Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns). Azure Architecture Center. ^microsoft-azure-agent-orchestration-patterns
-- Microsoft. [Data, Privacy, and Security for Microsoft Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy). Microsoft Learn. ^microsoft-copilot-privacy
-- Microsoft. [Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/). Microsoft Learn. ^microsoft-agent-framework
-- Microsoft. [Microsoft Agent Framework Workflows - Human-in-the-loop (HITL)](https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop). Microsoft Learn. ^microsoft-agent-framework-hitl
-- Microsoft. [Observability](https://learn.microsoft.com/en-us/agent-framework/agents/observability). Microsoft Agent Framework documentation. ^microsoft-agent-framework-observability
-- Microsoft. [Using function tools with human in the loop approvals](https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval). Microsoft Learn. ^microsoft-agent-framework-tool-approval
-- OpenAI. [Agents](https://developers.openai.com/api/docs/guides/agents). OpenAI API documentation. ^openai-agents
-- OpenAI. [Enterprise privacy](https://openai.com/enterprise-privacy/). ^openai-enterprise-privacy
-- OpenAI. [Evaluate agent workflows](https://developers.openai.com/api/docs/guides/agent-evals). OpenAI API documentation. ^openai-agent-evals
-- OpenAI. [Integrations and observability](https://developers.openai.com/api/docs/guides/agents/integrations-observability). OpenAI API documentation. ^openai-agents-observability
-- OpenAI. [Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization). OpenAI API documentation. ^openai-latency-optimization
-- OpenAI. [MCP servers](https://developers.openai.com/api/docs/guides/tools-connectors-mcp). OpenAI API documentation. ^openai-mcp
-- OpenAI. [Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration). OpenAI API documentation. ^openai-agents-orchestration
-- Rasa. [Business Logic with Flows](https://rasa.com/docs/reference/primitives/flows/). Rasa documentation. ^rasa-flows
-- Rasa. [Flow Policy](https://rasa.com/docs/reference/config/policies/flow-policy/). Rasa documentation. ^rasa-flow-policy
-- Rasa. [Helping Your Assistant Understand Users](https://rasa.com/docs/learn/concepts/dialogue-understanding/). Rasa documentation. ^rasa-dialogue-understanding
-- Rasa. [NLU Training Data](https://rasa.com/docs/rasa/2.x/nlu-training-data/). Rasa 2.x documentation. ^rasa-nlu-training-data
-- Rasa. [Stories](https://rasa.com/docs/rasa/stories/). Rasa documentation. ^rasa-stories
-- Schick, T., et al. (2023). [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761). [arXiv:2302.04761](https://arxiv.org/abs/2302.04761). ^schick-2023
-- Yao, S., et al. (2023). [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629). ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629). [PDF](/sources/6a7bfa751697406168ef5b7940cd9411.bin). ^yao-2023
+- <span id="anthropic-2024-effective-agents"></span>Anthropic (2024). [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+- <span id="anthropic-2025-writing-tools"></span>Anthropic (2025). [Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents). Engineering at Anthropic.
+- <span id="anthropic-memory-tool"></span>Anthropic. [Memory tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool). Claude Platform Docs.
+- <span id="anthropic-tool-use"></span>Anthropic. [Tool use with Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview). Claude Platform Docs.
+- <span id="diaz-2025"></span>Díaz, S., Kern, C., & Olive, K. (2025). [Google's Approach for Secure AI Agents: An Introduction](https://storage.googleapis.com/gweb-research2023-media/pubtools/1018686.pdf). Google whitepaper.
+- <span id="google-cloud-agentic-design-patterns"></span>Google Cloud. [Choose a design pattern for your agentic AI system](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system). Cloud Architecture Center.
+- <span id="google-cloud-zero-data-retention"></span>Google Cloud. [Gemini Enterprise Agent Platform and zero data retention](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/vertex-ai-zero-data-retention). Google Cloud documentation.
+- <span id="google-adk-sessions"></span>Google. [Conversational context](https://google.github.io/adk-docs/sessions/). Agent Development Kit documentation.
+- <span id="google-adk-human-input"></span>Google. [Human input workflows](https://google.github.io/adk-docs/workflows/human-input/). Agent Development Kit documentation.
+- <span id="google-adk-workflows"></span>Google. [Workflows: multi-agent, multi-node applications](https://google.github.io/adk-docs/workflows/). Agent Development Kit documentation.
+- <span id="langchain-langgraph-graph-api"></span>LangChain. [Graph API overview](https://docs.langchain.com/oss/python/langgraph/graph-api). LangGraph documentation.
+- <span id="langchain-langsmith-evaluation"></span>LangChain. [LangSmith Evaluation](https://docs.langchain.com/langsmith/evaluation). LangSmith documentation.
+- <span id="langchain-langgraph-persistence"></span>LangChain. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence). LangGraph documentation.
+- <span id="li-2024"></span>Li, Z., et al. (2024). [Large Language Models as Zero-shot Dialogue State Tracker through Function Calling](https://aclanthology.org/2024.acl-long.471/). ACL 2024. [doi:10.18653/v1/2024.acl-long.471](https://doi.org/10.18653/v1/2024.acl-long.471). [arXiv:2402.10466](https://arxiv.org/abs/2402.10466). [PDF](/sources/285f21a7617ef3da5713436836339fd5.bin).
+- <span id="microsoft-foundry-agent-evaluators"></span>Microsoft. [Agent Evaluators for Generative AI](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/agent-evaluators). Microsoft Foundry documentation.
+- <span id="microsoft-azure-agent-orchestration-patterns"></span>Microsoft. [AI Agent Orchestration Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns). Azure Architecture Center.
+- <span id="microsoft-copilot-privacy"></span>Microsoft. [Data, Privacy, and Security for Microsoft Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy). Microsoft Learn.
+- <span id="microsoft-agent-framework"></span>Microsoft. [Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/). Microsoft Learn.
+- <span id="microsoft-agent-framework-hitl"></span>Microsoft. [Microsoft Agent Framework Workflows - Human-in-the-loop (HITL)](https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop). Microsoft Learn.
+- <span id="microsoft-agent-framework-observability"></span>Microsoft. [Observability](https://learn.microsoft.com/en-us/agent-framework/agents/observability). Microsoft Agent Framework documentation.
+- <span id="microsoft-agent-framework-tool-approval"></span>Microsoft. [Using function tools with human in the loop approvals](https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval). Microsoft Learn.
+- <span id="openai-agents"></span>OpenAI. [Agents](https://developers.openai.com/api/docs/guides/agents). OpenAI API documentation.
+- <span id="openai-enterprise-privacy"></span>OpenAI. [Enterprise privacy](https://openai.com/enterprise-privacy/).
+- <span id="openai-agent-evals"></span>OpenAI. [Evaluate agent workflows](https://developers.openai.com/api/docs/guides/agent-evals). OpenAI API documentation.
+- <span id="openai-agents-observability"></span>OpenAI. [Integrations and observability](https://developers.openai.com/api/docs/guides/agents/integrations-observability). OpenAI API documentation.
+- <span id="openai-latency-optimization"></span>OpenAI. [Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization). OpenAI API documentation.
+- <span id="openai-mcp"></span>OpenAI. [MCP servers](https://developers.openai.com/api/docs/guides/tools-connectors-mcp). OpenAI API documentation.
+- <span id="openai-agents-orchestration"></span>OpenAI. [Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration). OpenAI API documentation.
+- <span id="rasa-flows"></span>Rasa. [Business Logic with Flows](https://rasa.com/docs/reference/primitives/flows/). Rasa documentation.
+- <span id="rasa-flow-policy"></span>Rasa. [Flow Policy](https://rasa.com/docs/reference/config/policies/flow-policy/). Rasa documentation.
+- <span id="rasa-dialogue-understanding"></span>Rasa. [Helping Your Assistant Understand Users](https://rasa.com/docs/learn/concepts/dialogue-understanding/). Rasa documentation.
+- <span id="rasa-nlu-training-data"></span>Rasa. [NLU Training Data](https://rasa.com/docs/rasa/2.x/nlu-training-data/). Rasa 2.x documentation.
+- <span id="rasa-stories"></span>Rasa. [Stories](https://rasa.com/docs/rasa/stories/). Rasa documentation.
+- <span id="schick-2023"></span>Schick, T., et al. (2023). [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761). [arXiv:2302.04761](https://arxiv.org/abs/2302.04761).
+- <span id="yao-2023"></span>Yao, S., et al. (2023). [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629). ICLR 2023. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629). [PDF](/sources/6a7bfa751697406168ef5b7940cd9411.bin).

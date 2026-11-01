@@ -132,12 +132,12 @@ The root `AGENTS.md` is the only part that is guidance, takes context in every s
 ## References
 
 
-- Factory (2026a). [AGENTS.md](https://docs.factory.com/docs/harness/agents-md). Droid documentation. ^factory-2026a
-- Factory (2026b). [Skills](https://docs.factory.com/docs/harness/skills). Droid documentation. ^factory-2026b
-- Factory (2026c). [Subagents](https://docs.factory.com/docs/harness/subagents). Droid documentation. ^factory-2026c
-- Factory (2026d). [Custom Slash Commands](https://docs.factory.com/docs/harness/custom-slash-commands). Droid documentation. ^factory-2026d
-- Factory (2026e). [MCP](https://docs.factory.com/docs/harness/mcp). Droid documentation. ^factory-2026e
-- Factory (2026f). [Permission Rules](https://docs.factory.com/docs/autonomy-and-safety/permission-rules). Droid documentation. ^factory-2026f
-- Factory (2026g). [Auto-Run](https://docs.factory.com/docs/autonomy-and-safety/auto-run). Droid documentation. ^factory-2026g
-- Factory (2026h). [Sandbox](https://docs.factory.com/docs/autonomy-and-safety/sandbox). Droid documentation. ^factory-2026h
-- Factory (2026i). [Hooks](https://docs.factory.com/docs/harness/hooks). Droid documentation. ^factory-2026i
+- <span id="factory-2026a"></span>Factory (2026a). [AGENTS.md](https://docs.factory.com/docs/harness/agents-md). Droid documentation.
+- <span id="factory-2026b"></span>Factory (2026b). [Skills](https://docs.factory.com/docs/harness/skills). Droid documentation.
+- <span id="factory-2026c"></span>Factory (2026c). [Subagents](https://docs.factory.com/docs/harness/subagents). Droid documentation.
+- <span id="factory-2026d"></span>Factory (2026d). [Custom Slash Commands](https://docs.factory.com/docs/harness/custom-slash-commands). Droid documentation.
+- <span id="factory-2026e"></span>Factory (2026e). [MCP](https://docs.factory.com/docs/harness/mcp). Droid documentation.
+- <span id="factory-2026f"></span>Factory (2026f). [Permission Rules](https://docs.factory.com/docs/autonomy-and-safety/permission-rules). Droid documentation.
+- <span id="factory-2026g"></span>Factory (2026g). [Auto-Run](https://docs.factory.com/docs/autonomy-and-safety/auto-run). Droid documentation.
+- <span id="factory-2026h"></span>Factory (2026h). [Sandbox](https://docs.factory.com/docs/autonomy-and-safety/sandbox). Droid documentation.
+- <span id="factory-2026i"></span>Factory (2026i). [Hooks](https://docs.factory.com/docs/harness/hooks). Droid documentation.

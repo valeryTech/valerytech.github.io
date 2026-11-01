@@ -249,7 +249,7 @@ The problems list holds this problem as [its own group in layer 3]({{< ref "ai-e
 ## References
 
 
-- Frensch, P. A., & Funke, J. (Eds.) (1995). [Complex Problem Solving: The European Perspective](/sources/fa071f1fee948fe9ce3ecbd3bafae933.bin). Lawrence Erlbaum. ^frensch-1995
-- Lipenkova, J. (2025). The Art of AI Product Development: Delivering Business Value. Manning. ISBN 9781633437050. ^lipenkova-2025
-- Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley. ^montgomery-2017
-- Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T., Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., & Dennison, D. (2015). [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems). NeurIPS 2015. ^sculley-2015
+- <span id="frensch-1995"></span>Frensch, P. A., & Funke, J. (Eds.) (1995). [Complex Problem Solving: The European Perspective](/sources/fa071f1fee948fe9ce3ecbd3bafae933.bin). Lawrence Erlbaum.
+- <span id="lipenkova-2025"></span>Lipenkova, J. (2025). The Art of AI Product Development: Delivering Business Value. Manning. ISBN 9781633437050.
+- <span id="montgomery-2017"></span>Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley.
+- <span id="sculley-2015"></span>Sculley, D., Holt, G., Golovin, D., Davydov, E., Phillips, T., Ebner, D., Chaudhary, V., Young, M., Crespo, J.-F., & Dennison, D. (2015). [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems). NeurIPS 2015.

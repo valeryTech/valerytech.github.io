@@ -388,50 +388,50 @@ Taken together, the sources support a fairly precise conclusion: **the common fo
 ## References
 
 
-- Bland, D. J. (2020). [How assumptions mapping can focus your teams on running experiments that matter](https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter). Strategyzer. ^bland-2020
-- Blank, S., & Eckhardt, J. T. (2024). [The Lean Startup as an Actionable Theory of Entrepreneurship](https://doi.org/10.1177/01492063231168095). *Journal of Management*. doi:10.1177/01492063231168095. ^blank-eckhardt-2024
-- Bocken, N., & Snihur, Y. (2020). [Lean Startup and the business model: Experimenting for novelty and impact](https://www.sciencedirect.com/science/article/pii/S0024630119303887). *Long Range Planning*. doi:10.1016/j.lrp.2019.101953. ^bocken-snihur-2020
-- Bortolini, R. F., et al. (2021). [Lean Startup: a comprehensive historical review](https://doi.org/10.1108/MD-07-2017-0663). *Management Decision*. doi:10.1108/MD-07-2017-0663. ^bortolini-2021
-- Bostelaar, K. (2015). [New in Strategyzer: Test your business assumptions directly in our App](https://www.strategyzer.com/library/new-in-strategyzer-test-your-business-assumptions-directly-in-our-app). Strategyzer. ^bostelaar-2015
-- Cagan, M. (2007). [Product Discovery](https://www.svpg.com/product-discovery/). Silicon Valley Product Group. ^cagan-2007
-- Cagan, M. (2011). [Lean Thinking](https://www.svpg.com/lean-thinking/). Silicon Valley Product Group. ^cagan-2011
-- Cagan, M. (2012a). [Dual-Track Agile](https://www.svpg.com/dual-track-agile/). Silicon Valley Product Group. ^cagan-2012a
-- Cagan, M. (2012b). [High-Integrity Commitments](https://www.svpg.com/managing-commitments-in-an-agile-team/). Silicon Valley Product Group. ^cagan-2012b
-- Cagan, M. (2014). [Shared Learning](https://www.svpg.com/shared-learning/). Silicon Valley Product Group. ^cagan-2014
-- Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group. ^cagan-2017
-- Cagan, M. (2020a). [Coaching - Ethics](https://www.svpg.com/coaching-ethics/). Silicon Valley Product Group. ^cagan-2020a
-- Cagan, M. (2020b). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group. ^cagan-2020b
-- Cagan, M. (2020c). [Discovery - Delivery](https://www.svpg.com/discovery-delivery/). Silicon Valley Product Group. ^cagan-2020c
-- Cagan, M. (2021). [Discovery - Excuses](https://www.svpg.com/discovery-excuses/). Silicon Valley Product Group. ^cagan-2021
-- Cagan, M. (2023). [Product Risk Taxonomy](https://www.svpg.com/product-risk-taxonomies/). Silicon Valley Product Group. ^cagan-2023
-- Cagan, M. (2026a). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group. ^cagan-2026a
-- Cagan, M. (2026b). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group. ^cagan-2026b
-- Camuffo, A., et al. (2024). [A scientific approach to entrepreneurial decision-making: Large-scale replication and extension](https://doi.org/10.1002/smj.3580). *Strategic Management Journal*. doi:10.1002/smj.3580. ^camuffo-2024
-- Felin, T., et al. (2020). [Lean startup and the business model: Experimentation revisited](https://doi.org/10.1016/j.lrp.2019.06.002). *Long Range Planning*. doi:10.1016/j.lrp.2019.06.002. ^felin-2020
-- Gothelf, J. (2016). [The Lean UX Canvas](https://jeffgothelf.com/blog/the-lean-ux-canvas/). jeffgothelf.com. ^gothelf-2016
-- Gothelf, J., & Seiden, J. [Lean UX](https://leanuxbook.com/). leanuxbook.com. ^gothelf-lean-ux
-- Hoppe, J. (2025). [The Lean Startup von Eric Ries -- Klassiker auflegen!](https://www.produktkraft.com/produktmanagement-blog/the-lean-startup-von-eric-ries-klassiker-auflegen). PRODUKTKRAFT. ^hoppe-2025
-- McGrath, R. G. (2024). [Who Learns Fastest, Wins: Lean Startup and Discovery Driven Growth](https://doi.org/10.1177/01492063231204870). *Journal of Management*. doi:10.1177/01492063231204870. ^mcgrath-2024
-- Osterwalder, A. (2017). [How to systematically reduce the risk & uncertainty of new ideas](https://www.strategyzer.com/library/how-to-systematically-reduce-the-risk-uncertainty-of-new-ideas). Strategyzer. ^osterwalder-2017
-- Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/). ^producttalk-continuous-discovery
-- Product Talk. [Continuous Interviewing](https://www.producttalk.org/glossary-discovery-continuous-interviewing/). ^producttalk-continuous-interviewing
-- Product Talk. [Opportunity Solution Tree](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/). ^producttalk-opportunity-solution-tree
-- Shepherd, D. A., & Gruber, M. (2021). [The Lean Startup Framework: Closing the Academic-Practitioner Divide](https://doi.org/10.1177/1042258719899415). *Entrepreneurship Theory and Practice*. doi:10.1177/1042258719899415. ^shepherd-gruber-2021
-- Source note provided for the original research report. Its path was not preserved. ^source-note
-- Suzuno, M. (2025). [The Product Operating Model Explained: From Pilot Teams to Full Transformation](https://www.producttalk.org/the-product-operating-model/). Product Talk. ^suzuno-2025
-- The Lean Startup. [The Lean Startup](https://theleanstartup.com/). ^lean-startup-site
-- The Lean Startup. [Methodology](https://theleanstartup.com/principles). ^lean-startup-methodology
-- Torres, T. (2018a). [How Much Time Should You Spend in Product Discovery?](https://www.producttalk.org/time-in-product-discovery/). Product Talk. ^torres-2018a
-- Torres, T. (2018b). [Why Engineers Should Participate in Discovery](https://www.producttalk.org/engineers-and-discovery/). Product Talk. ^torres-2018b
-- Torres, T. (2021a). [Core Concept: The Product Trio](https://www.producttalk.org/product-trio/). Product Talk. ^torres-2021a
-- Torres, T. (2021b). [Continuous Discovery Habits (the Book) is Finally Here!](https://www.producttalk.org/continuous-discovery-habits/). Product Talk. ^torres-2021b
-- Torres, T. (2021c). [Product Discovery Basics: Everything You Need to Know](https://www.producttalk.org/product-discovery/). Product Talk. ^torres-2021c
-- Torres, T. (2021d). [Discovery Hand-Offs Kill Momentum: Here's What to Do Instead](https://www.producttalk.org/2021/11/discovery-handoffs/). Product Talk. ^torres-2021d
-- Torres, T. (2022). [Discovering Solutions: Quickly Determine Which Ideas Will Work (And Which Won't)](https://www.producttalk.org/discovering-solutions/). Product Talk. ^torres-2022
-- Torres, T. (2023a). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk. ^torres-2023a
-- Torres, T. (2023b). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk. ^torres-2023b
-- Torres, T. (2023c). [The Power of Opportunity Solution Trees: 7 Key Benefits Revealed](https://www.producttalk.org/2023/11/benefits-of-opportunity-solution-trees/). Product Talk. ^torres-2023c
-- Torres, T. (2023d). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/2016/08/opportunity-solution-tree/). Product Talk. ^torres-2023d
-- Wagenknecht, M. (2026). [The Path to Lean Startup Risk Management](https://doi.org/10.1002/jsc.70090). *Strategic Change*. doi:10.1002/jsc.70090. ^wagenknecht-2026
-- Wolpers, S. (2023). [Product Discovery for Scrum Teams -- Scrum Tools, Part 2](https://age-of-product.com/product-discovery-scrum-teams-scrum-tools/). Age of Product. ^wolpers-2023
-- Zott, C., & Amit, R. (2024). [Business Models and Lean Startup](https://doi.org/10.1177/01492063241228245). *Journal of Management*. doi:10.1177/01492063241228245. ^zott-amit-2024
+- <span id="bland-2020"></span>Bland, D. J. (2020). [How assumptions mapping can focus your teams on running experiments that matter](https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter). Strategyzer.
+- <span id="blank-eckhardt-2024"></span>Blank, S., & Eckhardt, J. T. (2024). [The Lean Startup as an Actionable Theory of Entrepreneurship](https://doi.org/10.1177/01492063231168095). *Journal of Management*. doi:10.1177/01492063231168095.
+- <span id="bocken-snihur-2020"></span>Bocken, N., & Snihur, Y. (2020). [Lean Startup and the business model: Experimenting for novelty and impact](https://www.sciencedirect.com/science/article/pii/S0024630119303887). *Long Range Planning*. doi:10.1016/j.lrp.2019.101953.
+- <span id="bortolini-2021"></span>Bortolini, R. F., et al. (2021). [Lean Startup: a comprehensive historical review](https://doi.org/10.1108/MD-07-2017-0663). *Management Decision*. doi:10.1108/MD-07-2017-0663.
+- <span id="bostelaar-2015"></span>Bostelaar, K. (2015). [New in Strategyzer: Test your business assumptions directly in our App](https://www.strategyzer.com/library/new-in-strategyzer-test-your-business-assumptions-directly-in-our-app). Strategyzer.
+- <span id="cagan-2007"></span>Cagan, M. (2007). [Product Discovery](https://www.svpg.com/product-discovery/). Silicon Valley Product Group.
+- <span id="cagan-2011"></span>Cagan, M. (2011). [Lean Thinking](https://www.svpg.com/lean-thinking/). Silicon Valley Product Group.
+- <span id="cagan-2012a"></span>Cagan, M. (2012a). [Dual-Track Agile](https://www.svpg.com/dual-track-agile/). Silicon Valley Product Group.
+- <span id="cagan-2012b"></span>Cagan, M. (2012b). [High-Integrity Commitments](https://www.svpg.com/managing-commitments-in-an-agile-team/). Silicon Valley Product Group.
+- <span id="cagan-2014"></span>Cagan, M. (2014). [Shared Learning](https://www.svpg.com/shared-learning/). Silicon Valley Product Group.
+- <span id="cagan-2017"></span>Cagan, M. (2017). [The Four Big Risks](https://www.svpg.com/four-big-risks/). Silicon Valley Product Group.
+- <span id="cagan-2020a"></span>Cagan, M. (2020a). [Coaching - Ethics](https://www.svpg.com/coaching-ethics/). Silicon Valley Product Group.
+- <span id="cagan-2020b"></span>Cagan, M. (2020b). [Discovery - Judgement](https://www.svpg.com/discovery-judgement/). Silicon Valley Product Group.
+- <span id="cagan-2020c"></span>Cagan, M. (2020c). [Discovery - Delivery](https://www.svpg.com/discovery-delivery/). Silicon Valley Product Group.
+- <span id="cagan-2021"></span>Cagan, M. (2021). [Discovery - Excuses](https://www.svpg.com/discovery-excuses/). Silicon Valley Product Group.
+- <span id="cagan-2023"></span>Cagan, M. (2023). [Product Risk Taxonomy](https://www.svpg.com/product-risk-taxonomies/). Silicon Valley Product Group.
+- <span id="cagan-2026a"></span>Cagan, M. (2026a). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group.
+- <span id="cagan-2026b"></span>Cagan, M. (2026b). [Build To Learn FAQ](https://www.svpg.com/build-to-learn-faq/). Silicon Valley Product Group.
+- <span id="camuffo-2024"></span>Camuffo, A., et al. (2024). [A scientific approach to entrepreneurial decision-making: Large-scale replication and extension](https://doi.org/10.1002/smj.3580). *Strategic Management Journal*. doi:10.1002/smj.3580.
+- <span id="felin-2020"></span>Felin, T., et al. (2020). [Lean startup and the business model: Experimentation revisited](https://doi.org/10.1016/j.lrp.2019.06.002). *Long Range Planning*. doi:10.1016/j.lrp.2019.06.002.
+- <span id="gothelf-2016"></span>Gothelf, J. (2016). [The Lean UX Canvas](https://jeffgothelf.com/blog/the-lean-ux-canvas/). jeffgothelf.com.
+- <span id="gothelf-lean-ux"></span>Gothelf, J., & Seiden, J. [Lean UX](https://leanuxbook.com/). leanuxbook.com.
+- <span id="hoppe-2025"></span>Hoppe, J. (2025). [The Lean Startup von Eric Ries -- Klassiker auflegen!](https://www.produktkraft.com/produktmanagement-blog/the-lean-startup-von-eric-ries-klassiker-auflegen). PRODUKTKRAFT.
+- <span id="mcgrath-2024"></span>McGrath, R. G. (2024). [Who Learns Fastest, Wins: Lean Startup and Discovery Driven Growth](https://doi.org/10.1177/01492063231204870). *Journal of Management*. doi:10.1177/01492063231204870.
+- <span id="osterwalder-2017"></span>Osterwalder, A. (2017). [How to systematically reduce the risk & uncertainty of new ideas](https://www.strategyzer.com/library/how-to-systematically-reduce-the-risk-uncertainty-of-new-ideas). Strategyzer.
+- <span id="producttalk-continuous-discovery"></span>Product Talk. [Continuous Discovery](https://www.producttalk.org/glossary-discovery-continuous-discovery/).
+- <span id="producttalk-continuous-interviewing"></span>Product Talk. [Continuous Interviewing](https://www.producttalk.org/glossary-discovery-continuous-interviewing/).
+- <span id="producttalk-opportunity-solution-tree"></span>Product Talk. [Opportunity Solution Tree](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/).
+- <span id="shepherd-gruber-2021"></span>Shepherd, D. A., & Gruber, M. (2021). [The Lean Startup Framework: Closing the Academic-Practitioner Divide](https://doi.org/10.1177/1042258719899415). *Entrepreneurship Theory and Practice*. doi:10.1177/1042258719899415.
+- <span id="source-note"></span>Source note provided for the original research report. Its path was not preserved.
+- <span id="suzuno-2025"></span>Suzuno, M. (2025). [The Product Operating Model Explained: From Pilot Teams to Full Transformation](https://www.producttalk.org/the-product-operating-model/). Product Talk.
+- <span id="lean-startup-site"></span>The Lean Startup. [The Lean Startup](https://theleanstartup.com/).
+- <span id="lean-startup-methodology"></span>The Lean Startup. [Methodology](https://theleanstartup.com/principles).
+- <span id="torres-2018a"></span>Torres, T. (2018a). [How Much Time Should You Spend in Product Discovery?](https://www.producttalk.org/time-in-product-discovery/). Product Talk.
+- <span id="torres-2018b"></span>Torres, T. (2018b). [Why Engineers Should Participate in Discovery](https://www.producttalk.org/engineers-and-discovery/). Product Talk.
+- <span id="torres-2021a"></span>Torres, T. (2021a). [Core Concept: The Product Trio](https://www.producttalk.org/product-trio/). Product Talk.
+- <span id="torres-2021b"></span>Torres, T. (2021b). [Continuous Discovery Habits (the Book) is Finally Here!](https://www.producttalk.org/continuous-discovery-habits/). Product Talk.
+- <span id="torres-2021c"></span>Torres, T. (2021c). [Product Discovery Basics: Everything You Need to Know](https://www.producttalk.org/product-discovery/). Product Talk.
+- <span id="torres-2021d"></span>Torres, T. (2021d). [Discovery Hand-Offs Kill Momentum: Here's What to Do Instead](https://www.producttalk.org/2021/11/discovery-handoffs/). Product Talk.
+- <span id="torres-2022"></span>Torres, T. (2022). [Discovering Solutions: Quickly Determine Which Ideas Will Work (And Which Won't)](https://www.producttalk.org/discovering-solutions/). Product Talk.
+- <span id="torres-2023a"></span>Torres, T. (2023a). [Evaluating Solutions: The 5 Types of Assumptions that Underlie Our Ideas](https://www.producttalk.org/five-types-of-assumptions/). Product Talk.
+- <span id="torres-2023b"></span>Torres, T. (2023b). [Assumption Testing: Everything You Need to Know to Get Started](https://www.producttalk.org/assumption-testing/). Product Talk.
+- <span id="torres-2023c"></span>Torres, T. (2023c). [The Power of Opportunity Solution Trees: 7 Key Benefits Revealed](https://www.producttalk.org/2023/11/benefits-of-opportunity-solution-trees/). Product Talk.
+- <span id="torres-2023d"></span>Torres, T. (2023d). [Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes](https://www.producttalk.org/2016/08/opportunity-solution-tree/). Product Talk.
+- <span id="wagenknecht-2026"></span>Wagenknecht, M. (2026). [The Path to Lean Startup Risk Management](https://doi.org/10.1002/jsc.70090). *Strategic Change*. doi:10.1002/jsc.70090.
+- <span id="wolpers-2023"></span>Wolpers, S. (2023). [Product Discovery for Scrum Teams -- Scrum Tools, Part 2](https://age-of-product.com/product-discovery-scrum-teams-scrum-tools/). Age of Product.
+- <span id="zott-amit-2024"></span>Zott, C., & Amit, R. (2024). [Business Models and Lean Startup](https://doi.org/10.1177/01492063241228245). *Journal of Management*. doi:10.1177/01492063241228245.

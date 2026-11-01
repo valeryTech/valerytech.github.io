@@ -6,7 +6,7 @@ description: "Fourteen reusable user-facing capabilities that LLM applications o
 linkTitle: "LLM Capabilities"
 ---
 
-An application capability is a user-facing job an LLM performs inside a product—such as turning speech or photos into validated records, grounding mentions in an organization's private asset register, or investigating a question across a document set. Grouping product ideas by capability lets engineering and evaluation work on one application carry over to others that use the same capability.
+An application capability is a user-facing job an LLM performs inside a product -- such as turning speech or photos into validated records, grounding mentions in an organization's private asset register, or investigating a question across a document set. Grouping product ideas by capability lets engineering and evaluation work on one application carry over to others that use the same capability.
 
 Each capability is built from the information operations in [LLM primitives]({{< ref "ai/heuristics/llm-primitives" >}}) (`P1-P9`) and the non-model system parts (`M1-M7`) around them. For a builder-side catalog organized by input and output form, see [What LLMs are good at]({{< ref "ai/heuristics/what-llms-are-good-at" >}}).
 
@@ -85,7 +85,7 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## C3. Turning everyday input into structured records
 
 
-**What the LLM does.** Turns everyday language, photos, scans, or voice notes into typed records with validated fields—a payment transaction, a meal log, an invoice, a mileage entry, or an inspection form.
+**What the LLM does.** Turns everyday language, photos, scans, or voice notes into typed records with validated fields -- a payment transaction, a meal log, an invoice, a mileage entry, or an inspection form.
 
 **What makes it hard.**
 
@@ -117,7 +117,7 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## C5. Portable memory and working context across tools and applications
 
 
-**What the LLM does.** Keeps a user's or team's context in a controlled store and supplies scoped slices to the tools and AI services they use—or passes working findings, tasks, and decisions with provenance between independent applications under explicit read and write grants.
+**What the LLM does.** Keeps a user's or team's context in a controlled store and supplies scoped slices to the tools and AI services they use -- or passes working findings, tasks, and decisions with provenance between independent applications under explicit read and write grants.
 
 **What makes it hard.**
 
@@ -139,7 +139,7 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 
 **What makes it hard.**
 
-- Executable but semantically wrong queries—for example, aggregating trace durations without grouping by trace ID first ([Evaluation failure modes]({{< ref "ai-engineering/concepts/evaluation/evaluation-failure-modes" >}})).
+- Executable but semantically wrong queries -- for example, aggregating trace durations without grouping by trace ID first ([Evaluation failure modes]({{< ref "ai-engineering/concepts/evaluation/evaluation-failure-modes" >}})).
 - Evolving schemas, ambiguous business metric definitions, and loosely formatted spreadsheets.
 
 **Evaluate.** RF (numerical answers can be checked against reference queries), GR, CP.
@@ -166,7 +166,7 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## C8. Grounding mentions in an organization's private names and assets
 
 
-**What the LLM does.** Maps a spoken or written mention to an entity in an organization's own register—such as a customer account, repository symbol, SKU, project code, or physical pipe segment—using retrieved candidates and context rather than parametric memory, and returns either a grounded entity with evidence or a clarifying question.
+**What the LLM does.** Maps a spoken or written mention to an entity in an organization's own register -- such as a customer account, repository symbol, SKU, project code, or physical pipe segment -- using retrieved candidates and context rather than parametric memory, and returns either a grounded entity with evidence or a clarifying question.
 
 **What makes it hard.**
 
@@ -265,7 +265,7 @@ The **Evaluate** column names which aspects of an evaluation harness each capabi
 ## C14. Coordinating multi-step workflows and engagements across people and systems
 
 
-**What the LLM does.** Tracks an ongoing request, onboarding intake, or professional engagement across participants and tools—collecting missing documents, answering routine status questions, scheduling steps, drafting follow-ups, and updating operational trackers (`P2`, `P6`, `P7`, `P8`, `P9`).
+**What the LLM does.** Tracks an ongoing request, onboarding intake, or professional engagement across participants and tools -- collecting missing documents, answering routine status questions, scheduling steps, drafting follow-ups, and updating operational trackers (`P2`, `P6`, `P7`, `P8`, `P9`).
 
 **What makes it hard.**
 

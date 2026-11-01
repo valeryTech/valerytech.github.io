@@ -208,4 +208,4 @@ When assigning work, name the task directory in the request, for example "Work o
 ## References
 
 
-- OpenAI (2026). [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/). ^openai-2026-harness
+- <span id="openai-2026-harness"></span>OpenAI (2026). [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/).

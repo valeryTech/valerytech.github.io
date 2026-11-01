@@ -284,13 +284,13 @@ Open research question: **what should the actual "commitment gate" between AI-po
 ## References
 
 
-- Agrawal, A., & Sharma, A. (2026). [AI Prototyping Is Changing How We Build Products at Uber](https://www.uber.com/gb/en/blog/ai-prototyping/). Uber Blog. ^agrawal-2026
-- Beck, K. (2025). [Augmented Coding: Beyond the Vibes](https://kentbeck.com/summaries/augmented-coding-beyond-the-vibes/). ^beck-2025
-- Cagan, M. (2025). [Prototypes vs Products](https://www.svpg.com/prototypes-vs-products/). Silicon Valley Product Group. ^cagan-2025
-- Cagan, M. (2026). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group. ^cagan-2026
-- Doernenburg, E. (2026). [Assessing internal quality while coding with an agent](https://martinfowler.com/articles/exploring-gen-ai/ccmenu-quality.html). martinfowler.com. ^doernenburg-2026
-- Mehta, R. (2026). [The best prototypes get thrown away](https://blog.ravi-mehta.com/p/the-best-prototypes-get-thrown-away). Ravi Mehta's Blog. ^mehta-2026
-- Torres, T. (2025a). [Building My First AI Product: 6 Lessons from My 90-Day Deep Dive](https://www.producttalk.org/ai-playbook/). Product Talk. ^torres-2025a
-- Torres, T. (2025b). [How I Designed & Implemented Evals for Product Talk's Interview Coach](https://www.producttalk.org/interview-coach-evals/). Product Talk. ^torres-2025b
-- Willison, S. (2026). [Vibe coding and agentic engineering are getting closer than I'd like](https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/). Simon Willison's Weblog. ^willison-2026
-- WorkOS (2026). [How Product Design is Evolving with AI](https://workos.com/blog/how-product-design-is-evolving-with-ai). WorkOS Blog. ^workos-2026
+- <span id="agrawal-2026"></span>Agrawal, A., & Sharma, A. (2026). [AI Prototyping Is Changing How We Build Products at Uber](https://www.uber.com/gb/en/blog/ai-prototyping/). Uber Blog.
+- <span id="beck-2025"></span>Beck, K. (2025). [Augmented Coding: Beyond the Vibes](https://kentbeck.com/summaries/augmented-coding-beyond-the-vibes/).
+- <span id="cagan-2025"></span>Cagan, M. (2025). [Prototypes vs Products](https://www.svpg.com/prototypes-vs-products/). Silicon Valley Product Group.
+- <span id="cagan-2026"></span>Cagan, M. (2026). [Build to Learn vs Build to Earn](https://www.svpg.com/build-to-learn-vs-build-to-earn/). Silicon Valley Product Group.
+- <span id="doernenburg-2026"></span>Doernenburg, E. (2026). [Assessing internal quality while coding with an agent](https://martinfowler.com/articles/exploring-gen-ai/ccmenu-quality.html). martinfowler.com.
+- <span id="mehta-2026"></span>Mehta, R. (2026). [The best prototypes get thrown away](https://blog.ravi-mehta.com/p/the-best-prototypes-get-thrown-away). Ravi Mehta's Blog.
+- <span id="torres-2025a"></span>Torres, T. (2025a). [Building My First AI Product: 6 Lessons from My 90-Day Deep Dive](https://www.producttalk.org/ai-playbook/). Product Talk.
+- <span id="torres-2025b"></span>Torres, T. (2025b). [How I Designed & Implemented Evals for Product Talk's Interview Coach](https://www.producttalk.org/interview-coach-evals/). Product Talk.
+- <span id="willison-2026"></span>Willison, S. (2026). [Vibe coding and agentic engineering are getting closer than I'd like](https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/). Simon Willison's Weblog.
+- <span id="workos-2026"></span>WorkOS (2026). [How Product Design is Evolving with AI](https://workos.com/blog/how-product-design-is-evolving-with-ai). WorkOS Blog.

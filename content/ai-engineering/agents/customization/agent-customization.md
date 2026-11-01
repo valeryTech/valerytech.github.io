@@ -131,12 +131,12 @@ Step 31 moved instruction files, skills, agent roles, and harness settings from 
 ## References
 
 
-- Böckeler, B. (2026). [Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html). martinfowler.com. ^bockeler-2026
-- Diaz, J., Gayoso, J., Cimminio, A., and Perez, J. (2026). [Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork](https://arxiv.org/abs/2609.00252). arXiv:2609.00252. ^diaz-2026
-- Factory (2026a). [Subagents](https://docs.factory.com/docs/harness/subagents). Droid documentation. ^factory-2026-subagents
-- Factory (2026b). [Hierarchical Settings and Org Control](https://docs.factory.com/docs/enterprise/hierarchical-settings-and-org-control). Droid documentation. ^factory-2026-hierarchy
-- VS Code docs (a). [Understand agent harnesses](https://code.visualstudio.com/docs/agents/concepts/agent-harnesses). ^vscode-harnesses
-- VS Code docs (b). [Custom agent file reference](https://code.visualstudio.com/docs/agents/reference/custom-agent-file-reference). ^vscode-agent-file
-- VS Code docs (c). [Customization concepts](https://code.visualstudio.com/docs/agents/concepts/customization). ^vscode-customization
-- VS Code docs (d). [Agent plugins](https://code.visualstudio.com/docs/agent-customization/agent-plugins). ^vscode-plugins
-- VS Code docs (e). [Custom agents](https://code.visualstudio.com/docs/agent-customization/custom-agents). ^vscode-custom-agents
+- <span id="bockeler-2026"></span>Böckeler, B. (2026). [Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html). martinfowler.com.
+- <span id="diaz-2026"></span>Diaz, J., Gayoso, J., Cimminio, A., and Perez, J. (2026). [Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork](https://arxiv.org/abs/2609.00252). arXiv:2609.00252.
+- <span id="factory-2026-subagents"></span>Factory (2026a). [Subagents](https://docs.factory.com/docs/harness/subagents). Droid documentation.
+- <span id="factory-2026-hierarchy"></span>Factory (2026b). [Hierarchical Settings and Org Control](https://docs.factory.com/docs/enterprise/hierarchical-settings-and-org-control). Droid documentation.
+- <span id="vscode-harnesses"></span>VS Code docs (a). [Understand agent harnesses](https://code.visualstudio.com/docs/agents/concepts/agent-harnesses).
+- <span id="vscode-agent-file"></span>VS Code docs (b). [Custom agent file reference](https://code.visualstudio.com/docs/agents/reference/custom-agent-file-reference).
+- <span id="vscode-customization"></span>VS Code docs (c). [Customization concepts](https://code.visualstudio.com/docs/agents/concepts/customization).
+- <span id="vscode-plugins"></span>VS Code docs (d). [Agent plugins](https://code.visualstudio.com/docs/agent-customization/agent-plugins).
+- <span id="vscode-custom-agents"></span>VS Code docs (e). [Custom agents](https://code.visualstudio.com/docs/agent-customization/custom-agents).

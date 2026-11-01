@@ -251,7 +251,7 @@ AI systems improve through iteration:
 6. Deploy cautiously.
 7. Monitor production outcomes.
 
-This is the operational loop that [evaluation harnesses and platforms]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace) are meant to support—implemented as a runnable five-stage prototype in [Phased]({{< ref "projects/phased" >}}) ([GitHub](https://github.com/valery-judah/phased)).
+This is the operational loop that [evaluation harnesses and platforms]({{< ref "ai-engineering/evaluation/framework-v2/subsystem-and-production" >}}#harness-and-wider-workspace) are meant to support -- implemented as a runnable five-stage prototype in [Phased]({{< ref "projects/phased" >}}) ([GitHub](https://github.com/valery-judah/phased)).
 
 Without experimentation, AI engineering becomes guesswork.
 

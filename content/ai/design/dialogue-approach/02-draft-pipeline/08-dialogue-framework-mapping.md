@@ -127,13 +127,13 @@ Original text: [example.md](/ai/design/dialogue-approach/02-draft-pipeline/08-di
 ## References
 
 
-- Amazon Web Services. [Configure next steps in the conversation](https://docs.aws.amazon.com/lexv2/latest/dg/paths-nextstep.html). Amazon Lex V2 Developer Guide. ^aws-lex-next-steps
-- Amazon Web Services. [Confirmation](https://docs.aws.amazon.com/lexv2/latest/dg/intent-confirm.html). Amazon Lex V2 Developer Guide. ^aws-lex-confirmation
-- Amazon Web Services. [PostText](https://docs.aws.amazon.com/lex/latest/dg/API_runtime_PostText.html). Amazon Lex V1 API Reference. ^aws-lex-posttext
-- Amazon Web Services. [Slots](https://docs.aws.amazon.com/lexv2/latest/dg/intent-slots.html). Amazon Lex V2 Developer Guide. ^aws-lex-slots
-- Jacqmin, L. (2022). [Dialogue State Tracking: past, present, and future](https://talep.lis-lab.fr/seminars/2022-01-13-jacqmin.pdf). TALEP seminar slides, Aix-Marseille University, 13 January 2022. ^jacqmin-2022
-- Janik, P. (2021). [RASA - requested_slot](https://dev.to/petr7555/rasa-requestedslot-4ai7). DEV Community. ^janik-2021
-- Jurafsky, D., & Martin, J. H. (2026). [Frame-Based Dialogue Systems](https://web.stanford.edu/~jurafsky/slp3/K.pdf). Appendix K of *Speech and Language Processing*, 3rd edition draft. [PDF](/sources/15c773945807396b696ab2a8e25a9595.bin). ^jurafsky-2026
-- Rasa. [Forms](https://rasa.com/docs/rasa/forms/). Rasa documentation. ^rasa-forms
-- Schulz, H., Zumer, J., El Asri, L., & Sharma, S. (2017). [A Frame Tracking Model for Memory-Enhanced Dialogue Systems](https://aclanthology.org/W17-2626/). 2nd Workshop on Representation Learning for NLP. [doi:10.18653/v1/W17-2626](https://doi.org/10.18653/v1/W17-2626). ^schulz-2017
-- Sun, Z., Huang, Z., & Ding, N. (2022). [On Tracking Dialogue State by Inheriting Slot Values in Mentioned Slot Pools](https://www.ijcai.org/proceedings/2022/607). IJCAI 2022. [doi:10.24963/ijcai.2022/607](https://doi.org/10.24963/ijcai.2022/607). ^sun-2022
+- <span id="aws-lex-next-steps"></span>Amazon Web Services. [Configure next steps in the conversation](https://docs.aws.amazon.com/lexv2/latest/dg/paths-nextstep.html). Amazon Lex V2 Developer Guide.
+- <span id="aws-lex-confirmation"></span>Amazon Web Services. [Confirmation](https://docs.aws.amazon.com/lexv2/latest/dg/intent-confirm.html). Amazon Lex V2 Developer Guide.
+- <span id="aws-lex-posttext"></span>Amazon Web Services. [PostText](https://docs.aws.amazon.com/lex/latest/dg/API_runtime_PostText.html). Amazon Lex V1 API Reference.
+- <span id="aws-lex-slots"></span>Amazon Web Services. [Slots](https://docs.aws.amazon.com/lexv2/latest/dg/intent-slots.html). Amazon Lex V2 Developer Guide.
+- <span id="jacqmin-2022"></span>Jacqmin, L. (2022). [Dialogue State Tracking: past, present, and future](https://talep.lis-lab.fr/seminars/2022-01-13-jacqmin.pdf). TALEP seminar slides, Aix-Marseille University, 13 January 2022.
+- <span id="janik-2021"></span>Janik, P. (2021). [RASA - requested_slot](https://dev.to/petr7555/rasa-requestedslot-4ai7). DEV Community.
+- <span id="jurafsky-2026"></span>Jurafsky, D., & Martin, J. H. (2026). [Frame-Based Dialogue Systems](https://web.stanford.edu/~jurafsky/slp3/K.pdf). Appendix K of *Speech and Language Processing*, 3rd edition draft. [PDF](/sources/15c773945807396b696ab2a8e25a9595.bin).
+- <span id="rasa-forms"></span>Rasa. [Forms](https://rasa.com/docs/rasa/forms/). Rasa documentation.
+- <span id="schulz-2017"></span>Schulz, H., Zumer, J., El Asri, L., & Sharma, S. (2017). [A Frame Tracking Model for Memory-Enhanced Dialogue Systems](https://aclanthology.org/W17-2626/). 2nd Workshop on Representation Learning for NLP. [doi:10.18653/v1/W17-2626](https://doi.org/10.18653/v1/W17-2626).
+- <span id="sun-2022"></span>Sun, Z., Huang, Z., & Ding, N. (2022). [On Tracking Dialogue State by Inheriting Slot Values in Mentioned Slot Pools](https://www.ijcai.org/proceedings/2022/607). IJCAI 2022. [doi:10.24963/ijcai.2022/607](https://doi.org/10.24963/ijcai.2022/607).

@@ -401,26 +401,26 @@ Further reading:
 ## References
 
 
-- Anthropic (2024). [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). ^anthropic-2024-agents
-- Anthropic (2025a). [Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model). ^anthropic-2025-tracing
-- Anthropic (2025b). [Writing effective tools for agents -- with agents](https://www.anthropic.com/engineering/writing-tools-for-agents). ^anthropic-2025-tools
-- Anthropic (2025c). [Code execution with MCP: building more efficient agents](https://www.anthropic.com/engineering/code-execution-with-mcp). ^anthropic-2025-code-execution
-- Anthropic (2025d). [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents). ^anthropic-2025-harnesses
-- Anthropic (2026a). [How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude). ^anthropic-2026-containment
-- Anthropic (2026b). [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents). ^anthropic-2026-evals
-- Cheng, Huang, Gu, Song, Chen, Dong, Zhao, Wen and Wei (2026). [Computer Environments Elicit General Agentic Intelligence in LLMs](https://arxiv.org/abs/2601.16206v3). arXiv:2601.16206v3. Earlier versions were titled *LLM-in-Sandbox Elicits General Agentic Intelligence*. ^cheng-2026
-- Fowler, Martin. [Harvested Platform](https://martinfowler.com/bliki/HarvestedPlatform.html). ^fowler-harvested-platform
-- Fowler, Martin. [Is Design Dead?](https://martinfowler.com/articles/designDead.html). ^fowler-design-dead
-- Fowler, Martin. [YAGNI](https://martinfowler.com/bliki/Yagni.html). ^fowler-yagni
-- Kim et al. (Google Research, 2025). [Towards a science of scaling agent systems: when and why agent systems work](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/). ^kim-2025-scaling
-- Kwa, West, Becker et al. (METR, 2025). [Measuring AI Ability to Complete Long Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/). ^kwa-2025-metr
-- Metz, Sandi (2016). [The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction). ^metz-2016
-- OpenAI (2025). [Introducing Codex](https://openai.com/index/introducing-codex/). ^openai-2025-codex
-- OpenAI (2026a). [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/). ^openai-2026-harness
-- OpenAI (2026b). [Introducing the Agents API](https://openai.com/index/introducing-the-agents-api/). ^openai-2026-agents-api
-- Sutton, Rich (2019). [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html). ^sutton-2019
-- Wang et al. (2023). [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291). arXiv:2305.16291. ^wang-2023-voyager
-- Wang et al. (2024). [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030) (CodeAct). arXiv:2402.01030. ^wang-2024-codeact
-- Yang et al. (2024). [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](https://arxiv.org/abs/2405.15793). arXiv:2405.15793. ^yang-2024-swe-agent
-- Yao et al. (2023). [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629). arXiv:2210.03629. ^yao-2023-react
-- Yao, Shinn, Razavi and Narasimhan (2024). [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045. ^yao-2024-tau-bench
+- <span id="anthropic-2024-agents"></span>Anthropic (2024). [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents).
+- <span id="anthropic-2025-tracing"></span>Anthropic (2025a). [Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model).
+- <span id="anthropic-2025-tools"></span>Anthropic (2025b). [Writing effective tools for agents -- with agents](https://www.anthropic.com/engineering/writing-tools-for-agents).
+- <span id="anthropic-2025-code-execution"></span>Anthropic (2025c). [Code execution with MCP: building more efficient agents](https://www.anthropic.com/engineering/code-execution-with-mcp).
+- <span id="anthropic-2025-harnesses"></span>Anthropic (2025d). [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents).
+- <span id="anthropic-2026-containment"></span>Anthropic (2026a). [How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude).
+- <span id="anthropic-2026-evals"></span>Anthropic (2026b). [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents).
+- <span id="cheng-2026"></span>Cheng, Huang, Gu, Song, Chen, Dong, Zhao, Wen and Wei (2026). [Computer Environments Elicit General Agentic Intelligence in LLMs](https://arxiv.org/abs/2601.16206v3). arXiv:2601.16206v3. Earlier versions were titled *LLM-in-Sandbox Elicits General Agentic Intelligence*.
+- <span id="fowler-harvested-platform"></span>Fowler, Martin. [Harvested Platform](https://martinfowler.com/bliki/HarvestedPlatform.html).
+- <span id="fowler-design-dead"></span>Fowler, Martin. [Is Design Dead?](https://martinfowler.com/articles/designDead.html).
+- <span id="fowler-yagni"></span>Fowler, Martin. [YAGNI](https://martinfowler.com/bliki/Yagni.html).
+- <span id="kim-2025-scaling"></span>Kim et al. (Google Research, 2025). [Towards a science of scaling agent systems: when and why agent systems work](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/).
+- <span id="kwa-2025-metr"></span>Kwa, West, Becker et al. (METR, 2025). [Measuring AI Ability to Complete Long Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/).
+- <span id="metz-2016"></span>Metz, Sandi (2016). [The Wrong Abstraction](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction).
+- <span id="openai-2025-codex"></span>OpenAI (2025). [Introducing Codex](https://openai.com/index/introducing-codex/).
+- <span id="openai-2026-harness"></span>OpenAI (2026a). [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/).
+- <span id="openai-2026-agents-api"></span>OpenAI (2026b). [Introducing the Agents API](https://openai.com/index/introducing-the-agents-api/).
+- <span id="sutton-2019"></span>Sutton, Rich (2019). [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html).
+- <span id="wang-2023-voyager"></span>Wang et al. (2023). [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291). arXiv:2305.16291.
+- <span id="wang-2024-codeact"></span>Wang et al. (2024). [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030) (CodeAct). arXiv:2402.01030.
+- <span id="yang-2024-swe-agent"></span>Yang et al. (2024). [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](https://arxiv.org/abs/2405.15793). arXiv:2405.15793.
+- <span id="yao-2023-react"></span>Yao et al. (2023). [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629). arXiv:2210.03629.
+- <span id="yao-2024-tau-bench"></span>Yao, Shinn, Razavi and Narasimhan (2024). [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045). arXiv:2406.12045.

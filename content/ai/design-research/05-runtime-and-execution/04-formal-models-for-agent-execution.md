@@ -520,18 +520,18 @@ and reason about a composition containing both hard guarantees and empirical rel
 
 These entries are copied from the [shared bibliography]({{< ref "ai/design-research/06-research-reports/01-programmable-probabilistic-agent-computation" >}}#references).
 
-- Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111. ^banerjee-2026
-- Cheney, James, Paolo Missier, and Luc Moreau, eds. (2013). [Constraints of the PROV Data Model](https://www.w3.org/TR/prov-constraints/). W3C Recommendation. ^cheney-2013
-- Hoare, C. A. R. (1969). [An Axiomatic Basis for Computer Programming](https://doi.org/10.1145/363235.363259). *Communications of the ACM* 12(10):576-580. doi:10.1145/363235.363259. ^hoare-1969
-- Kamath, Adharsh, et al. (2025). [Enforcing Temporal Constraints for LLM Agents](https://arxiv.org/abs/2512.23738). arXiv:2512.23738 (Agent-C). ^kamath-2025
-- Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024. ^khattab-2024
-- Liu, Yanming, et al. (2026). [ToolGate: Contract-Grounded and Verified Tool Execution for LLMs](https://aclanthology.org/2026.findings-acl.470/). Findings of ACL 2026. ^liu-2026
-- Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564. ^lucassen-1988
-- Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32. ^pnueli-1977
-- Project note (user-provided). *compiler-approach.md*. ^note-compiler-approach
-- van der Aalst, W. M. P. (1998). [The Application of Petri Nets to Workflow Management](https://doi.org/10.1142/S0218126698000043). *Journal of Circuits, Systems and Computers* 8(1):21-66. doi:10.1142/S0218126698000043. ^van-der-aalst-1998
-- W3C (2013). [PROV Model Primer](https://www.w3.org/TR/prov-primer/). W3C Working Group Note. ^w3c-2013-prov-primer
-- Wenz, Fabian, Felix Treutwein, Kai Arenja, Çagatay Demiralp, and Michael Stonebraker (2026). [An Alternate Agentic AI Architecture (It's About the Data)](https://arxiv.org/abs/2604.21413). arXiv:2604.21413 (RUBICON). ^wenz-2026
+- <span id="banerjee-2026"></span>Banerjee, Debangshu, Changming Xu, and Gagandeep Singh (2026). [SEVerA: Verified Synthesis of Self-Evolving Agents](https://arxiv.org/abs/2603.25111). arXiv:2603.25111.
+- <span id="cheney-2013"></span>Cheney, James, Paolo Missier, and Luc Moreau, eds. (2013). [Constraints of the PROV Data Model](https://www.w3.org/TR/prov-constraints/). W3C Recommendation.
+- <span id="hoare-1969"></span>Hoare, C. A. R. (1969). [An Axiomatic Basis for Computer Programming](https://doi.org/10.1145/363235.363259). *Communications of the ACM* 12(10):576-580. doi:10.1145/363235.363259.
+- <span id="kamath-2025"></span>Kamath, Adharsh, et al. (2025). [Enforcing Temporal Constraints for LLM Agents](https://arxiv.org/abs/2512.23738). arXiv:2512.23738 (Agent-C).
+- <span id="khattab-2024"></span>Khattab, Omar, et al. (2024). [DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f1cf02ce09757f57c3b93c0db83181e0-Abstract-Conference.html). ICLR 2024.
+- <span id="liu-2026"></span>Liu, Yanming, et al. (2026). [ToolGate: Contract-Grounded and Verified Tool Execution for LLMs](https://aclanthology.org/2026.findings-acl.470/). Findings of ACL 2026.
+- <span id="lucassen-1988"></span>Lucassen, John M., and David K. Gifford (1988). [Polymorphic Effect Systems](https://doi.org/10.1145/73560.73564). POPL 1988, pp. 47-57. doi:10.1145/73560.73564.
+- <span id="pnueli-1977"></span>Pnueli, Amir (1977). [The Temporal Logic of Programs](https://doi.org/10.1109/SFCS.1977.32). FOCS 1977, pp. 46-57. doi:10.1109/SFCS.1977.32.
+- <span id="note-compiler-approach"></span>Project note (user-provided). *compiler-approach.md*.
+- <span id="van-der-aalst-1998"></span>van der Aalst, W. M. P. (1998). [The Application of Petri Nets to Workflow Management](https://doi.org/10.1142/S0218126698000043). *Journal of Circuits, Systems and Computers* 8(1):21-66. doi:10.1142/S0218126698000043.
+- <span id="w3c-2013-prov-primer"></span>W3C (2013). [PROV Model Primer](https://www.w3.org/TR/prov-primer/). W3C Working Group Note.
+- <span id="wenz-2026"></span>Wenz, Fabian, Felix Treutwein, Kai Arenja, Çagatay Demiralp, and Michael Stonebraker (2026). [An Alternate Agentic AI Architecture (It's About the Data)](https://arxiv.org/abs/2604.21413). arXiv:2604.21413 (RUBICON).
 
 ## A DSL could hide almost all of that machinery
 

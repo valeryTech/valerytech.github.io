@@ -35,7 +35,7 @@ Technical research in areas such as grounding, evaluation harnesses, context sto
 Treating every useful invention as "therefore build a standalone startup" confuses two separate decisions:
 
 1. **The invention question:** Did this work establish a genuinely new or more reliable capability?
-2. **The commercialization question:** Which vehicle captures or spreads its value best—a new venture, a feature inside an existing product, an SDK or license, an IP transfer, open-source infrastructure, or further research until a sharp use case appears?
+2. **The commercialization question:** Which vehicle captures or spreads its value best -- a new venture, a feature inside an existing product, an SDK or license, an IP transfer, open-source infrastructure, or further research until a sharp use case appears?
 
 Empirical work on technology commercialization highlights three cautions for technical founders:
 
@@ -46,7 +46,7 @@ Empirical work on technology commercialization highlights three cautions for tec
 ## Studying how ordinary products were found, framed, and bought
 
 
-Polished startup summaries compress a messy discovery path into "founder spotted a market, pitched investors, and built the product." Reconstructing how ordinary B2B and consumer software actually took shape—products such as Slack, Calendly, Figma, Notion, or Linear—shows how an internal workaround becomes a market category.
+Polished startup summaries compress a messy discovery path into "founder spotted a market, pitched investors, and built the product." Reconstructing how ordinary B2B and consumer software actually took shape -- products such as Slack, Calendly, Figma, Notion, or Linear -- shows how an internal workaround becomes a market category.
 
 Six questions make product case studies operational:
 
@@ -57,7 +57,7 @@ Six questions make product case studies operational:
 5. **Distribution and buying:** How does one user or team adopt it easily, and what controls later persuade an organization to pay?
 6. **Defensibility:** What keeps the company valuable once competitors copy the surface interface?
 
-Slack illustrates why these six layers differ from a pitch-deck narrative. Tiny Speck originally built an internal IRC-based communication system with persistent history, search, and integrations for its distributed game studio; only after the game shut down did the team test whether external companies valued that internal tool ([High 2016](#high-2016); [First Round Review](#first-round-slack)). Roughly 70–80% of early prospects reported using "nothing" for team messaging—meaning fragmented email lists, SMS, and ad-hoc chat—so Slack had to teach buyers to recognize fragmented team communication as a solvable cost ([First Round Review](#first-round-slack)). Stewart Butterfield's internal memo *We Don't Sell Saddles Here* framed the product around organizational outcomes—searchable knowledge, lower communication overhead, and faster decisions—rather than group-chat features ([Butterfield 2013](#butterfield-2013)). Bottom-up team adoption avoided upfront enterprise procurement, while security, administration, and compliance controls later enabled company-wide enterprise deals ([Thompson 2019](#thompson-2019)).
+Slack illustrates why these six layers differ from a pitch-deck narrative. Tiny Speck originally built an internal IRC-based communication system with persistent history, search, and integrations for its distributed game studio; only after the game shut down did the team test whether external companies valued that internal tool ([High 2016](#high-2016); [First Round Review](#first-round-slack)). Roughly 70-80% of early prospects reported using "nothing" for team messaging -- meaning fragmented email lists, SMS, and ad-hoc chat -- so Slack had to teach buyers to recognize fragmented team communication as a solvable cost ([First Round Review](#first-round-slack)). Stewart Butterfield's internal memo *We Don't Sell Saddles Here* framed the product around organizational outcomes -- searchable knowledge, lower communication overhead, and faster decisions -- rather than group-chat features ([Butterfield 2013](#butterfield-2013)). Bottom-up team adoption avoided upfront enterprise procurement, while security, administration, and compliance controls later enabled company-wide enterprise deals ([Thompson 2019](#thompson-2019)).
 
 | Source | Best use when studying existing products |
 | --- | --- |
@@ -71,9 +71,9 @@ Slack illustrates why these six layers differ from a pitch-deck narrative. Tiny 
 ## Storyboarding the user's experience
 
 
-Once a candidate problem and workflow step are chosen, writing feature lists in a spreadsheet often hides what happens around the software. Storyboarding maps the end-to-end human episode—who the people are, where they are standing, what information is missing or noisy, how they feel at the moment of truth, and what happens before and after they touch the screen.
+Once a candidate problem and workflow step are chosen, writing feature lists in a spreadsheet often hides what happens around the software. Storyboarding maps the end-to-end human episode -- who the people are, where they are standing, what information is missing or noisy, how they feel at the moment of truth, and what happens before and after they touch the screen.
 
-Airbnb used Disney-style storyboarding ("Project Snow White") across its guest, host, and hiring journeys to force concrete design choices—such as how tired guests feel arriving at a listing with luggage—which revealed that most of the customer experience happened offline and made mobile messaging and on-trip tools the company's central priority ([Kessler 2012](#kessler-2012)).
+Airbnb used Disney-style storyboarding ("Project Snow White") across its guest, host, and hiring journeys to force concrete design choices -- such as how tired guests feel arriving at a listing with luggage -- which revealed that most of the customer experience happened offline and made mobile messaging and on-trip tools the company's central priority ([Kessler 2012](#kessler-2012)).
 
 For AI products, storyboarding is particularly effective at exposing **handoff and failure moments**:
 
@@ -84,20 +84,20 @@ For AI products, storyboarding is particularly effective at exposing **handoff a
 ## References
 
 
-- Åstebro, T. and Serrano, C. J. (2011). [Business Partners, Financing, and the Commercialization of Inventions](https://www.nber.org/papers/w17181). NBER Working Paper 17181. ^astebro-2011
-- Braunerhjelm, P. and Svensson, R. (2010). [The inventor's role: was Schumpeter right?](https://ideas.repec.org/a/spr/joevec/v20y2010i3p413-444.html). Journal of Evolutionary Economics, 20(3), 413-444. ^braunerhjelm-2010
-- Butterfield, S. (2013). [We Don't Sell Saddles Here](https://www.nfx.com/post/slack-memo). Internal memo, reproduced via NFX. ^butterfield-2013
-- Chan, V. (2025). [The spark of innovation and the commercialization journey](https://news.mit.edu/2025/spark-of-innovation-commercialization-journey-vanessa-chan-0408). MIT News. ^chan-2025
-- Contrary Research. [Company Research Breakdowns](https://research.contrary.com/). ^contrary-research
-- Di Stefano, G., Gambardella, A., and Verona, G. (2012). [Technology push and demand pull perspectives in innovation studies: Current findings and future research directions](https://www.sciencedirect.com/science/article/pii/S0048733312000820). Research Policy, 41(8), 1283-1295. ^di-stefano-2012
-- First Round Review. [How Did Slack Grow So Fast? Inside the Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/). ^first-round-slack
-- Gans, J. S. and Stern, S. (2003). [The product market and the market for "ideas": commercialization strategies for technology entrepreneurs](https://www.sciencedirect.com/science/article/pii/S0048733302001038). Research Policy, 32(2), 333-350. ^gans-2003
-- Gilbert, B. and Rosenthal, D. [The Slack DPO](https://www.acquired.fm/episodes/the-slack-dpo). Acquired Podcast. ^gilbert-slack
-- Graham, P. (2012). [How to Get Startup Ideas](https://www.paulgraham.com/startupideas.html). ^graham-2012
-- High, P. (2016). [Slack's CEO On The Future Of The Fastest Growing Workplace Software Ever](https://www.forbes.com/sites/peterhigh/2016/11/07/slacks-ceo-on-the-future-of-the-fastest-growing-workplace-software-ever/). Forbes. ^high-2016
-- Kessler, S. (2012). [How Snow White Helped Airbnb's Mobile Mission](https://www.fastcompany.com/3002813/how-snow-white-helped-airbnbs-mobile-mission). Fast Company. ^kessler-2012
-- Kolev, J., Kreamer, A., and Nanda, R. (2022). [Of Academics and Creative Destruction: Startup Advantage in the Process of Innovation](https://www.nber.org/papers/w30362). NBER Working Paper 30362. ^kolev-2022
-- McCormick, P. [Slack: The Bulls are typing...](https://www.notboring.co/p/slack-the-bulls-are-typing-audio). Not Boring. ^mccormick-slack
-- MIT Orbit. [What is innovation?](https://orbit-kb.mit.edu/hc/en-us/articles/360040104151-What-is-innovation/). MIT Martin Trust Center. ^mit-orbit-innovation
-- Rachitsky, L. [A guide for finding product-market fit in B2B](https://www.lennysnewsletter.com/p/finding-product-market-fit). Lenny's Newsletter. ^rachitsky-pmf
-- Thompson, B. (2019). [Microsoft, Slack, Zoom, and the SaaS Opportunity](https://stratechery.com/2019/microsoft-slack-zoom-and-the-saas-opportunity/). Stratechery. ^thompson-2019
+- <span id="astebro-2011"></span>Åstebro, T. and Serrano, C. J. (2011). [Business Partners, Financing, and the Commercialization of Inventions](https://www.nber.org/papers/w17181). NBER Working Paper 17181.
+- <span id="braunerhjelm-2010"></span>Braunerhjelm, P. and Svensson, R. (2010). [The inventor's role: was Schumpeter right?](https://ideas.repec.org/a/spr/joevec/v20y2010i3p413-444.html). Journal of Evolutionary Economics, 20(3), 413-444.
+- <span id="butterfield-2013"></span>Butterfield, S. (2013). [We Don't Sell Saddles Here](https://www.nfx.com/post/slack-memo). Internal memo, reproduced via NFX.
+- <span id="chan-2025"></span>Chan, V. (2025). [The spark of innovation and the commercialization journey](https://news.mit.edu/2025/spark-of-innovation-commercialization-journey-vanessa-chan-0408). MIT News.
+- <span id="contrary-research"></span>Contrary Research. [Company Research Breakdowns](https://research.contrary.com/).
+- <span id="di-stefano-2012"></span>Di Stefano, G., Gambardella, A., and Verona, G. (2012). [Technology push and demand pull perspectives in innovation studies: Current findings and future research directions](https://www.sciencedirect.com/science/article/pii/S0048733312000820). Research Policy, 41(8), 1283-1295.
+- <span id="first-round-slack"></span>First Round Review. [How Did Slack Grow So Fast? Inside the Epic Launch Strategy](https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/).
+- <span id="gans-2003"></span>Gans, J. S. and Stern, S. (2003). [The product market and the market for "ideas": commercialization strategies for technology entrepreneurs](https://www.sciencedirect.com/science/article/pii/S0048733302001038). Research Policy, 32(2), 333-350.
+- <span id="gilbert-slack"></span>Gilbert, B. and Rosenthal, D. [The Slack DPO](https://www.acquired.fm/episodes/the-slack-dpo). Acquired Podcast.
+- <span id="graham-2012"></span>Graham, P. (2012). [How to Get Startup Ideas](https://www.paulgraham.com/startupideas.html).
+- <span id="high-2016"></span>High, P. (2016). [Slack's CEO On The Future Of The Fastest Growing Workplace Software Ever](https://www.forbes.com/sites/peterhigh/2016/11/07/slacks-ceo-on-the-future-of-the-fastest-growing-workplace-software-ever/). Forbes.
+- <span id="kessler-2012"></span>Kessler, S. (2012). [How Snow White Helped Airbnb's Mobile Mission](https://www.fastcompany.com/3002813/how-snow-white-helped-airbnbs-mobile-mission). Fast Company.
+- <span id="kolev-2022"></span>Kolev, J., Kreamer, A., and Nanda, R. (2022). [Of Academics and Creative Destruction: Startup Advantage in the Process of Innovation](https://www.nber.org/papers/w30362). NBER Working Paper 30362.
+- <span id="mccormick-slack"></span>McCormick, P. [Slack: The Bulls are typing...](https://www.notboring.co/p/slack-the-bulls-are-typing-audio). Not Boring.
+- <span id="mit-orbit-innovation"></span>MIT Orbit. [What is innovation?](https://orbit-kb.mit.edu/hc/en-us/articles/360040104151-What-is-innovation/). MIT Martin Trust Center.
+- <span id="rachitsky-pmf"></span>Rachitsky, L. [A guide for finding product-market fit in B2B](https://www.lennysnewsletter.com/p/finding-product-market-fit). Lenny's Newsletter.
+- <span id="thompson-2019"></span>Thompson, B. (2019). [Microsoft, Slack, Zoom, and the SaaS Opportunity](https://stratechery.com/2019/microsoft-slack-zoom-and-the-saas-opportunity/). Stratechery.
