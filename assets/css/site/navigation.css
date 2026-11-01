@@ -2,7 +2,9 @@
   --site-stack-parents: 0;
 }
 
-.content :is(h1, h2, h3, h4, h5, h6)[id] {
+/* Every in-page link target lands below the fixed header: headings, imported block anchors
+   such as cited references, and footnotes. */
+.content [id] {
   scroll-margin-top: calc(
     var(--hextra-navbar-height) + var(--site-layout-gap) + var(--site-breadcrumb-height, 0px) +
       var(--site-layout-gap)

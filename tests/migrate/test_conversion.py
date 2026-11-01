@@ -6,6 +6,7 @@ from pathlib import Path
 from scripts.migrate.attachments import MAX_PDF_BYTES
 from scripts.migrate.conversion import (
     RenderContext,
+    anchor_block_ids,
     callout_presentation,
     convert_document,
     normalize_math_delimiters,
@@ -553,6 +554,115 @@ class ConversionTests(unittest.TestCase):
         normalized = normalize_math_delimiters(text)
 
         self.assertEqual(normalize_math_delimiters(normalized), normalized)
+
+
+class BlockIdTests(unittest.TestCase):
+    """Obsidian block ids become anchors, so citations such as [[#^id|Author 2025]] scroll to them."""
+
+    def setUp(self) -> None:
+        self.workspace = make_workspace()
+        self.run = make_run(self.workspace)
+
+    def tearDown(self) -> None:
+        self.workspace.cleanup()
+
+    def convert(self, text: str) -> str:
+        note = next(note for note in self.run.plan.notes if note.target_ref == "system-design/topics/api")
+        rendered = convert_document(
+            parse_document(text),
+            RenderContext(
+                note=note,
+                note_index=self.run.note_index,
+                attachment_resolver=self.run.attachment_resolver,
+                report=self.run.report,
+                staging_root=self.workspace.work_root / "content",
+            ),
+            self.run.config.frontmatter_defaults,
+        )
+        return "\n\n".join(rendered.body_parts)
+
+    def test_a_reference_list_item_starts_with_its_anchor_and_loses_the_id(self) -> None:
+        text = "- Lipenkova, J. (2025). [The Art of AI Product Development](https://example.com/book). Manning. ^lipenkova-2025"
+
+        self.assertEqual(
+            anchor_block_ids(text),
+            '- <span id="lipenkova-2025"></span>Lipenkova, J. (2025). '
+            "[The Art of AI Product Development](https://example.com/book). Manning.",
+        )
+
+    def test_list_markers_task_boxes_and_nesting_stay_before_the_anchor(self) -> None:
+        text = "1. Ordered ^first\n    - Nested ^nested\n- [ ] Task ^task\n* Star ^star  "
+
+        self.assertEqual(
+            anchor_block_ids(text),
+            '1. <span id="first"></span>Ordered\n'
+            '    - <span id="nested"></span>Nested\n'
+            '- [ ] <span id="task"></span>Task\n'
+            '* <span id="star"></span>Star',
+        )
+
+    def test_a_paragraph_anchor_goes_before_its_first_line(self) -> None:
+        text = "Intro paragraph.\n\nFirst line of the claim\nand its last line. ^claim\n\n- Item\n  continues lazily ^item"
+
+        self.assertEqual(
+            anchor_block_ids(text),
+            "Intro paragraph.\n\n"
+            '<span id="claim"></span>First line of the claim\nand its last line.\n\n'
+            '- <span id="item"></span>Item\n  continues lazily',
+        )
+
+    def test_an_id_on_its_own_line_names_the_table_or_quote_above_it(self) -> None:
+        text = "| Name | Value |\n| --- | --- |\n| a | 1 |\n\n^results\n\n> Quoted\n> text\n\n^quote\n\nAfter."
+
+        self.assertEqual(
+            anchor_block_ids(text),
+            '| <span id="results"></span>Name | Value |\n| --- | --- |\n| a | 1 |\n\n\n'
+            '> <span id="quote"></span>Quoted\n> text\n\n\nAfter.',
+        )
+
+    def test_an_id_with_no_block_above_it_in_the_text_becomes_an_empty_block_anchor(self) -> None:
+        self.assertEqual(anchor_block_ids("^after-callout\n\nNext."), '<div id="after-callout"></div>\n\nNext.')
+
+    def test_carets_in_code_math_and_mid_line_text_stay_as_written(self) -> None:
+        text = (
+            "Run `git rev-list HEAD ^main\n--count` to count.\n\n"
+            "$$\nP = p ^k\n\\sum_{k=1}^K\n$$\n\n"
+            "\\[\nq = r ^n\n\\]\n\n"
+            "Powers like 2^10 and x ^ y stay.\n\n"
+            "Superscript^2"
+        )
+
+        self.assertEqual(anchor_block_ids(text), text)
+
+    def test_ids_are_lowercased_like_the_links_that_point_at_them(self) -> None:
+        self.assertEqual(anchor_block_ids("- Smith (2020). ^Smith-2020"), '- <span id="smith-2020"></span>Smith (2020).')
+
+    def test_citations_and_references_render_with_matching_anchors(self) -> None:
+        body = self.convert(
+            "Claim ([[#^smith-2020|Smith 2020]]; [Doe 2021](#^doe-2021); [[caching#^ttl|TTL]]).\n"
+            "\n"
+            "> [!note] Source\n"
+            "> - Smith (2020). Paper. ^smith-2020\n"
+            "\n"
+            "## References\n"
+            "\n"
+            "- Doe (2021). [Book](https://example.com/book). ^doe-2021\n"
+            "\n"
+            "```text\n"
+            "literal ^kept\n"
+            "```"
+        )
+
+        self.assertIn(
+            "Claim ([Smith 2020](#smith-2020); [Doe 2021](#doe-2021); "
+            '[TTL]({{< ref "system-design/topics/caching" >}}#ttl)).',
+            body,
+        )
+        self.assertIn('- <span id="smith-2020"></span>Smith (2020). Paper.\n{{< /callout >}}', body)
+        self.assertIn('- <span id="doe-2021"></span>Doe (2021). [Book](https://example.com/book).', body)
+        self.assertIn("```text\nliteral ^kept\n```", body)
+        self.assertNotIn("^smith-2020", body)
+        self.assertNotIn("^doe-2021", body)
 
 
 if __name__ == "__main__":

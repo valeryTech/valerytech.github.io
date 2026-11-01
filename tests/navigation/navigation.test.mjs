@@ -2824,6 +2824,21 @@ test('deep links and clicked outline entries select the exact heading below the 
   assert.ok(bounds.y >= 56 && bounds.y < 160, `Heading visible below navbar: ${bounds.y}`);
 });
 
+test('citation links scroll to their imported reference below the fixed header', async (t) => {
+  // A short window lets the short fixture page scroll its reference up to the sticky header.
+  const page = await pageFor(t, fixtureBase + '/system-design/integrated-test-pages/migration-smoke/', 1440);
+  await page.setViewportSize({ width: 1440, height: 400 });
+  const reference = page.locator('[id="smoke-reference"]');
+  assert.equal(await reference.evaluate((anchor) => anchor.closest('li').textContent.trim()), 'Smoke, T. (2026). A reference the citation link above scrolls to.');
+  await page.locator('.content a[href="#smoke-reference"]').click();
+  await page.waitForFunction(() => location.hash === '#smoke-reference');
+  await page.waitForFunction(() => {
+    const stack = document.querySelector('.site-breadcrumb-sticky').getBoundingClientRect().bottom;
+    const top = document.getElementById('smoke-reference').getBoundingClientRect().top;
+    return top >= stack - 1 && top < stack + 24;
+  });
+});
+
 test('late active headings remain visible inside the scrolling outline', async (t) => {
   const page = await pageFor(t);
   await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));

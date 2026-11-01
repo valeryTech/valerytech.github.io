@@ -204,6 +204,8 @@ The task runs rclone in Docker and makes the bucket's `sources/` match `content/
 
 An unresolved wiki link with a label, such as a link into an excluded folder, renders as its label; one without a label stays literal text.
 
+An Obsidian block id at the end of a paragraph or list item, such as a reference ending in `^lipenkova-2025`, becomes an empty `<span id="lipenkova-2025"></span>` at the start of that block and leaves the visible text; an id alone on the line after a table, quote or list anchors that block. Citations written as `[[#^lipenkova-2025|Lipenkova 2025]]`, `[[note#^id|label]]` or `[label](#^id)` link to the anchor, and `navigation.css` gives every in-page target the headings' clearance below the fixed header. A `^` inside code or math stays as written.
+
 To audit page dates without changing content:
 
 ```bash

@@ -12,8 +12,14 @@ This page is the repo-owned manual smoke surface for migration.
 - Local heading link: [Local Smoke Heading](#local-smoke-heading)
 - Cross-document heading link: [CDN]({{< ref "system-design/elements/request-path" >}}#cdn)
 - Unresolved link: [[missing-note]]
+- Citation link: [Smoke 2026](#smoke-reference)
 
 ## Local Smoke Heading
 
 
 Keep this page small. Detailed regression coverage belongs in `tests/migrate`.
+
+## References
+
+
+- <span id="smoke-reference"></span>Smoke, T. (2026). A reference the citation link above scrolls to.

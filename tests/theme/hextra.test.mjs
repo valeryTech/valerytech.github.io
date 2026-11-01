@@ -33,6 +33,10 @@ test('imported notes retain the full breadcrumb chain and wiki heading targets',
   assert.match(document, attr('id', 'local-smoke-heading'));
   assert.match(document, attr('href', '#local-smoke-heading'));
   assert.match(document, /\/system-design\/elements\/request-path\/#cdn/);
+  // An Obsidian block id becomes the anchor its citation links to and leaves no visible ^id.
+  assert.match(document, new RegExp(`<span ${attr('id', 'smoke-reference').source}></span>Smoke, T\\. \\(2026\\)`));
+  assert.match(document, attr('href', '#smoke-reference'));
+  assert.doesNotMatch(document, /\^smoke-reference/);
   // A note that uses H1s for its main parts still opens with its title, and the
   // H1 targets keep their ids.
   const authored = html('system-design/projects/rate-limiter');

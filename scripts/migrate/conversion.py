@@ -43,9 +43,120 @@ MARKDOWN_LINK_RE = re.compile(
 )
 ESCAPED_WIKI_LINK_RE = re.compile(r"\\\[\\\[(.*?)\\\]\\\]")
 BLOCK_MATH_RE = re.compile(r"(?<!\\)\$\$(?!\$)(.+?)(?<!\\)\$\$(?!\$)", re.DOTALL)
+CANONICAL_BLOCK_MATH_RE = re.compile(r"(?<!\\)\\\[(?!\\\[)(.+?)(?<!\\)\\\]", re.DOTALL)
 BACKTICK_RUN_RE = re.compile(r"`+")
 URL_RE = re.compile(r"https?://[^\s<>()\[\]\"'`]+")
 URL_TRAILING_PUNCTUATION = ".,;:!?"
+# An Obsidian block id: ` ^id` at the end of a block's last line, or `^id` alone on the line after the block.
+BLOCK_ID_RE = re.compile(r"(?:^|[ \t]+)\^([A-Za-z0-9-]+)[ \t]*$")
+# What opens a block's first line before its text: indentation, quote markers, a list marker with
+# its task box, a table's leading pipe. The anchor goes after it so the block keeps its structure.
+BLOCK_PREFIX_RE = re.compile(
+    r"[ \t]*(?:>[ \t]?)*"
+    r"(?:(?:[-*+]|\d{1,9}[.)])[ \t]+(?:\[[^\]\n]\][ \t]+)?)?"
+    r"(?:\|[ \t]*)?"
+)
+LIST_ITEM_RE = re.compile(r"[ \t]*(?:>[ \t]?)*(?:[-*+]|\d{1,9}[.)])[ \t]+")
+
+
+def block_anchor(block_id: str) -> str:
+    """The HTML id for an Obsidian block id; links to `#^id` slugify the same way."""
+    return slugify_heading(block_id)
+
+
+def fragment_anchor(fragment: str) -> str:
+    """The HTML id a link fragment points at: a heading slug, or the anchor of a `^block-id`."""
+    if fragment.startswith("^"):
+        return block_anchor(fragment[1:])
+    return slugify_heading(fragment)
+
+
+def anchor_block_ids(text: str) -> str:
+    """Turn Obsidian block ids into empty anchors at the start of the blocks they name.
+
+    `- Author (2025). Title. ^author-2025` becomes `- <span id="author-2025"></span>Author (2025). Title.`,
+    so citations such as `[[#^author-2025|Author 2025]]` scroll to the reference. Ids inside code
+    spans and display math stay as written.
+    """
+    if "^" not in text:
+        return text
+
+    lines = text.split("\n")
+    line_starts: list[int] = []
+    position = 0
+    for line in lines:
+        line_starts.append(position)
+        position += len(line) + 1
+    code_spans, math_spans = protected_spans(text)
+
+    def inside(spans: list[tuple[int, int]], start: int, end: int) -> bool:
+        return any(span_start < end and start < span_end for span_start, span_end in spans)
+
+    def is_math_line(index: int) -> bool:
+        start = line_starts[index]
+        return inside(math_spans, start, start + len(lines[index]) + 1)
+
+    def block_start(index: int, *, stop_at_list_item: bool) -> int:
+        start = index
+        while start > 0:
+            if stop_at_list_item and LIST_ITEM_RE.match(lines[start]):
+                break
+            if not lines[start - 1].strip() or is_math_line(start - 1):
+                break
+            start -= 1
+        return start
+
+    for index in range(len(lines) - 1, -1, -1):
+        match = BLOCK_ID_RE.search(lines[index])
+        if match is None:
+            continue
+        caret = line_starts[index] + match.start(1) - 1
+        if inside(code_spans, caret, caret + 1) or inside(math_spans, caret, caret + 1):
+            continue
+
+        anchor_id = block_anchor(match.group(1))
+        anchor = f'<span id="{anchor_id}"></span>'
+        text_before = lines[index][: match.start()]
+        if text_before.strip():
+            lines[index] = text_before.rstrip()
+            target = block_start(index, stop_at_list_item=True)
+        else:
+            # The id stands on its own line and names the block above it.
+            del lines[index]
+            previous = index - 1
+            if previous >= 0 and lines[previous].strip():
+                target = block_start(previous, stop_at_list_item=True)
+            else:
+                while previous >= 0 and not lines[previous].strip():
+                    previous -= 1
+                if previous < 0:
+                    # The block is a callout, embed or code block parsed apart from this text.
+                    lines.insert(index, f'<div id="{anchor_id}"></div>')
+                    continue
+                target = block_start(previous, stop_at_list_item=False)
+
+        prefix = BLOCK_PREFIX_RE.match(lines[target])
+        cut = prefix.end() if prefix else 0
+        lines[target] = lines[target][:cut] + anchor + lines[target][cut:]
+
+    return "\n".join(lines)
+
+
+def protected_spans(text: str) -> tuple[list[tuple[int, int]], list[tuple[int, int]]]:
+    """Offsets of inline code spans and of display math, where `^` is literal."""
+    code_spans: list[tuple[int, int]] = []
+    math_spans: list[tuple[int, int]] = []
+    offset = 0
+    for segment, is_inline_code in split_inline_code_spans(text):
+        if is_inline_code:
+            code_spans.append((offset, offset + len(segment)))
+        else:
+            math_spans.extend(
+                (offset + match.start(), offset + match.end())
+                for match in [*BLOCK_MATH_RE.finditer(segment), *CANONICAL_BLOCK_MATH_RE.finditer(segment)]
+            )
+        offset += len(segment)
+    return code_spans, math_spans
 
 
 def normalize_math_delimiters(text: str) -> str:
@@ -209,7 +320,7 @@ def rewrite_inline_links(text: str, ctx: RenderContext) -> str:
 
         if not target and heading:
             link_text = label or heading
-            return f"[{link_text}](#{slugify_heading(heading)})"
+            return f"[{link_text}](#{fragment_anchor(heading)})"
 
         return render_link_target(
             target=target,
@@ -223,6 +334,8 @@ def rewrite_inline_links(text: str, ctx: RenderContext) -> str:
         is_image = bool(match.group(1))
         label = match.group(2)
         target, heading = split_markdown_target(match.group(3))
+        if not is_image and not target and heading.startswith("^"):
+            return f"[{label}](#{fragment_anchor(heading)})"
         if (
             not target
             or target.startswith("#")
@@ -270,7 +383,7 @@ def render_link_target(
         link_text = label or humanize_slug(Path(target).stem)
         ref = f'{{{{< ref "{linked_note.target_ref}" >}}}}'
         if heading:
-            ref = f"{ref}#{slugify_heading(heading)}"
+            ref = f"{ref}#{fragment_anchor(heading)}"
         return f"[{link_text}]({ref})"
 
     if is_local_markdown_target(target):
@@ -387,7 +500,7 @@ def convert_embed(block: Embed, ctx: RenderContext) -> str:
 
 def convert_block(block: object, ctx: RenderContext) -> str:
     if isinstance(block, MarkdownChunk):
-        return rewrite_markdown_text(block.text, ctx)
+        return rewrite_markdown_text(anchor_block_ids(block.text), ctx)
     if isinstance(block, Heading):
         return f'{"#" * block.level} {rewrite_markdown_text(block.text, ctx)}'
     if isinstance(block, FencedCode):
@@ -396,7 +509,7 @@ def convert_block(block: object, ctx: RenderContext) -> str:
     if isinstance(block, Callout):
         context, icon = callout_presentation(block.kind)
         title = escape_shortcode(block.title or block.kind.title())
-        body = rewrite_markdown_text(block.body, ctx)
+        body = rewrite_markdown_text(anchor_block_ids(block.body), ctx)
         return (
             f'{{{{< callout context="{context}" title="{title}" icon="{icon}" >}}}}\n'
             f"{body}\n"
