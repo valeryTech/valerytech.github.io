@@ -15,6 +15,9 @@ const extractLinks = (document) => [...document.matchAll(/\bhref=(?:"([^"]*)"|'(
 const extractMarkdownLinks = (document) => [...document.matchAll(/\]\(([^)]+)\)/g)].map((match) => new URL(match[1], origin));
 const mainContent = (document) => document.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
 const isAlias = (document) => /<meta\b[^>]*\bhttp-equiv=["']?refresh["']?[\s>]/i.test(document);
+// Descriptions are rewritten in the notes, so the checks read the current wording instead of quoting it.
+const descriptionOf = (filename) => readFileSync(path.join(root, 'content', filename), 'utf8').match(/^description: "(.+)"$/m)[1].replace(/\\(["\\])/g, '$1');
+const plainText = (html) => html.replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(code)).replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&').replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
 
 function outputFile(route) {
   const relative = decodeURIComponent(route).replace(/^\//, '');
@@ -52,7 +55,8 @@ const mappedPaths = new Set(links.map((link) => normalize(link.pathname)));
 
 test('the main map stays short and links to section maps and selected documents', () => {
   assert.match(main, /<h1\b[^>]*>[^<]+website map for agents<\/h1>/);
-  assert.ok(Buffer.byteLength(main) < 6000, 'Main map should remain a short discovery index');
+  // Links and headings stay under 5250 bytes; each of the three "Start here" entries adds one description.
+  assert.ok(Buffer.byteLength(main) < 5250 + 3 * maxDescription, 'Main map should remain a short discovery index');
   assert.ok(extractLinks(main).length < 40, 'Main map should not become a full article inventory');
   assert.match(main, /<h2\b[^>]*>Main documents<\/h2>/);
   assert.match(main, /\/ai-engineering\/working-assumptions\//);
@@ -138,15 +142,15 @@ test('collection indexes present grouped notes with the same descriptions as the
       }
     }
   }
-  const ai = mainContent(readFileSync(outputFile('/ai/'), 'utf8'));
-  const description = 'A conceptual research note on how representations guide construction';
+  const ai = plainText(mainContent(readFileSync(outputFile('/ai/'), 'utf8')));
+  const description = descriptionOf('ai/design/ai-system-design/representations-composition-and-understanding.md');
   assert.ok(ai.includes(description), 'The section index should show the note description');
-  assert.ok(maps.get('/agent-map/ai/').includes(description), 'The assembled map should use the same description');
+  assert.ok(plainText(maps.get('/agent-map/ai/')).includes(description), 'The assembled map should use the same description');
 });
 
 test('migrated documents have curated descriptions, including honest descriptions for placeholders', () => {
   const engineering = maps.get('/agent-map/engineering/');
-  assert.match(engineering, /Compare DRY, WET, and AHA to decide when duplication is acceptable/);
+  assert.ok(plainText(engineering).includes(descriptionOf('engineering/aha-programming.md')), 'The map should show the note description');
   const sql = engineering.match(/<li><a href=["']?\/engineering\/topics\/sql\/["']?>[\s\S]*?<\/li>/)?.[0];
   assert.ok(sql, 'The SQL placeholder must remain discoverable');
   assert.match(sql, /placeholder/i, 'The description must identify the SQL page as a placeholder');
@@ -174,7 +178,7 @@ test('Hugo renders the assembled Markdown and retains the text download URLs', (
     assert.deepEqual(extractLinks(document).map((link) => link.pathname), extractMarkdownLinks(markdown).map((link) => link.pathname), `HTML should preserve all Markdown navigation links: ${route}`);
     assert.doesNotMatch(document, /^# |\]\(\//m, `Map must be rendered HTML: ${route}`);
   }
-  assert.match(maps.get('/agent-map/system-design/'), /The requirement side of consistency: design questions about visibility after writes/);
+  assert.ok(plainText(maps.get('/agent-map/system-design/')).includes(descriptionOf('system-design/nfr/consistency.md')), 'The rendered map should show the note description');
 });
 
 test('all map links lead directly to current pages and expose no legacy or repository navigation', () => {
