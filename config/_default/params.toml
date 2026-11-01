@@ -29,6 +29,10 @@ engine = "katex"
 [math.katex]
 base = "/vendor/katex"
 
+[mermaid]
+# Fetched at build time. Without a pinned version the theme takes @latest.
+base = "https://cdn.jsdelivr.net/npm/mermaid@13.0.0/dist"
+
 [footer]
 enable = true
 displayCopyright = false

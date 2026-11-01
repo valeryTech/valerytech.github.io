@@ -52,7 +52,7 @@ Production builds use `resources/production/` for generated resources, while pre
 
 The theme is pinned to Hextra v0.13.0 under `themes/hextra/`. Initialize it with `git submodule update --init --recursive`; CI and deployment use recursive submodule checkout. `layouts/_partials/styles/site.html` assembles the ordered `assets/css/site/` modules into one local CSS resource. Hextra's compiled CSS is combined with that resource and fingerprinted in production. Formatting and UI conventions are described in the [styling guide](design/styling.md). Dart Sass remains available in the shared toolchain but is not used by the Hextra build.
 
-FlexSearch comes from the local npm package, and KaTeX styles/fonts and Jost fonts are mounted into the published site. These features do not require build-time CDN downloads. Mermaid retains Hextra's standard optional loader.
+FlexSearch comes from the local npm package, and KaTeX styles/fonts and Jost fonts are mounted into the published site. These features do not require build-time CDN downloads. Mermaid retains Hextra's standard optional loader, which downloads the version pinned in `config/_default/params.toml` from jsDelivr at build time.
 
 Keep the local KaTeX package aligned with Hugo's embedded renderer: Hugo 0.169.0 embeds KaTeX 0.18.4, so that exact stylesheet/font package is pinned even while newer standalone KaTeX releases exist. See the [Hugo math documentation](https://gohugo.io/functions/transform/tomath/).
 
