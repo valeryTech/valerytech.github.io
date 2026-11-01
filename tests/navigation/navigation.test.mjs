@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import { before, after, describe, test as register } from 'node:test';
 import { createRequire } from 'node:module';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { availableParallelism } from 'node:os';
 import path from 'node:path';
+import { epub, fb2, zip } from '../support/books.mjs';
 
 const { chromium, webkit, devices } = createRequire(import.meta.url)('playwright-core');
 const base = process.env.BASE_URL || 'http://localhost:1313';
@@ -432,7 +433,19 @@ test('the header and page context share alignment guides without overflowing at 
   assert.ok(Math.abs(gap - config.layoutGapPixels) < 1);
 });
 
-const moreCollections = ['Functional Programming', 'Projects', 'Reading map', 'System Design', 'Type-Driven Design'];
+// An import can add or rename a collection, so the list is read from the content: every
+// listed top-level section that the header menu leaves out, by title.
+const moreCollections = (() => {
+  const root = new URL('../../', import.meta.url);
+  const menu = readFileSync(new URL('config/_default/menus/menus.en.toml', root), 'utf8');
+  const header = [...menu.matchAll(/^\[\[main\]\]\n((?:(?!\[\[).*\n)*)/gm)].map(([, entry]) => entry.match(/^\s*pageRef = "(.+)"$/m)?.[1]);
+  return readdirSync(new URL('content/', root))
+    .filter(name => existsSync(new URL(`content/${name}/_index.md`, root)) && !header.includes(`/${name}/`))
+    .map(name => readFileSync(new URL(`content/${name}/_index.md`, root), 'utf8').split(/^---$/m)[1])
+    .filter(matter => !/^\s+list: never$/m.test(matter))
+    .map(matter => matter.match(/^linkTitle: "(.+)"$/m)[1])
+    .sort();
+})();
 
 test('desktop and mobile sections select the same most specific direction without JavaScript', async (t) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
@@ -3267,10 +3280,45 @@ test('short and deeply nested breadcrumb trails wrap on mobile and navigate to t
   }
 });
 
-test('all ten imported callout styles retain their titles, icons, lists and code in light/dark and mobile layouts', async (t) => {
+// The import contract in docs/callouts.md: the type and icon each vault kind renders with.
+const calloutLooks = {
+  note: 'info, information circle',
+  info: 'info, information circle',
+  question: 'info, question mark',
+  thumbup: 'info, thumbs up',
+  important: 'important, exclamation circle',
+  tip: 'default, light bulb',
+  advice: 'default, light bulb',
+  rule: 'default, light bulb',
+  caution: 'warning, exclamation',
+  warning: 'warning, exclamation',
+  thumbdown: 'warning, thumbs down',
+  danger: 'error, ban',
+};
+
+// The catalog page shows the vault source under each callout. The source is reworded and
+// reordered in the vault, so the checks read what each callout should contain from it.
+function calloutCatalog() {
+  const note = readFileSync(new URL('../../content/system-design/integrated-test-pages/callouts.md', import.meta.url), 'utf8');
+  return [...note.matchAll(/^(`{3,})md\n([\s\S]*?)^\1$/gm)].map(([, , source]) => {
+    const [, kind, title, body] = source.replace(/^> ?/gm, '').match(/^\[!(\w+)\][+-]? (.+)\n([\s\S]*)$/);
+    assert.ok(calloutLooks[kind], `The import contract covers the ${kind} callout`);
+    const [type, icon] = calloutLooks[kind].split(', ');
+    return {
+      kind, title, type, icon,
+      list: [...body.matchAll(/^- (.+)$/gm)].map(([, item]) => item),
+      code: [...body.matchAll(/^```\w*\n([\s\S]*?)\n```$/gm)].map(([, code]) => code.trim()),
+    };
+  });
+}
+
+test('all imported callout styles retain their titles, icons, lists and code in light/dark and mobile layouts', async (t) => {
   const pathname = '/system-design/integrated-test-pages/callouts/';
   const page = await pageFor(t, fixtureBase + pathname);
-  const titles = ['Note', 'Tip', 'Caution', 'Danger', 'Important', 'Radiation hazard', 'Info', 'Question', 'Thumbup', 'Thumbdown'];
+  const catalog = calloutCatalog();
+  assert.deepEqual(new Set(catalog.map(({ kind }) => calloutLooks[kind])), new Set(Object.values(calloutLooks)), 'The catalog shows every type and icon');
+  assert.ok(catalog.some(({ kind, title }) => title.toLowerCase() !== kind), 'The catalog shows a custom title');
+  assert.ok(catalog.some(({ list }) => list.length > 1) && catalog.some(({ code }) => code.length), 'The catalog shows a list and a code block');
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 900 });
     for (const scheme of ['light', 'dark']) {
@@ -3286,21 +3334,17 @@ test('all ten imported callout styles retain their titles, icons, lists and code
           code: [...box.querySelectorAll('pre code')].map((code) => code.textContent.trim()),
         };
       }));
-      assert.deepEqual(boxes.map((box) => box.title), titles);
+      const contents = ({ title, list, code }) => ({ title, list, code });
+      assert.deepEqual(boxes.map(contents), catalog.map(contents));
       assert.ok(boxes.every((box) => box.icon && box.background !== 'rgba(0, 0, 0, 0)'));
-      assert.equal(new Set(boxes.map((box) => box.background)).size, 4);
-      // Existing source meanings are preserved: Important/Info use Note's style,
-      // while warnings and Thumbdown use Caution's style.
-      for (const title of ['Important', 'Info', 'Question', 'Thumbup']) {
-        assert.equal(boxes.find((box) => box.title === title).background, boxes[0].background);
+      // Callouts share a color exactly when they share a type, and an icon exactly when the contract gives them the same one.
+      for (const [i, expected] of catalog.entries()) {
+        for (const [j, other] of catalog.entries()) {
+          const pair = `${scheme}: ${expected.title} and ${other.title}`;
+          assert.equal(boxes[i].background === boxes[j].background, expected.type === other.type, `${pair} colors`);
+          assert.equal(boxes[i].icon === boxes[j].icon, expected.icon === other.icon, `${pair} icons`);
+        }
       }
-      for (const title of ['Radiation hazard', 'Thumbdown']) {
-        assert.equal(boxes.find((box) => box.title === title).background, boxes[2].background);
-      }
-      assert.deepEqual(boxes[2].list, ['First caution item', 'Second caution item']);
-      assert.deepEqual(boxes[3].code, ['npm create thulite@latest -- --template doks']);
-      const aliasIcons = ['Note', 'Question', 'Thumbup', 'Thumbdown'].map((title) => boxes.find((box) => box.title === title).icon);
-      assert.equal(new Set(aliasIcons).size, 4);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await screenshot(page, `callouts-${scheme}-${width}`);
     }
@@ -3438,6 +3482,263 @@ test('links in the full-window table act on the table in the page', async (t) =>
   await page.locator('.site-table + .site-pdf-reader').waitFor();
   assert.equal(await table.locator('a[data-pdf-reader]').first().getAttribute('aria-expanded'), 'true', 'The original link opened its reader');
   assert.equal(await page.locator('.site-table-viewer .site-pdf-reader').count(), 0, 'No reader opens inside the view');
+});
+
+test('a reader opens at the text width wherever its link sits and widens only when there is room', async (t) => {
+  const page = await pageFor(t, base + '/ai-engineering/agents/react/historical-critique/', 1440);
+  await page.route('**/test-books/**', (request) => request.abort());
+  await page.evaluate(() => {
+    const link = (name) => `<a data-pdf-reader="book" href="/test-books/sample.epub">${name}</a>`;
+    document.querySelector('.article-content > p').insertAdjacentHTML('beforebegin', `<p>${link('In a paragraph')}</p><ul><li>${link('In a list')}</li></ul><blockquote><p>${link('In a quote')}</p></blockquote><div class="site-table"><table><tbody><tr><td>${link('In a table')}</td></tr></tbody></table></div>`);
+  });
+  const names = ['In a paragraph', 'In a list', 'In a quote', 'In a table'];
+  for (const name of names) await page.getByRole('link', { name, exact: true }).click();
+  const widen = page.getByRole('button', { name: 'Widen the reader', exact: true });
+  const narrow = page.getByRole('button', { name: 'Fit the reader to the text', exact: true });
+  // Distances from each reader to the text's edges and to the article area's right edge.
+  const gaps = async () => {
+    await settleLayout(page);
+    return page.locator('.site-pdf-reader').evaluateAll((readers) => {
+      const main = document.querySelector('main');
+      const area = main.getBoundingClientRect().right - parseFloat(getComputedStyle(main).paddingRight);
+      const prose = document.querySelector('.article-content > p').getBoundingClientRect();
+      return readers.map((reader) => {
+        const { left, right } = reader.getBoundingClientRect();
+        return { start: Math.abs(left - prose.left), text: Math.abs(right - prose.right), area: area - right };
+      });
+    });
+  };
+  // A list's marker gutter sits outside the reading measure, so its text may end up to that much later.
+  const atTextWidth = (gap) => gap.start < 1 && gap.text <= 32;
+
+  assert.equal(await page.locator('.site-pdf-reader').count(), names.length);
+  assert.equal(await widen.count(), 0, 'Both side panes leave too little room to widen');
+  assert.ok((await gaps()).every(atTextWidth), 'Readers open at the text width');
+
+  await page.getByRole('button', { name: 'Hide left navigation', exact: true }).click();
+  await page.getByRole('button', { name: 'Hide page outline', exact: true }).click();
+  await assert.doesNotReject(widen.nth(names.length - 1).waitFor(), 'Every reader offers the freed room');
+  assert.ok((await gaps()).every((gap) => atTextWidth(gap) && gap.area >= 64), 'Readers keep the text width until widened');
+
+  await widen.first().click();
+  assert.equal(await narrow.count(), names.length, 'The choice applies to every reader');
+  assert.ok((await gaps()).every((gap) => gap.start < 1 && Math.abs(gap.area) < 1), 'Widened readers end at the article area');
+  const listLink = page.getByRole('link', { name: 'In a list', exact: true });
+  await listLink.click();
+  await listLink.click();
+  assert.ok((await gaps()).every((gap) => gap.start < 1 && Math.abs(gap.area) < 1), 'A reader opened later starts widened');
+  await screenshot(page, 'pdf-reader-wide-1440');
+
+  await page.setViewportSize({ width: 390, height: 900 });
+  await page.waitForFunction(() => [...document.querySelectorAll('[data-pdf-action="width"]')].every((button) => button.hidden));
+  await settleLayout(page);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'Readers fit the phone');
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await narrow.first().click();
+  assert.ok((await gaps()).every(atTextWidth), 'The same button fits them back to the text');
+});
+
+// Links a page to a small e-book built by the tests, which the request is answered with.
+async function pageWithBook(t, name, body, { width = 1440, device } = {}) {
+  const page = await pageFor(t, base + '/ai-engineering/agents/react/historical-critique/', width, device);
+  await page.route('**/test-books/**', (request) => request.fulfill({ body, contentType: 'application/octet-stream' }));
+  await page.evaluate((name) => {
+    const paragraph = document.createElement('p');
+    paragraph.innerHTML = `<a class="site-pdf-link" data-pdf-reader="book" href="/test-books/${name}">Sample book</a>`;
+    document.querySelector('.content p').before(paragraph);
+  }, name);
+  const link = page.getByRole('link', { name: 'Sample book', exact: true });
+  await link.click();
+  const reader = page.locator('.site-pdf-reader');
+  return { page, link, reader, status: reader.locator('.site-pdf-reader-status') };
+}
+
+// The heading at the top of the book page on screen; pages sit side by side in the book's frame.
+async function openChapter(page, heading) {
+  await assert.doesNotReject(async () => {
+    for (let attempt = 0; attempt < 80; attempt++) {
+      const frame = page.frames().find(frame => frame.url().startsWith('blob:'));
+      const text = await frame?.evaluate(() => document.querySelector('h1')?.textContent).catch(() => null);
+      if (text === heading) return;
+      await page.waitForTimeout(50);
+    }
+    throw new Error(`The reader never showed ${heading}`);
+  });
+  return page.frames().find(frame => frame.url().startsWith('blob:'));
+}
+
+test('an EPUB opens in the reader, turns pages, follows its contents and closes', async (t) => {
+  const { page, link, reader, status } = await pageWithBook(t, 'sample.epub', epub());
+  await openChapter(page, 'Chapter one');
+  const percent = async () => Number.parseInt(await status.textContent(), 10);
+  const first = await percent();
+  assert.ok(first > 0 && first < 50, `The first page is near the start, not at ${first}%`);
+  await screenshot(page, 'book-reader-1440');
+
+  await reader.getByRole('button', { name: 'Next page' }).click();
+  await page.waitForFunction((first) => parseInt(document.querySelector('.site-pdf-reader-status').textContent, 10) > first, first);
+  await page.waitForTimeout(150);
+  await reader.locator('.site-pdf-reader-book').press('ArrowLeft');
+  await page.waitForFunction((first) => parseInt(document.querySelector('.site-pdf-reader-status').textContent, 10) === first, first);
+
+  await reader.getByRole('button', { name: 'Contents' }).click();
+  await reader.getByRole('button', { name: 'Deep section' }).click();
+  await openChapter(page, 'Chapter two');
+  assert.ok(await percent() > 50, 'The contents jump past the first chapter');
+  assert.ok(await reader.locator('.site-pdf-reader-outline').isHidden());
+  assert.ok(await reader.locator('.site-pdf-reader-book').evaluate(book => book === document.activeElement), 'The book takes focus');
+
+  await page.keyboard.press('Escape');
+  assert.equal(await reader.count(), 0);
+  assert.ok(await link.evaluate(link => link === document.activeElement), 'Focus returns to the link');
+});
+
+test('closing a book while it loads or turns a page leaves nothing behind', async (t) => {
+  // Page turns take time only with animations on.
+  const { page, link, reader, status } = await pageWithBook(t, 'sample.epub', epub(), { device: { reducedMotion: 'no-preference' } });
+  await link.click();
+  for (const [action, delays] of [['', [0, 30, 60, 90, 140, 200]], ['next-page', [0, 25, 60, 150]], ['zoom-in', [0, 8]]]) {
+    for (const delay of delays) {
+      const left = await link.evaluate(async (link, [action, delay]) => {
+        const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+        link.click();
+        if (action) {
+          const button = document.querySelector(`.site-pdf-reader [data-pdf-action="${action}"]`);
+          while (document.querySelector('.site-pdf-reader [data-pdf-action="next-page"]').hidden) await wait(10);
+          button.click();
+        }
+        await wait(delay);
+        link.click();
+        return document.querySelectorAll('.site-pdf-reader').length;
+      }, [action, delay]);
+      assert.equal(left, 0, 'The reader closes at once');
+    }
+  }
+  await page.waitForFunction(() => !document.querySelector('.site-pdf-reader-closing'));
+  assert.equal(page.frames().some((frame) => frame.url().startsWith('blob:')), false, 'Closed books give up their pages');
+  // pageFor fails the test on any error these left; the reader still opens afterwards.
+  await link.click();
+  await page.waitForFunction(() => /^\d+%$/.test(document.querySelector('.site-pdf-reader-status')?.textContent));
+  assert.match(await status.textContent(), /%$/);
+});
+
+test('a book runs no scripts, and its links stay in the reader or open a new tab', async (t) => {
+  const { page } = await pageWithBook(t, 'sample.epub', epub());
+  const chapter = await openChapter(page, 'Chapter one');
+  await chapter.locator('.note').click({ position: { x: 5, y: 5 } });
+  await page.context().route('https://example.com/**', (request) => request.fulfill({ body: 'publisher' }));
+  const [popup] = await Promise.all([page.waitForEvent('popup'), chapter.getByText('the publisher').click()]);
+  assert.equal(await popup.evaluate(() => window.opener), null, 'The new tab has no access to the site');
+  await popup.close();
+  await chapter.getByText('See the deep section').click();
+  await openChapter(page, 'Chapter two');
+  // The last section is an SVG with scripts of its own.
+  for (let turn = 0; turn < 12; turn++) {
+    await page.getByRole('button', { name: 'Next page' }).click();
+    await page.waitForTimeout(150);
+  }
+  assert.equal(await page.locator('.site-pdf-reader-status').textContent(), '100%');
+  assert.equal(await page.evaluate(() => document.documentElement.dataset.bookScript), undefined, 'No script in the book reached the page');
+});
+
+test('find in a book crosses line breaks and chapters, and page colors follow the reader', async (t) => {
+  const { page, reader } = await pageWithBook(t, 'sample.epub', epub());
+  await openChapter(page, 'Chapter one');
+  await page.keyboard.press('Tab');
+  await reader.getByRole('button', { name: 'Find in document' }).click();
+  const input = reader.getByRole('searchbox', { name: 'Find in document' });
+  const count = (text) => page.waitForFunction((text) => document.querySelector('.site-pdf-reader-find-status').textContent === text, text);
+  await input.fill('quick brown fox');
+  await count('1 of 2');
+  await input.press('Enter');
+  await count('2 of 2');
+  await openChapter(page, 'Chapter two');
+  await input.press('Shift+Enter');
+  await count('1 of 2');
+  const chapter = await openChapter(page, 'Chapter one');
+  await input.fill('no such words');
+  await count('No matches');
+
+  const heading = () => chapter.evaluate(() => getComputedStyle(document.querySelector('h1')).color);
+  assert.equal(await heading(), 'rgb(120, 20, 20)', 'Original keeps the book\'s colors');
+  await reader.getByRole('button', { name: /^Page colors: Original/ }).click();
+  const text = await page.evaluate(() => {
+    const probe = document.body.appendChild(document.createElement('span'));
+    probe.style.color = 'var(--site-body-foreground)';
+    const color = getComputedStyle(probe).color;
+    probe.remove();
+    return color;
+  });
+  assert.equal(await heading(), text, 'Site theme uses the site\'s text color');
+});
+
+test('FB2 books open plain and zipped, and other files say so', async (t) => {
+  for (const [name, body] of [['sample.fb2', Buffer.from(fb2())], ['sample.fb2.zip', zip({ 'sample.fb2': fb2() })]]) {
+    const { page, reader } = await pageWithBook(t, name, body);
+    await openChapter(page, 'Глава первая');
+    await reader.getByRole('button', { name: 'Contents' }).click();
+    await reader.getByRole('button', { name: 'Глава вторая' }).click();
+    await openChapter(page, 'Глава вторая');
+  }
+  const { page, reader } = await pageWithBook(t, 'broken.epub', Buffer.from('not a book'));
+  await reader.getByText('This document can’t be shown here. Open it in a new tab instead.').waitFor();
+  assert.equal(await page.locator('.site-pdf-reader-book').count(), 0);
+});
+
+test('on phones sideways swipes turn book pages and vertical ones scroll the site', async (t) => {
+  const { page, reader, status } = await pageWithBook(t, 'sample.epub', epub(), { width: 390, device: { hasTouch: true, isMobile: true } });
+  await openChapter(page, 'Chapter one');
+  await reader.evaluate(reader => reader.scrollIntoView({ block: 'end', behavior: 'instant' }));
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'The bar fits the phone');
+  await screenshot(page, 'book-reader-390');
+  const nativeTouch = browser.browserType() === chromium;
+  const session = nativeTouch && await page.context().newCDPSession(page);
+  const box = await reader.locator('.site-pdf-reader-book').boundingBox();
+  // Returns whether the reader kept the last move from the browser, which only WebKit reports.
+  const swipe = async (dx, dy) => {
+    const points = Array.from({ length: 11 }, (_, step) => ({
+      x: box.x + box.width / 2 - dx / 2 + dx * step / 10,
+      y: box.y + box.height / 2 - dy / 2 + dy * step / 10,
+    }));
+    let prevented;
+    if (nativeTouch) {
+      for (const [index, point] of points.entries()) {
+        await session.send('Input.dispatchTouchEvent', { type: index ? 'touchMove' : 'touchStart', touchPoints: [point] });
+        await page.waitForTimeout(16);
+      }
+      await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    } else {
+      // Playwright sends native touches through CDP only, so give the book's page the same events.
+      const book = page.frames().find(frame => frame.url().startsWith('blob:'));
+      prevented = await book.evaluate(async points => {
+        const send = (type, { x, y }) => {
+          const touch = { identifier: 1, clientX: x, clientY: y, screenX: x, screenY: y };
+          const event = new Event(type, { bubbles: true, cancelable: true });
+          Object.assign(event, { touches: type === 'touchend' ? [] : [touch], changedTouches: [touch] });
+          document.body.dispatchEvent(event);
+          return event.defaultPrevented;
+        };
+        let prevented;
+        send('touchstart', points[0]);
+        for (const point of points.slice(1)) {
+          prevented = send('touchmove', point);
+          await new Promise(resolve => setTimeout(resolve, 16));
+        }
+        send('touchend', points.at(-1));
+        return prevented;
+      }, points);
+    }
+    await page.waitForTimeout(400);
+    return prevented;
+  };
+  const before = { page: await status.textContent(), scroll: await page.evaluate(() => scrollY) };
+  const prevented = await swipe(0, 200);
+  if (nativeTouch) assert.ok(await page.evaluate(() => scrollY) < before.scroll, 'A vertical swipe scrolls the site');
+  else assert.equal(prevented, false, 'A vertical swipe is left to the browser, which scrolls the site');
+  assert.equal(await status.textContent(), before.page, 'and leaves the book page alone');
+  await reader.evaluate(reader => reader.scrollIntoView({ block: 'end', behavior: 'instant' }));
+  await swipe(-250, 0);
+  assert.notEqual(await status.textContent(), before.page, 'A sideways swipe turns the page');
 });
 
 describe('navigation', { concurrency }, () => {

@@ -1,10 +1,16 @@
-{{- /* Pages with PDF links get the reader shell and its module; PDF.js loads when a reader opens. */ -}}
+{{- /* Pages with PDF or e-book links get the reader shell and its module; PDF.js and foliate-js load when a reader opens. */ -}}
 <template id="site-pdf-reader-template">
   <section class="site-pdf-reader">
     <div class="site-pdf-reader-bar">
       <p class="site-pdf-reader-title"></p>
       <p class="site-pdf-reader-status" aria-live="polite"></p>
       <div class="site-pdf-reader-actions">
+        <button type="button" class="site-pdf-reader-action" data-pdf-action="previous-page" aria-label="Previous page" title="Previous page" hidden>
+          {{- partial "components/control-icon.html" (dict "name" "chevron-left") -}}
+        </button>
+        <button type="button" class="site-pdf-reader-action" data-pdf-action="next-page" aria-label="Next page" title="Next page" hidden>
+          {{- partial "components/control-icon.html" (dict "name" "chevron-right") -}}
+        </button>
         <button type="button" class="site-pdf-reader-action" data-pdf-action="outline" aria-label="Contents" title="Contents" aria-expanded="false" hidden>
           {{- partial "components/control-icon.html" (dict "name" "list") -}}
         </button>

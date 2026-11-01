@@ -121,3 +121,22 @@ target = "static/vendor/pdfjs/iccs"
 [[mounts]]
 source = "node_modules/pdfjs-dist/LICENSE"
 target = "static/vendor/pdfjs/LICENSE"
+
+# The reader loads foliate-js, pinned by the vendor/foliate-js Git submodule, only when an e-book opens.
+[[mounts]]
+source = "vendor/foliate-js"
+target = "static/vendor/foliate-js"
+files = [
+  "epub.js",
+  "epubcfi.js",
+  "fb2.js",
+  "fixed-layout.js",
+  "mobi.js",
+  "overlayer.js",
+  "paginator.js",
+  "progress.js",
+  "text-walker.js",
+  "view.js",
+  "vendor/zip.js",
+  "LICENSE",
+]

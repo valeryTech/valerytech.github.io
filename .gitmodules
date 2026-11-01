@@ -1,3 +1,6 @@
 [submodule "themes/hextra"]
 	path = themes/hextra
 	url = https://github.com/imfing/hextra.git
+[submodule "vendor/foliate-js"]
+	path = vendor/foliate-js
+	url = https://github.com/johnfactotum/foliate-js.git

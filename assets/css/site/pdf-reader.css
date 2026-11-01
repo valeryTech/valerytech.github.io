@@ -1,4 +1,5 @@
-/* PDF links and the inline reader they open; PDF.js supplies the page layers. */
+/* PDF and e-book links and the inline reader they open; PDF.js supplies the page layers of PDFs
+   and foliate-js the pages of books. */
 /* A document icon, not a format label, marks links that open the reader. */
 .site-pdf-link::after {
   content: "";
@@ -20,10 +21,13 @@
   --site-pdf-reader-sepia-background: #f4ecd8;
   --site-pdf-reader-sepia-foreground: #5b4636;
   margin-block: var(--site-space-4);
-  /* The script measures both offsets: the start reaches back to the text's edge
-     from a list item, and the end reaches the article area when widened. */
+  /* The text width, plus two offsets the script measures: the start reaches back to
+     the text's edge from a list item, and the end reaches the article area when widened. */
   margin-inline-start: calc(-1 * var(--site-pdf-reader-start, 0px));
-  inline-size: calc(100% + var(--site-pdf-reader-start, 0px) + var(--site-pdf-reader-end, 0px));
+  inline-size: calc(
+    min(100%, var(--site-reading-measure)) + var(--site-pdf-reader-start, 0px) +
+      var(--site-pdf-reader-end, 0px)
+  );
   max-inline-size: none;
   overflow: hidden;
   border-radius: var(--site-radius);
@@ -90,7 +94,8 @@
 }
 
 .site-pdf-reader-action:focus-visible,
-.site-pdf-reader-scroller:focus-visible {
+.site-pdf-reader-scroller:focus-visible,
+.site-pdf-reader-book:focus-visible {
   outline: var(--site-focus-width) solid var(--site-accent);
   outline-offset: calc(-1 * var(--site-focus-width));
 }
@@ -120,6 +125,14 @@
   display: none;
 }
 
+/* A closed reader waits unseen, outside the page's layout, until its book lets go of its page. */
+.site-pdf-reader-closing {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  visibility: hidden;
+}
+
 /* A locked reader offers only its password row and Close. */
 .site-pdf-reader[data-state="locked"] .site-pdf-reader-actions > :not([data-pdf-action="close"]) {
   display: none;
@@ -130,6 +143,13 @@
   position: absolute;
   inset: 0;
   overflow: auto;
+}
+
+/* A book turns pages instead of scrolling, and draws them in its own shadow root. */
+.site-pdf-reader-book {
+  position: absolute;
+  inset: 0;
+  display: block;
 }
 
 /* The one visible scrollbar on the site, so long documents can be dragged.
@@ -176,7 +196,8 @@
 
 /* Inverted pages flip the rendered canvas only, so text selection and search
    highlights keep their colors; the hue turn keeps figures' hues recognizable. */
-.site-pdf-reader[data-colors="invert"] .canvasWrapper {
+.site-pdf-reader[data-colors="invert"] .canvasWrapper,
+.site-pdf-reader[data-colors="invert"] .site-pdf-reader-book::part(filter) {
   filter: invert(1) hue-rotate(180deg);
 }
 

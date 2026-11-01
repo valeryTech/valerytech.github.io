@@ -21,6 +21,7 @@ The site combines a pinned Hextra theme with local presentation, migration, URL 
 | `layouts/`                             | Site-owned head, navigation, content, and shortcode adapters              |
 | `assets/css/site/`                     | Active CSS modules; legacy SCSS is unused                                 |
 | `assets/js/`                           | Feature composition, saved preferences, and analytics                     |
+| `vendor/foliate-js/`                   | Pinned EPUB and FB2 renderer; a submodule, not edited here                |
 | `config/_default/module.toml`          | Theme, vendor, attachment, and generated-content mounts                   |
 | `.generated/`                          | Assembled maps and local review artifacts                                 |
 | `public/`, `resources/`, `.migration/` | Disposable outputs and caches                                             |

@@ -1,10 +1,12 @@
-// Opens PDF links in place: activating a link loads PDF.js on first use and
-// shows the document in a reader after the link's paragraph or list item.
+// Opens links to PDFs and e-books in place: activating a link shows the document
+// in a reader after the link's paragraph or list item. PDF.js draws PDFs and
+// pdf-reader/book.mjs shows EPUB and FB2 books; each loads on first use.
 // Activating the link again, Close or Escape removes it. Modified clicks keep
 // normal navigation, and without JavaScript the link opens the file itself.
 import { gcm } from '@noble/ciphers/aes.js';
 import { pbkdf2Async } from '@noble/hashes/pbkdf2.js';
 import { sha256 } from '@noble/hashes/sha2.js';
+import { bookType, openBook } from './pdf-reader/book.mjs';
 
 const PDFJS_ROOT = '/vendor/pdfjs/';
 const LINK_SELECTOR = 'a[data-pdf-reader]';
@@ -147,6 +149,14 @@ function pageColorsFor(reader, id) {
     };
 }
 
+// A book follows the site's dark profile only when its pages take the site's colors.
+function bookLook(reader) {
+    return {
+        colors: pageColorsFor(reader, colorMode),
+        dark: colorMode === 'theme' && document.documentElement.classList.contains('dark')
+    };
+}
+
 function labelColorButton(reader) {
     const index = COLOR_MODES.findIndex((mode) => mode.id === reader.dataset.colors);
     const next = COLOR_MODES[(index + 1) % COLOR_MODES.length];
@@ -160,6 +170,10 @@ function applyColors(state) {
     const { reader, pdfViewer, pdf } = state;
     reader.dataset.colors = colorMode;
     labelColorButton(reader);
+    if (state.book) {
+        state.book.setLook(bookLook(reader));
+        return;
+    }
     const pageColors = pageColorsFor(reader, colorMode);
     if (!pdfViewer || JSON.stringify(pageColors) === JSON.stringify(pdfViewer.pageColors)) {
         return;
@@ -192,15 +206,27 @@ function contentBox(element) {
     };
 }
 
-// The reader starts at the text's left edge even inside a list item or quote,
-// and a widened reader runs on to the article area's right edge.
+// Measures a new element: the reader's own size can still be in transition.
+function readingMeasure(reader) {
+    const probe = document.createElement('div');
+    probe.style.inlineSize = 'var(--site-reading-measure)';
+    reader.append(probe);
+    const { width } = probe.getBoundingClientRect();
+    probe.remove();
+    return width;
+}
+
+// The reader starts at the text's left edge even inside a list item or quote. CSS
+// ends it at the text width, and a widened reader runs on to the article area's
+// right edge.
 function fitWidth(state) {
     const { reader } = state;
     const parent = contentBox(reader.parentElement);
     const text = contentBox(reader.closest('.content') ?? reader.parentElement);
     const area = contentBox(reader.closest('main') ?? reader.parentElement);
     const start = Math.max(0, parent.left - text.left);
-    const room = Math.max(0, area.right - parent.right);
+    const textWidth = Math.min(parent.right - parent.left, readingMeasure(reader));
+    const room = Math.max(0, area.right - parent.left - textWidth);
     const canWiden = room >= MIN_WIDEN_PX;
     const wide = canWiden && widthMode === 'wide';
     reader.dataset.width = wide ? 'wide' : 'text';
@@ -237,7 +263,23 @@ function showMatches(state, { current, total }) {
     }
 }
 
+function findInBook(state, type, findPrevious) {
+    const query = findQuery(state);
+    if (!query.trim()) {
+        state.book.endFind();
+        setFindStatus(state, '');
+    } else if (type === 'again') {
+        state.book.findAgain(query, findPrevious);
+    } else {
+        state.book.find(query);
+    }
+}
+
 function runFind(state, type, findPrevious = false) {
+    if (state.book) {
+        findInBook(state, type, findPrevious);
+        return;
+    }
     if (!state.eventBus) return;
     if (!findQuery(state)) {
         state.eventBus.dispatch('findbarclose', { source: state });
@@ -266,6 +308,7 @@ function toggleFind(state, open) {
         input.select();
         runFind(state, '');
     } else {
+        state.book?.endFind();
         state.eventBus?.dispatch('findbarclose', { source: state });
         setFindStatus(state, '');
     }
@@ -277,6 +320,20 @@ function toggleOutline(state, open) {
     if (open) part(state.reader, '.site-pdf-reader-outline button')?.focus();
 }
 
+function openOutlineItem(state, item) {
+    if (state.book) {
+        state.book.goTo(item.dest);
+        state.book.focus();
+        return;
+    }
+    if (item.dest) {
+        state.linkService.goToDestination(item.dest);
+    } else if (item.url) {
+        window.open(item.url, '_blank', 'noopener');
+    }
+    part(state.reader, '.site-pdf-reader-scroller').focus({ preventScroll: true });
+}
+
 function buildOutline(state, items) {
     const list = document.createElement('ul');
     for (const item of items) {
@@ -285,13 +342,8 @@ function buildOutline(state, items) {
         button.type = 'button';
         button.textContent = item.title;
         button.addEventListener('click', () => {
-            if (item.dest) {
-                state.linkService.goToDestination(item.dest);
-            } else if (item.url) {
-                window.open(item.url, '_blank', 'noopener');
-            }
             toggleOutline(state, false);
-            part(state.reader, '.site-pdf-reader-scroller').focus({ preventScroll: true });
+            openOutlineItem(state, item);
         });
         entry.append(button);
         if (item.items?.length) entry.append(buildOutline(state, item.items));
@@ -300,9 +352,8 @@ function buildOutline(state, items) {
     return list;
 }
 
-async function showOutline(state) {
-    const items = await state.pdf.getOutline();
-    if (state.closed || !items?.length) return;
+function showOutline(state, items) {
+    if (!items?.length) return;
     part(state.reader, '.site-pdf-reader-outline').append(buildOutline(state, items));
     part(state.reader, '[data-pdf-action="outline"]').hidden = false;
 }
@@ -320,7 +371,7 @@ function showProgress(state, percent) {
     }
 }
 
-// An encrypted file arrives whole before it opens, so loading reports progress.
+// Encrypted files and books arrive whole before they open, so loading reports progress.
 async function download(state) {
     const response = await fetch(state.link.href, { signal: state.abort.signal });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -341,8 +392,13 @@ async function download(state) {
         bytes.set(chunk, offset);
         offset += chunk.length;
     }
+    return bytes;
+}
+
+async function downloadLocked(state) {
+    const bytes = await download(state);
     if (new TextDecoder().decode(bytes.subarray(0, LOCK_MAGIC.length)) !== LOCK_MAGIC) {
-        throw new Error('Not an encrypted PDF');
+        throw new Error('Not an encrypted document');
     }
     return bytes;
 }
@@ -379,7 +435,7 @@ async function unwrapKey(bytes, password) {
     return null;
 }
 
-async function decryptPdf(bytes, rawKey) {
+async function decryptDocument(bytes, rawKey) {
     return decryptPart(rawKey, bytes, LOCK_BODY_START);
 }
 
@@ -412,7 +468,7 @@ function askPassword(state, downloaded) {
                 form.hidden = true;
                 delete reader.dataset.state;
                 setStatus(reader, 'Loading…');
-                resolve(await decryptPdf(bytes, key));
+                resolve(await decryptDocument(bytes, key));
             } catch (error) {
                 reject(error);
             } finally {
@@ -422,16 +478,16 @@ function askPassword(state, downloaded) {
     });
 }
 
-// Opens at once if this tab already unlocked a PDF, or asks for the password
+// Opens at once if this tab already unlocked a document, or asks for the password
 // while the file downloads.
-async function unlockPdf(state) {
-    const downloaded = download(state);
+async function unlockDocument(state) {
+    const downloaded = downloadLocked(state);
     downloaded.catch(() => {});
     const key = rememberedKey();
     if (key) {
         const bytes = await downloaded;
         try {
-            return await decryptPdf(bytes, key);
+            return await decryptDocument(bytes, key);
         } catch {
             forgetKey();
         }
@@ -439,9 +495,60 @@ async function unlockPdf(state) {
     return askPassword(state, downloaded);
 }
 
+function bookOutline(entries) {
+    return entries.filter(({ label }) => label).map(({ label, href, subitems }) => ({ title: label, dest: href, items: bookOutline(subitems ?? []) }));
+}
+
+async function showBook(state, bytes, type) {
+    const { reader } = state;
+    const closed = Promise.withResolvers();
+    state.bookClosed = closed.promise;
+    const book = await openBook({
+        bytes,
+        type,
+        host: part(reader, '.site-pdf-reader-viewport'),
+        look: bookLook(reader),
+        signal: state.abort.signal,
+        onProgress: (fraction) => setStatus(reader, `${Math.round(fraction * 100)}%`),
+        onMatches: ({ current, total, done }) => {
+            if (total || done) {
+                showMatches(state, { current, total });
+            } else {
+                setFindStatus(state, 'Searching…');
+            }
+        },
+        onKeydown: (event) => handleKeydown(state, event),
+        onClosed: closed.resolve
+    });
+    if (state.closed) return;
+    state.book = book;
+    part(reader, '.site-pdf-reader-scroller').hidden = true;
+    for (const action of ['previous-page', 'next-page']) {
+        part(reader, `[data-pdf-action="${action}"]`).hidden = false;
+    }
+    for (const action of ['zoom-out', 'zoom-in']) {
+        part(reader, `[data-pdf-action="${action}"]`).hidden = !book.canZoom;
+    }
+    // The colors may have changed while the book was loading.
+    applyColors(state);
+    showOutline(state, bookOutline(book.toc));
+    if (!part(reader, '.site-pdf-reader-find').hidden) runFind(state, '');
+}
+
 async function showDocument(link, state) {
-    const libraries = loadPdfjs();
-    const data = state.locked ? await unlockPdf(state) : null;
+    const isBook = link.dataset.pdfReader === 'book';
+    // Most stored files are PDFs, so PDF.js loads while an encrypted one downloads.
+    const libraries = isBook ? null : loadPdfjs();
+    let data = null;
+    if (state.locked) data = await unlockDocument(state);
+    if (isBook) data = await download(state);
+    if (state.closed) return;
+    const type = data && bookType(data);
+    if (type) {
+        await showBook(state, data, type);
+        return;
+    }
+    if (isBook) throw new Error('Not an EPUB or FB2 book');
     const { lib, viewer } = await libraries;
     if (state.closed) return;
 
@@ -517,14 +624,17 @@ async function showDocument(link, state) {
     state.pdf = pdf;
     pdfViewer.setDocument(pdf);
     linkService.setDocument(pdf, null);
-    await showOutline(state);
+    const items = await pdf.getOutline();
+    if (!state.closed) showOutline(state, items);
 }
 
 function handleAction(state, action) {
-    const { pdfViewer } = state;
+    const { pdfViewer, book } = state;
     if (action === 'close') closeReader(state.link, { restoreFocus: true });
-    if (action === 'zoom-in') pdfViewer?.increaseScale();
-    if (action === 'zoom-out') pdfViewer?.decreaseScale();
+    if (action === 'previous-page') book?.previous();
+    if (action === 'next-page') book?.next();
+    if (action === 'zoom-in') book ? book.zoom(1) : pdfViewer?.increaseScale();
+    if (action === 'zoom-out') book ? book.zoom(-1) : pdfViewer?.decreaseScale();
     if (action === 'colors') cycleColors();
     if (action === 'width') toggleWidth();
     if (action === 'find') {
@@ -563,7 +673,7 @@ function handleKeydown(state, event) {
 function openReader(link) {
     const reader = template.content.firstElementChild.cloneNode(true);
     const title = link.textContent.trim();
-    // The link markup flags imported PDFs, which are encrypted under opaque names.
+    // The link markup flags imported documents, which are encrypted under opaque names.
     const locked = link.hasAttribute('data-pdf-locked');
     const state = { link, reader, locked, closed: false, abort: new AbortController() };
     readerCount += 1;
@@ -612,6 +722,18 @@ function openReader(link) {
     });
 }
 
+// Takes a reader out of sight at once, but keeps the page of its book in place and at its size until
+// the book has closed.
+function removeOnceClosed({ reader, bookClosed }) {
+    const viewport = part(reader, '.site-pdf-reader-viewport');
+    const { width, height } = viewport.getBoundingClientRect();
+    viewport.style.inlineSize = `${width}px`;
+    viewport.style.blockSize = `${height}px`;
+    reader.className = 'site-pdf-reader-closing';
+    reader.inert = true;
+    bookClosed.then(() => reader.remove());
+}
+
 function closeReader(link, { restoreFocus = false } = {}) {
     const state = readers.get(link);
     if (!state) return;
@@ -623,7 +745,11 @@ function closeReader(link, { restoreFocus = false } = {}) {
     state.layoutObserver.disconnect();
     state.pdfViewer?.cleanup();
     state.loadingTask?.destroy();
-    state.reader.remove();
+    if (state.bookClosed) {
+        removeOnceClosed(state);
+    } else {
+        state.reader.remove();
+    }
     link.setAttribute('aria-expanded', 'false');
     if (restoreFocus) link.focus();
 }

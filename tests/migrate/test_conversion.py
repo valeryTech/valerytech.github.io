@@ -3,7 +3,7 @@ from __future__ import annotations
 import unittest
 from pathlib import Path
 
-from scripts.migrate.attachments import MAX_PDF_BYTES
+from scripts.migrate.attachments import MAX_DOCUMENT_BYTES
 from scripts.migrate.conversion import (
     RenderContext,
     anchor_block_ids,
@@ -330,7 +330,49 @@ class ConversionTests(unittest.TestCase):
             "\n\n".join(rendered.body_parts),
             f"Read [Smith](/{self.pdf_output(smith)}), [one](/{self.pdf_output(one)}) and either.",
         )
-        self.assertIn("ambiguous-pdf", [item.code for item in self.run.report.warnings])
+        self.assertIn("ambiguous-document", [item.code for item in self.run.report.warnings])
+
+    def test_ebooks_are_stored_like_pdfs(self) -> None:
+        books = self.workspace.source_root / "sources" / "books"
+        books.mkdir(parents=True)
+        contents = {
+            "Smith 2025.epub": b"PK\x03\x04epub",
+            "smith-2025.fb2": b"<FictionBook/>",
+            "smith-2025.fb2.zip": b"PK\x03\x04fb2",
+            "smith-2025.fbz": b"PK\x03\x04fbz",
+        }
+        for name, data in contents.items():
+            (books / name).write_bytes(data)
+        # The same name with another extension is another book.
+        (books / "Smith 2025.pdf").write_bytes(b"%PDF-1.7\n")
+        (books / "data.zip").write_bytes(b"PK\x03\x04data")
+        self.write_lock()
+        staging_root = self.workspace.work_root / "content"
+        note = next(note for note in self.run.plan.notes if note.target_ref == "system-design/topics/api")
+        rendered = convert_document(
+            parse_document(
+                " ".join(f"[[{name}|Smith]]" for name in contents) + " [[sources/books/data.zip|Data]]"
+            ),
+            RenderContext(
+                note=note,
+                note_index=self.run.note_index,
+                attachment_resolver=self.run.attachment_resolver,
+                report=self.run.report,
+                staging_root=staging_root,
+            ),
+            self.run.config.frontmatter_defaults,
+        )
+
+        outputs = [self.pdf_output(data) for data in contents.values()]
+        body = "\n\n".join(rendered.body_parts)
+        self.assertTrue(body.startswith(" ".join(f"[Smith](/{output})" for output in outputs)), body)
+        # Other archives stay plain attachments of the note.
+        self.assertTrue(body.endswith("data.zip)"), body)
+        stored = sorted((staging_root / "sources").iterdir())
+        self.assertEqual([path.relative_to(staging_root).as_posix() for path in stored], sorted(outputs))
+        for path in stored:
+            self.assertTrue(path.read_bytes().startswith(MAGIC))
+        self.assertEqual(self.run.report.warnings, [])
 
     def test_links_lose_tracking_parameters_only(self) -> None:
         self.assertEqual(
@@ -406,7 +448,7 @@ class ConversionTests(unittest.TestCase):
         books = self.workspace.source_root / "sources"
         books.mkdir()
         with (books / "book.pdf").open("wb") as book:
-            book.truncate(MAX_PDF_BYTES + 1)
+            book.truncate(MAX_DOCUMENT_BYTES + 1)
         note = next(note for note in self.run.plan.notes if note.target_ref == "system-design/topics/api")
         rendered = convert_document(
             parse_document("Read [[sources/book.pdf|The Book]]."),
@@ -421,7 +463,7 @@ class ConversionTests(unittest.TestCase):
         )
 
         self.assertEqual("\n\n".join(rendered.body_parts), "Read The Book.")
-        self.assertIn("oversized-pdf", [item.code for item in self.run.report.warnings])
+        self.assertIn("oversized-document", [item.code for item in self.run.report.warnings])
 
     def test_callout_kinds_map_to_shortcode_contexts(self) -> None:
         self.assertEqual(callout_presentation("Important"), ("important", "outline/alert-circle"))

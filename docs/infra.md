@@ -6,7 +6,7 @@ This document describes the repo's build and execution contract: which command l
 
 ### Command model
 
-This site is built by Hugo with the pinned Hextra Git submodule. Node/npm provides analytics libraries, self-hosted search/math/font assets, and build scripts. Hextra ships compiled CSS, so local builds do not compile Tailwind or Bootstrap.
+This site is built by Hugo with the pinned Hextra Git submodule. Node/npm provides analytics libraries, self-hosted search/math/font assets, and build scripts. A second submodule, `vendor/foliate-js/`, supplies the browser modules that render EPUB and FB2 books. Hextra ships compiled CSS, so local builds do not compile Tailwind or Bootstrap.
 
 The repo also includes a small Python subsystem for content migration, isolated with `uv` in the same container.
 
@@ -103,7 +103,7 @@ The repo is npm-only. `package.json` declares the supported package manager, and
 
 ### Navigation checks
 
-`task quality:test:navigation` runs `npm run test:navigation` in the preview container, using Playwright Core and the image's Chromium against `BASE_URL` (default `http://localhost:1313`). These browser checks cover the current page and its ancestors in the section menu, nested H1–H6 outlines, scroll highlighting, direct heading links, active-outline visibility, and mobile/tablet navigation. They also check short and deep breadcrumb trails and all ten imported callout styles in light, dark, desktop, and mobile layouts. Set `BROWSER_ENGINE=webkit` after installing WebKit in the container (see the runbook) to check the Safari rendering engine. An image-based occlusion check catches page content showing through the top bar or around rounded breadcrumb corners during scrolling. The static route checks in `task site:verify` remain independent of browser installation.
+`task quality:test:navigation` runs `npm run test:navigation` in the preview container, using Playwright Core and the image's Chromium against `BASE_URL` (default `http://localhost:1313`). These browser checks cover the current page and its ancestors in the section menu, nested H1–H6 outlines, scroll highlighting, direct heading links, active-outline visibility, and mobile/tablet navigation. They also check short and deep breadcrumb trails and all imported callout styles in light, dark, desktop, and mobile layouts, and the PDF and book reader; the books are built in `tests/support/books.mjs`. Set `BROWSER_ENGINE=webkit` after installing WebKit in the container (see the runbook) to check the Safari rendering engine. An image-based occlusion check catches page content showing through the top bar or around rounded breadcrumb corners during scrolling. The static route checks in `task site:verify` remain independent of browser installation.
 
 The page outline uses Hugo's `TableOfContents`, preserving its nested lists and the configured heading range. `assets/js/core/toc-scroll.js` overrides Hextra's observer with an empty shim. The bundled `assets/js/navigation/outline.mjs` supplies reading-position behavior, ancestor highlights, and automatic outline scrolling. Explicit hash destinations remain selected at their scroll margin. Smaller screens expose the same outline in an accessible “On this page” disclosure. Local CSS also marks the section-menu ancestor path.
 

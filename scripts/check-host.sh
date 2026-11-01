@@ -46,6 +46,9 @@ fi
 [[ -n "$(ls -A themes/hextra 2>/dev/null)" ]] ||
   problem "Hextra submodule is not checked out; run task repo:init"
 
+[[ -n "$(ls -A vendor/foliate-js 2>/dev/null)" ]] ||
+  problem "foliate-js submodule is not checked out; run task repo:init"
+
 # node_modules is the mount point for the Docker volume, so the host side stays empty.
 # Empty it in place: a running container may hold the directory as its mount point.
 if [[ -d node_modules ]] && [[ -n "$(ls -A node_modules)" ]]; then

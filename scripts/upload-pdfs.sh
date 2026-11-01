@@ -14,10 +14,10 @@ if [[ ! -f "${settings}" ]]; then
   fail "Missing ${settings}; see docs/runbook.md#pdf-storage"
 fi
 
-# An empty folder would make the sync delete every PDF in the bucket.
+# An empty folder would make the sync delete every PDF and e-book in the bucket.
 pdf_count="$(find "${pdf_root}" -name '*.bin' 2>/dev/null | wc -l | tr -d ' ')"
 if [[ "${pdf_count}" == "0" ]]; then
-  fail "No PDFs in content/sources/; run task content:migrate first"
+  fail "No PDFs or e-books in content/sources/; run task content:migrate first"
 fi
 
 R2_ACCOUNT_ID=""
@@ -52,7 +52,7 @@ export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="${R2_SECRET_ACCESS_KEY}"
 # A token scoped to one bucket may not list or create buckets.
 export RCLONE_CONFIG_R2_NO_CHECK_BUCKET=true
 
-log "Uploading ${pdf_count} PDFs to ${R2_BUCKET}/sources"
+log "Uploading ${pdf_count} PDFs and e-books to ${R2_BUCKET}/sources"
 # The bucket mirrors content/sources/: changed files are replaced and removed ones deleted.
 docker run --rm \
   -e RCLONE_CONFIG_R2_TYPE \

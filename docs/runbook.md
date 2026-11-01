@@ -30,7 +30,7 @@ GitHub Actions is the one exception; see [CI and deployment](infra.md#ci-and-dep
 task repo:init
 ```
 
-This checks out the pinned Hextra submodule, builds the toolchain image, links `~/agent-docs` when it exists and runs `task repo:doctor`. Run `git submodule update --init --recursive` after switching to a branch with a different theme commit. The first container start runs `npm ci` into the volume; later starts reinstall only when `package-lock.json` changes.
+This checks out the pinned Hextra and foliate-js submodules, builds the toolchain image, links `~/agent-docs` when it exists and runs `task repo:doctor`. Run `git submodule update --init --recursive` after switching to a branch with a different submodule commit. The first container start runs `npm ci` into the volume; later starts reinstall only when `package-lock.json` changes.
 
 ## Commands
 
@@ -128,7 +128,7 @@ Start the preview with `task site:up`, then in another terminal:
 task quality:test:navigation
 ```
 
-The suite covers section menus, current and ancestor highlights, H1–H6 outlines, scrolling, direct heading links, breadcrumbs, mobile and tablet navigation, and the ten callout styles in light and dark. A pixel check catches content showing through the top bar or around the breadcrumb's rounded corners.
+The suite covers section menus, current and ancestor highlights, H1–H6 outlines, scrolling, direct heading links, breadcrumbs, mobile and tablet navigation, and the imported callout styles in light and dark. A pixel check catches content showing through the top bar or around the breadcrumb's rounded corners.
 
 Each test opens its own browser context, so up to six run at once and the suite takes about 20 seconds. A test that runs longer than a minute fails instead of stalling the run. To debug a failure one test at a time:
 
@@ -182,9 +182,9 @@ MIGRATE_CONFIG=/abs/path/to/manifest.toml task content:migrate:check
 
 Within each import, `selection_paths` are relative to `source_subtree`; folders apply recursively. `selection_mode` chooses `opt-in` or `opt-out`. `root_index_source` includes the section index even with opt-in selection, and `section_title` names a synthesized root index. `rename_overrides` keeps published paths when source files move. A trailing `/**` exclusion drops a whole source subtree, including attachments. `sidebar_weights`, keyed by extensionless paths relative to `target_subtree`, order the sidebar: lower weights first, then unweighted entries alphabetically.
 
-### PDF attachments
+### PDF and e-book attachments
 
-A note links a PDF like any attachment, for example `[[sources/ai-foundations/paper.pdf|Author 2026]]`, or by its file name alone, `[[paper.pdf|Author 2026]]`, as Obsidian writes links. A file name is looked up anywhere in the vault, including `sources`; when two PDFs share it, the link needs enough of the folder to tell them apart, or it shows only its label with an `ambiguous-pdf` warning. The vault's `sources` folder is an absolute symlink to `/Users/val/sources`, which `scripts/migrate-site.sh` mounts read-only at the same path so the link resolves inside Docker; set `SOURCE_FILES` to mount a different folder. Linked PDFs leave the sections that link them: each is stored once, encrypted, directly in `content/sources/` under an opaque name derived from its contents with a neutral `.bin` extension, so every section shares one copy, moving or renaming the PDF in the vault keeps its name, and the URL says nothing about the file. The import owns `content/sources/`, so no import may target it. A PDF over 45 MB (`MAX_PDF_BYTES` in `scripts/migrate/attachments.py`) is not copied, because the reader downloads a whole file before it opens; the link shows only its label with an `oversized-pdf` warning. On the site, PDF links open the [inline reader](frontend.md#pdf-reader).
+PDFs and e-books (`.epub`, `.fb2`, `.fb2.zip` and `.fbz`) are imported the same way; what follows says PDF for all of them. A note links a PDF like any attachment, for example `[[sources/ai-foundations/paper.pdf|Author 2026]]`, or by its file name alone, `[[paper.pdf|Author 2026]]`, as Obsidian writes links. A file name is looked up anywhere in the vault, including `sources`; when two PDFs share it, the link needs enough of the folder to tell them apart, or it shows only its label with an `ambiguous-document` warning. The vault's `sources` folder is an absolute symlink to `/Users/val/sources`, which `scripts/migrate-site.sh` mounts read-only at the same path so the link resolves inside Docker; set `SOURCE_FILES` to mount a different folder. Linked PDFs leave the sections that link them: each is stored once, encrypted, directly in `content/sources/` under an opaque name derived from its contents with a neutral `.bin` extension, so every section shares one copy, moving or renaming the PDF in the vault keeps its name, and the URL says nothing about the file. The import owns `content/sources/`, so no import may target it. A PDF over 45 MB (`MAX_DOCUMENT_BYTES` in `scripts/migrate/attachments.py`) is not copied, because the reader downloads a whole file before it opens; the link shows only its label with an `oversized-document` warning. On the site, PDF links open the [inline reader](frontend.md#pdf-reader).
 
 Most papers are someone else's work. Before pushing, check that each new PDF the upload's dry run lists may be redistributed (CC BY, CC0, public domain or your own); see [Before pushing](../AGENTS.md#before-pushing).
 
@@ -249,6 +249,7 @@ There is no per-URL redirect map. When moving or removing published notes, add a
 - npm packages: update in the container, as in [Commands](#commands). Keep KaTeX at the version Hugo embeds.
 - Hextra: check out the release commit in `themes/hextra/`, review the local head, sidebar and heading overrides against it, run `task site:verify` and commit the submodule pointer.
 
+- foliate-js: check out the commit in `vendor/foliate-js/`, follow the compatibility note in [dependencies.md](dependencies.md), run `task site:verify` and commit the submodule pointer.
 [dependencies.md](dependencies.md) records the version authorities and compatibility decisions.
 
 ## What to edit

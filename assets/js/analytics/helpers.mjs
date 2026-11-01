@@ -5,6 +5,8 @@ const DOWNLOAD_EXTENSIONS = new Set([
   "doc",
   "docx",
   "epub",
+  "fb2",
+  "fbz",
   "json",
   "md",
   "pdf",

@@ -16,7 +16,7 @@ hugo_stats.json
 
 # Assembled agent maps and review artifacts
 content/agent-map/
-# Imported PDFs, served from the R2 bucket rather than the repository
+# Imported PDFs and e-books, served from the R2 bucket rather than the repository
 content/sources/
 .generated/
 

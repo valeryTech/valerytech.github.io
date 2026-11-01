@@ -48,8 +48,8 @@ Notes come from a private vault and a push to `master` deploys them to the publi
 
 - List every outgoing content change, including uncommitted and staged ones: `git fetch` then `git diff --stat origin/master -- content/ static/`. After an import, also review `.migration/work/content/` from `task content:migrate:check`.
 - Read each new or changed note and attachment in full, not only the diff summary. Look for private information: personal details about anyone (names of private people, emails, phone numbers, addresses), credentials, API keys, tokens or `.env` values, employer or client confidential material, internal hostnames, URLs or IPs, absolute local paths such as `/Users/...`, private vault links, and notes or TODOs not meant for readers.
-- PDFs under `content/sources/` are git-ignored and served from the R2 bucket. `task content:pdfs:upload -- --dry-run` lists the new and changed ones. Linked PDFs are stored encrypted and aren't publicly redistributed, so don't check or report their licences.
-- Run `task content:pdfs:upload` before pushing notes that link new or moved PDFs, so no PDF link on the live site is dead.
+- PDFs and e-books under `content/sources/` are git-ignored and served from the R2 bucket. `task content:pdfs:upload -- --dry-run` lists the new and changed ones. Linked PDFs are stored encrypted and aren't publicly redistributed, so don't check or report their licences.
+- Run `task content:pdfs:upload` before pushing notes that link new or moved PDFs or e-books, so no such link on the live site is dead.
 - Report what was checked and anything suspicious to the user, and push only after they confirm. If something private is found, fix it in the source note and re-run the import rather than editing managed files in the repo.
 
 ## Development Practices

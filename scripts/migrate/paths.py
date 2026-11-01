@@ -7,9 +7,9 @@ from scripts.migrate.models import ImportRule, PlannedNote
 from scripts.migrate.runtime import MigrationRoots
 from scripts.migrate.text import slugify
 
-# Linked PDFs live at the content root rather than inside the sections that link them.
+# Linked PDFs and e-books live at the content root rather than inside the sections that link them.
 PDF_ROOT = Path("sources")
-# Encrypted PDFs carry a neutral extension; the site's link markup and the upload task match it.
+# They carry a neutral extension whatever their format; the site's link markup and the upload task match it.
 PDF_SUFFIX = ".bin"
 
 

@@ -26,13 +26,14 @@ overrides:
   - files:
       - "assets/js/custom.js"
       - "assets/js/table-viewer.mjs"
+      - "assets/js/pdf-reader/*.mjs"
       - "assets/js/navigation/*.mjs"
       - "assets/js/settings/*.mjs"
       - "assets/js/preferences/*.{js,mjs}"
       - "assets/js/analytics/{emit,engagement,interactions}.mjs"
       - "scripts/*ui-config.mjs"
       - "scripts/ui-config/*.mjs"
-      - "tests/{config,preferences}/*.mjs"
+      - "tests/{config,preferences,reader}/*.mjs"
       - "tests/analytics/engagement.test.mjs"
       - "data/{ui/*.json,callouts.json,analytics.json}"
     options:
